@@ -182,6 +182,15 @@
   \code{?} to the quantifier.  (There are further quantifiers that allow
   approximate matching: see the \I{TRE} documentation.)
 
+  The counts \code{n} and \code{m} can be at most 255, and a pattern
+  with a larger count is an error.  POSIX requires
+  \code{0 <= n <= m <= RE_DUP_MAX} and only guarantees that
+  \code{RE_DUP_MAX} is at least 255, so a pattern with larger counts is
+  not portable.  \R versions before 4.7.0 did not check \code{n} in
+  \samp{{n,}}, so accepted for example \samp{.{256,}}: use
+  \code{nchar(x) > 255} for such a test, or \code{perl = TRUE}, which
+  allows counts up to 65535.
+
   Regular expressions may be concatenated; the resulting regular
   expression matches any string formed by concatenating the substrings
   that match the concatenated subexpressions.

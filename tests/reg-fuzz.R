@@ -530,29 +530,21 @@ local({
 ## leaked the token buffer in R <= 4.6.2 (visible under LSan)
 
 
-### comment out whilst c90973 is refined
 ## TRE: nested bounded repetitions multiply when expanded
-## r <- tryCid(suppressWarnings(grepl("(?:a{2,101,})(?:a{2,101,}){100}{100}", "aaaa")))
-## stopifnot(inherits(r, "error"),
-##           ## the limit leaves room for the longest case-insensitive pattern
-##           !grepl(strrep("a", 65536L), "b", ignore.case = TRUE))
-## ## allocated ~8.5 GB to compile the 36-byte pattern in R <= 4.6.2
+r <- tryCid(suppressWarnings(grepl("(?:a{2,101,})(?:a{2,101,}){100}{100}", "aaaa")))
+stopifnot(inherits(r, "error"),
+          ## the limit leaves room for the longest case-insensitive pattern
+          !grepl(strrep("a", 65536L), "b", ignore.case = TRUE))
+## allocated ~8.5 GB to compile the 36-byte pattern in R <= 4.6.2
 
-### comment out whilst c90973 is refined
-## TRE: assertions in alternatives that match the empty string -- PR#17992
-## stopifnot(exprs = {
-##     grepl("(^|\\b)a", "this is a sentence")
-##     grepl("(\\b|^)a", "this is a sentence")
-##     identical(gsub("(^|\\<)a", "A", " a"), " A")
-##     identical(gsub("(\\>|\\<)a", "A", " a"), " A")
-##     identical(gsub("($|^)a", "A", "a"), "A")
-##     grepl("a($|\\b)", "a b")
-##     ## still no match where neither assertion holds
-##     !grepl("(^|\\b)a", "ba")
-##     !grepl("a($|\\b)", "ab")
-## })
-## only the first alternative's assertion was tried in R <= 4.6.2
 
+## TRE: repetition counts above RE_DUP_MAX (255) are rejected -- PR#19331
+x <- strrep("a", 300)
+stopifnot(grepl("a{255,}", x), grepl("a{128,}a{128,}", x),
+          grepl("a{256,}", x, perl = TRUE),
+          inherits(tryCid(suppressWarnings(grepl("a{256,}", x))), "error"),
+          inherits(tryCid(suppressWarnings(grepl("a{0,256}", x))), "error"))
+## a{256,} was accepted in R <= 4.6.2, which checked only the maximum
 
 ## terms() of a term starting with the empty symbol -- PR#19362
 tt <- terms(eval(call("~", call(":", quote(expr = ), quote(b)))))
