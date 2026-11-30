@@ -681,6 +681,9 @@
       \item \code{[dpq]wilcox(*, m, n)} no longer re-use hashed values when
       (vector) \code{m} or \code{n} is decreasing, fixing \PR{19375}
       reported with patch by \I{Tasuku Kobayashi}.
+
+      \item \command{R CMD Rd2pdf} (thus PDF manuals) did not show
+      hyphens in \samp{\\doi} link text. (\PR{19377}, by Marco Maier)
     }
   }
 }

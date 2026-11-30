@@ -144,10 +144,9 @@ function(x)
 
     u <- Rd_escape_specials(urlify_doi(x))
     x <- Rd_escape_specials(x)
-    ## Poor person's way to allow LaTeX to break lines at slashes and
-    ## dashes:
-    y <- gsub("/", "\\out{\\slash{}}", fixed = TRUE,
-              gsub("-", "\\out{\\-}", x, fixed = TRUE))
+    ## Poor person's way to allow LaTeX to break lines at slashes
+    ## (in addition to hyphens):
+    y <- gsub("/", "\\out{\\slash{}}", x, fixed = TRUE)
 
     sprintf("\\ifelse{text}{%s}{\\ifelse{latex}{%s}{%s}}",
             sprintf("doi:%s <https://doi.org/%s>",  # same format as showURLs=TRUE
