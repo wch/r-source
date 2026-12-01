@@ -792,7 +792,9 @@ build_exclude <- function(allfiles, pkgdir, pkgname) {
                                 file.path(ddir, "*.RData"),
                                 file.path(pkgname, "R", "sysdata.rda")))
             messageLog(Log, "re-saving image files")
-            resaveRdaFiles(files)
+            compress <- if (.package_depends_on_R_at_least(pkgname, "4.7.0"))
+                        "auto" else c("gzip", "bzip2", "xz")
+            resaveRdaFiles(files, compress)
             rdas <- checkRdaFiles(files)
             if (any(rdas$compress == "zstd")) {
                 fixup_R_dep(pkgname, "4.5")

@@ -5172,7 +5172,7 @@ function(pkgDir, thorough = FALSE)
         if(!OK) msg <- "Warning: package needs dependence on R (>= 2.10)"
     }
     if (sum(rdas$size) < 1e5 || # we don't report unless we get a 1e5 reduction
-        any(rdas$compress %in% c("bzip2", "xz"))) # assume already optimized
+        any(rdas$compress %in% c("bzip2", "xz", "zstd"))) # assume already optimized
         thorough <- FALSE
     sizes <- improve <- NULL
     if (thorough) {
@@ -5184,7 +5184,9 @@ function(pkgDir, thorough = FALSE)
             cpdir <- tempfile('cp')
             dir.create(cpdir)
             file.copy(files, cpdir)
-            resaveRdaFiles(cpdir)
+            compress <- if (.package_depends_on_R_at_least(pkgDir, "4.7.0"))
+                        "auto" else c("gzip", "bzip2", "xz")
+            resaveRdaFiles(cpdir, compress)
             rdas2 <- checkRdaFiles(cpdir)
             row.names(rdas2) <- basename(row.names(rdas2))
             diff2 <- (rdas2$ASCII != rdas$ASCII) | (rdas2$compress != rdas$compress)

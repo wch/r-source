@@ -37,10 +37,13 @@ resaveRdaFiles(paths, compress = c("auto", "gzip", "bzip2", "xz", "zstd"),
 
 \details{
   \code{compress = "auto"} asks \R to choose the compression and ignores
-  \code{compression_level}.  It will try \code{"gzip"}, \code{"bzip2"}
-  and if the \code{"gzip"} compressed size is over 10Kb, \code{"xz"} and
-  choose the smallest compressed file (but with a 10\% bias towards
-  \code{"gzip"}).  This can be slow.
+  \code{compression_level}.  It will try \code{"gzip"}, \code{"bzip2"},
+  \code{"zstd"} and if the \code{"gzip"} compressed size is over 10Kb,
+  \code{"xz"} and choose the smallest compressed file (but with a 10\% bias
+  towards \code{"gzip"}).  This can be slow.
+  For a multi-element \code{compress} vector, \R will choose the
+  compression from the provided options the same way as it does for
+  \code{"auto"}, including a bias for \code{"gzip"}.
 
   For back-compatibility, \code{version = NULL} is interpreted to mean
   version 2: however version-3 files will only be saved as version 3.
@@ -54,9 +57,9 @@ resaveRdaFiles(paths, compress = c("auto", "gzip", "bzip2", "xz", "zstd"),
   \item{ASCII}{logical: true for save(ASCII = TRUE), \code{NA} if the
     format is not that of an \R save file.}
   \item{compress}{character: type of compression.  One of \code{"gzip"},
-    \code{"bzip2"}, \code{"xz"}, \code{"none"} or \code{"unknown"} (which
-    means that if this is an \R save file it is from a later version of
-    \R).}
+    \code{"bzip2"}, \code{"xz"}, \code{"zstd"}, \code{"none"} or 
+    \code{"unknown"} (which means that if this is an \R save file it is
+    from a later version of \R).}
   \item{version}{integer: positive with the version(s) of the
     \code{\link{save}()}, see there on which versions have been default in
     which versions of \R, and \code{NA} for non-\abbr{Rda} files.}
