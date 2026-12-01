@@ -618,7 +618,8 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
   DPRINT(("tre_add_tags: %s complete.  Number of tags %d.\n",
 	  first_pass? "First pass" : "Second pass", num_tags));
 
-  assert(tree->num_tags == num_tags);
+  /* The walk stops early when an allocation fails. */
+  assert(status != REG_OK || tree->num_tags == num_tags);
   tnfa->end_tag = num_tags;
   tnfa->num_tags = num_tags;
   tnfa->num_minimals = num_minimals;
