@@ -153,6 +153,12 @@
       \item \code{format(<chr>)}, \code{encodeString()}, etc, have become
       considerably faster in some cases, thanks to \I{Kevin Ushey}'s
       \PR{19338}.
+
+      \item As documented, the formula interface of \code{free1way()}
+      interprets ordered grouping factors as unordered ones.  The
+      corresponding \code{model.frame()} and \code{model.matrix()}
+      methods now also return unordered groups and corresponding
+      treatment contrasts.  The same applies to blocks. 
     }
   }
 
