@@ -1,6 +1,6 @@
 /*
  *  R : A Computer Language for Statistical Data Analysis
- *  Copyright (C) 1998--2025  The R Core Team
+ *  Copyright (C) 1998--2026  The R Core Team
  *  Copyright (C) 1995, 1996  Robert Gentleman and Ross Ihaka
  *  Copyright (C) 2003-2004  The R Foundation
  *
@@ -34,7 +34,7 @@
 #include "statsErr.h"
 
 
-/* Formerly in src/appl/fmim.c */
+/* Formerly in src/appl/fmin.c */
 
 /* fmin.f -- translated by f2c (version 19990503).
 */
@@ -328,61 +328,64 @@ static double fcn2(double x, void *arg_info)
 
 }
 
-/* zeroin2(f, ax, bx, f.ax, f.bx, tol, maxiter) */
+/* zeroin2(f, ax, bx, f.ax, f.bx, tol, eps, maxiter) */
 SEXP zeroin2(SEXP call, SEXP op, SEXP args, SEXP rho)
 {
-    double f_ax, f_bx;
-    double xmin, xmax, tol;
-    int iter;
-    SEXP v, res;
-    struct callinfo info;
-
     args = CDR(args);
     PrintDefaults();
 
     /* the function to be minimized */
-    v = CAR(args);
+    SEXP v = CAR(args);
     if (!isFunction(v)) error(_("attempt to minimize non-function"));
     args = CDR(args);
 
     /* xmin */
-    xmin = asReal(CAR(args));
+    double xmin = asReal(CAR(args));
     if (!R_FINITE(xmin)) error(_("invalid '%s' value"), "xmin");
     args = CDR(args);
 
     /* xmax */
-    xmax = asReal(CAR(args));
+    double xmax = asReal(CAR(args));
     if (!R_FINITE(xmax)) error(_("invalid '%s' value"), "xmax");
     if (xmin >= xmax) error(_("'xmin' not less than 'xmax'"));
     args = CDR(args);
 
     /* f(ax) = f(xmin) */
-    f_ax = asReal(CAR(args));
+    double f_ax = asReal(CAR(args));
     if (ISNA(f_ax)) error(_("NA value for '%s' is not allowed"), "f.lower");
     args = CDR(args);
 
     /* f(bx) = f(xmax) */
-    f_bx = asReal(CAR(args));
+    double f_bx = asReal(CAR(args));
     if (ISNA(f_bx)) error(_("NA value for '%s' is not allowed"), "f.upper");
     args = CDR(args);
 
     /* tol */
-    tol = asReal(CAR(args));
-    if (!R_FINITE(tol) || tol <= 0.0) error(_("invalid '%s' value"), "tol");
+    double tol = asReal(CAR(args));
+    if (!R_FINITE(tol))
+	error(_("invalid '%s' value"), "tol");
+    args = CDR(args);
+
+    /* eps */
+    double eps = asReal(CAR(args));
+    if (!R_FINITE(eps))
+	error(_("invalid '%s' value"), "eps");
     args = CDR(args);
 
     /* maxiter */
-    iter = asInteger(CAR(args));
+    int iter = asInteger(CAR(args));
     if (iter <= 0) error(_("'maxiter' must be positive"));
 
+    struct callinfo info;
     info.R_env = rho;
     PROTECT(info.R_fcall = lang2(v, R_NilValue)); /* the info used in fcn2() */
-    PROTECT(res = allocVector(REALSXP, 3));
-    REAL(res)[0] =
+    SEXP res = PROTECT(allocVector(REALSXP, 4));
+    REAL(res)[0] = // "root"
 	R_zeroin2(xmin, xmax, f_ax, f_bx, fcn2,
-		 (void *) &info, &tol, &iter);
+		  (void *) &info, &tol, &eps, &iter);
     REAL(res)[1] = (double)iter;
-    REAL(res)[2] = tol;
+    REAL(res)[2] = tol; // "estim.prec"
+    REAL(res)[3] = eps; // "f.root"
     UNPROTECT(2);
     return res;
 }

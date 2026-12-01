@@ -1,6 +1,6 @@
 /*
  *  R : A Computer Language for Statistical Data Analysis
- *  Copyright (C) 1999-2016  The R Core Team
+ *  Copyright (C) 1999-2026  The R Core Team
  *
  *  This program is free software; you can redistribute it and/or modify
  *  it under the terms of the GNU General Public License as published by
@@ -25,27 +25,29 @@
  * function ZEROIN - obtain a function zero within the given range
  *
  * Input
- *	double zeroin(ax,bx,f,info,Tol,Maxit)
- *	double ax;			Root will be seeked for within
- *	double bx;			a range [ax,bx]
- *	double (*f)(double x, void *info); Name of the function whose zero
- *					will be seeked for
+ *	double zeroin(a,b, f, info, Tol,eps, Maxit)
+ *	double a;			Root will be seeked for within
+ *	double b;			the range [a,b]
+ *	double (*f)(double x, void *info);   function whose zero will be seeked for
  *	void *info;			Add'l info passed to f
- *	double *Tol;			Acceptable tolerance for the root
- *					value.
- *					May be specified as 0.0 to cause
- *					the program to find the root as
- *					accurate as possible
+ *	double *Tol;			Acceptable tolerance for the root value.
+ *					May be specified as 0, requiring to find
+ *                                      the root as accurately as possible.
+ *                                      If (Tol < 0) just do  *Maxit iterations,
+ *                                                   NOT checking for convergence
+ *      double *eps;                    _relative_ tolerance (if <= 0, do not check conv.)
+ *                                      was hard-wired to DBL_EPSILON till Nov.2026
  *
  *	int *Maxit;			Max. iterations
  *
  *
  * Output
  *	Zeroin returns an estimate for the root with accuracy
- *	4*EPSILON*abs(x) + tol
- *	*Tol returns estimated precision
+ *	4*eps*abs(x) + tol
+ *	*Tol   returns estimated precision
+*	*eps   returns f(root)
  *	*Maxit returns actual # of iterations, or -1 if maxit was
- *      reached without convergence.
+ *             reached without convergence.
  *
  * Algorithm
  *	G.Forsythe, M.Malcolm, C.Moler, Computer methods for mathematical
@@ -72,8 +74,8 @@
  *
  ************************************************************************
  *
- * NOTE:  uniroot() --> do_zeroin2()  --- in  ../main/optimize.c
- *					      ~~~~~~~~~~~~~~~~~~
+ * NOTE: R's uniroot() --> do_zeroin2() -->  R_zeroin2()
+ *		   see ../main/optimize.c    ~~{here}~~~
  */
 
 #include <float.h>
@@ -81,72 +83,70 @@
 
 #include <R_ext/Applic.h>
 
-#define EPSILON DBL_EPSILON
-
 /* R_zeroin2() is faster for "expensive" f(), in those typical cases where
- *             f(ax) and f(bx) are available anyway : */
-
-double R_zeroin2(			/* An estimate of the root */
-    double ax,				/* Left border | of the range	*/
-    double bx,				/* Right border| the root is seeked*/
+ *             f(a) and f(b) are available anyway,
+ * apropos "expensive" ==>> now also return fb = f(b) = f(<root>)  in *eps
+ */
+double R_zeroin2(			/* Returns an estimate of the root, 'root' */
+    double a,				/* Left border  | of the range */
+    double b,				/* Right border | the root is seeked */
     double fa, double fb,		/* f(a), f(b) */
     double (*f)(double x, void *info),	/* Function under investigation	*/
     void *info,				/* Add'l info passed on to f	*/
-    double *Tol,			/* Acceptable tolerance		*/
-    int *Maxit)				/* Max # of iterations */
+    double *Tol,			/* Acceptable (absolute) tolerance	|| out: prec */
+    double *eps,			/* Relative tolerance (was DBL_EPSILON)	|| out: f(root) */
+    int *Maxit)				/* Max # of iterations			|| out: # of iterations used */
 {
-    double a,b,c, fc;			/* Abscissae, descr. see above,  f(c) */
-    double tol;
-    int maxit;
-
-    a = ax;  b = bx;
-    c = a;   fc = fa;
-    maxit = *Maxit + 1; tol = * Tol;
-
     /* First test if we have found a root at an endpoint */
     if(fa == 0.0) {
-	*Tol = 0.0;
+	*Tol = 0.; *eps = 0.;
 	*Maxit = 0;
 	return a;
     }
-    if(fb ==  0.0) {
-	*Tol = 0.0;
+    if(fb == 0.0) {
+	*Tol = 0.; *eps = 0.;
 	*Maxit = 0;
 	return b;
     }
+
+    double c = a,
+	fc = fa;			/* Abscissae, descr. see above,  f(c) */
+    int maxit = *Maxit + 1;
+    double  tol_half = ldexp(*Tol, -1),
+	EPSILON = *eps;
+    bool conv_chk = tol_half >= 0.  &&  EPSILON > 0.;
 
     while(maxit--)		/* Main iteration loop	*/
     {
 	double prev_step = b-a;		/* Distance from the last but one
 					   to the last approximation	*/
-	double tol_act;			/* Actual tolerance		*/
-	double p;			/* Interpolation step is calcu- */
-	double q;			/* lated in the form p/q; divi-
-					 * sion operations is delayed
-					 * until the last moment	*/
-	double new_step;		/* Step at this iteration	*/
-
 	if( fabs(fc) < fabs(fb) )
 	{				/* Swap data for b to be the	*/
 	    a = b;  b = c;  c = a;	/* best approximation		*/
 	    fa=fb;  fb=fc;  fc=fa;
 	}
-	tol_act = 2*EPSILON*fabs(b) + tol/2;
-	new_step = (c-b)/2;
-
-	if( fabs(new_step) <= tol_act || fb == (double)0 )
+	double tol_act = -1.;           /* Actual tolerance -- only if(conv_chk) */
+	double new_step = (c-b)/2;	/* Step at this iteration	*/
+	if(conv_chk) tol_act = 2*EPSILON*fabs(b) + tol_half; /* Actual tolerance */
+	if(fb == 0. || (conv_chk && fabs(new_step) <= tol_act))
 	{
 	    *Maxit -= maxit;
 	    *Tol = fabs(c-b);
+	    *eps = fb;
 	    return b;			/* Acceptable approx. is found	*/
 	}
 
 	/* Decide if the interpolation can be tried	*/
-	if( fabs(prev_step) >= tol_act	/* If prev_step was large enough*/
-	    && fabs(fa) > fabs(fb) ) {	/* and was in true direction,
+	if((!conv_chk || (fabs(prev_step) >= tol_act)) /* If prev_step was large enough*/
+	   && fabs(fa) > fabs(fb) ) {	/* and was in true direction,
 					 * Interpolation may be tried	*/
-	    register double t1,cb,t2;
-	    cb = c-b;
+
+	    double p;			/* Interpolation step is calcu- */
+	    double q;			/* lated in the form p/q; divi-
+					 * sion operations is delayed
+					 * until the last moment	*/
+
+	    register double cb = c-b, t1,t2;
 	    if( a==c ) {		/* If we have only two distinct	*/
 					/* points linear interpolation	*/
 		t1 = fb/fa;		/* can only be applied		*/
@@ -159,7 +159,7 @@ double R_zeroin2(			/* An estimate of the root */
 		p = t2 * ( cb*q*(q-t1) - (b-a)*(t1-1.0) );
 		q = (q-1.0) * (t1-1.0) * (t2-1.0);
 	    }
-	    if( p>(double)0 )		/* p was calculated with the */
+	    if( p > 0. )		/* p was calculated with the */
 		q = -q;			/* opposite sign; make p positive */
 	    else			/* and assign possible minus to	*/
 		p = -p;			/* q				*/
@@ -173,8 +173,8 @@ double R_zeroin2(			/* An estimate of the root */
 						 * extent */
 	}
 
-	if( fabs(new_step) < tol_act) {	/* Adjust the step to be not less*/
-	    if( new_step > (double)0 )	/* than tolerance		*/
+	if(fabs(new_step) < tol_act) {/* Adjust the step to be not less than tolerance */
+	    if( new_step > 0. )
 		new_step = tol_act;
 	    else
 		new_step = -tol_act;
@@ -186,9 +186,11 @@ double R_zeroin2(			/* An estimate of the root */
 	    c = a;  fc = fa;
 	}
 
-    }
-    /* failed! */
+    } // while(.)
+
     *Tol = fabs(c-b);
-    *Maxit = -1;
+    if(conv_chk) /* failed ! */
+	*Maxit = -1;
+    *eps = fb;
     return b;
 }

@@ -1,6 +1,6 @@
 /*
  *  R : A Computer Language for Statistical Data Analysis
- *  Copyright (C) 2001-2021   The R Core Team.
+ *  Copyright (C) 2001-2026   The R Core Team.
  *
  *  This program is free software; you can redistribute it and/or modify
  *  it under the terms of the GNU General Public License as published by
@@ -293,7 +293,7 @@ static const R_ExternalMethodDef ExtEntries[] = {
     EXTDEF(termsform, 5),
     EXTDEF(do_fmin, 4),
     EXTDEF(nlm, 11),
-    EXTDEF(zeroin2, 7),
+    EXTDEF(zeroin2, 8),
     EXTDEF(optim, 7),
     EXTDEF(optimhess, 4),
     EXTDEF(call_dqags, 7),

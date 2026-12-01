@@ -1,7 +1,7 @@
 #  File src/library/stats/R/nlm.R
 #  Part of the R package, https://www.R-project.org
 #
-#  Copyright (C) 1995-2023 The R Core Team
+#  Copyright (C) 1995-2026 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -57,6 +57,7 @@ uniroot <- function(f, interval, ...,
 		    f.lower = f(lower, ...), f.upper = f(upper, ...),
 		    extendInt = c("no", "yes", "downX", "upX"),
 		    check.conv = FALSE,
+                    eps = .Machine$double.eps,
 		    tol = .Machine$double.eps^0.25, maxiter = 1000, trace = 0)
 {
     if(!missing(interval) && length(interval) != 2L)
@@ -65,6 +66,7 @@ uniroot <- function(f, interval, ...,
         stop("lower < upper  is not fulfilled")
     if(is.na(f.lower)) stop("f.lower = f(lower) is NA")
     if(is.na(f.upper)) stop("f.upper = f(upper) is NA")
+    stopifnot(length(eps) == 1, length(tol) == 1)
     Sig <- switch(match.arg(extendInt),
 		  "yes" = NULL,
 		  "downX"= -1,
@@ -146,14 +148,14 @@ uniroot <- function(f, interval, ...,
     if(check.conv) {
 	val <- tryCatch(.External2(C_zeroin2, function(arg) f(arg, ...),
 				   lower, upper, f.low., f.upp.,
-				   tol, as.integer(maxiter)),
+				   tol, eps, as.integer(maxiter)),
 			warning = function(w)w)
 	if(inherits(val, "warning"))
 	    stop("convergence problem in zero finding: ", conditionMessage(val))
     } else {
 	val <- .External2(C_zeroin2, function(arg) f(arg, ...),
 			  lower, upper, f.low., f.upp.,
-			  tol, as.integer(maxiter))
+			  tol, eps, as.integer(maxiter))
     }
     iter <- as.integer(val[2L])
     if(iter < 0) {
@@ -165,7 +167,7 @@ uniroot <- function(f, interval, ...,
 	iter <- maxiter
     }
     if(doX) iter <- iter + it else it <- NA_integer_
-    list(root = val[1L], f.root = f(val[1L], ...),
+    list(root = val[1L], f.root = val[4L],
 	 iter = iter, init.it = it, estim.prec = val[3L])
 }## uniroot()
 

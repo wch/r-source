@@ -1,6 +1,6 @@
 /*
  *  R : A Computer Language for Statistical Data Analysis
- *  Copyright (C) 2005-2025  The R Core Team
+ *  Copyright (C) 2005-2026  The R Core Team
  *
  *  This program is free software; you can redistribute it and/or modify
  *  it under the terms of the GNU General Public License as published by
@@ -51,9 +51,10 @@ void F77_NAME(lminfl)(double *x, int *ldx, int *n, int *k, int *q,
 void rcont2(int nrow, int ncol, const int nrowt[], const int ncolt[], int ntotal,
 	    const double fact[], int *jwork, int *matrix);
 
-double R_zeroin2(double ax, double bx, double fa, double fb, 
-		 double (*f)(double x, void *info), void *info, 
-		 double *Tol, int *Maxit);
+// optimize.c :
+double R_zeroin2(double a, double b, double fa, double fb,
+		 double (*f)(double x, void *info), void *info,
+		 double *Tol, double *eps, int *Maxit);
 
 /* from fft.c, formerly in fourier.c */
 void fft_factor(int n, int *pmaxf, int *pmaxp);

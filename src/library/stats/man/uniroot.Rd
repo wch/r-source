@@ -1,6 +1,6 @@
 % File src/library/stats/man/uniroot.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2023 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{uniroot}
@@ -11,6 +11,7 @@ uniroot(f, interval, \dots,
         lower = min(interval), upper = max(interval),
         f.lower = f(lower, \dots), f.upper = f(upper, \dots),
         extendInt = c("no", "yes", "downX", "upX"), check.conv = FALSE,
+        eps = .Machine$double.eps,
         tol = .Machine$double.eps^0.25, maxiter = 1000, trace = 0)
 }
 \arguments{
@@ -31,10 +32,14 @@ uniroot(f, interval, \dots,
     default, \code{"no"}, keeps the search interval and hence produces
     an error.  Can be abbreviated.}
   \item{check.conv}{logical indicating whether a convergence warning
-    should be caught as an error and if
+    from underlying C code should be caught as an error and if
     non-convergence in \code{maxiter} iterations should be an error
     instead of a warning.}
-  \item{tol}{the desired accuracy (convergence tolerance).}
+  \item{eps}{a \emph{relative} convergence tolerance; was hardwired to the
+    current default, \code{eps = .Machine$double.eps}, in \R versions up to 4.6.z.}
+  \item{tol}{the desired (\emph{absolute}, i.e., scale of the root)
+    convergence tolerance.  choosing \code{tol < 0} will skip convergence
+    checks, entirely, see \sQuote{Details}.}
   \item{maxiter}{the maximum number of iterations.}
   \item{trace}{integer number; if positive, tracing information is
     produced.  Higher values giving more details.}
@@ -71,17 +76,25 @@ uniroot(f, interval, \dots,
   possibly is extended to be such that \eqn{S\cdot f(l)\le 0}{%
     S * f(l) <= 0} and \eqn{S \cdot f(u) \ge 0}{S * f(u) >= 0}.
 
-  \code{uniroot()} uses Fortran subroutine \code{zeroin} (from \I{Netlib})
-  based on algorithms given in the reference below.  They assume a
-  continuous function (which then is known to have at least one root in
-  the interval).
+  \code{uniroot()} uses a C translation and extension of the Fortran
+  subroutine \code{zeroin} (from \I{Netlib}) based on algorithms given in
+  the reference below.  They assume a continuous function (which then is
+  known to have at least one root in the interval).
 
-  Convergence is declared either if \code{f(x) == 0} or the change in
-  \code{x} for one step of the algorithm is less than \code{tol} (plus an
-  allowance for representation error in \code{x}).
+  Convergence at root \eqn{x} is declared either if \code{f(x) == 0} or the change in
+  \code{x} for one step of the algorithm is small, specifically, % ../src/zeroin.c
+  \eqn{|\Delta x| \le 2\code{eps} |x| +{}}{|Delta x| <= 2*\code{eps}*|x| + }\code{tol}/2.
+  This combination of \code{tol} and \code{eps} aims at requiring
+  convergence to ensure both small absolute and small relative error of the
+  root.  Setting both \code{tol = eps = 0} is not invalid, but not
+  guaranteed to work in numerically delicated situations.
 
   If the algorithm does not converge in \code{maxiter} steps, a warning
-  is printed and the current approximation is returned.
+  is printed and the current approximation is returned, unless
+  \code{check.conv = TRUE} where an error is signalled instead.
+  \cr
+  Since \R 4.7.0, choosing \code{tol < 0} or \code{eps < 0} will skip all
+  convergence checks and simply iterate \code{maxiter} times.
 
   \code{f} will be called as \code{f(\var{x}, ...)} for a numeric value
   of \var{x}.
@@ -110,7 +123,7 @@ uniroot(f, interval, \dots,
   Based on \file{zeroin.c} in \url{https://netlib.org/c/brent.shar}.
 }
 \references{
-  \bibshow{R:Brent:1973}  
+  \bibshow{R:Brent:1973}
 }
 \seealso{
   \code{\link{polyroot}} for all complex roots of a polynomial;
@@ -153,8 +166,24 @@ try(uniroot(f2, c(0, 2)))
 ## where as  'extendInt="yes"'  simply first enlarges the search interval:
 u1 <- uniroot(f1, c(0,10),extendInt="yes", trace=1)
 u2 <- uniroot(f2, c(0,2), extendInt="yes", trace=2)
-stopifnot(all.equal(u1$root, 11, tolerance = 1e-5),
-          all.equal(u2$root, 12, tolerance = 6e-6))
+
+## negative tol ==> no convergence checking, just 'maxiter' iterations:
+\dontdiff{str(u1.12 <- uniroot(f1, c(7, 14), tol = -1, maxiter = 12))}
+## Note how you can trace() the function called:
+trace(f1, tracer = quote(cat(sprintf("calling f1(x=\%19.13f)\n", x))), print=FALSE)
+\dontdiff{str(u1. <- uniroot(f1, c(7, 14)), digits.d = 9)}
+untrace(f1)
+## tol = eps = 0: "risky" in hard (non-smooth) cases; full accuracy in good ones:
+u1ful <- uniroot(f1, c(7,14), tol = 0, eps = 0)
+u1t0  <- uniroot(f1, c(7,14), tol = 0)#eps > 0
+cbind(d.x = c(full = u1ful$  root, tol0 = u1t0$  root) - 11,
+      f_x = c(       u1ful$f.root,        u1t0$f.root)      ) # typically all exactly 0
+stopifnot(exprs = {
+   all.equal(u1$root, 11,         tolerance = 1e-5)
+   all.equal(u1[1:3], u1.12[1:3], tolerance = 1e-5)
+   all.equal(u1t0$root, 11,       tolerance = 1e-11)# (typically 0, i.e., 'exact')
+   all.equal(u2$root,   12,       tolerance = 2e-6) # 5.67e-7
+})
 
 ## The *danger* of interval extension:
 ## No way to find a zero of a positive function, but

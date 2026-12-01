@@ -159,6 +159,13 @@
       corresponding \code{model.frame()} and \code{model.matrix()}
       methods now also return unordered groups and corresponding
       treatment contrasts.  The same applies to blocks. 
+
+      \item \code{uniroot()} gets a new argument \code{eps =
+	.Machine$double.eps}, the \emph{relative} convergence tolerance which
+      was previously hard coded (in C).  Additionally, a negative tolerance
+      such as \code{uniroot(fn, ...., tol = -1)} now means to run \code{maxiter}
+      root finding iterations without any convergence check.  Also, the
+      function \code{fn()} is called once less now, getting `f(root)` from C.
     }
   }
 
@@ -247,7 +254,7 @@
       \code{model.offset()} for those three components;
       \code{model.extract(\var{mf}, "weights")} now also uses
       \code{model.weights()}.
-      (\PR{19366}, with analysis and patch by \I{Ashish Tiwari})
+       (\PR{19366}, with analysis and patch by \I{Ashish Tiwari})
     }
   }
 
