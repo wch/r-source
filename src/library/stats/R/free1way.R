@@ -1764,7 +1764,7 @@ free1way.formula <- function(formula, data, weights, subset, na.action = na.pass
         event <- (y[,2] > 0)
         y <- y[,1]
     }
-    g <- factor(mf[[group]])
+    g <- factor(mf[[group]], ordered = FALSE)
     mf[[group]] <- g
     lev <- levels(g)
     DNAME <- paste(DNAME, paste0("(", paste0(lev, collapse = ", "), ")"))
@@ -1773,7 +1773,7 @@ free1way.formula <- function(formula, data, weights, subset, na.action = na.pass
                       "free1way"),
              domain = NA)
     if (stratum) {
-        st <- factor(mf[[3L]])
+        st <- factor(mf[[3L]], ordered = FALSE)
         mf[[3L]] <- st
         ### nlevels(st) == 1L is explicitly allowed
         vn <- c(vn, names(mf)[3L])
@@ -1806,7 +1806,7 @@ free1way.numeric <- function(y, groups, blocks = NULL, event = NULL,
                       deparse1(substitute(blocks)))
 
     DNAME <- paste(varnames[1], "by", varnames[2])
-    groups <- factor(groups)
+    groups <- factor(groups, ordered = FALSE)
     if (nlevels(groups) < 2L)
         stop(gettextf("incorrect argument 'groups' in %s: at least two groups needed",
                       "free1way"),
@@ -1818,7 +1818,7 @@ free1way.numeric <- function(y, groups, blocks = NULL, event = NULL,
         if (length(unique(blocks)) < 2L) {
             blocks <- NULL
         } else {
-            blocks <- factor(blocks)
+            blocks <- factor(blocks, ordered = FALSE)
             DNAME <- paste(DNAME, "\n\t stratified by", varnames[3])
         }
     }
@@ -1866,7 +1866,7 @@ free1way.factor <- function(y, groups, blocks = NULL, event = NULL,
                       deparse1(substitute(blocks)))
 
     DNAME <- paste(varnames[1], "by", varnames[2])
-    groups <- factor(groups)
+    groups <- factor(groups, ordered = FALSE)
     if (nlevels(groups) < 2L)
         stop(gettextf("incorrect argument 'groups' in %s: at least two groups needed",
                       "free1way"),
@@ -1878,7 +1878,7 @@ free1way.factor <- function(y, groups, blocks = NULL, event = NULL,
         if (length(unique(blocks)) < 2L) {
             blocks <- NULL
         } else {
-            blocks <- factor(blocks)
+            blocks <- factor(blocks, ordered = FALSE)
             DNAME <- paste(DNAME, "\n\t stratified by", varnames[3])
         }
     }
