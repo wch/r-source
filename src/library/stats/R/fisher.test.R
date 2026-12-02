@@ -157,7 +157,7 @@ function(x, y = NULL, workspace = 200000, hybrid = FALSE,
             d / sum(d)
         }
         pnhyper <- function(q, ncp = 1, upper.tail = FALSE) {
-	    if(ncp == 1) {
+	    if(ncp == 1) { # almost always
 		return(if(upper.tail)
 		       phyper(x - 1, m, n, k, lower.tail = FALSE) else
 		       phyper(x,     m, n, k))
@@ -203,7 +203,9 @@ function(x, y = NULL, workspace = 200000, hybrid = FALSE,
       if(!pval.only) {
         ## Determine the MLE for ncp by solving E(X) = x, where the
         ## expectation is with respect to H.
-        mnhyper <- function(ncp) {
+
+        ##' Compute E[X | ncp]
+        mnhyper <- function(ncp) { # (lo, hi,  need.logc, support)  are implicit args
             if(ncp == 0)
                 return(lo)
             if(ncp == Inf)
@@ -217,12 +219,12 @@ function(x, y = NULL, workspace = 200000, hybrid = FALSE,
                 return(0)
             if(x == hi)
                 return(Inf)
-            mu <- mnhyper(1)
-            if(mu > x)
-                uniroot(function(t) mnhyper(t) - x, c(0, 1))$root
-            else if(mu < x)
+            f.1 <- mnhyper(1) - x
+            if(f.1 > 0)
+                uniroot(function(t) mnhyper(t) - x, c(0, 1), f.upper = f.1)$root
+            else if(f.1 < 0)
                 1 / uniroot(function(t) mnhyper(1/t) - x,
-                            c(.Machine$double.eps, 1))$root
+                            c(.Machine$double.eps, 1), f.upper = f.1)$root
             else
                 1
         }
@@ -233,13 +235,13 @@ function(x, y = NULL, workspace = 200000, hybrid = FALSE,
             ncp.U <- function(x, alpha) {
                 if(x == hi)
                     return(Inf)
-                p <- pnhyper(x, 1)
-                if(p < alpha)
+                f.1 <- pnhyper(x, 1) - alpha
+                if(f.1 < 0)
                     uniroot(function(t) pnhyper(x, t) - alpha,
-                            c(0, 1))$root
-                else if(p > alpha)
+                            c(0, 1), f.upper = f.1)$root
+                else if(f.1 > 0)
                     1 / uniroot(function(t) pnhyper(x, 1/t) - alpha,
-                                c(.Machine$double.eps, 1))$root
+                                c(.Machine$double.eps, 1), f.upper = f.1)$root
                 else
                     1
             }
@@ -247,15 +249,15 @@ function(x, y = NULL, workspace = 200000, hybrid = FALSE,
                 if(x == lo)
                     return(0)
 
-                p <- pnhyper(x, 1, upper.tail = TRUE)
-                if(p > alpha)
+                f.1 <- pnhyper(x, 1, upper.tail = TRUE) - alpha
+                if(f.1 > 0)
                     uniroot(function(t)
                             pnhyper(x, t, upper.tail = TRUE) - alpha,
-                            c(0, 1))$root
-                else if(p < alpha)
+                            c(0, 1), f.upper = f.1)$root
+                else if(f.1 < 0)
                     1 / uniroot(function(t)
                                 pnhyper(x, 1/t, upper.tail = TRUE) - alpha,
-                                c(.Machine$double.eps, 1))$root
+                                c(.Machine$double.eps, 1), f.upper = f.1)$root
                 else
                     1
             }
