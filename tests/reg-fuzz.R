@@ -575,6 +575,17 @@ local({
 ## (a parse error) in R <= 4.6.2
 
 
+## [[<- on a call or pairlist with no subscript -- PR#19396
+local({
+    x <- quote(f(a, b))
+    stopifnot(inherits(tryCid(`[[<-`(x, value = 0)), "MissingSubscriptError"),
+              inherits(tryCid(x[[]] <- NULL), "MissingSubscriptError"),
+              identical(x, quote(f(a, b))))
+})
+## read an uninitialized index, then failed or silently replaced an element,
+## and x[[]] <- NULL deleted all elements, in R <= 4.6.2
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

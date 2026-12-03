@@ -158,7 +158,7 @@
       interprets ordered grouping factors as unordered ones.  The
       corresponding \code{model.frame()} and \code{model.matrix()}
       methods now also return unordered groups and corresponding
-      treatment contrasts.  The same applies to blocks. 
+      treatment contrasts.  The same applies to blocks.
 
       \item \code{uniroot()} gets a new argument \code{eps =
 	.Machine$double.eps}, the \emph{relative} convergence tolerance which
@@ -260,7 +260,7 @@
       \code{model.offset()} for those three components;
       \code{model.extract(\var{mf}, "weights")} now also uses
       \code{model.weights()}.
-       (\PR{19366}, with analysis and patch by \I{Ashish Tiwari})
+      (\PR{19366}, with analysis and patch by \I{Ashish Tiwari})
     }
   }
 
@@ -703,6 +703,10 @@
 
       \item \command{R CMD Rd2pdf} (thus PDF manuals) did not show
       hyphens in \samp{\\doi} link text. (\PR{19377}, by Marco Maier)
+
+      \item \code{`[[<-`} (or \code{el(x) <- v}) without a subscript on a
+      call, formula or pairlist now signals an error, fixing \PR{19396} by
+      \I{Adam Berkeš}.
     }
   }
 }

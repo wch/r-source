@@ -2073,6 +2073,8 @@ do_subassign2_dflt(SEXP call, SEXP op, SEXP args, SEXP rho)
 	PROTECT(xup);
     }
     else if (isPairList(x)) {
+	if (nsubs == 0 || CAR(subs) == R_MissingArg)
+	    errorMissingSubscript(x);
 	PROTECT(y);
 	if (nsubs == 1) {
 	    if (isNull(y)) {
