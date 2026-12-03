@@ -371,3 +371,8 @@ local({
     on.exit(options(old.warn))
     gregexec("123", "123 456", fixed=TRUE) # No warning with perl=FALSE
 })
+
+## back-reference greedy pattern at end of string -- PR#17259
+(oo <- regmatches("foo", regexpr("(.{1,3})\\1", "foo")))
+stopifnot(identical(oo, "oo"))
+## no match in R <= 4.6.z (TRE issue #126)
