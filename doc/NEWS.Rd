@@ -213,6 +213,12 @@
       \item \command{R CMD check} now \samp{NOTE}s packages listed more
       than once in a dependency field other than to give a version
       range, e.g., \samp{Imports: utils, stats, utils} (\PR{19256}).
+
+      \item \command{R CMD check} can now be told to skip checking for
+      differences from example reference output by setting the
+      environment variable \env{_R_CHECK_RDIFF_EXAMPLES_} to a false
+      value; useful for extra checks (e.g., \option{--run-donttest}
+      or \sQuote{noSuggests}) where differences are expected.
     }
   }
 

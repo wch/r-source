@@ -4306,6 +4306,11 @@ Default: true.
 If true, check the cross-references in @file{.Rd} files.
 Default: true.
 
+@item _R_CHECK_RDIFF_EXAMPLES_
+If true, compare example output to saved reference output
+@file{tests/Examples/@var{pkg}-Ex.Rout.save} (if available).
+Default: true.
+
 @item _R_CHECK_REPLACING_IMPORTS_
 Should warnings about replacing imports be reported?  These sometimes come
 from auto-generated @file{NAMESPACE} files in other packages, but most
