@@ -243,6 +243,33 @@ SEXP modelframe(SEXP call, SEXP op, SEXP args, SEXP rho)
 	/* The code below is related to model expansion */
 	/* and is ultimately called by modelmatrix. */
 
+/* firstfactor() and addfactor() read n codes and index the rows of the
+   contrast matrix by them.  A factor can hold codes outside 1..nlevels
+   (arithmetic on two factors of different classes keeps the class), a
+   "contrasts" attribute can give a matrix with fewer rows than there are
+   levels, and an array can have n rows and no elements. */
+static void checkCodes(SEXP var, int n, SEXP contrast, int ivar)
+{
+    // without columns to fill, no code is read
+    if (ncols(contrast) == 0)
+	return;
+
+    if (XLENGTH(var) < n)
+	error(_("variable %d has fewer elements than rows"), ivar + 1);
+
+    const int *v = INTEGER(var);
+    int nrc = nrows(contrast);
+    int adj = isLogical(var) ? 1 : 0;
+    for (int i = 0; i < n; i++) {
+	if (v[i] == NA_INTEGER)
+	    continue;
+	int row = v[i] - 1 + adj;
+	if (row < 0 || row >= nrc)
+	    error(_("variable %d has codes outside the rows of its contrast matrix"),
+		  ivar + 1);
+    }
+}
+
 static void firstfactor(double *x, int nrx, int ncx,
 			double *c, int nrc, int ncc, int *v, int adj)
 {
@@ -723,6 +750,8 @@ SEXP modelmatrix(SEXP call, SEXP op, SEXP args, SEXP rho)
 		    break;
 		}
 		PROTECT(contrast);
+		if (INTEGER(nlevs)[i] > 0)
+		    checkCodes(var_i, n, contrast, i);
 		if (jnext == jstart) {
 		    if (INTEGER(nlevs)[i] > 0) {
 			int adj = isLogical(var_i)?1:0;
