@@ -147,9 +147,6 @@
       the case of a long latin1 encoded string among smaller UTF-8 and ASCII
       encoded ones, thanks to \I{Kevin Ushey}'s report and patch in \PR{19329}.
 
-      \item Using \code{structure()} to add a \code{"factor"} class no
-      longer ensures that numeric codes are given integer storage mode.
-
       \item \code{format(<chr>)}, \code{encodeString()}, etc, have become
       considerably faster in some cases, thanks to \I{Kevin Ushey}'s
       \PR{19338}.
@@ -228,6 +225,9 @@
       substitute \code{attributes}' names \code{".Dim", ".Dimnames", ".Names", ".Tsp", ".Label"}
       in favour of the respective \code{"dim", "dimnames", "names", "tsp", "levels"}
       names.
+
+      \item Using \code{structure()} to add a \code{"factor"} class no
+      longer ensures that numeric codes are given integer storage mode.
 
       \item S4 classes \code{"standardGeneric"},
       \code{"standardGenericWithTrace"}, and
