@@ -586,6 +586,19 @@ local({
 ## and x[[]] <- NULL deleted all elements, in R <= 4.6.2
 
 
+## chol2inv() of a zero-length double vector -- PR#19372
+local({
+    msg <- sprintf(gettext("'size' cannot exceed nrow(x) = %d", domain = "R"), 0L)
+    for(d in c(FALSE, TRUE)) {
+        E <- tryCid(chol2inv(numeric(0), diag.only = d))
+        stopifnot(inherits(E, "error"), identical(conditionMessage(E), msg))
+    }
+    stopifnot(identical(chol2inv(2), matrix(0.25)),
+              identical(chol2inv(2, diag.only = TRUE), 0.25))
+})
+## read the first element of the empty vector, giving Inf or a segfault, in R <= 4.6.2
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

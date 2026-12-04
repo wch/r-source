@@ -1156,6 +1156,7 @@ static SEXP La_chol2inv(SEXP A, SEXP size, SEXP diag_only)
 
 	if (sz == 1 && !isMatrix(A) && isReal(A)) {
 	    /* nothing to do; m = n = 1; ... */
+	    if (XLENGTH(A) == 0) m = 0; /* as for as.matrix(numeric(0)) */
 	} else if (isMatrix(A)) {
 	    SEXP adims = getAttrib(A, R_DimSymbol);
 	    if (TYPEOF(adims) != INTSXP) error("non-integer dims");
