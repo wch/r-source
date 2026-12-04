@@ -215,7 +215,7 @@
       differences from example reference output by setting the
       environment variable \env{_R_CHECK_RDIFF_EXAMPLES_} to a false
       value; useful for extra checks (e.g., \option{--run-donttest}
-      or \sQuote{noSuggests}) where differences are expected.
+      or \sQuote{\I{noSuggests}}) where differences are expected.
     }
   }
 
@@ -702,7 +702,7 @@
       reported with patch by \I{Tasuku Kobayashi}.
 
       \item \command{R CMD Rd2pdf} (thus PDF manuals) did not show
-      hyphens in \samp{\\doi} link text. (\PR{19377}, by Marco Maier)
+      hyphens in \samp{\\doi} link text. (\PR{19377}, by \I{Marco Maier})
 
       \item \code{`[[<-`} (or \code{el(x) <- v}) without a subscript on a
       call, formula or pairlist now signals an error, fixing \PR{19396} by

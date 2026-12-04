@@ -87,7 +87,7 @@ uniroot(f, interval, \dots,
   This combination of \code{tol} and \code{eps} aims at requiring
   convergence to ensure both small absolute and small relative error of the
   root.  Setting both \code{tol = eps = 0} is not invalid, but not
-  guaranteed to work in numerically delicated situations.
+  guaranteed to work in numerically delicate situations.
 
   If the algorithm does not converge in \code{maxiter} steps, a warning
   is printed and the current approximation is returned, unless
