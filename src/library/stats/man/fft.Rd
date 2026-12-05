@@ -40,8 +40,8 @@ mvfft(z, inverse = FALSE)
 
   By contrast, \code{mvfft} takes a real or complex matrix as argument,
   and returns a similar shaped matrix, but with each column replaced by
-  its discrete Fourier transform.  This is useful for analyzing
-  vector-valued series.
+  its discrete Fourier transform.  A one-dimensional array is treated as
+  a single column.  This is useful for analyzing vector-valued series.
 
   The FFT is fastest when the length of the series being transformed
   is highly composite (i.e., has many factors).  If this is not the
