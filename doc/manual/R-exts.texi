@@ -731,7 +731,7 @@ confusion).  Fields @code{Note}, @code{Contact} (for contacting the
 authors/developers@footnote{@code{bug.report} will try to extract an
 email address from a @code{Contact} field if there is no
 @code{BugReports} field.}) and @code{MailingList} are in common
-use. Some repositories (including @acronym{CRAN} and R-forge) add their
+use. Some repositories (including @acronym{CRAN}) add their
 own fields.
 
 @node Licensing

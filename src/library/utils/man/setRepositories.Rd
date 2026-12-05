@@ -1,6 +1,6 @@
 % File src/library/utils/man/setRepositories.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2024 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{setRepositories}
@@ -23,8 +23,8 @@ setRepositories(graphics = getOption("menu.graphics"),
   \item{ind}{\code{NULL} or a vector of integer indices, which have the
     same effect as if they were entered at the prompt for
     \code{graphics = FALSE}.}
-  \item{name}{\code{NULL} or character vector of names of the
-    repositories in the repository table which has the same effect as
+  \item{name}{\code{NULL} or a character vector of repository names
+    matching row names of the repository table, with the same effect as
     passing the corresponding indices to \code{ind}.}
   \item{addURLs}{A character vector of additional URLs: it is often
     helpful to use a named vector.}
@@ -53,7 +53,7 @@ setRepositories(graphics = getOption("menu.graphics"),
   The list of repositories offered depends on the setting of option
   \code{"pkgType"} as some repositories only offer a subset of types
   (e.g., only source packages or not macOS binary packages).
-  Further, for binary packages some repositories (notably R-Forge) only
+  Further, for binary packages some repositories only
   offer packages for the current or recent versions of \R.
   (Type \code{"both"} is equivalent to \code{"source"}.)
 
@@ -82,10 +82,14 @@ setRepositories(graphics = getOption("menu.graphics"),
   \code{\link{install.packages}}.
 }
 \examples{\dontrun{
-setRepositories(addURLs =
-                c(CRANxtras = "https://www.stats.ox.ac.uk/pub/RWin"))
+## Select from the predefined repositories interactively
+setRepositories()
 }
-oldrepos <- setRepositories(name = c("CRAN", "R-Forge"))
+## Select predefined repositories by name and add a custom repository
+oldrepos <- setRepositories(
+  name = c("CRAN", "BioCsoft"),
+  addURLs = c("example" = "https://repos.example.org/")
+)
 \donttest{getOption("repos")}
 options(oldrepos) # restore
 }

@@ -2015,7 +2015,7 @@ name given is a single @file{.tar.gz} file.
 
 @code{install.packages} can look in several repositories, specified as a
 character vector by the argument @code{repos}: these can include a
-@acronym{CRAN} mirror, Bioconductor, R-forge, @I{rforge.net},
+@acronym{CRAN} mirror, Bioconductor, @I{rforge.net},
 local archives, local files, @dots{}).  Function
 @code{setRepositories()} can select amongst those repositories that the
 @R{} installation is aware of.
