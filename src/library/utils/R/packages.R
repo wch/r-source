@@ -1172,9 +1172,15 @@ setRepositories <-
         m
     } else if(length(ind)) as.integer(ind)
     else {
-        title <- if(graphics) "Repositories" else gettext("--- Please select repositories for use in this session ---\n")
-        match(select.list(a[, 1L], a[default, 1L], multiple = TRUE, title,
-                           graphics = graphics), a[, 1L])
+        title <- if(graphics) "Repositories" else gettext("--- Please select repositories for use in this session ---")
+        rnames <- rownames(a)
+        mnames <- a[["menu_name"]]
+        choices <- ifelse(rnames == mnames,
+                          rnames,
+                          paste(rnames, mnames, sep = ": "))
+        match(select.list(choices, choices[default], multiple = TRUE,
+                          title, graphics = graphics),
+              choices)
     }
     if(length(res) || length(addURLs)) {
         repos <- a[["URL"]]
