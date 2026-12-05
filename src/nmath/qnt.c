@@ -61,6 +61,10 @@ double qnt(double p, double df, double ncp, int lower_tail, int log_p)
     /* 2. interval (lx,ux)  halving : */
     do {
 	nx = 0.5 * (lx + ux); // could be zero
+	/* next to zero the relative test below never holds, so also stop
+	   when no double is left between lx and ux */
+	if (nx == lx || nx == ux)
+	    break;
 	if (pnt(nx, df, ncp, TRUE, FALSE) > p) ux = nx; else lx = nx;
     }
     while ((ux - lx) > accu * fmax2(fabs(lx), fabs(ux)));
