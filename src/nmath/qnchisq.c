@@ -95,10 +95,14 @@ double qnchisq(double p, double df, double ncp, int lower_tail, int log_p)
 	    lx *= 0.5);
     }
 
-    /* 2. interval (lx,ux)  halving : */
+    /* 2. interval (lx,ux)  halving :
+     *    among subnormals the relative test below never holds, so also
+     *    stop when no double is left between lx and ux */
     if(lower_tail) {
 	do {
 	    nx = 0.5 * (lx + ux);
+	    if (nx == lx || nx == ux)
+		break;
 	    if (pnchisq_raw(nx, df, ncp, accu, racc, 100000, TRUE, FALSE) > p)
 		ux = nx;
 	    else
@@ -108,6 +112,8 @@ double qnchisq(double p, double df, double ncp, int lower_tail, int log_p)
     } else {
 	do {
 	    nx = 0.5 * (lx + ux);
+	    if (nx == lx || nx == ux)
+		break;
 	    if (pnchisq_raw(nx, df, ncp, accu, racc, 100000, FALSE, FALSE) < p)
 		ux = nx;
 	    else

@@ -668,6 +668,18 @@ local({
 ## halved its search interval onto 0 forever, never returning, in R <= 4.6.2
 
 
+## non-central qchisq() with a subnormal quantile
+local({
+    q <- c(qchisq(1e-157, df = 1, ncp = 0),
+           qchisq(1e-80, df = 0.5, ncp = 0),
+           qchisq(1e-312, df = 2, ncp = 0),
+           qchisq(0.5, df = 0.0019, ncp = 0, lower.tail = FALSE))
+    stopifnot(is.finite(q), q > 0, q < 1e-307)
+})
+## halved its search interval down to two neighbouring subnormals and went on
+## forever, never returning, in R <= 4.6.2
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,
