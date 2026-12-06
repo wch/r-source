@@ -488,6 +488,7 @@ static Rz_off_t R_gztell (gzFile file)
 static int R_gzseek (gzFile file, Rz_off_t offset, int whence)
 {
     gz_stream *s = (gz_stream*) file;
+    Byte scratch[Z_BUFSIZE];
 
     if (s == NULL || whence == SEEK_END ||
         s->z_err == Z_ERRNO || s->z_err == Z_DATA_ERROR) return -1;
@@ -497,11 +498,11 @@ static int R_gzseek (gzFile file, Rz_off_t offset, int whence)
         if (offset < 0) return -1;
 
         /* At this point, offset is the number of zero bytes to write. */
-	memset(s->buffer, 0, Z_BUFSIZE);
+	memset(scratch, 0, Z_BUFSIZE);
 	while (offset > 0)  {
             uInt size = Z_BUFSIZE;
             if (offset < Z_BUFSIZE) size = (uInt) offset;
-            size = R_gzwrite(file, s->buffer, size);
+            size = R_gzwrite(file, scratch, size);
             if (size == 0) return -1;
             offset -= size;
         }
@@ -530,7 +531,7 @@ static int R_gzseek (gzFile file, Rz_off_t offset, int whence)
     while (offset > 0)  {
         int size = Z_BUFSIZE;
         if (offset < Z_BUFSIZE) size = (int) offset;
-        size = R_gzread(file, s->buffer, (uInt) size);
+        size = R_gzread(file, scratch, (uInt) size);
         if (size <= 0) return -1;
         offset -= size;
     }
