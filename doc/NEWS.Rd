@@ -640,6 +640,10 @@
       the beginning of year, when possible, e.g., from \code{"\%Y \%U \%w"}.
       In such cases, it no longer warns when inferring non-\code{NA}
       date-times.
+
+      \item Large definitions (e.g., masks, patterns, groups) on
+      \code{pdf()} device were truncated, generating invalid PDF output
+      (\PR{19323}). Thanks to \I{Gilles Colling}.
     }
   }
 }
