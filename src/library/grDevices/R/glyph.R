@@ -192,6 +192,10 @@ glyphFont <- function(file, index,
     weight <- mapWeight(weight)
     style <- mapStyle(style)
     PSname <- as.character(PSname)
+    if (!length(PSname)) {
+        warning("NULL PSname; using NA")
+        PSname <- NA_character_
+    }
     ## Missing PSname values are "estimated"
     naPS <- is.na(PSname)
     if (any(naPS)) {

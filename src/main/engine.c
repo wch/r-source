@@ -3904,6 +3904,8 @@ int R_GE_glyphFontStyle(SEXP glyphFont) {
     return INTEGER(VECTOR_ELT(glyphFont, glyph_font_style))[0];
 }
 const char* R_GE_glyphFontPSname(SEXP glyphFont) {
+    if (!XLENGTH(VECTOR_ELT(glyphFont, glyph_font_PSname))) 
+        error(_("NULL glyphFont PSname"));
     return CHAR(STRING_ELT(VECTOR_ELT(glyphFont, glyph_font_PSname), 0));
 }
 
