@@ -910,11 +910,10 @@ static void glibc_fix(stm *tm, bool *invalid)
        Specifying mon but not mday nor yday is invalid.
     */
     time_t t = time(NULL);
-    stm *tm0;
-    int tmp;
 #ifndef HAVE_POSIX_LEAPSECONDS
     t -= n_leapseconds;
 #endif
+    stm *tm0;
     // Recent Linux and macOS have localtime_r
 #ifdef HAVE_LOCALTIME_R
     stm tm2;
@@ -927,10 +926,17 @@ static void glibc_fix(stm *tm, bool *invalid)
     // at least one of the month and the day of the month is missing
     if(tm->tm_yday != NA_INTEGER) {
 	// since we have yday, let that take precedence over mon/mday
-	int yday = tm->tm_yday, mon = 0;
+	int yday = tm->tm_yday, mon = 0, tmp;
 	while(yday >= (tmp = days_in_month(mon, tm->tm_year))) {
 	    yday -= tmp;
-	    mon++;
+	    if(++mon == 12) { // e.g. %j = 366 without a year, not a leap year
+#ifdef DATETIME_WARN_EXTRA
+		warning(_("`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"),
+			tmp, yday);
+#endif
+		*invalid = true;
+		return;
+	    }
 	}
 	tm->tm_mon = mon;
 	tm->tm_mday = yday + 1;
