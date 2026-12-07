@@ -727,6 +727,9 @@
       \item \code{`[[<-`} (or \code{el(x) <- v}) without a subscript on a
       call, formula or pairlist now signals an error, fixing \PR{19396} by
       \I{Adam Berkeš}.
+
+      \item \code{predict(periodicSpline(..), deriv = -1)} errors instead
+      of segfaulting, thanks to \I{Naoyuki Umetani}'s \PR{19402}.
     }
   }
 }
