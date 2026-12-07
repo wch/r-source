@@ -115,10 +115,13 @@ utils::globalVariables(".addBasicGeneric")
 		    group = "Ops", knownMembers = members, package = "base")
 
     ## the Ops group generic
+    members <- c("Arith", "Compare", "Logic", "logaddexp", "logsubexp")
+    for(f in setdiff(members, c("Arith", "Compare", "Logic")))
+        funs <- .addBasicGeneric(funs, f, function(e1, e2) standardGeneric(""),
+                                 "Ops")
 
     setGroupGeneric(where = where,"Ops", function(e1, e2) NULL,
-		    knownMembers = c("Arith", "Compare", "Logic"),
-                    package = "base")
+                    knownMembers = members, package = "base")
 
     ## The matrixOps group
     members <- c("%*%")
@@ -139,7 +142,8 @@ utils::globalVariables(".addBasicGeneric")
     ## computations, in order to avoid unintended anomalies, such as
     ## !identical(max(x,y), max(y,x))
 
-    members <- c("max", "min", "range", "prod", "sum", "any", "all")
+    members <- c("max", "min", "range", "prod", "sum", "any", "all",
+                 "logsumexp")
     for(f in members)
 	funs <- .addBasicGeneric(funs, f, function (x, ..., na.rm = FALSE)
 				 standardGeneric(""),

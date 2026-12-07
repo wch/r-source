@@ -181,6 +181,9 @@ FUNTAB R_FunTab[] =
 {"|",		do_logic,	2,	1,	2,	{PP_BINARY,  PREC_OR,	  0}},
 {"!",		do_logic,	3,	1,	1,	{PP_UNARY,   PREC_NOT,	  0}},
 
+{"logaddexp",	do_logaddexp,	0,	1,	2,	{PP_FUNCALL, PREC_FN, 0}},
+{"logsubexp",	do_logaddexp,	1,	1,	2,	{PP_FUNCALL, PREC_FN, 0}},
+
 /* specials as conditionally evaluate second arg */
 {"&&",		do_logic2,	1,	0,	2,	{PP_BINARY,  PREC_AND,	  0}},
 {"||",		do_logic2,	2,	0,	2,	{PP_BINARY,  PREC_OR,	  0}},
@@ -501,6 +504,7 @@ FUNTAB R_FunTab[] =
 
 {"mean",	do_summary,	1,	11,	1,	{PP_FUNCALL, PREC_FN,	0}},
 {"range",	do_range,	0,	1,	-1,	{PP_FUNCALL, PREC_FN,	0}},
+{"logsumexp",	do_logsumexp,	0,	1,	-1,	{PP_FUNCALL, PREC_FN, 0}},
 
 /* Note that the number of arguments in this group only applies
    to the default method */

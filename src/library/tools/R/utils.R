@@ -1350,6 +1350,7 @@ function(include_group_generics = TRUE)
           "&", "|", "!",
           "==", "!=",
           "<", "<=", ">=", ">",
+          "logaddexp", "logsubexp",
           ## Group 'Summary':
           "all", "any", "sum", "prod", "max", "min", "range",
           ## Group 'Complex':
@@ -1867,7 +1868,8 @@ function(parent = parent.frame(), fixup = FALSE)
     if(fixup) {
         ## now fixup the operators from (e1,e2) to (x,y)
         for(f in c('+', '-', '*', '/', '^', '%%', '%/%', '&', '|',
-                   '==', '!=', '<', '<=', '>=', '>')) {
+                   '==', '!=', '<', '<=', '>=', '>',
+                   "logaddexp", "logsubexp")) {
             fx <- get(f, envir = env)
             formals(fx) <- alist(x=, y=)
             assign(f, fx, envir = env)

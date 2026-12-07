@@ -105,6 +105,8 @@
       \item \code{"=="}, \code{"!="},
       \code{"<"}, \code{"<="}, \code{">="}, \code{">"}
       % do_relop() [relop.c:35]:   if (DispatchGroup("Ops", ...))
+
+      \item \code{logaddexp}, \code{logsubexp}
     }
     This group contains both binary and unary operators (\code{+},
     \code{-} and \code{!}): when a unary operator is encountered the
@@ -152,6 +154,7 @@
       \item \code{min}, \code{max}
       % do_summary() [summary.c:322]: if(DispatchGroup("Summary",...))
       \item \code{range}
+      \item \code{logsumexp}
     }
     Members of this group dispatch on the first argument supplied.
 

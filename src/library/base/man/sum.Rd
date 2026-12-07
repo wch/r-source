@@ -57,6 +57,8 @@ sum(\dots, na.rm = FALSE)
 }
 \seealso{
   \code{\link{colSums}} for row and column sums.
+
+  \code{\link{logsumexp}} for logarithmic scale summation.
 }
 \references{
   \bibshow{R:Becker+Chambers+Wilks:1988}

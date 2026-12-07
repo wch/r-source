@@ -197,6 +197,9 @@ x \%/\% y
   \code{\link{Syntax}} for operator precedence.
 
   \code{\link{\%*\%}} for matrix multiplication.
+
+  \code{\link{logaddexp}} and \code{\link{logsubexp}} for logarithmic
+  scale addition and subtraction.
 }
 \examples{
 x <- -1:12

@@ -163,6 +163,16 @@
       such as \code{uniroot(fn, ...., tol = -1)} now means to run \code{maxiter}
       root finding iterations without any convergence check.  Also, the
       function \code{fn()} is called once less now, getting `f(root)` from C.
+
+      \item New primitive functions \code{logaddexp}, \code{logsubexp},
+      and \code{logsumexp}, fulfilling the wish of \I{Ben Bolker} in
+      \PR{18651}.  \code{logaddexp} and \code{logsubexp} compute the
+      logarithm of the sum or difference of two positive real numbers
+      given their logarithms.  They are internally S3 and S4 generic,
+      belonging to the \code{Ops} group.  \code{logsumexp} computes the
+      logarithm of the sum of a set of real numbers given their signs
+      and the logarithms of their absolute values.  It is internally S3
+      and S4 generic, belonging to the \code{Summary} group.
     }
   }
 

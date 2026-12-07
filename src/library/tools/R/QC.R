@@ -2770,7 +2770,8 @@ function(package, dir, lib.loc = NULL)
         if(posMatchOK && argMatchOK && margMatchOK)
             NULL
         else if (gName %in% c("+", "-", "*", "/", "^", "%%", "%/%", "&", "|",
-                              "!", "==", "!=", "<", "<=", ">=", ">")
+                              "!", "==", "!=", "<", "<=", ">=", ">",
+                              "logaddexp", "logsubexp")
                  && (length(ogArgs) == length(omArgs)) )
             NULL
         else {

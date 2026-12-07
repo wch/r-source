@@ -197,7 +197,8 @@ assign("Tailcall", function(FUN, ...) NULL, envir = .ArgsEnv)
     ## ! is unary and handled below
     fx <- function(e1, e2) {}
     for(f in c("+", "-", "*", "/", "^", "%%", "%/%", "&", "|",
-               "==", "!=", "<", "<=", ">=", ">")) {
+               "==", "!=", "<", "<=", ">=", ">",
+               "logaddexp", "logsubexp")) {
         body(fx) <- substitute(UseMethod(ff), list(ff=f))
         environment(fx) <- .BaseNamespaceEnv
         assign(f, fx, envir = env)
@@ -216,7 +217,8 @@ assign("Tailcall", function(FUN, ...) NULL, envir = .ArgsEnv)
         assign(f, fx, envir = env)
     }
 
-    for(f in c("all", "any", "sum", "prod", "max", "min", "range")) {
+    for(f in c("all", "any", "sum", "prod", "max", "min", "range",
+               "logsumexp")) {
         fx <- function(..., na.rm = FALSE) {}
         body(fx) <- substitute(UseMethod(ff), list(ff=f))
         environment(fx) <- .BaseNamespaceEnv

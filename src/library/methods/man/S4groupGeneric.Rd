@@ -1,6 +1,6 @@
 % File src/library/methods/man/S4groupGeneric.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2025 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{S4groupGeneric}
@@ -80,10 +80,11 @@ There are also
       \code{"!="}, \code{"<="}, \code{">="}}
     \item{\code{Logic}}{\code{"&"}, \code{"|"}.
     }
-    \item{\code{Ops}}{\code{"Arith"}, \code{"Compare"}, \code{"Logic"}}
+    \item{\code{Ops}}{\code{"Arith"}, \code{"Compare"}, \code{"Logic"},
+      \code{"logaddexp"}, \code{"logsubexp"}}
     \item{\code{Math}}{\code{"abs"}, \code{"sign"}, \code{"sqrt"},
       \code{"ceiling"}, \code{"floor"}, \code{"trunc"},
-      \code{"cummax"}, \code{"cummin"}, \code{"cumprod"}, \code{"cumsum"},
+      \code{"cummax"}, \code{"cummin"}, \code{"cumprod"}, \code{"cumsum"}, \code{"cumvar"},
       \code{"log"}, \code{"log10"}, \code{"log2"}, \code{"log1p"},
       \code{"acos"}, \code{"acosh"},
       \code{"asin"}, \code{"asinh"}, \code{"atan"}, \code{"atanh"},
@@ -96,7 +97,8 @@ There are also
     }
     \item{\code{Math2}}{\code{"round"}, \code{"signif"}}
     \item{\code{Summary}}{\code{"max"}, \code{"min"}, \code{"range"},
-      \code{"prod"}, \code{"sum"}, \code{"any"}, \code{"all"}}
+      \code{"prod"}, \code{"sum"}, \code{"any"}, \code{"all"},
+      \code{"logsumexp"}}
     \item{\code{Complex}}{\code{"Arg"}, \code{"Conj"}, \code{"Im"},
       \code{"Mod"}, \code{"Re"}}
     \item{\code{matrixOps}}{\code{"\%*\%"}}
