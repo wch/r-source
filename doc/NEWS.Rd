@@ -644,6 +644,12 @@
       \item Large definitions (e.g., masks, patterns, groups) on
       \code{pdf()} device were truncated, generating invalid PDF output
       (\PR{19323}). Thanks to \I{Gilles Colling}.
+
+      \item In \code{fisher.test()}'s 2 by 2 case, estimate and confidence
+      intervals get more accurate by applying better convergence tolerances
+      when calling \code{uniroot()}, thus fixing \PR{19293} thanks to
+      \I{Naoyuki Umetani}.  Additionally fixes error of e.g.,
+      \code{fisher.test(matrix(c(2e6,1,1,2e6), 2), conf.level = .999)}.
     }
   }
 }

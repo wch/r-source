@@ -17,6 +17,7 @@ fisher.test(x, y = NULL, workspace = 200000, hybrid = FALSE,
             pval.only = FALSE,
             conf.int = !pval.only, conf.level = 0.95,
             simulate.p.value = FALSE, B = 2000,
+            tol = 0, eps = 1e-12,
             two.sided.method = c("minlike", "central"))
 }
 \arguments{
@@ -64,6 +65,14 @@ fisher.test(x, y = NULL, workspace = 200000, hybrid = FALSE,
       2}{2 by 2} tables.}
   \item{B}{an integer specifying the number of replicates used in the
     Monte Carlo test when \code{simulate.p.value} is true.}
+  \item{tol, eps}{small positive or 0 numbers, the tolerances passed to
+    \code{\link{uniroot}}, only used in the \eqn{2 \times 2}{2 by 2} case.
+    \code{tol} was hardwired to \code{uniroot}'s default,
+    \code{.Machine$double.eps^0.25} \eqn{= 2^{-13} ~= 1.22e-4}, and
+    \code{eps} fixed to \code{.Machine$double.eps} \eqn{= 2^{-52} ~= 2.22e-16}
+    in \R versions before 4.7.0.  The current defaults give
+    more accurate mle estimate and confidence intervals, e.g., in
+    \PR{19293}.}
   \item{two.sided.method}{a character string specifying the method for
     computing two-sided p-values, must be one of \code{"minlike"}
     (default) or \code{"central"}, or an abbreviation thereof.
@@ -119,7 +128,7 @@ fisher.test(x, y = NULL, workspace = 200000, hybrid = FALSE,
   than \code{or}.
 
   For larger than \eqn{2 \times 2}{2 by 2} tables, two-sided tests are
-  based on the probabilities of the tables, and take 
+  based on the probabilities of the tables, and take
   as \sQuote{more extreme} all tables with probabilities less than or
   equal to that of the observed table, the p-value being the sum of such
   probabilities.

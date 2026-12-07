@@ -1,5 +1,5 @@
 
-R Under development (unstable) (2026-12-01 r91013) -- "Unsuffered Consequences"
+R Under development (unstable) (2026-12-07 r91037) -- "Unsuffered Consequences"
 Copyright (C) 2026 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu
 
@@ -7661,10 +7661,10 @@ data:  TeaTasting
 p-value = 0.2429
 alternative hypothesis: true odds ratio is greater than 1
 95 percent confidence interval:
- 0.3135693       Inf
+ 0.3135738       Inf
 sample estimates:
 odds ratio 
-  6.408309 
+   6.40832 
 
 > ## => p = 0.2429, association could not be established
 > 
@@ -7685,10 +7685,10 @@ data:  Convictions
 p-value = 0.0004652
 alternative hypothesis: true odds ratio is less than 1
 95 percent confidence interval:
- 0.0000000 0.2849601
+ 0.0000000 0.2849595
 sample estimates:
 odds ratio 
-0.04693661 
+0.04693664 
 
 > fisher.test(Convictions, conf.int = FALSE)
 
@@ -7699,14 +7699,14 @@ p-value = 0.0005367
 alternative hypothesis: true odds ratio is not equal to 1
 sample estimates:
 odds ratio 
-0.04693661 
+0.04693664 
 
 > (fisher.test(Convictions, conf.level = 0.95) -> ft)$conf.int
-[1] 0.003325764 0.363182271
+[1] 0.003317164 0.363189602
 attr(,"conf.level")
 [1] 0.95
 >  fisher.test(Convictions, conf.level = 0.99)$conf.int
-[1] 0.001386333 0.578851645
+[1] 0.001371853 0.578851855
 attr(,"conf.level")
 [1] 0.99
 > ## if you only need the p-value, `pval.only = TRUE` is much faster for large 2x2 counts

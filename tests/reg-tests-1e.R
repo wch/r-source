@@ -4675,6 +4675,28 @@ stopifnot(identical(y1, x[50001:50100]),
 ## gave "invalid or incomplete compressed data" resp. a corrupt file in R <= 4.6.x
 
 
+## fisher.test accuracy of root-finder based results -- PR#19293
+FTd11d <- function(d, ...) fisher.test(matrix(c(d,1,1,d), 2), ...)[c("conf.int", "estimate")]
+lFT <- lapply(setNames(,c(3:10)), FTd11d)
+cbind(est =   vapply(lFT, `[[`,   1.23,   "estimate"),
+      ci95= t(vapply(lFT, `[[`, c(lo.95 = 1, hi.95=2), "conf.int"))) -> mFT
+mFT
+mFT9 <- cbind( # from dput(signif(mFT, 9))
+    est = c(6.40831966, 10.9073274, 16.6031279, 23.4960906,
+            31.5864239, 40.8742512, 51.3596493, 63.0426685),
+    lo.95 = c(0.211735595, 0.45474022, 0.800356356, 1.2503229,
+              1.80555783, 2.46658063, 3.23370612, 4.10713591),
+    hi.95 = c(626.243531, 978.987777, 1410.23024, 1919.97092,
+              2508.20982, 3174.94695, 3920.18232, 4743.91592))
+          all.equal(unname(mFT9), unname(mFT), tolerance = 0) # 1.077e-9
+stopifnot(all.equal(unname(mFT9), unname(mFT), tolerance = 8e-9))
+## The upper CI values were quite (~ 7%) off: all.eq gave 0.0318  in R <= 4.6.2
+(FT9999.5e5 <- FTd11d(5e5, conf.level = .9999))# ~ 1s CPU time
+stopifnot(all.equal(c(FT9999.5e5$conf.int), c(3698705457, 4.999833e15),
+                    tolerance = 2e-7)) # 9.89e-8
+## gave error uniroot(.): f() values ... not of opposite sign
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,
