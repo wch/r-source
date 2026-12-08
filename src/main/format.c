@@ -349,13 +349,13 @@ scientific(const double *x, int *neg, int *kpower, int *nsig, bool *roundingwide
         if (abs(kp) <= KP_MAX) {
             if (kp > 0) r_prec /= tbl[kp]; else if (kp < 0) r_prec *= tbl[ -kp];
         }
+	else if (kp <= R_dec_min_exponent) // for subnormals, powl() is not ok, e.g. for musl on aarch64
+	    r_prec = (r_prec * 1e+303)/Rexp10((double)(kp+303));
 #  ifdef HAVE_POWL
 	// powl is C99 but only added to FreeBSD in 2017.
 	else
             r_prec /= powl(10.0, (long double) kp);
 #  else
-        else if (kp <= R_dec_min_exponent)
-            r_prec = (r_prec * 1e+303)/Rexp10((double)(kp+303));
         else
             r_prec /= Rexp10((double) kp);
 #  endif
