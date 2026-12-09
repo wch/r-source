@@ -63,22 +63,16 @@ v <- 1000; n <- 3L
 (x <- rep(v, n))
 exp(x) # overflowing to Inf, hence
 log(sum(exp(x))) # Inf, whereas
-\dontdiff{
-(lse <- logsumexp(x))
-lse - (log(n) + v) # small if not 0, depending on platform
-}
+\dontdiff{(lse <- logsumexp(x))
+lse - (log(n) + v) # small if not 0, depending on platform}
 
 mp <- c(-1, 1); pm <- c(1, -1) # for alternating sums
 logsumexp(list(x, mp)) # NaN, with a warning, whereas
-\dontdiff{
-(lse.pm <- logsumexp(list(x, pm)))
-lse.pm - v
-}
+\dontdiff{(lse.pm <- logsumexp(list(x, pm)))
+lse.pm - v}
 
-\dontdiff{
-logaddexp(x, v + 1) - (log1p( exp( 1)) + v)
-logsubexp(x, v - 1) - (log1p(-exp(-1)) + v)
-}
+\dontdiff{logaddexp(x, v + 1) - (log1p( exp( 1)) + v)}
+\dontdiff{logsubexp(x, v - 1) - (log1p(-exp(-1)) + v)}
 }
 \keyword{arith}
 \keyword{math}
