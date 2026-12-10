@@ -1300,7 +1300,7 @@ SEXP L_clearDefinitions(SEXP clearGroups) {
     /* Clear all masks */
     dd->dev->releaseMask(R_NilValue, dd->dev);
     if (LOGICAL(clearGroups)[0] && 
-        dd->dev->deviceVersion > R_GE_group) {
+        dd->dev->deviceVersion >= R_GE_group) {
         /* Clear all groups */
         dd->dev->releaseGroup(R_NilValue, dd->dev);
     }
