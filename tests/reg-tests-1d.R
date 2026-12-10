@@ -4919,9 +4919,9 @@ summary(warnings())## many "very small range 'cell'=<nnn>e-32<n>, increased to 2
 (T <- table(psA <- unlist(psmm))) # is this portable?
 (nT <- as.numeric(names(T)))
 range(rEd <- abs(2e-314/diff(nT) - 1))
-badLD <- !b64 || # catch 32bit ppc : max(rEd)=0.8 (!) from PR#18521, same for
-    ((.Machine$longdouble.digits == 113) && grepl("musl", R.version$os)) # powl=pow (PR#19312)
-badLD
+## badLD <- !b64 || # catch 32bit ppc : max(rEd)=0.8 (!) from PR#18521, same for
+##     ((.Machine$longdouble.digits == 113) && grepl("musl", R.version$os)) # powl=pow (PR#19312)
+badLD <- FALSE # should no longer be relevant with r91043
 stopifnot(exprs = {
     nT >= 0
     (nn <- length(nT)) <= 15 # always = 11 on  Lnx 64b
