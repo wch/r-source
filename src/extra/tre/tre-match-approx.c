@@ -325,7 +325,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
   for (i = 0; i < tnfa->num_states; i++)
     reach[i].pos = reach_next[i].pos = -2;
 
-  prev_pos = pos;
+  prev_pos = (int)pos;
   GET_NEXT_WCHAR();
   pos = 0;
 
@@ -355,7 +355,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 		    }
 		  DPRINT((" %d", stateid));
 		  reach_next[stateid].state = trans->state;
-		  reach_next[stateid].pos = pos;
+		  reach_next[stateid].pos = (int)pos;
 
 		  /* Compute tag values after this transition. */
 		  for (i = 0; i < num_tags; i++)
@@ -364,7 +364,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 		  if (trans->tags)
 		    for (i = 0; trans->tags[i] >= 0; i++)
 		      if (trans->tags[i] < num_tags)
-			reach_next[stateid].tags[trans->tags[i]] = pos;
+			reach_next[stateid].tags[trans->tags[i]] = (int)pos;
 
 		  /* Set the parameters, depth, and costs. */
 		  reach_next[stateid].params = default_params;
@@ -378,7 +378,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 		  /* If this is the final state, mark the exact match. */
 		  if (trans->state == tnfa->final)
 		    {
-		      match_eo = pos;
+		      match_eo = (int)pos;
 		      for (i = 0; i < num_tags; i++)
 			match_tags[i] = reach_next[stateid].tags[i];
 		      for (i = 0; i < TRE_M_LAST; i++)
@@ -447,7 +447,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 
 	  /* Copy state, position, tags, parameters, and depth. */
 	  reach_next[id].state = reach[id].state;
-	  reach_next[id].pos = pos;
+	  reach_next[id].pos = (int)pos;
 	  for (i = 0; i < num_tags; i++)
 	    reach_next[id].tags[i] = reach[id].tags[i];
 	  reach_next[id].params = reach[id].params;
@@ -528,7 +528,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 
 	    /* Pop the first item off the deque. */
 	    reach_p = *deque_start;
-	    id = reach_p - reach_next;
+	    id = (int)(reach_p - reach_next);
 	    depth = reach_p->depth;
 
 	    /* Compute cost at current depth. */
@@ -581,7 +581,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 		if (trans->tags)
 		  for (i = 0; trans->tags[i] >= 0; i++)
 		    if (trans->tags[i] < num_tags)
-		      tmp_tags[trans->tags[i]] = pos;
+		      tmp_tags[trans->tags[i]] = (int)pos;
 
 		/* If another path has also reached this state, choose the one
 		   with the smallest cost or best tags if costs are equal. */
@@ -602,7 +602,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 
 		/* Set state, position, tags, parameters, depth, and costs. */
 		reach_next[dest_id].state = trans->state;
-		reach_next[dest_id].pos = pos;
+		reach_next[dest_id].pos = (int)pos;
 		for (i = 0; i < num_tags; i++)
 		  reach_next[dest_id].tags[i] = tmp_tags[i];
 
@@ -635,7 +635,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 		  {
 		    DPRINT(("	 setting new match at %zd, cost %d\n",
 			    pos, cost0));
-		    match_eo = pos;
+		    match_eo = (int)pos;
 		    memcpy(match_costs, reach_next[dest_id].costs[0],
 			   sizeof(match_costs[0]) * TRE_M_LAST);
 		    for (i = 0; i < num_tags; i++)
@@ -679,7 +679,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 	    break;
 	}
 
-      prev_pos = pos;
+      prev_pos = (int)pos;
       GET_NEXT_WCHAR();
 
       /* Swap `reach' and `reach_next'. */
@@ -766,7 +766,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 	      if (trans->tags)
 		for (i = 0; trans->tags[i] >= 0; i++)
 		  if (trans->tags[i] < num_tags)
-		    tmp_tags[trans->tags[i]] = pos;
+		    tmp_tags[trans->tags[i]] = (int)pos;
 
 	      /* If another path has also reached this state, choose the
 		 one with the smallest cost or best tags if costs are equal. */
@@ -786,7 +786,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 
 	      /* Set state, position, tags, and depth. */
 	      reach_next[dest_id].state = trans->state;
-	      reach_next[dest_id].pos = pos;
+	      reach_next[dest_id].pos = (int)pos;
 	      for (i = 0; i < num_tags; i++)
 		reach_next[dest_id].tags[i] = tmp_tags[i];
 	      reach_next[dest_id].depth = reach[id].depth;
@@ -820,7 +820,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 		{
 		  DPRINT(("    setting new match at %zd, cost %d\n",
 			  pos, cost0));
-		  match_eo = pos;
+		  match_eo = (int)pos;
 		  for (i = 0; i < TRE_M_LAST; i++)
 		    match_costs[i] = reach_next[dest_id].costs[0][i];
 		  for (i = 0; i < num_tags; i++)

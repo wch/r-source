@@ -5158,7 +5158,7 @@ static void catDefn(char* buf, int i, PDFDesc *pd)
     /* Grow definition string if necessary) */
     if (len + buflen + 1 >= pd->definitions[i].nchar) {
 	void *tmp;
-        pd->definitions[i].nchar = len + buflen + 1;
+        pd->definitions[i].nchar = (int)(len + buflen + 1);
 	tmp = realloc(pd->definitions[i].str, 
                       (pd->definitions[i].nchar)*sizeof(char));
 	if (!tmp) error(_("failed to increase definition string (shut down PDF device)"));

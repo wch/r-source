@@ -702,7 +702,7 @@ tre_copy_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 		    tag_directions[max] = TRE_TAG_MAXIMIZE;
 		    first_tag = 0;
 		  }
-		*result = tre_ast_new_literal(mem, min, max);
+		*result = tre_ast_new_literal(mem, (int)min, (int)max);
 		if (*result == NULL) {
 		  status = REG_ESPACE;
 		  break;
@@ -1069,8 +1069,8 @@ tre_set_one(tre_mem_t mem, int position, long code_min, long code_max,
     return NULL;
 
   new_set[0].position = position;
-  new_set[0].code_min = code_min;
-  new_set[0].code_max = code_max;
+  new_set[0].code_min = (int)code_min;
+  new_set[0].code_max = (int)code_max;
   new_set[0].class = class;
   new_set[0].neg_classes = neg_classes;
   new_set[0].backref = backref;
@@ -1225,13 +1225,13 @@ tre_match_empty(tre_stack_t *stack, tre_ast_node_t *node, int *tags,
 		{
 		  if (tags != NULL)
 		    {
-		      /* Add the tag to `tags'. */
+		      /* Add the tag to `tags'. nrt*/
 		      for (i = 0; tags[i] >= 0; i++)
 			if (tags[i] == lit->code_max)
 			  break;
 		      if (tags[i] < 0)
 			{
-			  tags[i] = lit->code_max;
+			  tags[i] = (int)lit->code_max;
 			  tags[i + 1] = -1;
 			}
 		    }
@@ -1349,7 +1349,7 @@ tre_compute_npfl(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
 		      return REG_ESPACE;
 		    node->lastpos = tre_set_one(mem, lit->position, 0,
 						TRE_CHAR_MAX, 0, NULL,
-						lit->code_max);
+						(int)lit->code_max);
 		    if (!node->lastpos)
 		      return REG_ESPACE;
 		  }

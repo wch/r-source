@@ -1159,7 +1159,7 @@ static void worker_input_handler(void *data) {
 				    }
 				    /* grow until fits, it is implicitly bounded by LINE_BUF_SIZE */
 				    while (l + 1 - fits >= needs) needs <<= 1;
-				    if (alloc_buffer(needs, c->headers)) {
+				    if (alloc_buffer((int)needs, c->headers)) {
 					c->headers = c->headers->next;
 					if (l - fits) memcpy(c->headers->data, bol + fits, l - fits);
 					c->headers->length = l - fits;

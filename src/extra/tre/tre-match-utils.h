@@ -66,7 +66,7 @@
 		  }							      \
 		else							      \
 		  {							      \
-		    pos_add_next = w;					      \
+		      pos_add_next = (int)w;				\
 		    str_byte += w;					      \
 		  }							      \
 	      }								      \
