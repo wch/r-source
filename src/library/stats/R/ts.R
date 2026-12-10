@@ -696,15 +696,31 @@ window.default <- function(x, start = NULL, end = NULL,
 	stop("'start' cannot be after 'end'")
 
     if(!extend) {
-        if(all(abs(start - xtime) > eps_))
-            start <- xtime[(xtime > start) & ((start + 1/xfreq) > xtime)]
+        ## time() rounds times close to an integer, possibly by more than eps_.
+        ## 'start' or 'end', e.g., when tsp(x)[1:2], may then match the unrounded
+        ## time of an observation only: they are that observation, i1 or i2, and
+        ## the result gets unrounded times -- PR#18909
+        xtim0 <- i1 <- i2 <- NULL
+        if(all(abs(start - xtime) > eps_)) {
+            xtim0 <- time(x, ts.eps = 0)
+            if(length(k <- which(abs(start - xtim0) <= eps_)))
+                i1 <- k[1L]
+            else
+                start <- xtime[(xtime > start) & ((start + 1/xfreq) > xtime)]
+        }
+        if(all(abs(end - xtime) > eps_)) {
+            xtim0 <- xtim0 %||% time(x, ts.eps = 0)
+            if(length(k <- which(abs(end - xtim0) <= eps_)))
+                i2 <- k[length(k)]
+            else
+                end <- xtime[(xtime < end) & ((end - 1/xfreq) < xtime)]
+        }
 
-        if(all(abs(end - xtime) > eps_))
-            end <- xtime[(xtime < end) & ((end - 1/xfreq) < xtime)]
-
-        i <- seq.int(trunc((start - xtsp[1L]) * xfreq + 1.5),
-                     trunc((end   - xtsp[1L]) * xfreq + 1.5), by = thin)
+        i <- seq.int(i1 %||% trunc((start - xtsp[1L]) * xfreq + 1.5),
+                     i2 %||% trunc((end   - xtsp[1L]) * xfreq + 1.5), by = thin)
         y <- if(is.matrix(x)) x[i, , drop = FALSE] else x[i]
+        if(!is.null(i1) || !is.null(i2))
+            xtime <- xtim0
         ystart <- xtime[i[1L]]
         yend <- xtime[i[length(i)]]
         attr(y, "tsp") <- c(ystart, yend, yfreq)

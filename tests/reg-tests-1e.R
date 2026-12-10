@@ -4651,6 +4651,23 @@ stopifnot(identical(unname(model.extract(mf, "weights")), model.weights(mf)),
 ## bare names were accepted silently in R <= 4.6.x
 
 
+## arithmetic and window() for "ts" where time() rounds the start or end of the series -- PR#18909
+d <- ts(1:711, frequency = 2*pi)                  # tsp(d)[2] is 114.0000096, time(d)[711] is 114
+x <- ts(1:10, start = 1.000009, frequency = 2*pi) # time(x)[1] is 1
+h <- ts(1:4, frequency = 1e6)                     # all(time(h) == 1)
+stopifnot(exprs = {
+    identical(d - d, ts(integer(711), frequency = 2*pi))
+    identical(x + x, ts(2L*(1:10), start = 1.000009, frequency = 2*pi))
+    identical(window(d), d)
+    identical(window(x), x)
+    identical(window(h), h)
+    identical(c(window(h, frequency = 5e5)), c(1L, 3L))
+    identical(c(window(d, start = 113)), 705:711)
+    identical(c(window(d, end = 114)), 1:711) # 'end' may be time(d)[711], as before
+})
+## gave infinite recursion errors in R 4.3.0 -- 4.6.x
+
+
 ## seek() on a gzfile() connection, when reading and when writing -- PR#16427
 x <- charToRaw(paste(format(sin(1:20000)), collapse = "\n"))
 n <- length(x)
