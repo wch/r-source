@@ -289,7 +289,13 @@ xspline <-
 {
     xy <- xy.coords(x, y, setLab = FALSE)
     s <- rep.int(shape, length(xy$x))
-    if(open) s[1L] <- s[length(x)] <- 0
+    if (open) {
+        s[1L] <- s[length(x)] <- 0
+    } else {
+        if (!length(s)) {
+            stop("'shape' has length zero")
+        }
+    }
     invisible(.External.graphics(C_xspline, xy$x, xy$y, s, open, repEnds,
                                  draw, col, border, ...))
 }

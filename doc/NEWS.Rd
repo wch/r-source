@@ -660,6 +660,10 @@
       when calling \code{uniroot()}, thus fixing \PR{19293} thanks to
       \I{Naoyuki Umetani}.  Additionally fixes error of e.g.,
       \code{fisher.test(matrix(c(2e6,1,1,2e6), 2), conf.level = .999)}.
+
+      \item \code{graphics::xspline()} and \code{grid::grid.xspline()}
+      now error on zero-length \code{shape}, thus avoiding segfaults
+      reported in \PR{19408} and \PR{19409}. Thanks to \I{Adam Berkeš}.
     }
   }
 }

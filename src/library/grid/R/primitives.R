@@ -800,6 +800,9 @@ validDetails.xspline <- function(x) {
       first <- vapply(index, min, 0)
       last <- vapply(index, max, 0)
       x$shape[c(first, last)] <- 0
+  } else {
+      if (!length(x$shape))
+        stop("'shape' has length zero")
   }
   x
 }
