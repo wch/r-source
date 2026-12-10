@@ -700,7 +700,7 @@ w_strptime_internal (wchar_t *rp, const wchar_t *fmt, stm *tm,
 	    if(!have_mday) // mon+mday => "valid"
 	      warning("(0-based) yday %d in year %d is invalid",
 		      tm->tm_yday, yr);
-	      t_mon = 12;
+	    t_mon = 12;
 	  } else if(tm->tm_yday < 0) {
 	      if(!have_mday)
 		  warning("(0-based) yday %d is negative, invalid", tm->tm_yday);
@@ -1193,7 +1193,7 @@ strptime_internal (const char *rp, const char *fmt, stm *tm,
 	      if(!have_mday) // mon+mday => "valid"
 		warning("(0-based) yday %d in year %d is invalid",
 			tm->tm_yday, yr);
-		t_mon = 12;
+	      t_mon = 12;
 	  } else if(tm->tm_yday < 0) {
 	      if(!have_mday)
 		  warning("(0-based) yday %d is negative, invalid", tm->tm_yday);
