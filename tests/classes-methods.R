@@ -445,4 +445,21 @@ stopifnot(## Implicit coercion to superclass
 ## in R <= 4.6.2
 
 
+## '.Method' in a method called by internal dispatch from a primitive
+setClass("A0", slots = c(x = "numeric"))
+setClass("A1", slots = c(x = "numeric"))
+setMethod("Arith", c("A0", "A0"),
+          function (e1, e2) c(.Generic, .Method@generic))
+setMethod("+", c("A1", "A1"), function (e1, e2) NULL)
+a0 <- new("A0")
+stopifnot(identical(a0 + a0, c("+", "Arith")),
+          identical(a0 + a0, c("+", "Arith")), # was error
+          removeMethod("+", c("A1", "A1")),
+          removeMethod("Arith", c("A0", "A0")),
+          removeClass("A1"),
+          removeClass("A0"))
+## the second call, from the methods table of "+", gave
+## "object '.Method' not found" in R <= 4.6.2
+
+
 cat('Time elapsed: ', proc.time(),'\n')

@@ -1642,8 +1642,11 @@ R_possible_dispatch(SEXP call, SEXP op, SEXP args, SEXP rho,
             if (inherits(value, "internalDispatchMethod")) {
                 return(NULL);
             }
-            PROTECT(suppliedvars = list1(mkString(PRIMNAME(op))));
+            /* the method is called without standardGeneric(), which
+               would define these in its frame (see R_loadMethod()) */
+            PROTECT(suppliedvars = list2(mkString(PRIMNAME(op)), value));
             SET_TAG(suppliedvars, R_dot_Generic);
+            SET_TAG(CDR(suppliedvars), R_dot_Method);
 	    /* found a method, call it with promised args */
 	    if(!promisedArgs) {
 		PROTECT(s = promiseArgs(CDR(call), rho));
