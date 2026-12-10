@@ -3499,43 +3499,50 @@ function(x, ...)
       if(length(bad <- x$required_but_not_installed)) {
           fmt(pf2(ngettext(length(bad),
                            "Package required but not available:",
-                           "Packages required but not available:"),
+                           "Packages required but not available:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x$suggested_but_not_installed)) {
           fmt(pf2(ngettext(length(bad),
                            "Package suggested but not available:",
-                           "Packages suggested but not available:"),
+                           "Packages suggested but not available:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x$required_but_obsolete)) {
           fmt(pf2(ngettext(length(bad),
                            "Package required and available but unsuitable version:",
-                           "Packages required and available but unsuitable versions:"),
+                           "Packages required and available but unsuitable versions:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x$suggests_but_not_installed)) {
           fmt(pf2(ngettext(length(bad),
                            "Package suggested but not available for checking:",
-                           "Packages suggested but not available for checking:"),
+                           "Packages suggested but not available for checking:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x$enhances_but_not_installed)) {
           fmt(pf2(ngettext(length(bad),
                            "Package which this enhances but not available for checking:",
-                           "Packages which this enhances but not available for checking:"),
+                           "Packages which this enhances but not available for checking:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x$required_for_checking_but_not_declared)) {
           fmt(pf2(ngettext(length(bad),
                            "VignetteBuilder package not declared:",
-                           "VignetteBuilder packages not declared:"),
+                           "VignetteBuilder packages not declared:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x$required_for_checking_but_not_installed)) {
           fmt(pf2(ngettext(length(bad),
                            "VignetteBuilder package required for checking but not installed:",
-                           "VignetteBuilder packages required for checking but not installed:"),
+                           "VignetteBuilder packages required for checking but not installed:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x$missing_vignette_depends)) {
@@ -3543,39 +3550,48 @@ function(x, ...)
                           "\\VignetteDepends{}")
           fmt(c(pf2(ngettext(length(bad),
                              "Vignette dependency not required:",
-                             "Vignette dependencies not required:"),
+                             "Vignette dependencies not required:",
+                             domain = NA),
                     bad),
                 strwrap(msg)))
       },
       if(length(bad <- x$no_vignettes)) {
           fmt(pf2(ngettext(length(bad),
                            "Vignette dependency required without any vignettes:",
-                           "Vignette dependencies required without any vignettes:"),
+                           "Vignette dependencies required without any vignettes:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x$missing_rdmacros_depends)) {
-          msg <- gettext("RdMacros packages must be contained in the DESCRIPTION Imports/Depends entries.")
+          msg <- gettext("RdMacros packages must be contained in the DESCRIPTION Imports/Depends entries.",
+                         domain = NA)
           fmt(c(pf2(ngettext(length(bad),
                              "RdMacros package not required:",
-                             "RdMacros packages not required:"),
+                             "RdMacros packages not required:",
+                             domain = NA),
                     bad),
                 strwrap(msg)))
       },
       if(length(bad <- x$missing_namespace_depends)) {
           fmt(pf2(ngettext(length(bad),
                            "Namespace dependency missing from DESCRIPTION Imports/Depends entries:",
-                           "Namespace dependencies missing from DESCRIPTION Imports/Depends entries:"),
+                           "Namespace dependencies missing from DESCRIPTION Imports/Depends entries:",
+                           domain = NA),
                   bad))
       },
       if(length(y <- x$many_depends)) {
-          msg <- gettext("Adding so many packages to the search path is excessive and importing selectively is preferable.")
-          fmt(c(pf2(gettext("Depends includes the non-default packages:"),
+          msg <- gettext("Adding so many packages to the search path is excessive and importing selectively is preferable.",
+                         domain = NA)
+          fmt(c(pf2(gettext("Depends includes the non-default packages:",
+                            domain = NA),
                     y),
                 strwrap(msg)))
       },
       if(ly <- length(x$many_imports)) {
-          msg <- gettext("Importing from so many packages makes the package vulnerable to any of them becoming unavailable.  Move as many as possible to Suggests and use conditionally.")
-          fmt(c(gettextf("Imports includes %d non-default packages.", ly),
+          msg <- gettext("Importing from so many packages makes the package vulnerable to any of them becoming unavailable.  Move as many as possible to Suggests and use conditionally.",
+                         domain = NA)
+          fmt(c(gettextf("Imports includes %d non-default packages.", ly,
+                         domain = NA),
                 strwrap(msg)))
       },
       if(length(y <- x$bad_engine)) {
@@ -3584,25 +3600,29 @@ function(x, ...)
       if(length(bad <- x$hdOnly)) {
           fmt(pf2(ngettext(length(bad),
                            "Package in Depends/Imports which should probably only be in LinkingTo:",
-                           "Packages in Depends/Imports which should probably only be in LinkingTo:"),
+                           "Packages in Depends/Imports which should probably only be in LinkingTo:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x[["orphaned"]])) {
           fmt(pf2(ngettext(length(bad),
                            "Requires orphaned package:",
-                           "Requires orphaned packages:"),
+                           "Requires orphaned packages:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x[["orphaned1"]])) {
           fmt(pf2(ngettext(length(bad),
                            "Requires (indirectly) orphaned package:",
-                           "Requires (indirectly) orphaned packages:"),
+                           "Requires (indirectly) orphaned packages:",
+                           domain = NA),
                   bad))
       },
       if(length(bad <- x[["orphaned2"]])) {
           fmt(pf2(ngettext(length(bad),
                            "Suggests orphaned package:",
-                           "Suggests orphaned packages:"),
+                           "Suggests orphaned packages:",
+                           domain = NA),
                   bad))
       }
       )
@@ -3927,7 +3947,8 @@ function(x, ...)
     c(if(length(xx <- x$duplicates)) {
         c(ngettext(length(xx),
                    "Package listed in more than one of Depends, Imports, Suggests, Enhances:",
-                   "Packages listed in more than one of Depends, Imports, Suggests, Enhances:"),
+                   "Packages listed in more than one of Depends, Imports, Suggests, Enhances:",
+                   domain = NA),
           paste(c(" ", sQuote(xx)), collapse = " "),
           "A package should be listed in only one of these fields.")
       },
@@ -3935,7 +3956,8 @@ function(x, ...)
           c(unlist(Map(function(field, pkgs)
                            sprintf(ngettext(length(pkgs),
                                             "Package listed more than once in %s: %s",
-                                            "Packages listed more than once in %s: %s"),
+                                            "Packages listed more than once in %s: %s",
+                                            domain = NA),
                                    field, paste(sQuote(pkgs), collapse = " ")),
                        names(xx), xx),
                    use.names = FALSE),
@@ -3947,14 +3969,16 @@ function(x, ...)
           sprintf(
               ngettext(length(xx),
                        "Versioned 'LinkingTo' value for %s is only usable in R >= 3.0.2",
-                       "Versioned 'LinkingTo' values for %s are only usable in R >= 3.0.2"),
+                       "Versioned 'LinkingTo' values for %s are only usable in R >= 3.0.2",
+                       domain = NA),
               paste(sQuote(xx), collapse = " "))
       },
       if(x$have_src && length(xx <- x$missing_incs)) {
           sprintf(
               ngettext(length(xx),
                        "'LinkingTo' for %s is unused as it has no 'include' directory",
-                       "'LinkingTo' for %s are unused as they have no 'include' directory"),
+                       "'LinkingTo' for %s are unused as they have no 'include' directory",
+                       domain = NA),
               paste(sQuote(xx), collapse = " "))
       })
 }
@@ -6518,115 +6542,139 @@ function(x, ...)
       if(length(xx <- x$imports)) {
           fmt(c(ngettext(length(xx),
                          "'::' or ':::' import not declared from:",
-                         "'::' or ':::' imports not declared from:"),
+                         "'::' or ':::' imports not declared from:",
+                         domain = NA),
                 .pretty_format(sort(xx))))
       },
       if(length(xx <- x$base)) {
           fmt(c(ngettext(length(xx),
                          "Base package in Suggests/Enhances imported in NAMESPACE:",
-                         "Base packages in Suggests/Enhances imported in NAMESPACE:"),
+                         "Base packages in Suggests/Enhances imported in NAMESPACE:",
+                         domain = NA),
                 .pretty_format(sort(xx))))
       },
       if(length(xx <- x$others)) {
           fmt(c(ngettext(length(xx),
                          "'library' or 'require' call not declared from:",
-                         "'library' or 'require' calls not declared from:"),
+                         "'library' or 'require' calls not declared from:",
+                         domain = NA),
                 .pretty_format(sort(xx))))
       },
       if(length(xx <- x$imps)) {
           fmt(c(ngettext(length(xx),
                          "'loadNamespace' or 'requireNamespace' call not declared from:",
-                         "'loadNamespace' or 'requireNamespace' calls not declared from:"),
+                         "'loadNamespace' or 'requireNamespace' calls not declared from:",
+                         domain = NA),
                 .pretty_format(sort(xx))))
       },
       if(length(xx <- x$in_depends)) {
-          msg <- gettext("Please remove these calls from your code.")
+          msg <- gettext("Please remove these calls from your code.",
+                         domain = NA)
           fmt(c(ngettext(length(xx),
                          "'library' or 'require' call to package already attached by Depends:",
-                         "'library' or 'require' calls to packages already attached by Depends:"),
+                         "'library' or 'require' calls to packages already attached by Depends:",
+                         domain = NA),
                 .pretty_format(sort(xx)),
                 msg))
       },
       if(length(xx <- x$bad_practice)) {
           msg <-
-              c(gettext("Please use :: or requireNamespace() instead."),
-                gettext("See section 'Suggested packages' in the 'Writing R Extensions' manual."))
+              c(gettext("Please use :: or requireNamespace() instead.",
+                        domain = NA),
+                gettext("See section 'Suggested packages' in the 'Writing R Extensions' manual.",
+                        domain = NA))
           fmt(c(ngettext(length(xx),
                          "'library' or 'require' call in package code:",
-                         "'library' or 'require' calls in package code:"),
+                         "'library' or 'require' calls in package code:",
+                         domain = NA),
                 .pretty_format(sort(xx)),
                 msg))
       },
 
       if(length(xx <- x$unused_imports) && !ignore_unused_imports) {
-          msg <- gettext("All declared Imports should be used.")
+          msg <- gettext("All declared Imports should be used.",
+                         domain = NA)
           fmt(c(ngettext(length(xx),
                          "Namespace in Imports field not imported from:",
-                         "Namespaces in Imports field not imported from:"),
+                         "Namespaces in Imports field not imported from:",
+                         domain = NA),
                 .pretty_format(sort(xx)),
                 msg))
       },
       if(length(xx <- x$depends_not_import)) {
-          msg <- gettext("These packages need to be imported from (in the NAMESPACE file) for when this namespace is loaded but not attached.")
+          msg <- gettext("These packages need to be imported from (in the NAMESPACE file) for when this namespace is loaded but not attached.",
+                         domain = NA)
           fmt(c(ngettext(length(xx),
                          "Package in Depends field not imported from:",
-                         "Packages in Depends field not imported from:"),
+                         "Packages in Depends field not imported from:",
+                         domain = NA),
                 .pretty_format(sort(xx)),
                 strwrap(msg)))
       },
       if(length(xx <- x$imp2un)) {
           fmt(c(ngettext(length(xx),
                          "Missing or unexported object:",
-                         "Missing or unexported objects:"),
+                         "Missing or unexported objects:",
+                         domain = NA),
                 .pretty_format(sort(xx))))
       },
       if(length(xx <- x$imp32)) { ## ' ' seems to get converted to dir quotes
-          msg <- gettext("See the note in ?`:::` about the use of this operator.")
+          msg <- gettext("See the note in ?`:::` about the use of this operator.",
+                         domain = NA)
           fmt(c(ngettext(length(xx),
                          "':::' call which should be '::':",
-                         "':::' calls which should be '::':"),
+                         "':::' calls which should be '::':",
+                         domain = NA),
                 .pretty_format(sort(xx)),
                 msg))
       },
       if(length(xx <- x$imp3ff)) {
           fmt(c(ngettext(length(xx),
                          "Missing object imported by a ':::' call:",
-                         "Missing objects imported by ':::' calls:"),
+                         "Missing objects imported by ':::' calls:",
+                         domain = NA),
                 .pretty_format(sort(xx))))
      },
       if(length(xxx <- x$imp3f)) { ## ' ' seems to get converted to dir quotes
-          msg <- gettext("See the note in ?`:::` about the use of this operator.")
+          msg <- gettext("See the note in ?`:::` about the use of this operator.",
+                         domain = NA)
           if(incoming) {
               z <- sub(":::.*", "", xxx)
               base <- unlist(.get_standard_package_names()[c("base", "recommended")])
               if(any(z %in% base))
                   msg <- c(msg,
-                           gettext("Including base/recommended package(s):"),
+                           gettext("Including base/recommended package(s):",
+                                   domain = NA),
                            .pretty_format(intersect(base, z)))
           }
           fmt(c(ngettext(length(xxx),
                          "Unexported object imported by a ':::' call:",
-                         "Unexported objects imported by ':::' calls:"),
+                         "Unexported objects imported by ':::' calls:",
+                         domain = NA),
                 .pretty_format(sort(xxx)),
                 msg))
       },
       if(isTRUE(x$imp3self)) {
-          msg <- gettext("There are ::: calls to the package's namespace in its code.  A package almost never needs to use ::: for its own objects:")
+          msg <- gettext("There are ::: calls to the package's namespace in its code.  A package almost never needs to use ::: for its own objects:",
+                         domain = NA)
           fmt(c(strwrap(msg),
                 .pretty_format(sort(x$imp3selfcalls))))
       },
       if(length(xx <- x$imp3unknown)) {
-          msg <- gettext("See the note in ?`:::` about the use of this operator.")
+          msg <- gettext("See the note in ?`:::` about the use of this operator.",
+                         domain = NA)
           fmt(c(ngettext(length(xx),
                          "Unavailable namespace imported from by a ':::' call:",
-                         "Unavailable namespaces imported from by ':::' calls:"),
+                         "Unavailable namespaces imported from by ':::' calls:",
+                         domain = NA),
                 .pretty_format(sort(xx)),
                 msg))
       },
      if(length(xx <- x$data)) {
          fmt(c(ngettext(length(xx),
                         "'data(package=)' call not declared from:",
-                        "'data(package=)' calls not declared from:"),
+                        "'data(package=)' calls not declared from:",
+                        domain = NA),
                .pretty_format(sort(xx))))
       },
       if(nzchar(x$methods_message)) {
@@ -7341,10 +7389,11 @@ function(dir, silent = FALSE, def_enc = FALSE, minlevel = -1)
     }
     if(length(bad)) {
         bad <- sQuote(sub(".*/", "", bad))
-        cat(ngettext(length(bad),
-                     "problem found in ",
-                     "problems found in "),
-            paste(bad, collapse=", "),
+        cat(sprintf(ngettext(length(bad),
+                             "problem found in %s",
+                             "problems found in %s",
+                             domain = NA),
+                    paste(bad, collapse=", ")),
             "\n",
             sep = "")
     }
@@ -8941,7 +8990,8 @@ function(x, ...)
       fmt(c(if(length(y <- x$depends_with_restricts_use_TRUE)) {
                 paste(c(ngettext(length(y),
                                  "Package has a FOSS license but eventually depends on the following package which restricts use:",
-                                 "Package has a FOSS license but eventually depends on the following packages which restrict use:"),
+                                 "Package has a FOSS license but eventually depends on the following packages which restrict use:",
+                                 domain = NA),
                         strwrap(paste(y, collapse = ", "),
                                 indent = 2L, exdent = 4L)),
                       collapse = "\n")
@@ -8949,7 +8999,8 @@ function(x, ...)
             if(length(y <- x$depends_with_restricts_use_NA)) {
                 paste(c(ngettext(length(y),
                                  "Package has a FOSS license but eventually depends on the following package which may restrict use:",
-                                 "Package has a FOSS license but eventually depends on the following packages which may restrict use:"),
+                                 "Package has a FOSS license but eventually depends on the following packages which may restrict use:",
+                                 domain = NA),
                         strwrap(paste(y, collapse = ", "),
                                 indent = 2L, exdent = 4L)),
                       collapse = "\n")
@@ -8987,13 +9038,15 @@ function(x, ...)
       if(length(y <- x$uses)) {
           paste(ngettext(length(y),
                          "Uses the superseded package:",
-                         "Uses the superseded packages:"),
+                         "Uses the superseded packages:",
+                         domain = NA),
                 paste(sQuote(y), collapse = ", "))
       },
       if(length(y <- x$BUGS)) {
           paste(ngettext(length(y),
                          "Uses the non-portable package:",
-                         "Uses the non-portable packages:"),
+                         "Uses the non-portable packages:",
+                         domain = NA),
                 paste(sQuote(y), collapse = ", "))
       },
       if(length(y <- x$authors_at_R_calls)) {
@@ -9096,7 +9149,8 @@ function(x, ...)
                 else
                     paste(c(ngettext(length(y),
                                      "Found the following (possibly) invalid URL:",
-                                     "Found the following (possibly) invalid URLs:"),
+                                     "Found the following (possibly) invalid URLs:",
+                                     domain = NA),
                             paste0("  ", gsub("\n", "\n    ", format(y), fixed=TRUE))),
                           collapse = "\n")
             },
@@ -9158,8 +9212,10 @@ function(x, ...)
       if(length(y <- x$bad_file_URIs)) {
           paste(c(ngettext(NROW(y),
                            "Found the following (possibly) invalid file URI:",
-                           "Found the following (possibly) invalid file URIs:"),
-                  gettextf("  URI: %s\n    From: %s", y[, 1L], y[, 2L])),
+                           "Found the following (possibly) invalid file URIs:",
+                           domain = NA),
+                  gettextf("  URI: %s\n    From: %s", y[, 1L], y[, 2L],
+                           domain = NA)),
                 collapse = "\n")
       },
       fmt(if(length(y <- x$bad_dois)) {
@@ -9170,7 +9226,8 @@ function(x, ...)
               else
                   paste(c(ngettext(length(y),
                                    "Found the following (possibly) invalid DOI:",
-                                   "Found the following (possibly) invalid DOIs:"),
+                                   "Found the following (possibly) invalid DOIs:",
+                                   domain = NA),
                           paste0("  ", gsub("\n", "\n    ", format(y),
                                             fixed = TRUE))),
                         collapse = "\n")
@@ -9178,7 +9235,8 @@ function(x, ...)
       fmt(if(length(y <- x$bad_arXiv_ids)) {
               paste(c(ngettext(length(y),
                                "The Description field contains the following (possibly) invalid arXiv id:",
-                               "The Description field contains the following (possibly) invalid arXiv ids:"),
+                               "The Description field contains the following (possibly) invalid arXiv ids:",
+                               domain = NA),
                       paste0("  ", gsub("\n", "\n    ", format(y),
                                         fixed = TRUE))),
                     collapse = "\n")
@@ -9186,11 +9244,13 @@ function(x, ...)
       fmt(if(length(y <- x$bad_ORCID_iDs)) {
               paste(c(ngettext(NROW(y),
                                "Found the following (possibly) invalid ORCID iD:",
-                               "Found the following (possibly) invalid ORCID iDs:"),
+                               "Found the following (possibly) invalid ORCID iDs:",
+                               domain = NA),
                       gettextf("  iD: %s\t(from: %s)",
                                unlist(y[, 1L]),
                                vapply(y[, 2L], paste, "",
-                                      collapse = ", "))),
+                                      collapse = ", "),
+                               domain = NA)),
                     collapse = "\n")
           }),
       fmt(if(length(y <- x$bad_ROR_IDs)) {
@@ -10420,7 +10480,8 @@ function(x, ...)
     if(length(x)) {
         writeLines(ngettext(length(x),
                             "File which contains pragma(s) suppressing diagnostics:",
-                            "Files which contain pragma(s) suppressing diagnostics:"))
+                            "Files which contain pragma(s) suppressing diagnostics:",
+                            domain = NA))
         .pretty_print(x)
     }
     x
