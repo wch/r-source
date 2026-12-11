@@ -297,7 +297,6 @@
  R_dot_GenericCallEnv
  R_dot_GenericDefEnv
  R_dot_Group
- R_dot_Methods
  R_expand_binding_value
  R_expand_promise_value
  R_fgetc
