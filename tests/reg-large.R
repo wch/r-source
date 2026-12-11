@@ -419,6 +419,16 @@ stopifnot(ranks[1:11] == 1:11, min(ranks) == 1)
 ## min(ranks) was -1073741824, in R <= 4.3.2
 
 
+## adist() for strings with (nchar(x)+1) * (nchar(y)+1) > .Machine$integer.max -- PR#19412
+if(availableGB > 40) withAutoprint({ ## needs 34.4 G
+    x <- strrep("a", 65535) # (65535+1)^2 == 2^32 wrapped to 0 as int
+    system.time(d <- adist(x))
+    stopifnot(identical(d, matrix(0)))
+    rm(x, d)
+})
+## segfaulted in R <= 4.6.2
+
+
 
 gc() # NB the "max used"
 proc.time() # total  [ ~ 50 minutes in full case, 2024-01; was 40' in 2019-04-12]

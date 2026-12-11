@@ -292,7 +292,7 @@ attribute_hidden SEXP do_agrep(SEXP call, SEXP op, SEXP args, SEXP env)
 #define ANS(I, J)		REAL(ans)[I + J * nx]
 #define COUNTS(I, J, K)		INTEGER(counts)[I + J * nx + K * nxy]
 
-#define MAT(X, I, J)		X[I + (J) * nr]
+#define MAT(X, I, J)		X[I + (size_t)(J) * nr]
 
 static SEXP
 adist_full(SEXP x, SEXP y, double *costs, bool opt_counts)
@@ -351,14 +351,16 @@ adist_full(SEXP x, SEXP y, double *costs, bool opt_counts)
 		     */
 		    nr = nxi + 1;
 		    nc = nyj + 1;
-		    dists = R_Calloc(nr * nc, double);
+		    if((double) nr * nc > (double) R_SIZE_T_MAX)
+			error("allocation failure in adist");
+		    dists = R_Calloc((size_t) nr * nc, double);
 		    MAT(dists, 0, 0) = 0;
 		    for(k = 1; k < nr; k++)
 			MAT(dists, k, 0) = k * cost_del;
 		    for(l = 1; l < nc; l++)
 			MAT(dists, 0, l) = l * cost_ins;
 		    if(opt_counts) {
-			paths = R_Calloc(nr * nc, char);
+			paths = R_Calloc((size_t) nr * nc, char);
 			for(k = 1; k < nr; k++)
 			    MAT(paths, k, 0) = 'D';
 			for(l = 1; l < nc; l++)
