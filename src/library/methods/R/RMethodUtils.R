@@ -118,6 +118,7 @@
         ## pre 2.11.0 methods <- MethodsList(name, fdefault)
     }
     value@default <- fdefault # pre 2.11.0 methods
+    if (!useMTable()) # when method table dispatch is turned off
     assign(".Methods", fdefault, envir = ev) ## ? why
     .setupMethodsTables(value, TRUE)
     value@skeleton <- generic.skeleton(f, fdef, fdefault)
@@ -187,6 +188,7 @@ makeGeneric <-
             fdefault@generic <- value@generic
         ## pre 2.11.0 methods <- MethodsList(name, fdefault)
 ###--------
+    if (!useMTable()) # when method table dispatch is turned off
     assign(".Methods", fdefault, envir = ev)
     slot(value, "default", FALSE) <- fdefault
     slot(value, "skeleton", FALSE) <- generic.skeleton(f, fdef, fdefault)
@@ -942,7 +944,7 @@ cacheGenericsMetaData <- function(f, fdef, attach = TRUE,
 }
 
 setPrimitiveMethods <-
-  function(f, fdef, code, generic, mlist = get(".Methods", envir = environment(generic)))
+  function(f, fdef, code, generic, mlist)
     .Call(C_R_M_setPrimitiveMethods, f, fdef, code, generic, mlist)
 
 ### utility to turn ALL primitive methods on or off (to avoid possible inf. recursion)
@@ -1395,12 +1397,6 @@ metaNameUndo <- function(strings, prefix, searchForm = FALSE)
         value <- c(value, list(ev))
     }
     value
-}
-
-.genericAssign <- function(f, fdef, methods, where, deflt)
-{
-    ev <- environment(fdef)
-    assign(".Methods", methods, ev)
 }
 
 ## Mark the method as derived from a non-generic.

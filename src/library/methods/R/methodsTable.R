@@ -1107,6 +1107,7 @@
 }
 
 ## temporary switch for tables (not used anywhere; for debugging)
+## MJ: now used to condition use of '.Methods'
 useMTable <- function(onOff = NA)
   .Call(C_R_set_method_dispatch, as.logical(onOff))
 

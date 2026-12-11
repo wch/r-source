@@ -2549,8 +2549,11 @@ SEXP R_execMethod(SEXP op, SEXP rho)
 
     /* copy the bindings for .Generic and .Methods.  We know (I think)
        that they are in the second frame, so we could use that. */
+    /* MJ: '.Methods' was never needed in the method evaluation frame.
+       It is sought only in the environment of a generic function and
+       only by 'R_standardGeneric' (hence only when method table
+       dispatch is turned off). */
     defineVar(R_dot_Generic, R_findVar(R_dot_Generic, rho), newrho);
-    defineVar(R_dot_Methods, R_findVar(R_dot_Methods, rho), newrho);
 
     /* Find the calling context.  Should be R_GlobalContext unless
        profiling has inserted a CTXT_BUILTIN frame. */

@@ -1174,7 +1174,6 @@ static void SymbolShortcuts(void)
 
     R_dot_Generic = install(".Generic");
     R_dot_Method = install(".Method");
-    R_dot_Methods = install(".Methods");
     R_dot_defined = install(".defined");
     R_dot_target = install(".target");
     R_dot_Group = install(".Group");
