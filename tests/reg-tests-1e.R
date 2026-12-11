@@ -4714,7 +4714,22 @@ stopifnot(all.equal(c(FT9999.5e5$conf.int), c(3698705457, 4.999833e15),
 ## gave error uniroot(.): f() values ... not of opposite sign
 
 
+## dev.next(), dev.prev(), dev.set() and dev.off() with 'which' not in 1:63
+## PR#19283
+pdf(NULL); d <- dev.cur()
+for(w in c(-2147483647L, -1L, 0L, 64L))
+    for(f in list(dev.next, dev.prev, dev.set, dev.off))
+        assertErrV(f(w))
+dl <- dev.list() # other devices may be open
+stopifnot(identical(dev.cur(), d),
+          dev.next(1L) == min(dl), dev.next(63L) == min(dl),
+          dev.prev(1L) == max(dl), dev.prev(63L) %in% dl,
+          dev.set(d) == d)
+dev.off(d)
+## negative 'which' read before the start of an internal array,
+## and could segfault, in R <= 4.6.2
 
+    
 ## keep at end
 rbind(last =  proc.time() - .pt,
       total = proc.time())
