@@ -207,6 +207,8 @@ as <-
                       dQuote(thisClass),
                       Class),
              domain = NA)
+    environment(asMethod) <- asMethodEnv <- new.env(parent = environment(asMethod))
+    loadMethod(asMethod, envir = asMethodEnv)
     asMethod(object, Class, value)
 }
 
