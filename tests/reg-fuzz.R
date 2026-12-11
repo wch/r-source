@@ -668,6 +668,31 @@ local({
 ## halved its search interval onto 0 forever, never returning, in R <= 4.6.2
 
 
+## parse_Rd(permissive = TRUE) with unknown macros that take arguments
+local({
+    permRd <- function(txt) {
+        con <- textConnection(txt)
+        on.exit(close(con))
+        tools::parse_Rd(con, fragment = TRUE, permissive = TRUE)
+    }
+    txt <- paste("\\foo{}\\bar{x}", "\\baz{a \\emph{b}}{c}", "\\foo{\\bar{a}}{b}",
+                 "\\link[stats]{\\foo{\\bar{x}}}")
+    rd <- permRd(txt)
+    tags <- sapply(rd, attr, "Rd_tag")
+    stopifnot(exprs = {
+        tags %in% c("TEXT", "\\emph", "\\link")
+        sapply(rd[[which(tags == "\\link")]], attr, "Rd_tag") == "TEXT"
+        identical(paste(as.character(rd), collapse = ""), paste0(txt, "\n"))
+        !is.null(attr(rd, "macros"))
+    })
+    print(system.time(rd <- permRd(strrep("\\foo{bar} ", 2000)))) # 3 s in R <= 4.6.2
+    stopifnot(length(rd) == 10000)
+})
+## \bar stayed "UNKNOWN", {c} and {b} stayed "LIST"s, the option of \link and
+## the "macros" attribute were dropped, and the time was quadratic in the
+## number of macros and in their nesting depth, in R <= 4.6.2
+
+
 ## non-central qchisq() with a subnormal quantile
 local({
     q <- c(qchisq(1e-157, df = 1, ncp = 0),
