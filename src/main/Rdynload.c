@@ -1671,7 +1671,7 @@ R_getRegisteredRoutines(SEXP dll)
     int i;
     const char * const names[] = {".C", ".Call", ".Fortran", ".External"};
 
-    if(TYPEOF(dll) != EXTPTRSXP &&
+    if(TYPEOF(dll) != EXTPTRSXP ||
        R_ExternalPtrTag(dll) != install("DLLInfo"))
 	error(_("R_getRegisteredRoutines() expects a DllInfo reference"));
 
