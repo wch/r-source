@@ -1018,9 +1018,11 @@
  do_log
  do_log1arg
  do_log_builtin
+ do_logaddexp
  do_logic
  do_logic2
  do_logic3
+ do_logsumexp
  do_ls
  do_machine
  do_makelazy
