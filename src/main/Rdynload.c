@@ -1716,7 +1716,33 @@ do_getRegisteredRoutines(SEXP call, SEXP op, SEXP args, SEXP env)
     return R_getRegisteredRoutines(CAR(args));
 }
 
+/* helper for internal functions that take the info
+   argument and need DllInfo* from it */
+static DllInfo *getDllInfoArg(SEXP sInfo)
+{
+    if (TYPEOF(sInfo) != EXTPTRSXP ||
+	R_ExternalPtrTag(sInfo) != install("DLLInfo"))
+	error(_("invalid '%s' argument"), "info");
+    DllInfo *info = (DllInfo *) R_ExternalPtrAddr(sInfo);
+    if (!info)
+	error(_("NULL value passed for DllInfo"));
+    return info;
+}
 
+/* .Internal(setUseDynamicSymbols(info, value))
+   sets useDynamicSymbols on the DLL, info is the dll$info
+   (like in getRegisteredRoutines(info)),
+   value is TRUE or FALSE. Returns the previous value. */
+attribute_hidden SEXP
+do_setUseDynamicSymbols(SEXP call, SEXP op, SEXP args, SEXP env)
+{
+    checkArity(op, args);
+    DllInfo *info = getDllInfoArg(CAR(args));
+    int value = asLogical(CADR(args));
+    if (value == NA_LOGICAL)
+	error(_("invalid '%s' argument"), "value");
+    return ScalarLogical(R_useDynamicSymbols(info, value ? TRUE : FALSE));
+}
 
 /* Experimental interface for exporting and importing functions and
    data from one package for use from C code in a package.  The

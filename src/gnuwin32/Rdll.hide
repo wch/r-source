@@ -1171,6 +1171,7 @@
  do_setTimeLimit
  do_setTitle
  do_setToCConverterActiveStatus
+ do_setUseDynamicSymbols
  do_setencoding
  do_setenv
  do_seterrmessage
