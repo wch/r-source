@@ -4646,6 +4646,29 @@ native symbols merely slows down the package loading (although many
 check that the corresponding @R{} variables are not accidentally
 exported by a pattern in the @file{NAMESPACE} file.
 
+Arguments @code{.useDynamicLookup} and @code{.forceSymbols} set the
+corresponding properties of the DLL, as the C-level calls
+@code{R_useDynamicSymbols} and @code{R_forceSymbols} do (see
+@ref{Registering native routines}).  This allows a package which does
+not register its routines to restrict access to them: for example,
+
+@example
+useDynLib(myDLL, C_foo = foo, C_bar = bar,
+          .useDynamicLookup = FALSE, .forceSymbols = TRUE)
+@end example
+
+@noindent
+creates @R{} objects @code{C_foo} and @code{C_bar} for use in calls
+such as @code{.Call(C_foo, x)}, while calls specifying entry points by
+character strings, such as @code{.Call("foo", x)}, which are looking
+for the symbol dynamically, are no longer allowed.  The settings are
+applied after the symbols listed in @code{useDynLib} directives have
+been resolved, so those symbols remain usable even though dynamic
+lookup is disabled.  They are also applied after the package's DLL
+initialization routine, so they take precedence over settings made
+there.
+
+
 @node An example
 @subsection An example
 
@@ -11575,6 +11598,10 @@ intended code in our package and that no one else accidentally finds our
 entry points.  (Should someone need to call our code from outside the
 package, for example for debugging, they can use
 @code{.Call(mypkg:::C_reg)}.)
+
+The same settings can be made from the @file{NAMESPACE} file without
+any C code, using arguments @code{.useDynamicLookup = FALSE} and
+@code{.forceSymbols = TRUE} of @code{useDynLib} (@pxref{useDynLib}).
 
 
 @node Speed considerations
