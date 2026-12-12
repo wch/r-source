@@ -1287,10 +1287,11 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
     mergeNativeRoutineMaps <-
         ## Merges new settings into a NativeRoutineMap
         function(map, useRegistration, symbolNames, fixes) {
-            if(!useRegistration)
-                names(symbolNames) <-
-                    paste0(fixes[1L],  names(symbolNames), fixes[2L])
-            else
+            if(!useRegistration) {
+                if(length(symbolNames)) # skip if only options were specified
+                    names(symbolNames) <-
+                        paste0(fixes[1L],  names(symbolNames), fixes[2L])
+            } else
                 map$registrationFixes <- fixes
             map$useRegistration <- map$useRegistration || useRegistration
             map$symbolNames <- c(map$symbolNames, symbolNames)
