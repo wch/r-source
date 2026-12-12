@@ -636,6 +636,7 @@ static void
 Rf_freeCSymbol(Rf_DotCSymbol *sym)
 {
     free(sym->name);
+    free(sym->types);
 }
 
 static void
@@ -654,6 +655,7 @@ static void
 Rf_freeFortranSymbol(Rf_DotFortranSymbol *sym)
 {
     free(sym->name);
+    free(sym->types);
 }
 
 static void
