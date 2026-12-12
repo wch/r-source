@@ -310,6 +310,17 @@ loadNamespace <- function (package, lib.loc = NULL,
             varnames <- character()
             symnames <- character()
 
+            ## If NAMESPACE sets .useDynamicLookup, the DLL may still have
+            ## it disabled from a previous load (if the namespace is re-loaded
+            ## while the DLL stayed loaded), so enable it for the lookups below
+            ## and set the requested value when done (also on error).
+            ## (NULL for nsInfo.rds files created before these existed)
+            if(isTRUE(!is.na(nativeRoutines$useDynamicLookup))) {
+                .Internal(setUseDynamicSymbols(dll[["info"]], TRUE))
+                on.exit(.Internal(setUseDynamicSymbols(dll[["info"]],
+                                                       nativeRoutines$useDynamicLookup)))
+            }
+
             if(nativeRoutines$useRegistration) {
                 ## Use the registration information to register ALL the symbols
                 fixes <- nativeRoutines$registrationFixes
@@ -365,6 +376,12 @@ loadNamespace <- function (package, lib.loc = NULL,
                            }
                 })
             }
+
+            ## (forceSymbols does not affect the lookups above since they
+            ## use the DLL directly)
+            if(isTRUE(!is.na(nativeRoutines$forceSymbols)))
+                .Internal(setForceSymbols(dll[["info"]],
+                                          nativeRoutines$forceSymbols))
 
             names(symnames) <- varnames
             symnames
@@ -1276,17 +1293,24 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
 
     nativeRoutineMap <-
         ## Creates a new NativeRoutineMap.
-        function(useRegistration, symbolNames, fixes) {
+        function(useRegistration, symbolNames, fixes,
+                 useDynamicLookup, forceSymbols) {
             proto <- list(useRegistration = FALSE,
-                          symbolNames = character())
+                          symbolNames = character(),
+                          useDynamicLookup = NA,
+                          forceSymbols = NA)
             class(proto) <- "NativeRoutineMap"
 
-            mergeNativeRoutineMaps(proto, useRegistration, symbolNames, fixes)
+            mergeNativeRoutineMaps(proto, useRegistration, symbolNames, fixes,
+                                   useDynamicLookup, forceSymbols)
         }
 
     mergeNativeRoutineMaps <-
         ## Merges new settings into a NativeRoutineMap
-        function(map, useRegistration, symbolNames, fixes) {
+        ## useDynamicLookup, forceSymbols: NA = not specified,
+        ## otherwise the last specified value wins
+        function(map, useRegistration, symbolNames, fixes,
+                 useDynamicLookup, forceSymbols) {
             if(!useRegistration) {
                 if(length(symbolNames)) # skip if only options were specified
                     names(symbolNames) <-
@@ -1295,6 +1319,10 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
                 map$registrationFixes <- fixes
             map$useRegistration <- map$useRegistration || useRegistration
             map$symbolNames <- c(map$symbolNames, symbolNames)
+            if(!is.na(useDynamicLookup))
+                map$useDynamicLookup <- useDynamicLookup
+            if(!is.na(forceSymbols))
+                map$forceSymbols <- forceSymbols
             map
         }
 
@@ -1507,15 +1535,35 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
                            symNames <- symNames[-idx]
                        }
 
+                       ## Process .useDynamicLookup and .forceSymbols
+                       ## entries, they set the corresponding flags of
+                       ## the DLL after loading (NA = not specified)
+                       ## (NOTE: we silently ignore invalid values - check?)
+                       useDynamicLookup <- NA
+                       idx <- match(".useDynamicLookup", names(symNames))
+                       if(!is.na(idx)) {
+                           useDynamicLookup <- as.logical(symNames[idx])
+                           symNames <- symNames[-idx]
+                       }
+                       forceSymbols <- NA
+                       idx <- match(".forceSymbols", names(symNames))
+                       if(!is.na(idx)) {
+                           forceSymbols <- as.logical(symNames[idx])
+                           symNames <- symNames[-idx]
+                       }
+
                        ## Now merge into the NativeRoutineMap.
                        nativeRoutines[[ dyl ]] <<-
                            if(dyl %in% names(nativeRoutines))
                                mergeNativeRoutineMaps(nativeRoutines[[ dyl ]],
                                                       useRegistration,
-                                                      symNames, fixes)
+                                                      symNames, fixes,
+                                                      useDynamicLookup,
+                                                      forceSymbols)
                            else
                                nativeRoutineMap(useRegistration, symNames,
-                                                fixes)
+                                                fixes, useDynamicLookup,
+                                                forceSymbols)
                    }
                },
                S3method = {
