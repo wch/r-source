@@ -173,6 +173,12 @@
       logarithm of the sum of a set of real numbers given their signs
       and the logarithms of their absolute values.  It is internally S3
       and S4 generic, belonging to the \code{Summary} group.
+
+      \item The \code{useDynLib()} directive in \file{NAMESPACE} files
+      gains arguments \code{.useDynamicLookup} and \code{.forceSymbols}
+      (logical flags), which have the same effect as calling
+      \code{R_useDynamicSymbols()} and \code{R_forceSymbols()} in the
+      package's initialization routine.
     }
   }
 
