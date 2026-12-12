@@ -913,7 +913,6 @@ static DllInfo* AddDLL(const char *path, int asLocal, int now,
 static DllInfo *R_RegisterDLL(HINSTANCE handle, const char *path)
 {
     char *dpath,  DLLname[R_PATH_MAX], *p;
-    DllInfo *info;
 
     dpath = (char *) malloc(strlen(path)+1);
     if(dpath == NULL) {
@@ -939,15 +938,9 @@ static DllInfo *R_RegisterDLL(HINSTANCE handle, const char *path)
     if(p > DLLname && strcmp(p, SHLIB_EXT) == 0) *p = '\0';
 #endif
 
-    if (addDLL(dpath, DLLname, handle)) {
-	info = LoadedDLL[CountDLL-1];
-	/* default is to use old-style dynamic lookup.  The object's
-	   initialization routine can limit access by setting this to FALSE.
-	*/
-	info->useDynamicLookup = TRUE;
-	info->forceSymbols = FALSE;
-	return info;
-    } else
+    if (addDLL(dpath, DLLname, handle))
+	return LoadedDLL[CountDLL-1];
+    else
 	/* dpath freed in addDLL */
 	return NULL;
 }
@@ -979,6 +972,13 @@ addDLL(char *dpath, char *DLLname, HINSTANCE handle)
     info->path = dpath;
     info->name = name;
     info->handle = handle;
+
+    /* default is to use old-style dynamic lookup, unless there is no
+       handle (as for "base" and "(embedding)"). The object's initialization
+       routine can limit access by setting this to FALSE.
+    */
+    info->useDynamicLookup = handle ? TRUE : FALSE;
+    info->forceSymbols = FALSE;
 
     info->numCSymbols = 0;
     info->numCallSymbols = 0;
