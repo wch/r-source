@@ -1744,6 +1744,19 @@ do_setUseDynamicSymbols(SEXP call, SEXP op, SEXP args, SEXP env)
     return ScalarLogical(R_useDynamicSymbols(info, value ? TRUE : FALSE));
 }
 
+/* .Internal(setForceSymbols(info, value))
+   sets forceSymbols on the DLL (same interface as above). */
+attribute_hidden SEXP
+do_setForceSymbols(SEXP call, SEXP op, SEXP args, SEXP env)
+{
+    checkArity(op, args);
+    DllInfo *info = getDllInfoArg(CAR(args));
+    int value = asLogical(CADR(args));
+    if (value == NA_LOGICAL)
+	error(_("invalid '%s' argument"), "value");
+    return ScalarLogical(R_forceSymbols(info, value ? TRUE : FALSE));
+}
+
 /* Experimental interface for exporting and importing functions and
    data from one package for use from C code in a package.  The
    registration part probably ought to be integrated with the other

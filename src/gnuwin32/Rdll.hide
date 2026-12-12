@@ -1163,6 +1163,7 @@
  do_serversocket
  do_set
  do_setFileTime
+ do_setForceSymbols
  do_setInternet2
  do_setNumericRounding
  do_setS4Object
