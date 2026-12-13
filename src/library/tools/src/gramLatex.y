@@ -153,6 +153,7 @@ static SEXP	xxnewlist(SEXP);
 static SEXP	xxlist(SEXP, SEXP);
 static void	xxsavevalue(SEXP, YYLTYPE *);
 static SEXP	xxtag(SEXP, int, YYLTYPE *);
+static SEXP	xxtext(const char *, YYLTYPE *);
 static SEXP 	xxenv(SEXP, SEXP, SEXP, YYLTYPE *);
 static SEXP     xxnewdef(SEXP, SEXP, YYLTYPE *);
 static SEXP	xxmath(SEXP, YYLTYPE *, bool);
@@ -215,12 +216,8 @@ nonMath:	Item				{ $$ = xxnewlist($1); }
 	|	nonMath Item			{ $$ = xxlist($1, $2); }
 	
 Item:		TEXT				{ xxArg($1); $$ = xxtag($1, TEXT, &@$); }
-	|	'['				{ $$ = xxtag(PROTECT(mkString("[")), TEXT, &@$);
-	  UNPROTECT(1);
-	}
-	|	']'				{ $$ = xxtag(PROTECT(mkString("]")), TEXT, &@$);
-	  UNPROTECT(1);
-	}
+	|	'['				{ $$ = xxtext("[", &@$); }
+	|	']'				{ $$ = xxtext("]", &@$); }
 	|	COMMENT				{ $$ = xxtag($1, COMMENT, &@$); }
 	|	MACRO				{ xxArg(NULL);
 						  $$ = xxtag($1, MACRO, &@$); }
@@ -524,6 +521,14 @@ static SEXP xxtag(SEXP item, int type, YYLTYPE *lloc)
     setAttrib(item, LatexTagSymbol, mkString(yytname[YYTRANSLATE(type)]));
     setAttrib(item, R_SrcrefSymbol, makeSrcref(lloc, parseState.SrcFile));
     return item;
+}
+
+static SEXP xxtext(const char *text, YYLTYPE *lloc)
+{
+    SEXP ans;
+
+    PRESERVE_SV(ans = mkString(text));
+    return xxtag(ans, TEXT, lloc);
 }
 
 /*----------------------------------------------------------------------------*/

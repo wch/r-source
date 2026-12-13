@@ -221,6 +221,7 @@ static SEXP	xxnewlist(SEXP);
 static SEXP	xxlist(SEXP, SEXP);
 static void	xxsavevalue(SEXP, YYLTYPE *);
 static SEXP	xxtag(SEXP, int, YYLTYPE *);
+static SEXP	xxtext(const char *, YYLTYPE *);
 static SEXP 	xxenv(SEXP, SEXP, SEXP, YYLTYPE *);
 static SEXP     xxnewdef(SEXP, SEXP, YYLTYPE *);
 static SEXP	xxmath(SEXP, YYLTYPE *, bool);
@@ -790,10 +791,10 @@ static const yytype_int8 yytranslate[] =
 /* YYRLINE[YYN] -- Source line where rule number YYN was defined.  */
 static const yytype_int16 yyrline[] =
 {
-       0,   202,   202,   203,   204,   207,   208,   209,   210,   211,
-     212,   214,   215,   217,   218,   221,   224,   225,   227,   228,
-     229,   230,   231,   232,   234,   238,   242,   246,   246,   250,
-     252,   253,   255,   255,   260,   260,   265,   265
+       0,   203,   203,   204,   205,   208,   209,   210,   211,   212,
+     213,   215,   216,   218,   219,   220,   221,   222,   224,   225,
+     226,   227,   228,   229,   231,   235,   239,   243,   243,   247,
+     249,   250,   252,   252,   257,   257,   262,   262
 };
 #endif
 
@@ -1896,15 +1897,11 @@ yyreduce:
     break;
 
   case 14: /* Item: '['  */
-                                                { yyval = xxtag(PROTECT(mkString("[")), TEXT, &(yyloc));
-	  UNPROTECT(1);
-	}
+                                                { yyval = xxtext("[", &(yyloc)); }
     break;
 
   case 15: /* Item: ']'  */
-                                                { yyval = xxtag(PROTECT(mkString("]")), TEXT, &(yyloc));
-	  UNPROTECT(1);
-	}
+                                                { yyval = xxtext("]", &(yyloc)); }
     break;
 
   case 16: /* Item: COMMENT  */
@@ -2498,6 +2495,14 @@ static SEXP xxtag(SEXP item, int type, YYLTYPE *lloc)
     setAttrib(item, LatexTagSymbol, mkString(yytname[YYTRANSLATE(type)]));
     setAttrib(item, R_SrcrefSymbol, makeSrcref(lloc, parseState.SrcFile));
     return item;
+}
+
+static SEXP xxtext(const char *text, YYLTYPE *lloc)
+{
+    SEXP ans;
+
+    PRESERVE_SV(ans = mkString(text));
+    return xxtag(ans, TEXT, lloc);
 }
 
 /*----------------------------------------------------------------------------*/

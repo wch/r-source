@@ -693,6 +693,21 @@ local({
 ## number of macros and in their nesting depth, in R <= 4.6.2
 
 
+## parseLatex() of a list that starts with a bracket
+local({
+    txt <- strrep("{[a]}$]b$", 10)
+    p <- tools::parseLatex(txt)
+    for (step in 8:16) {
+        gctorture2(step)
+        p <- tools::parseLatex(txt)
+        gctorture2(0)
+        stopifnot(identical(tools::deparseLatex(p), txt))
+    }
+})
+## the bracket was not protected while its list was allocated, so another
+## string could take its place, in R <= 4.6.2
+
+
 ## non-central qchisq() with a subnormal quantile
 local({
     q <- c(qchisq(1e-157, df = 1, ncp = 0),
