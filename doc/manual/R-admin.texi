@@ -3254,6 +3254,8 @@ There need to be suitable versions of the tools @command{grep} and
 @command{configure} will try to find suitable versions (including
 looking in @file{/usr/xpg4/bin} which is used on some commercial
 Unixes).
+A @command{which} executable is also required,
+see @code{Sys.which} in @R{}.
 
 You will not be able to build most of the manuals unless you have
 @command{texi2any} version 6.8 or later installed (which requires
