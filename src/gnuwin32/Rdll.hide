@@ -549,7 +549,6 @@
  Rf_regerror
  Rf_regexec
  Rf_regfree
- Rf_registerRoutines
  Rf_setIVector
  Rf_setRVector
  Rf_sexptype2char
@@ -1133,6 +1132,7 @@
  do_regNS
  do_regexec
  do_regexpr
+ do_registerNativeSymbols
  do_relop
  do_relop_dflt
  do_remove

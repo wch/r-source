@@ -453,10 +453,15 @@ static SEXP getSymbolComponent(SEXP sSym, const char *name, SEXPTYPE type, int o
     return R_NilValue;
 }
 
-/* This takes a list objects of any of the classes CRoutine, CallRoutine,
+/* .Internal(registerNativeSymbols(symbols))
+   This takes a list objects of any of the classes CRoutine, CallRoutine,
    FortranRoutine, ExternalRoutine containing registration info in either
    numParameters or nativeParamTypes and registers them using R_registerRoutines. */
-attribute_hidden SEXP Rf_registerRoutines(SEXP sSymbolList) {
+attribute_hidden SEXP
+do_registerNativeSymbols(SEXP call, SEXP op, SEXP args, SEXP env)
+{
+    checkArity(op, args);
+    SEXP sSymbolList = CAR(args);
     DllInfo *dll = NULL;
     int i = 0, n;
     int n_c = 0, n_call = 0, n_f = 0, n_ext = 0;
