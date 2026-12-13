@@ -304,6 +304,25 @@ loadNamespace <- function (package, lib.loc = NULL,
             bindtextdomain(paste0("R-", pkgname), popath)
         }
 
+        ## Register routines specified in NAMESPACE as .Call(sym, ...) etc.
+        registerNativeSpecs <- function(dll, nativeRoutines) {
+            specs <- nativeRoutines$symbolSpecs
+            if(!length(specs)) return(invisible(FALSE))
+            cnames <- vapply(specs, `[[`, "", "symbol")
+            syms <- getNativeSymbolInfo(cnames, dll, unlist = FALSE,
+                                        withRegistrationInfo = TRUE)
+            syms <- lapply(seq_along(syms), function(i) {
+                s <- syms[[i]]
+                sp <- specs[[i]]
+                s$numParameters <- sp$numParameters
+                if(!is.null(sp$nativeParamTypes))
+                    s$nativeParamTypes <- sp$nativeParamTypes
+                class(s) <- c(sp$type, "NativeSymbolInfo")
+                s
+            })
+            .Internal(registerNativeSymbols(syms))
+        }
+
         assignNativeRoutines <- function(dll, lib, env, nativeRoutines) {
             if(length(nativeRoutines) == 0L) return(character())
 
@@ -320,6 +339,10 @@ loadNamespace <- function (package, lib.loc = NULL,
                 on.exit(.Internal(setUseDynamicSymbols(dll[["info"]],
                                                        nativeRoutines$useDynamicLookup)))
             }
+
+            ## must be done before any lookups so that the
+            ## NativeSymbolInfo objects are the registered ones
+            registerNativeSpecs(dll, nativeRoutines)
 
             if(nativeRoutines$useRegistration) {
                 ## Use the registration information to register ALL the symbols
@@ -1293,23 +1316,27 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
 
     nativeRoutineMap <-
         ## Creates a new NativeRoutineMap.
-        function(useRegistration, symbolNames, fixes,
+        function(useRegistration, symbolNames, fixes, symbolSpecs,
                  useDynamicLookup, forceSymbols) {
             proto <- list(useRegistration = FALSE,
                           symbolNames = character(),
+                          symbolSpecs = list(),
                           useDynamicLookup = NA,
                           forceSymbols = NA)
             class(proto) <- "NativeRoutineMap"
 
             mergeNativeRoutineMaps(proto, useRegistration, symbolNames, fixes,
-                                   useDynamicLookup, forceSymbols)
+                                   symbolSpecs, useDynamicLookup, forceSymbols)
         }
 
     mergeNativeRoutineMaps <-
         ## Merges new settings into a NativeRoutineMap
+        ## symbolSpecs is parallel to symbolNames: NULL for plain symbols,
+        ## list(symbol=, type=, numParameters=, nativeParamTypes=)
+        ## for .C(sym, ...), .Call(sym, ...) etc.
         ## useDynamicLookup, forceSymbols: NA = not specified,
         ## otherwise the last specified value wins
-        function(map, useRegistration, symbolNames, fixes,
+        function(map, useRegistration, symbolNames, fixes, symbolSpecs,
                  useDynamicLookup, forceSymbols) {
             if(!useRegistration) {
                 if(length(symbolNames)) # skip if only options were specified
@@ -1317,14 +1344,105 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
                         paste0(fixes[1L],  names(symbolNames), fixes[2L])
             } else
                 map$registrationFixes <- fixes
+            names(symbolSpecs) <- names(symbolNames)
+            symbolSpecs <- symbolSpecs[!vapply(symbolSpecs, is.null, NA)]
             map$useRegistration <- map$useRegistration || useRegistration
             map$symbolNames <- c(map$symbolNames, symbolNames)
+            map$symbolSpecs <- c(map$symbolSpecs, symbolSpecs)
             if(!is.na(useDynamicLookup))
                 map$useDynamicLookup <- useDynamicLookup
             if(!is.na(forceSymbols))
                 map$forceSymbols <- forceSymbols
             map
         }
+
+    nativeInterfaceClasses <-
+        c(.C = "CRoutine", .Call = "CallRoutine",
+          .Fortran = "FortranRoutine", .External = "ExternalRoutine")
+
+    ## SEXPTYPE names and codes from Rinternals.h (S4SXP is the old name
+    ## of OBJSXP), plus the pseudo-types ANYSXP and FUNSXP.
+    ## Allowed as argument types in .Call and .External specifications.
+    ## NB: .Call/.External implementation doesn't actually check the
+    ## type info, so for now we use it for syntax checking only and
+    ## are ready in case it ever gets implemented.
+    sexpTypes <-
+        c(NILSXP = 0L, SYMSXP = 1L, LISTSXP = 2L, CLOSXP = 3L, ENVSXP = 4L,
+          PROMSXP = 5L, LANGSXP = 6L, SPECIALSXP = 7L, BUILTINSXP = 8L,
+          CHARSXP = 9L, LGLSXP = 10L, INTSXP = 13L, REALSXP = 14L,
+          CPLXSXP = 15L, STRSXP = 16L, DOTSXP = 17L, ANYSXP = 18L,
+          VECSXP = 19L, EXPRSXP = 20L, BCODESXP = 21L, EXTPTRSXP = 22L,
+          WEAKREFSXP = 23L, RAWSXP = 24L, OBJSXP = 25L, S4SXP = 25L,
+          FUNSXP = 99L)
+
+    ## argument types allowed in .C and .Fortran specifications
+    ## (SINGLESXP from R_ext/Rdynload.h, VECSXP only for .C since
+    ## .Fortran doesn't accept lists)
+    nativeArgTypes <-
+        c(sexpTypes[c("LGLSXP", "INTSXP", "REALSXP", "CPLXSXP", "STRSXP",
+                      "ANYSXP", "RAWSXP", "VECSXP")], SINGLESXP = 302L)
+
+    ## Parses .C(sym), .C(sym, nargs), .C(sym, TYPE) or
+    ## .C(sym, c(TYPE1, TYPE2, ...)) (likewise .Call, .Fortran, .External)
+    ## from useDynLib(dll, ...). For .Call and .External the type names
+    ## are checked, but only their number is used (the .Call/.External
+    ## code doesn't check argument types).
+    ## Returns list(symbol=, type=, numParameters= [,nativeParamTypes=]).
+    parseNativeSpec <- function(a, dyl) {
+        bad <- function(msg)
+            stop(gettextf("invalid native routine specification %s in useDynLib(\"%s\"): %s",
+                          sQuote(deparse1(a)), dyl, msg),
+                 call. = FALSE, domain = NA)
+        iface <- as.character(a[[1L]])
+        if(length(a) < 2L || length(a) > 3L)
+            bad("expected one symbol and an optional argument count or types")
+        sym <- a[[2L]]
+        if(!(is.name(sym) || (is.character(sym) && length(sym) == 1L)))
+            bad("symbol must be a name or a string")
+        ## base: just name and unknown # of args
+        spec <- list(symbol = as.character(sym),
+                     type = nativeInterfaceClasses[[iface]],
+                     numParameters = -1L)
+        if(length(a) == 3L) { # type defs included
+            arg <- a[[3L]]
+            ## (a single string is treated as a type so that it gets
+            ## the invalid type error, only names are allowed)
+            types <- if(is.name(arg) || is.character(arg))
+                         list(arg)
+                     else if(is.call(arg) && identical(arg[[1L]], quote(c)))
+                         as.list(arg[-1L])
+            if(!is.null(types)) {
+                spec$numParameters <- length(types)
+                isC <- iface %in% c(".C", ".Fortran")
+                allowed <- names(if(isC) nativeArgTypes else sexpTypes)
+                if(iface == ".Fortran")
+                    allowed <- setdiff(allowed, "VECSXP")
+                tn <- vapply(types, function(x)
+                    if(is.name(x)) as.character(x) else "", "")
+                if(!all(ok <- tn %in% allowed))
+                    bad(gettextf("invalid argument type(s) %s, allowed are %s",
+                                 paste(sQuote(vapply(types[!ok], deparse1, "")),
+                                       collapse = ", "),
+                                 paste(allowed, collapse = ", ")))
+                if(isC)
+                    spec$nativeParamTypes <- unname(nativeArgTypes[tn])
+            } else {
+                ## a number of arguments: a numeric constant or a negated one
+                ## (-1 is parsed as the call `-`(1)), negative means any
+                val <- if(is.numeric(arg))
+                           arg
+                       else if(is.call(arg) && length(arg) == 2L &&
+                               identical(arg[[1L]], quote(`-`)) &&
+                               is.numeric(arg[[2L]]))
+                           -arg[[2L]]
+                if(length(val) == 1L && !is.na(val))
+                    spec$numParameters <- if(val < 0) -1L else as.integer(val)
+                else
+                    bad("second argument must be a number of arguments or argument types")
+            }
+        }
+        spec
+    }
 
     nsFile <- namespaceFilePath(package, package.lib)
     descfile <- file.path(package.lib, package, "DESCRIPTION")
@@ -1471,10 +1589,24 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
                                  ifelse(!is.null(names(e)) &&
                                         nzchar(names(e)[2L]), names(e)[2L], "" )))
                    if (length(e) > 2L) {
-                       ## Author has specified some mappings for the symbols
-
-                       symNames <- as.character(e[-c(1L, 2L)])
-                       names(symNames) <- names(e[-c(1, 2)])
+                       ## Author has specified some mappings for the symbols.
+                       ## Entries can be plain symbols or interface
+                       ## specifications such as .Call(sym, 2) or
+                       ## .C(sym, c(REALSXP, INTSXP)).
+                       args <- as.list(e[-c(1L, 2L)])
+                       symSpecs <- vector("list", length(args))
+                       symNames <- character(length(args))
+                       for (i in seq_along(args)) {
+                           a <- args[[i]]
+                           if(is.call(a) && is.name(a[[1L]]) &&
+                              as.character(a[[1L]]) %in% names(nativeInterfaceClasses)) {
+                               spec <- parseNativeSpec(a, dyl)
+                               symNames[i] <- spec$symbol
+                               symSpecs[i] <- list(spec)
+                           } else
+                               symNames[i] <- as.character(e[i + 2L])
+                       }
+                       names(symNames) <- names(args)
 
                        ## If there are no names, then use the names of
                        ## the symbols themselves.
@@ -1503,6 +1635,7 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
                                    domain = NA, call. = FALSE)
 
                        symNames <- symNames[!dup]
+                       symSpecs <- symSpecs[!dup]
 
                        ## Deal with any prefix/suffix pair.
                        fixes <- c("", "")
@@ -1523,6 +1656,7 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
                                    fixes[seq_along(val)] <- val
                            }
                            symNames <- symNames[-idx]
+                           symSpecs <- symSpecs[-idx]
                        }
 
                        ## Deal with a .registration entry. It must be
@@ -1533,6 +1667,7 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
                        if(!is.na(idx)) {
                            useRegistration <- as.logical(symNames[idx])
                            symNames <- symNames[-idx]
+                           symSpecs <- symSpecs[-idx]
                        }
 
                        ## Process .useDynamicLookup and .forceSymbols
@@ -1544,26 +1679,47 @@ parseNamespaceFile <- function(package, package.lib, mustExist = TRUE)
                        if(!is.na(idx)) {
                            useDynamicLookup <- as.logical(symNames[idx])
                            symNames <- symNames[-idx]
+                           symSpecs <- symSpecs[-idx]
                        }
                        forceSymbols <- NA
                        idx <- match(".forceSymbols", names(symNames))
                        if(!is.na(idx)) {
                            forceSymbols <- as.logical(symNames[idx])
                            symNames <- symNames[-idx]
+                           symSpecs <- symSpecs[-idx]
                        }
 
                        ## Now merge into the NativeRoutineMap.
-                       nativeRoutines[[ dyl ]] <<-
+                       map <-
                            if(dyl %in% names(nativeRoutines))
                                mergeNativeRoutineMaps(nativeRoutines[[ dyl ]],
                                                       useRegistration,
                                                       symNames, fixes,
+                                                      symSpecs,
                                                       useDynamicLookup,
                                                       forceSymbols)
                            else
                                nativeRoutineMap(useRegistration, symNames,
-                                                fixes, useDynamicLookup,
+                                                fixes, symSpecs,
+                                                useDynamicLookup,
                                                 forceSymbols)
+
+                       ## Registration via specifications cannot be
+                       ## combined with .registration = TRUE and each
+                       ## native symbol can only be specified once.
+                       if(length(map$symbolSpecs)) {
+                           if(map$useRegistration)
+                               stop(gettextf("native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")",
+                                             dyl),
+                                    call. = FALSE, domain = NA)
+                           cn <- vapply(map$symbolSpecs, `[[`, "", "symbol")
+                           if(anyDuplicated(cn))
+                               stop(gettextf("native routine(s) %s specified more than once in useDynLib(\"%s\")",
+                                             paste(sQuote(unique(cn[duplicated(cn)])),
+                                                   collapse = ", "), dyl),
+                                    call. = FALSE, domain = NA)
+                       }
+                       nativeRoutines[[ dyl ]] <<- map
                    }
                },
                S3method = {
