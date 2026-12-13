@@ -939,6 +939,7 @@ PDFLATEX
 PDFTEX
 TEX
 PAGER
+HAVE_FIND
 WHICH
 SED
 INSTALL_DATA
@@ -5588,6 +5589,56 @@ if test "${WHICH}" = which ; then
   ## needed to build and run R
   ## ends up hard-coded in the utils package
   as_fn_error $? "which is required but missing" "$LINENO" 5
+fi
+
+## 'find' (from findutils) is used to build R,
+##  e.g. when installing the 'translations' package
+# Extract the first word of "find", so it can be a program name with args.
+set dummy find; ac_word=$2
+{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for $ac_word" >&5
+printf %s "checking for $ac_word... " >&6; }
+if test ${ac_cv_prog_HAVE_FIND+y}
+then :
+  printf %s "(cached) " >&6
+else case e in #(
+  e) if test -n "$HAVE_FIND"; then
+  ac_cv_prog_HAVE_FIND="$HAVE_FIND" # Let the user override the test.
+else
+as_save_IFS=$IFS; IFS=$PATH_SEPARATOR
+for as_dir in $PATH
+do
+  IFS=$as_save_IFS
+  case $as_dir in #(((
+    '') as_dir=./ ;;
+    */) ;;
+    *) as_dir=$as_dir/ ;;
+  esac
+    for ac_exec_ext in '' $ac_executable_extensions; do
+  if as_fn_executable_p "$as_dir$ac_word$ac_exec_ext"; then
+    ac_cv_prog_HAVE_FIND="yes"
+    printf "%s\n" "$as_me:${as_lineno-$LINENO}: found $as_dir$ac_word$ac_exec_ext" >&5
+    break 2
+  fi
+done
+  done
+IFS=$as_save_IFS
+
+  test -z "$ac_cv_prog_HAVE_FIND" && ac_cv_prog_HAVE_FIND="no"
+fi ;;
+esac
+fi
+HAVE_FIND=$ac_cv_prog_HAVE_FIND
+if test -n "$HAVE_FIND"; then
+  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: $HAVE_FIND" >&5
+printf "%s\n" "$HAVE_FIND" >&6; }
+else
+  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: no" >&5
+printf "%s\n" "no" >&6; }
+fi
+
+
+if test "${HAVE_FIND}" != yes ; then
+  as_fn_error $? "find is required but missing" "$LINENO" 5
 fi
 
 ## Make
@@ -27582,7 +27633,7 @@ _ACEOF
 # flags.
 r_save_CFLAGS=$CFLAGS
 CFLAGS="$CFLAGS $r_verb"
-(eval echo $as_me:27585: \"$ac_link\") >&5
+(eval echo $as_me:27636: \"$ac_link\") >&5
 r_c_v_output=`eval $ac_link 5>&1 2>&1 | grep -v 'Driving:'`
 echo "$r_c_v_output" >&5
 CFLAGS=$r_save_CFLAGS
@@ -27660,7 +27711,7 @@ _ACEOF
 # flags.
 r_save_CFLAGS=$CFLAGS
 CFLAGS="$CFLAGS $r_cv_prog_c_v"
-(eval echo $as_me:27663: \"$ac_link\") >&5
+(eval echo $as_me:27714: \"$ac_link\") >&5
 r_c_v_output=`eval $ac_link 5>&1 2>&1 | grep -v 'Driving:'`
 echo "$r_c_v_output" >&5
 CFLAGS=$r_save_CFLAGS
