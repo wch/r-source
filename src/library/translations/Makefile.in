@@ -20,8 +20,6 @@ all: Makefile
 	@$(MKINSTALLDIRS) $(top_builddir)/library/$(pkg)
 	@$(MAKE) mkdesc
 	@cp -R `ls -d $(srcdir)/inst/*` $(top_builddir)/library/$(pkg)
-	@find "$(top_builddir)/library/$(pkg)" -name .svn -type d -prune \
-            -exec rm -Rf \{\} \; 2>/dev/null
 	@cp DESCRIPTION $(top_builddir)/library/$(pkg)
 
 include $(top_srcdir)/share/make/basepkg.mk
