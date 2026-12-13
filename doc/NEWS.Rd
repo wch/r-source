@@ -184,6 +184,10 @@
 
   \subsection{Installation on a Unix-Alike}{
     \itemize{
+      \item \command{configure} now checks that \command{find} is
+      available, as building \R otherwise fails without an informative
+      error message.
+
       \item Installing \R (creating \file{libR.pc}) no longer fails with a
       \command{sed} error when the new \option{--package-metadata} linker flag
       is involved; an \samp{s}-command delimiter other than \samp{:} was needed

@@ -711,6 +711,13 @@ if test "${WHICH}" = which ; then
   AC_MSG_ERROR([[which is required but missing]])
 fi
 
+## 'find' (from findutils) is used to build R,
+##  e.g. when installing the 'translations' package
+AC_CHECK_PROG(HAVE_FIND, find, yes, no)
+if test "${HAVE_FIND}" != yes ; then
+  AC_MSG_ERROR([[find is required but missing]])
+fi
+
 ## Make
 : ${MAKE=make}
 AC_SUBST(MAKE)
