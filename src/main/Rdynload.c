@@ -453,6 +453,8 @@ static SEXP getSymbolComponent(SEXP sSym, const char *name, SEXPTYPE type, int o
     return R_NilValue;
 }
 
+static void checkNamespaceRegistered(DllInfo *dll, SEXP sSymbolList);
+
 /* .Internal(registerNativeSymbols(symbols))
    This takes a list objects of any of the classes CRoutine, CallRoutine,
    FortranRoutine, ExternalRoutine containing registration info in either
@@ -468,6 +470,32 @@ do_registerNativeSymbols(SEXP call, SEXP op, SEXP args, SEXP env)
     if (TYPEOF(sSymbolList) != VECSXP)
 	Rf_error(_("Invalid symbol list."));
     n = LENGTH(sSymbolList);
+    /* First, check that registration doesn't already exist.
+       We don't allow mixing of NAMESPACE and C registrations,
+       so if we have a registration then it's only allowed if it was us
+       (re-load of the namespace while the DLL stayed loaded).
+       In that case we must make sure the registration is identical:
+       the existing tables cannot be replaced since registered symbol
+       objects point into them. */
+    if (n > 0) {
+	SEXP sDll = getSymbolComponent(VECTOR_ELT(sSymbolList, 0), "dll", VECSXP, 0);
+	SEXP sDllInfo = getSymbolComponent(sDll, "info", EXTPTRSXP, 0);
+	if (inherits(sDllInfo, "DLLInfoReference")) {
+	    DllInfo *info = (DllInfo*) EXTPTR_PTR(sDllInfo);
+	    if (info) {
+		if (info->namespaceRegistered) { /* we registered it */
+		    checkNamespaceRegistered(info, sSymbolList);
+		    /* this is the safe NAMESPACE re-load case */
+		    return ScalarLogical(FALSE);
+		}
+		/* C registration is not allowed */
+		if ((info->numCSymbols || info->numCallSymbols ||
+		     info->numFortranSymbols || info->numExternalSymbols))
+		    Rf_error(_("routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"),
+			     info->name);
+	    }
+	}
+    }
     /* PASS 1: find the number of entries for each type */
     while (i < n) {
 	SEXP sSym = VECTOR_ELT(sSymbolList, i++);
@@ -577,8 +605,11 @@ do_registerNativeSymbols(SEXP call, SEXP op, SEXP args, SEXP env)
     if (n_ext)
 	memset(externalRoutines + n_ext, 0, sizeof(*externalRoutines));
 
-    return ScalarLogical(R_registerRoutines(dll, cRoutines, callRoutines,
-					    fortranRoutines, externalRoutines));
+    int res = R_registerRoutines(dll, cRoutines, callRoutines,
+				 fortranRoutines, externalRoutines);
+    if (res)
+	dll->namespaceRegistered = TRUE;
+    return ScalarLogical(res);
 }
 
 static void
@@ -995,6 +1026,7 @@ addDLL(char *dpath, char *DLLname, HINSTANCE handle)
     info->CallSymbols = NULL;
     info->FortranSymbols = NULL;
     info->ExternalSymbols = NULL;
+    info->namespaceRegistered = FALSE;
     LoadedDLL[CountDLL] = info;
     SET_VECTOR_ELT(DLLInfoEptrs, CountDLL, R_NilValue);
     CountDLL++;
@@ -1042,6 +1074,85 @@ Rf_lookupRegisteredExternalSymbol(DllInfo *info, const char *name)
 	    return(&(info->ExternalSymbols[i]));
     }
     return (Rf_DotExternalSymbol*) NULL;
+}
+
+/* Check that the current registration matches the specs exactly and
+   raise an error if that is not the case.
+   If a namespace is re-loaded and its symbols registered with
+   registerNativeSymbols() then we must ensure that the DLL didn't
+   change since we cannot safely change the registration.
+   (there may be still references to the old symbols etc.) */
+static void checkNamespaceRegistered(DllInfo *dll, SEXP sSymbolList)
+{
+    int n = LENGTH(sSymbolList), n_c = 0, n_call = 0, n_f = 0, n_ext = 0;
+    /* check each registered symbol */
+    for (int i = 0; i < n; i++) {
+	SEXP sSym = VECTOR_ELT(sSymbolList, i);
+	SEXP sName = getSymbolComponent(sSym, "name", STRSXP, 0);
+	SEXP sArgTypes = getSymbolComponent(sSym, "nativeParamTypes", INTSXP, 1);
+	SEXP sArgNum = getSymbolComponent(sSym, "numParameters", INTSXP, 1);
+	SEXP sDll = getSymbolComponent(sSym, "dll", VECSXP, 0);
+	SEXP sDllInfo = getSymbolComponent(sDll, "info", EXTPTRSXP, 0);
+	const char *cName;
+	int numArgs = -1, nTypes = 0, *types = NULL, numReg = -1;
+	R_NativePrimitiveArgType *regTypes = NULL;
+	bool found = false;
+
+	if (LENGTH(sName) != 1)
+	    Rf_error(_("Invalid symbol name."));
+	cName = CHAR(STRING_ELT(sName, 0));
+	if (dll != (DllInfo*) EXTPTR_PTR(sDllInfo))
+	    Rf_error(_("Symbol '%s' comes from a different shared object."), cName);
+	/* same rules as in do_registerNativeSymbols() */
+	if (sArgTypes == R_NilValue) {
+	    if (sArgNum == R_NilValue)
+		Rf_error(_("Symbol '%s' is missing parameter specification."), cName);
+	    numArgs = (INTEGER(sArgNum)[0] < 0) ? -1 : INTEGER(sArgNum)[0];
+	} else {
+	    numArgs = nTypes = LENGTH(sArgTypes);
+	    if (nTypes)
+		types = INTEGER(sArgTypes);
+	}
+
+	if (inherits(sSym, "CRoutine")) {
+	    Rf_DotCSymbol *s = Rf_lookupRegisteredCSymbol(dll, cName);
+	    if ((found = (s != NULL))) {
+		numReg = s->numArgs; regTypes = s->types;
+	    }
+	    n_c++;
+	} else if (inherits(sSym, "FortranRoutine")) {
+	    Rf_DotFortranSymbol *s = Rf_lookupRegisteredFortranSymbol(dll, cName);
+	    if ((found = (s != NULL))) {
+		numReg = s->numArgs; regTypes = s->types;
+	    }
+	    n_f++;
+	} else if (inherits(sSym, "CallRoutine")) {
+	    Rf_DotCallSymbol *s = Rf_lookupRegisteredCallSymbol(dll, cName);
+	    if ((found = (s != NULL)))
+		numReg = s->numArgs;
+	    types = NULL; /* types are not used for .Call */
+	    n_call++;
+	} else if (inherits(sSym, "ExternalRoutine")) {
+	    Rf_DotExternalSymbol *s = Rf_lookupRegisteredExternalSymbol(dll, cName);
+	    if ((found = (s != NULL)))
+		numReg = s->numArgs;
+	    types = NULL; /* types are not used for .External */
+	    n_ext++;
+	} else
+	    Rf_error(_("Symbol at %d does not have registration information."), i + 1);
+
+	if (!found || numReg != numArgs ||
+	    (types == NULL) != (regTypes == NULL) ||
+	    (types && memcmp(types, regTypes,
+			     sizeof(R_NativePrimitiveArgType) * (size_t) nTypes)))
+	    Rf_error(_("routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"),
+		     dll->name, cName);
+    }
+    /* check the totals */
+    if (n_c != dll->numCSymbols || n_call != dll->numCallSymbols ||
+	n_f != dll->numFortranSymbols || n_ext != dll->numExternalSymbols)
+	Rf_error(_("routines registered from NAMESPACE for shared object '%s' differ from the current specification"),
+		 dll->name);
 }
 
 static DL_FUNC

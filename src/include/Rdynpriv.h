@@ -113,6 +113,10 @@ struct _DllInfo {
     Rf_DotExternalSymbol *ExternalSymbols;
 
     Rboolean forceSymbols;
+
+    Rboolean namespaceRegistered; /* TRUE if the routines were registered
+				     from useDynLib() specifications in
+				     NAMESPACE (as opposed to C code) */
 };
 
 
