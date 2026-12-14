@@ -17142,7 +17142,7 @@ Warning in spline(x, y, n = 201, method = "periodic") :
 > y <- sin((x-0.5)*pi)
 > f <- splinefun(x, y)
 > ls(envir = environment(f))
-[1] "z"
+[1] "meth" "z"   
 > splinecoef <- get("z", envir = environment(f))
 > curve(f(x), 1, 10, col = "green", lwd = 1.5)
 > points(splinecoef, col = "purple", cex = 2)
@@ -17201,8 +17201,9 @@ Max.     2.00  1.03072752
 > x. <- sort(runif(n)) ; y. <- cumsum(abs(rnorm(n)))
 > plot(x., y.)
 > curve(splinefun(x., y.)(x), add = TRUE, col = 2, n = 1001)
-> curve(splinefun(x., y., method = "monoH.FC")(x), add = TRUE, col = 3, n = 1001)
-> curve(splinefun(x., y., method = "hyman")   (x), add = TRUE, col = 4, n = 1001)
+> curve(splinefun(x., y., method = "monoH.FCv1")(x), add = TRUE, col = 3, n = 1001)
+> curve(splinefun(x., y., method = "monoH.FCv2")(x), add = TRUE, col = 5, n = 1001)
+> curve(splinefun(x., y., method = "hyman")     (x), add = TRUE, col = 4, n = 1001)
 > legend("topleft",
 +        paste0("splinefun( \"", c("fmm", "monoH.FC", "hyman"), "\" )"),
 +        col = 2:4, lty = 1, bty = "n")
@@ -17212,20 +17213,28 @@ Max.     2.00  1.03072752
 > f <- c(0, 2.76429e-5, 4.37498e-2, 0.169183, 0.469428, 0.943740,
 +        0.998636, 0.999919, 0.999994)
 > s0 <- splinefun(x., f)
-> s1 <- splinefun(x., f, method = "monoH.FC")
+> s1.<- splinefun(x., f, method = "monoH.FCv1")
+> s1 <- splinefun(x., f, method = "monoH.FCv2")
 > s2 <- splinefun(x., f, method = "hyman")
 > plot(x., f, ylim = c(-0.2, 1.2))
-> curve(s0(x), add = TRUE, col = 2, n = 1001) -> m0
-> curve(s1(x), add = TRUE, col = 3, n = 1001)
-> curve(s2(x), add = TRUE, col = 4, n = 1001)
+> curve(s0 (x), add = TRUE, col = 2, n = 1001) -> m0
+> curve(s1.(x), add = TRUE, col = 3, n = 1001)
+> curve(s1 (x), add = TRUE, col = 4, n = 1001)
+> curve(s2 (x), add = TRUE, col = 5, n = 1001)
 > legend("right",
-+        paste0("splinefun( \"", c("fmm", "monoH.FC", "hyman"), "\" )"),
-+        col = 2:4, lty = 1, bty = "n")
++        paste0("splinefun( \"", c("fmm", paste0("monoH.FCv",1:2), "hyman"), "\" )"),
++        col = 2:5, lty = 1, bty = "n")
 > 
 > ## they seem identical, but are not quite:
 > xx <- m0$x
 > plot(xx, s1(xx) - s2(xx), type = "l",  col = 2, lwd = 2,
-+      main = "Difference   monoH.FC - hyman"); abline(h = 0, lty = 3)
++      main = "Difference   monoH.FCv2 - hyman"); abline(h = 0, lty = 3)
+> ## but old and new monoH.FC are the same here:
+>           table(s1(xx) == s1.(xx))
+
+TRUE 
+1001 
+> stopifnot(all.equal(s1(xx), s1.(xx), tolerance = 1e-15))
 > 
 > x <- xx[xx < 10.2] ## full range: x <- xx .. does not show enough
 > ccol <- adjustcolor(2:4, 0.8)
@@ -17233,10 +17242,37 @@ Max.     2.00  1.03072752
 +         lwd = 2, col = ccol, type = "l", ylab = quote({{f*second}(x)}^2),
 +         main = expression({{f*second}(x)}^2 ~" for the three 'splines'"))
 > legend("topright",
-+        paste0("splinefun( \"", c("fmm", "monoH.FC", "hyman"), "\" )"),
++        paste0("splinefun( \"", c("fmm", "monoH.FCv2", "hyman"), "\" )"),
 +        lwd = 2, col  =  ccol, lty = 1:3, bty = "n")
 > ## --> "hyman" has slightly smaller  Integral f''(x)^2 dx  than "FC",
 > ## here, and both are 'much worse' than the regular fmm spline.
+> 
+> ## Showing that "monoH.FC" (= "monoH.FCv1") is not always good enough:
+> x <- cumsum(c(0, 6.75^(0:3), 8*6.75^3))
+> f1 <- splinefun(x, 0:5, method = "monoH.FCv1") # 'v1': no warning
+> f2 <- splinefun(x, 0:5, method = "monoH.FCv2")
+> ## f1() & f2():
+> stopifnot(f1(x) == 0:5, f2(x) == 0:5) # both *are* interpolating perfectly
+> plot(f1, min(x),max(x))
+> curve(f2(x), col=2, add=TRUE)
+> points(x, 0:5, cex=2, pch = 21, bg=adjustcolor("skyblue", 1/2))
+> ## The slopes <==> deriv = 1 :
+> xx <- seq(0, x[6], length.out = 10001)[-1] # not 0 (for log="x")
+> s <- \(x) signif(x, digits = 4)
+> df1 <- f1(xx, deriv=1); s(range(df1)) # -5.887e-5  1.139
+[1] -5.887e-05  1.139e+00
+> df2 <- f2(xx, deriv=1); s(range(df2)) # 0.0002179  1.182
+[1] 0.0002179 1.1820000
+> stopifnot(df1 > -1e-4, df2 > 1e-4)
+> ## visualize  s1'(x) und s2'(x)   where s1'(.) goes below the x-axis, i.e., is negative :
+> plt2 <- function() {
++     legend("topright", expression({f1*minute}(x), {f2*minute}(x)), lty=1:2, col=1:2, text.col=1:2, bty="n")
++     abline(h=0, lty=3, col="gray20")
++     rug(x[-1], lwd=3, col="skyblue")
++ }; yli <- c(-1,7) * 2^-13
+> matplot(xx, cbind(df1,df2), type="l", ylab="f'(x)",          ylim= 6*yli); plt2()
+> matplot(xx, cbind(df1,df2), type="l", ylab="f'(x)",          ylim=   yli); plt2()
+> matplot(xx, cbind(df1,df2), type="l", ylab="f'(x)", log="x", ylim= 2*yli); plt2()
 > 
 > 
 > 

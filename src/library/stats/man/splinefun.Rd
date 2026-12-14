@@ -1,6 +1,6 @@
 % File src/library/stats/man/splinefun.Rd
-% Part of the R package, https://www.R-project.org
-% Copyright 1995-2025 R Core Team
+% Part of R, https://www.R-project.org
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{splinefun}
@@ -15,7 +15,8 @@
 }
 \usage{
 splinefun(x, y = NULL,
-          method = c("fmm", "periodic", "natural", "monoH.FC", "hyman"),
+          method = c("fmm", "periodic", "natural", "hyman",
+                     "monoH.FCv2", "monoH.FCv1", "monoH.FC"),
           ties = mean)
 
 spline(x, y = NULL, n = 3*length(x), method = "fmm",
@@ -35,8 +36,9 @@ splinefunH(x, y, m)
     together determine the \bold{H}ermite \dQuote{spline} which is
     piecewise cubic, (only) \emph{once} differentiable continuously.}
   \item{method}{specifies the type of spline to be used.  Possible
-    values are \code{"fmm"}, \code{"natural"}, \code{"periodic"},
-    \code{"monoH.FC"} and \code{"hyman"}.  Can be abbreviated.}
+    values are \code{"fmm"}, \code{"natural"}, \code{"periodic"}, \code{"hyman"},
+    and, since \R 4.7.0, three versions of\code{"monoH.FC*"}, see \sQuote{Details}.
+    Can be abbreviated.}
   \item{n}{if \code{xout} is left unspecified, interpolation takes place
        at \code{n} equally spaced points spanning the interval
        [\code{xmin}, \code{xmax}].}
@@ -60,11 +62,22 @@ splinefunH(x, y, m)
   Natural splines are used when \code{method = "natural"}, and periodic
   splines when \code{method = "periodic"}.
 
-  The method \code{"monoH.FC"} computes a \emph{monotone} Hermite spline
-  according to the method of \I{Fritsch} and \I{Carlson}.  It does so by
-  determining slopes such that the Hermite spline, determined by
-  \eqn{(x_i,y_i,m_i)}{(x[i],y[i],m[i])}, is monotone (increasing or
-  decreasing) \bold{iff} the data are.
+  The \code{"monoH.FC*"} methods compute a \emph{monotone} Hermite spline
+  according to the method of \I{Fritsch} and \I{Carlson}.  They do so by
+  determining slopes \eqn{m_i}{m[i]} such that the Hermite spline,
+  determined by \eqn{(x_i,y_i,m_i)}{(x[i],y[i],m[i])}, is monotone
+  (increasing or decreasing) \bold{iff} the data are.
+  The original version (\samp{svn rev 46543, 2008-09-18}) was pure \R code,
+  soon (\samp{svn rev 51804, 2010-04-22}) to be partly replaced by C code.
+  In \PR{19344}, cases were shown where (the first version of) the algorithm
+  resulted in a cubic spline \eqn{s(x)} with (small) regions where
+  \eqn{s'(x)} was (slightly) negative, and a more thorough version of the
+  algorithm could guarantee positive slopes \eqn{s'(x)} everywhere.
+  Method \code{"monoH.FCv2"} implements the new approach, where for back
+  compatibility, \code{"monoH.FC"} provides the original slightly faster,
+  but rarely (slightly) wrong algorithm with a \code{\link{warning}};
+  -- not yet activated, \emph{will} be activated before release;
+  to avoid the warning, use \code{method = "monoH.FCv1"}.
 
   Method \code{"hyman"} computes a \emph{monotone} cubic spline using
   \I{Hyman} filtering of an \code{method = "fmm"} fit for strictly monotonic
@@ -88,6 +101,7 @@ splinefunH(x, y, m)
   points \code{x}, where the spline function interpolates the data
   points originally specified.  It uses data stored in its environment
   when it was created, the details of which are subject to change.
+  % e.g., now has extra 'info' method="..."  in the case of Hermite splines
 }
 \section{Warning}{
   The value returned by \code{splinefun} contains references to the code
@@ -183,8 +197,9 @@ set.seed(11)
 x. <- sort(runif(n)) ; y. <- cumsum(abs(rnorm(n)))
 plot(x., y.)
 curve(splinefun(x., y.)(x), add = TRUE, col = 2, n = 1001)
-curve(splinefun(x., y., method = "monoH.FC")(x), add = TRUE, col = 3, n = 1001)
-curve(splinefun(x., y., method = "hyman")   (x), add = TRUE, col = 4, n = 1001)
+curve(splinefun(x., y., method = "monoH.FCv1")(x), add = TRUE, col = 3, n = 1001)
+curve(splinefun(x., y., method = "monoH.FCv2")(x), add = TRUE, col = 5, n = 1001)
+curve(splinefun(x., y., method = "hyman")     (x), add = TRUE, col = 4, n = 1001)
 legend("topleft",
        paste0("splinefun( \"", c("fmm", "monoH.FC", "hyman"), "\" )"),
        col = 2:4, lty = 1, bty = "n")
@@ -194,20 +209,25 @@ x. <- c(7.09, 8.09, 8.19, 8.7, 9.2, 10, 12, 15, 20)
 f <- c(0, 2.76429e-5, 4.37498e-2, 0.169183, 0.469428, 0.943740,
        0.998636, 0.999919, 0.999994)
 s0 <- splinefun(x., f)
-s1 <- splinefun(x., f, method = "monoH.FC")
+s1.<- splinefun(x., f, method = "monoH.FCv1")
+s1 <- splinefun(x., f, method = "monoH.FCv2")
 s2 <- splinefun(x., f, method = "hyman")
 plot(x., f, ylim = c(-0.2, 1.2))
-curve(s0(x), add = TRUE, col = 2, n = 1001) -> m0
-curve(s1(x), add = TRUE, col = 3, n = 1001)
-curve(s2(x), add = TRUE, col = 4, n = 1001)
+curve(s0 (x), add = TRUE, col = 2, n = 1001) -> m0
+curve(s1.(x), add = TRUE, col = 3, n = 1001)
+curve(s1 (x), add = TRUE, col = 4, n = 1001)
+curve(s2 (x), add = TRUE, col = 5, n = 1001)
 legend("right",
-       paste0("splinefun( \"", c("fmm", "monoH.FC", "hyman"), "\" )"),
-       col = 2:4, lty = 1, bty = "n")
+       paste0("splinefun( \"", c("fmm", paste0("monoH.FCv",1:2), "hyman"), "\" )"),
+       col = 2:5, lty = 1, bty = "n")
 
 ## they seem identical, but are not quite:
 xx <- m0$x
 plot(xx, s1(xx) - s2(xx), type = "l",  col = 2, lwd = 2,
-     main = "Difference   monoH.FC - hyman"); abline(h = 0, lty = 3)
+     main = "Difference   monoH.FCv2 - hyman"); abline(h = 0, lty = 3)
+## but old and new monoH.FC are the same here:
+          table(s1(xx) == s1.(xx))
+stopifnot(all.equal(s1(xx), s1.(xx), tolerance = 1e-15))
 
 x <- xx[xx < 10.2] ## full range: x <- xx .. does not show enough
 ccol <- adjustcolor(2:4, 0.8)
@@ -215,10 +235,35 @@ matplot(x, cbind(s0(x, deriv = 2), s1(x, deriv = 2), s2(x, deriv = 2))^2,
         lwd = 2, col = ccol, type = "l", ylab = quote({{f*second}(x)}^2),
         main = expression({{f*second}(x)}^2 ~" for the three 'splines'"))
 legend("topright",
-       paste0("splinefun( \"", c("fmm", "monoH.FC", "hyman"), "\" )"),
+       paste0("splinefun( \"", c("fmm", "monoH.FCv2", "hyman"), "\" )"),
        lwd = 2, col  =  ccol, lty = 1:3, bty = "n")
 ## --> "hyman" has slightly smaller  Integral f''(x)^2 dx  than "FC",
 ## here, and both are 'much worse' than the regular fmm spline.
+
+## Showing that "monoH.FC" (= "monoH.FCv1") is not always good enough:
+x <- cumsum(c(0, 6.75^(0:3), 8*6.75^3))
+f1 <- splinefun(x, 0:5, method = "monoH.FCv1") # 'v1': no warning
+f2 <- splinefun(x, 0:5, method = "monoH.FCv2")
+## f1() & f2():
+stopifnot(f1(x) == 0:5, f2(x) == 0:5) # both *are* interpolating perfectly
+plot(f1, min(x),max(x))
+curve(f2(x), col=2, add=TRUE)
+points(x, 0:5, cex=2, pch = 21, bg=adjustcolor("skyblue", 1/2))
+## The slopes <==> deriv = 1 :
+xx <- seq(0, x[6], length.out = 10001)[-1] # not 0 (for log="x")
+s <- \(x) signif(x, digits = 4)
+df1 <- f1(xx, deriv=1); s(range(df1)) # -5.887e-5  1.139
+df2 <- f2(xx, deriv=1); s(range(df2)) # 0.0002179  1.182
+stopifnot(df1 > -1e-4, df2 > 1e-4)
+## visualize  s1'(x) und s2'(x)   where s1'(.) goes below the x-axis, i.e., is negative :
+plt2 <- function() {
+    legend("topright", expression({f1*minute}(x), {f2*minute}(x)), lty=1:2, col=1:2, text.col=1:2, bty="n")
+    abline(h=0, lty=3, col="gray20")
+    rug(x[-1], lwd=3, col="skyblue")
+}; yli <- c(-1,7) * 2^-13
+matplot(xx, cbind(df1,df2), type="l", ylab="f'(x)",          ylim= 6*yli); plt2()
+matplot(xx, cbind(df1,df2), type="l", ylab="f'(x)",          ylim=   yli); plt2()
+matplot(xx, cbind(df1,df2), type="l", ylab="f'(x)", log="x", ylim= 2*yli); plt2()
 }
 \keyword{math}
 \keyword{dplot}

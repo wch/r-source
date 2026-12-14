@@ -60,7 +60,7 @@ static const R_CMethodDef CEntries[]  = {
 static const R_CallMethodDef CallEntries[] = {
     CALLDEF(cutree, 2),
     CALLDEF(isoreg, 1),
-    CALLDEF(monoFC_m, 2),
+    CALLDEF(monoFC_m, 3),
     CALLDEF(numeric_deriv, 6),
     CALLDEF(nls_iter, 3),
     CALLDEF(setup_starma, 8),

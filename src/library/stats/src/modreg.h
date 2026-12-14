@@ -1,7 +1,7 @@
 /*
  *  R : A Computer Language for Statistical Data Analysis
- *  Copyright (C) 2001-2017 The R Core Team.
- *  Copyright (C) 2003-2016 The R Foundation
+ *  Copyright (C) 2001-2026 The R Core Team.
+ *  Copyright (C) 2003-2026 The R Foundation
  *
  *  This program is free software; you can redistribute it and/or modify
  *  it under the terms of the GNU General Public License as published by
@@ -28,8 +28,8 @@
 SEXP isoreg(SEXP y);
 
 /* monoSpl.c : */
-SEXP monoFC_m(SEXP m, SEXP Sx);
-void monoFC_mod(double *m, double Sx[], int n);
+SEXP monoFC_m(SEXP m, SEXP Sx, SEXP ver);
+void monoFC_mod(double *m, double Sx[], int n, int ver);
 
 void
 loess_raw(double *y, double *x, double *weights, double *robust, int *d,

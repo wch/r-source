@@ -693,7 +693,13 @@
       \code{dev.off()} now signal an error when \code{which} is not a
       device number in the range 1 to 63.  Previously, a negative
       \code{which} in \code{dev.next()} or \code{dev.set()} read out of
-      bounds and could segfault (\PR{19283}. Thanks to \I{Trevor Davis}). 
+      bounds and could segfault (\PR{19283}. Thanks to \I{Trevor Davis}).
+
+      \item \code{splinefun(*, method = "monoH.FC")} is not always
+      returning a monotone (cubic Hilbert) spline function, shown by
+      \I{Ashley Pera} in \PR{19344}, also suggesting a more thorough
+      backtracking algorithm guaranteeing monotonicity, newly available
+      by \code{method = "monoH.FCv2"}, the old method now warning.
 
       \item \code{dev.capabilities()} on a \code{postscript()} device now
       reports \code{patterns}, \code{clippingPaths}, \code{masks},

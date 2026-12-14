@@ -4729,6 +4729,7 @@ dev.off(d)
 ## negative 'which' read before the start of an internal array,
 ## and could segfault, in R <= 4.6.2
 
+
 ## postscript() reports the features it does not support as FALSE, not NA
 postscript(tf <- tempfile(fileext = ".ps"))
 cap <- dev.capabilities(c("patterns", "clippingPaths", "masks", "compositing",
@@ -4736,6 +4737,7 @@ cap <- dev.capabilities(c("patterns", "clippingPaths", "masks", "compositing",
 dev.off(); unlink(tf)
 stopifnot(vapply(cap, isFALSE, NA))
 ## were all NA ("unknown") in R <= 4.6.2
+
 
 ## unserialize() dropped the S4 bit of environments -- PR#19416
 x <- asS4(new.env())
@@ -4750,7 +4752,68 @@ for(v in 2:3)
                   environmentIsLocked(y[[1]]), !isS4(y[[3]]))
     }
 ## isS4() was FALSE after the round trip in R <= 4.6.2
-  
+
+
+## splinefun(*, "monoH.FC") not always monotone --> "monoH.FCv2" now is -- PR#19344
+Sys.setenv("_R_splinefun_monoH.FC_WARN" = TRUE) ## -- for now, will become *un*conditional
+x <- 0:3; xx <- seq(0, 3, length.out = 3001) # delta{x} = 1/1000
+for(y in list( c(0, 54, 62, 63),
+               c(0, 54, 62, 62),
+              -c(0, 54, 62, 63))) {
+  fw <- getVaW( # get warning
+          splinefun(x, y, method = "monoH.FC"  ) )
+    f1 <- splinefun(x, y, method = "monoH.FCv1")
+    f2 <- splinefun(x, y, method = "monoH.FCv2")
+    sy <- sign(y[4] - y[1])
+    df1 <- c(0, diff(sy * f1(xx)))
+    df2 <- c(0, diff(sy * f2(xx)))
+    cat("y : "); print(y)
+    print(apply(cbind(d.f1 = 1000*df1, "f1'"= sy*f1(xx, deriv=1),
+                      d.f2 = 1000*df2, "f2'"= sy*f2(xx, deriv=1) -> f2d1),
+                2, quantile), digits = 3)
+    stopifnot(exprs = {
+        identical(f1(xx), fw(xx))
+        is.character(attr(fw,"warning")) # not checking the msg here
+        df2  > -1e-12 # numerical noise from cancellation
+        f2d1 >= 0 # true derivative f'(.) >= 0
+    })
+}
+## a cascade, re-checking three pieces back; Graphics: -> end of help(splinefun)
+x <- cumsum(c(0, 6.75^(0:3), 8*6.75^3))
+f1 <- splinefun(x, 0:5, method = "monoH.FCv1") # 'v1': no warning
+f2 <- splinefun(x, 0:5, method = "monoH.FCv2")
+stopifnot(f1(x) == 0:5, f2(x) == 0:5) # both *are* interpolating perfectly
+xx <- seq(0, x[6], length.out = 10001)
+s <- \(x) signif(x, digits = 3)
+df1 <- f1(xx, deriv=1); s(range(df1)) # -5.8869e-5  1.1386
+df2 <- f2(xx, deriv=1); s(range(df2)) #  0.0002179  1.1817
+stopifnot(df1 > -1e-4, df2 > 1e-4)
+## "monoH.FC" = monoH.FCv1" is not monotone, but "monoH.FCv2" _is_
+## Extreme cases leading to overflow etc :
+ex <- list(overflow  = list(x = 0:2, y = c(-1e100, 0, 1e-60)),
+           overflow2 = list(x = c(0, 1.4624e-143, c(7.875, 15.75)*1e11),
+                            y = c(0, 3.582e-164 * c(1, 4.4, 4.464))),
+           subnormal.tau = list(x = c(0, 2.125e-151, 12.2268, 24.4536),
+                                y = c(0, 1.606e-173* c(1, 5.324, 5.395))),
+           alpha.Inf   = list(x = 0:3, y = c(-1e10, 0, 1e-300, 2e-300)),
+           subnormal.S = list(x = 0:3, y = c( -1,   0, 1e-320, 2e-320)))
+for (nm in names(ex)) {
+      x <- ex[[nm]]$x
+      y <- ex[[nm]]$y
+      rx <- extendrange(x)
+      xx <- seq(rx[1], rx[2], length.out = 2001)
+      s1 <- splinefun(x, y, method = "monoH.FCv1")
+      s2 <- splinefun(x, y, method = "monoH.FCv2")
+      r1 <- range( s1.1 <- s1(xx, deriv=1) )
+      r2 <- range( s2.1 <- s2(xx, deriv=1) )
+      cat("\n", nm, ":\n")
+      cat("  range(s1(*, deriv=1)): [", paste(format(r1, digits=3), collapse=", "),"]\n")
+      cat("  range(s2(*, deriv=1)): [", paste(format(r2, digits=3), collapse=", "),"]\n")
+      stopifnot(r1[1] < 0, r2 >= 0)
+} ##                  ~~~  ======= where all cases have negative slopes with "monoH.FC"
+
+
+
 ## keep at end
 rbind(last =  proc.time() - .pt,
       total = proc.time())
