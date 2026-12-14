@@ -4843,7 +4843,19 @@ static void PS_fill(SEXP path, int rule, const pGEcontext gc, pDevDesc dd) {}
 static void PS_fillStroke(SEXP path, int rule, const pGEcontext gc, 
                           pDevDesc dd) {}
 
-static SEXP PS_capabilities(SEXP capabilities) { return capabilities; }
+static SEXP PS_capabilities(SEXP capabilities) {
+    /* None of these features are supported (see the stubs above),
+       so say so rather than leaving them as NA (unknown) */
+    SET_VECTOR_ELT(capabilities, R_GE_capability_patterns, ScalarInteger(0));
+    SET_VECTOR_ELT(capabilities, R_GE_capability_clippingPaths, ScalarInteger(0));
+    SET_VECTOR_ELT(capabilities, R_GE_capability_masks, ScalarInteger(0));
+    SET_VECTOR_ELT(capabilities, R_GE_capability_compositing, ScalarInteger(0));
+    SET_VECTOR_ELT(capabilities, R_GE_capability_transformations, ScalarInteger(0));
+    SET_VECTOR_ELT(capabilities, R_GE_capability_paths, ScalarInteger(0));
+    /* Lack of "glyph" and "varaibleFonts" support 
+     * is inferred from device version */
+    return capabilities;
+}
 
 
 /***********************************************************************

@@ -685,6 +685,13 @@
       device number in the range 1 to 63.  Previously, a negative
       \code{which} in \code{dev.next()} or \code{dev.set()} read out of
       bounds and could segfault (\PR{19283}. Thanks to \I{Trevor Davis}). 
+
+      \item \code{dev.capabilities()} on a \code{postscript()} device now
+      reports \code{patterns}, \code{clippingPaths}, \code{masks},
+      \code{compositing}, \code{transformations} and \code{paths} as
+      \code{FALSE} (unsupported) rather than \code{NA} (unknown).
+      Thanks to \I{Trevor Davis} for the report and patch (\PR{19296}).
+      
     }
   }
 }
