@@ -1854,6 +1854,21 @@ SEXP asS4(SEXP s, Rboolean flag, int complete)
 {
     if(flag == IS_S4_OBJECT(s))
 	return s;
+    if(flag) {
+	/* These are never duplicated, so the flag would be set for every
+	   use in the session.  Not an error as methods:::.InitBasicClasses()
+	   and setClass() pass such objects as class prototypes. */
+	switch(TYPEOF(s)) {
+	case NILSXP:
+	case SYMSXP:
+	case BUILTINSXP:
+	case SPECIALSXP:
+	case CHARSXP:
+	    return s;
+	default:
+	    break;
+	}
+    }
     PROTECT(s);
     if(MAYBE_SHARED(s)) {
 	s = shallow_duplicate(s);

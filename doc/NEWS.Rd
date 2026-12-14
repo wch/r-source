@@ -706,7 +706,7 @@
       \code{compositing}, \code{transformations} and \code{paths} as
       \code{FALSE} (unsupported) rather than \code{NA} (unknown).
       Thanks to \I{Trevor Davis} for the report and patch (\PR{19296}).
-      
+
     }
   }
 }
@@ -781,6 +781,10 @@
       \item \code{print(1.2e-313)} and similar \code{format()}ting of
       subnormal numbers now also work correctly on \samp{musl aarch64}
       platforms, fixing \PR{19312} thanks to \I{Jeroen Ooms}'s report.
+
+      \item \code{asS4(NULL)} no longer invalidates the \R session, as the
+      S4 bit should not be set on such never-duplicated objects, fixing
+      \PR{19418} thanks to \I{Kevin Ushey}'s patch and report.
     }
   }
 }
