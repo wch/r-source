@@ -1,5 +1,5 @@
 
-R Under development (unstable) (2026-11-10 r90868) -- "Unsuffered Consequences"
+R Under development (unstable) (2026-12-14 r91084) -- "Unsuffered Consequences"
 Copyright (C) 2026 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu
 
@@ -786,11 +786,11 @@ difference in location     0e+00  0e+00   0e+00
      two.sided          less               greater           
 [1,] [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
 [2,] [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-[3,] [-Inf, Inf] (100%) [-Inf, 2] (100%)   [-2, Inf] (100%)  
-[4,] [-3, 3] (100%)     [-Inf, 2] (97%)    [-2, Inf] (97%)   
-[5,] [-3, 3] (96%)      [-Inf, 2] (95%)    [-2, Inf] (97%)   
+[3,] [-2, 2] (100%)     [-Inf, 2] (100%)   [-2, Inf] (100%)  
+[4,] [-2, 2] (97%)      [-Inf, 2] (99%)    [-2, Inf] (99%)   
+[5,] [-2, 2] (95%)      [-Inf, 2] (97%)    [-2, Inf] (98%)   
 > 
 > 
 > proc.time()
    user  system elapsed 
-  0.268   0.042   0.289 
+  0.270   0.030   0.283 

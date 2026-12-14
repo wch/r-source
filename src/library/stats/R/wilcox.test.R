@@ -718,8 +718,8 @@ function(x, y, n.x, n.y, z, alternative, conf.level)
     } else {
         n.d <- length(diffs)
         ptail <- function(mu, lower = TRUE) {
-            z <- rank(c(x - mu, y))
-            w <- sum(z[seq_len(n.x)]) - n.x * (n.x + 1) / 2
+            nz <- rank(c(x - mu, y))
+            w <- sum(nz[seq_len(n.x)]) - n.x * (n.x + 1) / 2
             if(lower)
                 .pwilcox(w, n.x, n.y, z)
             else
