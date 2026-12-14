@@ -1,5 +1,5 @@
 
-R Under development (unstable) (2026-12-07 r91037) -- "Unsuffered Consequences"
+R Under development (unstable) (2026-12-14 r91087) -- "Unsuffered Consequences"
 Copyright (C) 2026 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu
 
@@ -5185,7 +5185,7 @@ function (V)
         r[seq.int(from = 1L, by = p + 1L, length.out = p)] <- 1
     r
 }
-<bytecode: 0x5617cef0d2c8>
+<bytecode: 0x559f932823f8>
 <environment: namespace:stats>
 > stopifnot(all.equal(Cl, cov2cor(cov(longley))),
 +           all.equal(cor(longley, method = "kendall"),
@@ -7862,7 +7862,7 @@ attr(,".Environment")
 > environment(as.formula("y ~ x"))
 <environment: R_GlobalEnv>
 > environment(as.formula("y ~ x", env = new.env()))
-<environment: 0x5617cce0b350>
+<environment: 0x559f91d41c58>
 > 
 > 
 > ## Create a formula for a model with a large number of variables:
@@ -12934,14 +12934,14 @@ attr(,"class")
 $linkfun
 function (mu) 
 mu^lambda
-<bytecode: 0x5617cfdcb1c0>
-<environment: 0x5617cfde6900>
+<bytecode: 0x559f929ee488>
+<environment: 0x559f92a0a290>
 
 $linkinv
 function (eta) 
 pmax(eta^(1/lambda), .Machine$double.eps)
-<bytecode: 0x5617cfdcafc8>
-<environment: 0x5617cfde6900>
+<bytecode: 0x559f929ee338>
+<environment: 0x559f92a0a290>
 
 > 
 > 
@@ -17334,8 +17334,8 @@ Step function with continuity 'f'= 0.2 ,  3 knots at
 > unclass(sfun0)
 function (v) 
 .approxfun(x, y, v, method, yleft, yright, f, na.rm)
-<bytecode: 0x5617cef50ed8>
-<environment: 0x5617cbc46c20>
+<bytecode: 0x559f92fdd9f8>
+<environment: 0x559f8fd6fba8>
 attr(,"call")
 stepfun(1:3, y0, f = 0)
 > ls(envir = environment(sfun0))
@@ -19423,7 +19423,7 @@ difference in location
 data:  -2:12
 V = 112, p-value = 0.001465
 alternative hypothesis: true location is not equal to 0
-95.2 percent confidence interval:
+95.4 percent confidence interval:
  2.5 7.5
 sample estimates:
 (pseudo)median 
@@ -20010,7 +20010,7 @@ Number of Fisher Scoring iterations: 6
 > cleanEx()
 > options(digits = 7L)
 > base::cat("Time elapsed: ", proc.time() - base::get("ptime", pos = 'CheckExEnv'),"\n")
-Time elapsed:  3.689 0.346 4.123 0 0 
+Time elapsed:  5.112 0.16 5.273 0 0 
 > grDevices::dev.off()
 null device 
           1 

@@ -1,5 +1,5 @@
 
-R Under development (unstable) (2026-12-14 r91084) -- "Unsuffered Consequences"
+R Under development (unstable) (2026-12-14 r91087) -- "Unsuffered Consequences"
 Copyright (C) 2026 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu
 
@@ -212,7 +212,7 @@ List of 2
   ..$ alternative: chr "two.sided"
   ..$ method     : chr "Wilcoxon signed rank exact test"
   ..$ data.name  : chr "x"
-  ..$ conf.int   : num [1:2] -Inf Inf
+  ..$ conf.int   : num [1:2] 1e-09 Inf
   ..$ estimate   : Named num 0.5
 > 
 > cc <- lapply(RL, function(A) lapply(A, function(B) lapply(B, function(bb) lapply(bb, class))))
@@ -624,12 +624,12 @@ List of 6
 +     ))
 , , s0, d.rank=Inf
 
-    two.sided          less               greater           
-n_1 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_2 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_3 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_4 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_5 [-Inf, Inf] (100%) [-Inf, 4] (100%)   [0, Inf] (100%)   
+    two.sided       less               greater        
+n_1 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_2 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_3 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_4 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_5 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
 
 , , s., d.rank=Inf
 
@@ -642,12 +642,12 @@ n_5 [-Inf, Inf] (100%) [-Inf, 4] (97%)    [1e-09, Inf] (97%)
 
 , , s0, d.rank=20
 
-    two.sided          less               greater           
-n_1 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_2 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_3 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_4 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_5 [-Inf, Inf] (100%) [-Inf, 4] (100%)   [0, Inf] (100%)   
+    two.sided       less               greater        
+n_1 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_2 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_3 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_4 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_5 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
 
 , , s., d.rank=20
 
@@ -660,12 +660,12 @@ n_5 [-Inf, Inf] (100%) [-Inf, 4] (97%)    [1e-09, Inf] (97%)
 
 , , s0, d.rank=15
 
-    two.sided          less               greater           
-n_1 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_2 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_3 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_4 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_5 [-Inf, Inf] (100%) [-Inf, 4] (100%)   [0, Inf] (100%)   
+    two.sided       less               greater        
+n_1 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_2 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_3 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_4 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_5 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
 
 , , s., d.rank=15
 
@@ -678,12 +678,12 @@ n_5 [-Inf, Inf] (100%) [-Inf, 4] (97%)    [1e-09, Inf] (97%)
 
 , , s0, d.rank=10
 
-    two.sided          less               greater           
-n_1 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_2 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_3 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_4 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_5 [-Inf, Inf] (100%) [-Inf, 4] (100%)   [0, Inf] (100%)   
+    two.sided       less               greater        
+n_1 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_2 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_3 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_4 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_5 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
 
 , , s., d.rank=10
 
@@ -696,39 +696,39 @@ n_5 [-Inf, Inf] (100%) [-Inf, 4] (97%)    [1e-09, Inf] (97%)
 
 , , s0, d.rank=7
 
-    two.sided          less               greater           
-n_1 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_2 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_3 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_4 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_5 [-Inf, Inf] (100%) [-Inf, 4] (100%)   [0, Inf] (100%)   
+    two.sided       less               greater        
+n_1 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_2 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_3 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_4 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_5 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
 
 , , s., d.rank=7
 
-    two.sided          less               greater            
-n_1 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
-n_2 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
-n_3 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
-n_4 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
-n_5 [-Inf, Inf] (100%) [-Inf, 4] (100%)   [1e-09, Inf] (100%)
+    two.sided           less               greater            
+n_1 [-Inf, Inf] (100%)  [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
+n_2 [1e-09, Inf] (100%) [-Inf, Inf] (100%) [1e-09, Inf] (100%)
+n_3 [1e-09, Inf] (100%) [-Inf, Inf] (100%) [1e-09, Inf] (100%)
+n_4 [1e-09, Inf] (100%) [-Inf, Inf] (100%) [1e-09, Inf] (100%)
+n_5 [1e-09, Inf] (100%) [-Inf, Inf] (100%) [1e-09, Inf] (100%)
 
 , , s0, d.rank=5
 
-    two.sided          less               greater           
-n_1 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_2 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_3 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_4 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%)
-n_5 [-Inf, Inf] (100%) [-Inf, 4] (100%)   [0, Inf] (100%)   
+    two.sided       less               greater        
+n_1 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_2 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_3 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_4 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
+n_5 [0, Inf] (100%) [-Inf, Inf] (100%) [0, Inf] (100%)
 
 , , s., d.rank=5
 
-    two.sided          less               greater            
-n_1 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
-n_2 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
-n_3 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
-n_4 [-Inf, Inf] (100%) [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
-n_5 [-Inf, Inf] (100%) [-Inf, 4] (100%)   [1e-09, Inf] (100%)
+    two.sided           less               greater            
+n_1 [-Inf, Inf] (100%)  [-Inf, Inf] (100%) [-Inf, Inf] (100%) 
+n_2 [1e-09, Inf] (100%) [-Inf, Inf] (100%) [1e-09, Inf] (100%)
+n_3 [1e-09, Inf] (100%) [-Inf, Inf] (100%) [1e-09, Inf] (100%)
+n_4 [1e-09, Inf] (100%) [-Inf, Inf] (100%) [1e-09, Inf] (100%)
+n_5 [1e-09, Inf] (100%) [-Inf, Inf] (100%) [1e-09, Inf] (100%)
 
 > 
 > 
@@ -793,4 +793,4 @@ difference in location     0e+00  0e+00   0e+00
 > 
 > proc.time()
    user  system elapsed 
-  0.270   0.030   0.283 
+  0.262   0.049   0.290 
