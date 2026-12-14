@@ -236,6 +236,15 @@
       environment variable \env{_R_CHECK_RDIFF_EXAMPLES_} to a false
       value; useful for extra checks (e.g., \option{--run-donttest}
       or \sQuote{\I{noSuggests}}) where differences are expected.
+
+      \item \command{R CMD check} can optionally (and enabled by
+      \option{--as-cran}) report help pages listing \samp{\arguments}
+      without a \samp{\usage} declaration by setting the environment
+      variable \env{_R_CHECK_RD_CONTENTS_USAGE_} to a true value.
+      The related customization variable \env{_R_CHECK_RD_CONTENTS_VALUE_}
+      (already available since \R 4.6.0, but not enabled by default)
+      controls the reporting of missing \samp{\value} sections, see
+      \code{RShowDoc("R-ints#Tools")}.
     }
   }
 
@@ -1084,7 +1093,7 @@
       be auto-generated from \I{bibentries} in bibliographic databases
       in R or BibTeX formats.
       See
-      \code{\link{RShowDoc}("R-exts#Bibliographic-citations-and-references")}
+      \code{RShowDoc("R-exts#Bibliographic-citations-and-references")}
       for more information.
 
       \item Arguments to \code{loadNamespace()} which will be ignored

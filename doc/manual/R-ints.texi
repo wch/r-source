@@ -4251,7 +4251,7 @@ Default: true.
 @item _R_CHECK_RD_CONTENTS_USAGE_
 If true, report @file{Rd} files documenting @code{\arguments} without
 @code{\usage}.
-Default: false.
+Default: false (but true for CRAN submission checks).
 @item _R_CHECK_RD_CONTENTS_VALUE_
 If true, report (some) help pages without @code{\value} documentation.
 It currently ignores @file{Rd} files setting a @code{\docType}

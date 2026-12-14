@@ -7733,6 +7733,7 @@ add_dummies <- function(dir, Log)
                        NA_character_)
         if(is.na(prev))
             Sys.setenv("_R_CHECK_CODOC_FUNCTIONS_MISSING_FROM_USAGES_" = "NA")
+        Sys.setenv("_R_CHECK_RD_CONTENTS_USAGE_" = "TRUE")
         R_check_vc_dirs <- TRUE
         R_check_executables_exclusions <- FALSE
         R_check_doc_sizes2 <- TRUE
