@@ -699,6 +699,7 @@ AC_PROG_LN_S
 R_PROG_AR
 R_PROG_INSTALL
 
+AC_PROG_EGREP
 ## we would like a POSIX sed, and need one on Solaris
 AC_PATH_PROGS(SED, sed, /bin/sed, [/usr/xpg4/bin:$PATH])
 
@@ -708,14 +709,13 @@ AC_PATH_PROGS(WHICH, which, which)
 if test "${WHICH}" = which ; then
   ## needed to build and run R
   ## ends up hard-coded in the utils package
-  AC_MSG_ERROR([[which is required but missing]])
+  AC_MSG_ERROR(['which' is required but missing])
 fi
 
-## 'find' (from findutils) is used to build R,
-##  e.g. when installing the 'translations' package
+## 'find' is needed for, e.g., --enable-R-framework and `make pdf`
 AC_CHECK_PROG(HAVE_FIND, find, yes, no)
 if test "${HAVE_FIND}" != yes ; then
-  AC_MSG_ERROR([[find is required but missing]])
+  AC_MSG_ERROR(['find' is required but missing])
 fi
 
 ## Make

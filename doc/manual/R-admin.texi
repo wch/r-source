@@ -3249,7 +3249,8 @@ automagically detect compressed archives is preferred for use with
 (On @I{NetBSD}/@I{OpenBSD} systems set this to @command{bsdtar} if that is
 installed.)
 
-There need to be suitable versions of the tools @command{grep} and
+There need to be suitable versions of the command-line utilities
+@command{find}, @command{grep} and
 @command{sed}: the problems are usually with old AT&T and BSD variants.
 @command{configure} will try to find suitable versions (including
 looking in @file{/usr/xpg4/bin} which is used on some commercial
