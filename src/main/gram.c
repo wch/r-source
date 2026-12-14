@@ -5139,8 +5139,14 @@ static SEXP mkStringUTF8(const ucs_t *wcs, int cnt)
     char s[nb];
     if (nb)
 	memset(s, 0, nb); /* safety */
-    // This used to differentiate WC_NOT_UNICODE but not needed
-    wcstoutf8(s, (const wchar_t *)wcs, sizeof(s));
+#ifdef WC_NOT_UNICODE
+    char *p = s;
+    for (int i = 0; i < cnt && wcs[i]; i++)
+        p += ucstoutf8(p, wcs[i]);
+    *p = '\0';
+#else
+     wcstoutf8(s, (const wchar_t *)wcs, sizeof(s));
+#endif
     PROTECT(t = allocVector(STRSXP, 1));
     SET_STRING_ELT(t, 0, mkCharCE(s, CE_UTF8));
     UNPROTECT(1); /* t */
