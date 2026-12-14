@@ -71,7 +71,7 @@ fisher.test(x, y = NULL, workspace = 200000, hybrid = FALSE,
     \code{.Machine$double.eps^0.25} \eqn{= 2^{-13} ~= 1.22e-4}, and
     \code{eps} fixed to \code{.Machine$double.eps} \eqn{= 2^{-52} ~= 2.22e-16}
     in \R versions before 4.7.0.  The current defaults give
-    more accurate mle estimate and confidence intervals, e.g., in
+    more accurate MLE estimate and confidence intervals, e.g., in
     \PR{19293}.}
   \item{two.sided.method}{a character string specifying the method for
     computing two-sided p-values, must be one of \code{"minlike"}

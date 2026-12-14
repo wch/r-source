@@ -102,6 +102,7 @@ equalities
 equidistribution
 equiprobable
 estimability
+exponentials
 expositional
 extremum
 eyepoint
