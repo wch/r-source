@@ -1182,9 +1182,10 @@ systems) as @code{-1} followed by the upper and lower 32-bits as integers
 Environments are treated in several ways: as we have seen, some are
 written as specific pseudo-@code{SEXPTYPE}s.  Package and namespace
 environments are written with pseudo-@code{SEXPTYPE}s followed by the
-name.  `Normal' environments are written out as @code{ENVSXP}s with an
-integer indicating if the environment is locked followed by the
-enclosure, frame, `tag' (the hash table) and attributes.
+name.  `Normal' environments are written out as @code{ENVSXP}s (whose
+packed @code{gp} field carries only the S4 bit) with an integer
+indicating if the environment is locked followed by the enclosure,
+frame, `tag' (the hash table) and attributes.
 
 In the `@abbr{XDR}' format integers and doubles are written in big-endian order:
 however the format is not fully @abbr{XDR} (as defined in RFC 1832) as byte

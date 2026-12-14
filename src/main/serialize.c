@@ -1128,7 +1128,8 @@ static void WriteItem (SEXP s, SEXP ref_table, R_outpstream_t stream)
 	    UNPROTECT(1);
 	}
 	else {
-	    OutInteger(stream, ENVSXP);
+	    int flags = PackFlags(ENVSXP, LEVELS(s) & S4_OBJECT_MASK, 0, 0, 0);
+	    OutInteger(stream, flags);
 	    OutInteger(stream, R_EnvironmentIsLocked(s) ? 1 : 0);
 	    WriteItem(ENCLOS(s), ref_table, stream);
 	    WriteItem(FRAME(s), ref_table, stream);
@@ -2010,6 +2011,8 @@ static SEXP ReadItem_Recursive (int flags, SEXP ref_table, R_inpstream_t stream)
 		/* We don't write out the object bit for environments,
 		   so reconstruct it here if needed. */
 		SET_OBJECT(s, 1);
+	    if (levs & S4_OBJECT_MASK)
+		SET_S4_OBJECT(s);
 	    R_RestoreHashCount(s);
 	    if (locked) R_LockEnvironment(s, FALSE);
 	    /* Convert a NULL enclosure to baseenv() */
