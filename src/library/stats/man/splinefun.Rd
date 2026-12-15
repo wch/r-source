@@ -257,7 +257,8 @@ df2 <- f2(xx, deriv=1); s(range(df2)) # 0.0002179  1.182
 stopifnot(df1 > -1e-4, df2 > 1e-4)
 ## visualize  s1'(x) und s2'(x)   where s1'(.) goes below the x-axis, i.e., is negative :
 plt2 <- function() {
-    legend("topright", expression({f1*minute}(x), {f2*minute}(x)), lty=1:2, col=1:2, text.col=1:2, bty="n")
+    legend("topright", expression({f1*minute}(x), {f2*minute}(x)), 
+           lty=1:2, col=1:2, text.col=1:2, bty="n")
     abline(h=0, lty=3, col="gray20")
     rug(x[-1], lwd=3, col="skyblue")
 }; yli <- c(-1,7) * 2^-13

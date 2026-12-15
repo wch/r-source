@@ -1,5 +1,5 @@
 
-R Under development (unstable) (2026-12-14 r91087) -- "Unsuffered Consequences"
+R Under development (unstable) (2026-12-15 r91096) -- "Unsuffered Consequences"
 Copyright (C) 2026 The R Foundation for Statistical Computing
 Platform: x86_64-pc-linux-gnu
 
@@ -5185,7 +5185,7 @@ function (V)
         r[seq.int(from = 1L, by = p + 1L, length.out = p)] <- 1
     r
 }
-<bytecode: 0x559f932823f8>
+<bytecode: 0x55b23cc9bf98>
 <environment: namespace:stats>
 > stopifnot(all.equal(Cl, cov2cor(cov(longley))),
 +           all.equal(cor(longley, method = "kendall"),
@@ -7862,7 +7862,7 @@ attr(,".Environment")
 > environment(as.formula("y ~ x"))
 <environment: R_GlobalEnv>
 > environment(as.formula("y ~ x", env = new.env()))
-<environment: 0x559f91d41c58>
+<environment: 0x55b23b214428>
 > 
 > 
 > ## Create a formula for a model with a large number of variables:
@@ -12934,14 +12934,14 @@ attr(,"class")
 $linkfun
 function (mu) 
 mu^lambda
-<bytecode: 0x559f929ee488>
-<environment: 0x559f92a0a290>
+<bytecode: 0x55b23c2cdca0>
+<environment: 0x55b23c348ee8>
 
 $linkinv
 function (eta) 
 pmax(eta^(1/lambda), .Machine$double.eps)
-<bytecode: 0x559f929ee338>
-<environment: 0x559f92a0a290>
+<bytecode: 0x55b23c2cdb50>
+<environment: 0x55b23c348ee8>
 
 > 
 > 
@@ -17266,7 +17266,8 @@ TRUE
 > stopifnot(df1 > -1e-4, df2 > 1e-4)
 > ## visualize  s1'(x) und s2'(x)   where s1'(.) goes below the x-axis, i.e., is negative :
 > plt2 <- function() {
-+     legend("topright", expression({f1*minute}(x), {f2*minute}(x)), lty=1:2, col=1:2, text.col=1:2, bty="n")
++     legend("topright", expression({f1*minute}(x), {f2*minute}(x)), 
++            lty=1:2, col=1:2, text.col=1:2, bty="n")
 +     abline(h=0, lty=3, col="gray20")
 +     rug(x[-1], lwd=3, col="skyblue")
 + }; yli <- c(-1,7) * 2^-13
@@ -17370,8 +17371,8 @@ Step function with continuity 'f'= 0.2 ,  3 knots at
 > unclass(sfun0)
 function (v) 
 .approxfun(x, y, v, method, yleft, yright, f, na.rm)
-<bytecode: 0x559f92fdd9f8>
-<environment: 0x559f8fd6fba8>
+<bytecode: 0x55b23ca170c8>
+<environment: 0x55b23c27f130>
 attr(,"call")
 stepfun(1:3, y0, f = 0)
 > ls(envir = environment(sfun0))
@@ -20046,7 +20047,7 @@ Number of Fisher Scoring iterations: 6
 > cleanEx()
 > options(digits = 7L)
 > base::cat("Time elapsed: ", proc.time() - base::get("ptime", pos = 'CheckExEnv'),"\n")
-Time elapsed:  5.112 0.16 5.273 0 0 
+Time elapsed:  5.153 0.146 5.305 0 0 
 > grDevices::dev.off()
 null device 
           1 
