@@ -351,6 +351,35 @@ SEXP createS3Vars(SEXP dotGeneric, SEXP dotGroup, SEXP dotClass, SEXP dotMethod,
     return v;
 }
 
+attribute_hidden
+SEXP createS4Vars(SEXP fdef, SEXP mdef) {
+    static SEXP genericSymbol = NULL,
+	targetSymbol = NULL,
+	definedSymbol = NULL;
+    if (!genericSymbol) {
+	genericSymbol = install("generic");
+	targetSymbol = install("target");
+	definedSymbol = install("defined");
+    }
+    SEXP dotGeneric = R_NilValue,
+	dotTarget = R_NilValue,
+	dotDefined = R_NilValue;
+    for (SEXP a = ATTRIB(fdef); a != R_NilValue; a = CDR(a))
+	if (TAG(a) == genericSymbol)
+	    dotGeneric = CAR(a);
+    for (SEXP a = ATTRIB(mdef); a != R_NilValue; a = CDR(a)) {
+	if (TAG(a) == targetSymbol)
+	    dotTarget = CAR(a);
+	else if (TAG(a) == definedSymbol)
+	    dotDefined = CAR(a);
+    }
+    SEXP v = R_NilValue;
+    v = addS3Var(v, R_dot_defined, dotDefined);
+    v = addS3Var(v, R_dot_target , dotTarget );
+    v = addS3Var(v, R_dot_Method , mdef      );
+    v = addS3Var(v, R_dot_Generic, dotGeneric);
+    return v;
+}
 
 static
 SEXP dispatchMethod(SEXP op, SEXP sxp, SEXP dotClass, RCNTXT *cptr, SEXP method,
@@ -1642,32 +1671,7 @@ R_possible_dispatch(SEXP call, SEXP op, SEXP args, SEXP rho,
 	    if (TYPEOF(value) != CLOSXP ||
 	        inherits(value, "internalDispatchMethod"))
 		return(NULL);
-	    static SEXP
-		genericSymbol = NULL,
-		targetSymbol = NULL,
-		definedSymbol = NULL;
-	    if (!genericSymbol) {
-		genericSymbol = install("generic");
-		targetSymbol = install("target");
-		definedSymbol = install("defined");
-	    }
-	    SEXP suppliedvars = PROTECT(allocList(4)),
-		fname = PROTECT(getAttrib(fundef, genericSymbol));
-	    s = suppliedvars;
-	    SET_TAG(s, R_dot_Generic); SETCAR(s, fname); s = CDR(s);
-	    SET_TAG(s, R_dot_Method ); SETCAR(s, value); s = CDR(s);
-	    for (a = ATTRIB(value);
-	         a != R_NilValue && s != R_NilValue;
-	         a = CDR(a)) {
-		if (TAG(a) == targetSymbol) {
-		    SET_TAG(s, R_dot_target ); SETCAR(s, CAR(a)); s = CDR(s);
-		}
-		else if (TAG(a) == definedSymbol) {
-		    SET_TAG(s, R_dot_defined); SETCAR(s, CAR(a)); s = CDR(s);
-		}
-	    }
-	    if (s != R_NilValue)
-		error(_("invalid method definition"));
+	    SEXP suppliedvars = PROTECT(createS4Vars(fundef, value));
 	    /* found a method, call it with promised args */
 	    if(!promisedArgs) {
 		PROTECT(s = promiseArgs(CDR(call), rho));
@@ -1685,7 +1689,7 @@ R_possible_dispatch(SEXP call, SEXP op, SEXP args, SEXP rho,
 		for (SEXP a = args; a != R_NilValue; a = CDR(a))
 		    DECREMENT_REFCNT(CAR(a));
 	    }
-	    UNPROTECT(2);
+	    UNPROTECT(1);
 	    return value;
 	}
 	/* else, need to perform full method search */
