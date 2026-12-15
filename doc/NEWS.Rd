@@ -195,6 +195,9 @@
 
       \item \code{libzstd} is required.  For \R 4.7.0 only, this can be
       circumvented by configuring with \option{--without-libzstd}.
+
+      \item \command{configure} permits more than one version of a
+      recommended package in \file{src/library/Recommended}.
     }
   }
 
@@ -245,6 +248,10 @@
       (already available since \R 4.6.0, but not enabled by default)
       controls the reporting of missing \samp{\value} sections, see
       \code{RShowDoc("R-ints#Tools")}.
+
+      \item \command{tools/link-recommended} links the latest version
+      of a recommended package when more than one version is found in
+      \file{src/library/Recommended}.
     }
   }
 

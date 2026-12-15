@@ -15,7 +15,17 @@ TOOLS_DIR=`echo ${0} | sed 's%/[^/][^/]*$%%'`
   ## easier time.  Notice that as far as Make is concerned, the symlinks
   ## have the same timestamp as the file they point to.
 
+  echo "Creating links"
+  rm -f *.tgz
   for i in ${PKGS} ; do
-    ln -sf $i*.tar.gz ${i}.tgz
+    ## use latest version assuming at most 4 version components,
+    ## not relying on GNU (and other) sort's -V, --version-sort
+    ver=$(printf '%s\n' ${i}_*.tar.gz |
+            sed -E -e 's/^.*_//' -e 's/\.tar\.gz$//' |
+            awk -F '[-.]' '{print $1,$2,$3,$4,$0}' |
+            sort -n -r -k 1,1 -k 2,2 -k 3,3 -k 4,4 |
+            head -n 1 |
+            cut -d ' ' -f 5)
+    ln -s ${i}_${ver}.tar.gz ${i}.tgz
   done
 )
