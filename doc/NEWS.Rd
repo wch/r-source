@@ -12,7 +12,7 @@
       is supported.
     }
   }
-  \subsection{Installation}{
+  \subsection{Installation on a Unix-Alike}{
     \itemize{
       \item \command{configure} now reports if \code{zstd} support was found.
 
@@ -23,6 +23,16 @@
 
       \item The way \command{configure} tests for C and Objective-C
       \command{make} dependencies is now less fragile and works on macOS 27.2.
+
+      \item \command{configure} permits more than one version of a
+      recommended package in \file{src/library/Recommended}.
+    }
+  }
+  \subsection{Utilities}{
+    \itemize{
+      \item \command{tools/link-recommended} links the latest version
+      of a recommended package when more than one version is found in
+      \file{src/library/Recommended}.
     }
   }
   \subsection{Bug Fixes}{
