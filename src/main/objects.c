@@ -1609,7 +1609,7 @@ attribute_hidden SEXP
 R_possible_dispatch(SEXP call, SEXP op, SEXP args, SEXP rho,
 		    Rboolean promisedArgs)
 {
-    SEXP fundef, value, mlist=R_NilValue, s, a, b, suppliedvars;
+    SEXP fundef, value, mlist=R_NilValue, s, a, b;
     int offset;
     prim_methods_t current;
     offset = PRIMOFFSET(op);
@@ -1630,18 +1630,44 @@ R_possible_dispatch(SEXP call, SEXP op, SEXP args, SEXP rho,
 	current = prim_methods[offset]; /* as revised by do_set_prim_method */
 	UNPROTECT(1);
     }
+    fundef = prim_generics[offset];
     mlist = prim_mlist[offset];
+    if(!fundef || TYPEOF(fundef) != CLOSXP)
+	error(_("primitive function \"%s\" has been set for methods but no generic function supplied"),
+	      PRIMNAME(op));
     if(mlist && !isNull(mlist)
        && quick_method_check_ptr) {
 	value = (*quick_method_check_ptr)(args, mlist, op);
-	if(isPrimitive(value))
-	    return(NULL);
-	if(isFunction(value)) {
-            if (inherits(value, "internalDispatchMethod")) {
-                return(NULL);
-            }
-            PROTECT(suppliedvars = list1(mkString(PRIMNAME(op))));
-            SET_TAG(suppliedvars, R_dot_Generic);
+	if (isFunction(value)) {
+	    if (TYPEOF(value) != CLOSXP ||
+	        inherits(value, "internalDispatchMethod"))
+		return(NULL);
+	    static SEXP
+		genericSymbol = NULL,
+		targetSymbol = NULL,
+		definedSymbol = NULL;
+	    if (!genericSymbol) {
+		genericSymbol = install("generic");
+		targetSymbol = install("target");
+		definedSymbol = install("defined");
+	    }
+	    SEXP suppliedvars = PROTECT(allocList(4)),
+		fname = PROTECT(getAttrib(fundef, genericSymbol));
+	    s = suppliedvars;
+	    SET_TAG(s, R_dot_Generic); SETCAR(s, fname); s = CDR(s);
+	    SET_TAG(s, R_dot_Method ); SETCAR(s, value); s = CDR(s);
+	    for (a = ATTRIB(value);
+	         a != R_NilValue && s != R_NilValue;
+	         a = CDR(a)) {
+		if (TAG(a) == targetSymbol) {
+		    SET_TAG(s, R_dot_target ); SETCAR(s, CAR(a)); s = CDR(s);
+		}
+		else if (TAG(a) == definedSymbol) {
+		    SET_TAG(s, R_dot_defined); SETCAR(s, CAR(a)); s = CDR(s);
+		}
+	    }
+	    if (s != R_NilValue)
+		error(_("invalid method definition"));
 	    /* found a method, call it with promised args */
 	    if(!promisedArgs) {
 		PROTECT(s = promiseArgs(CDR(call), rho));
@@ -1649,8 +1675,7 @@ R_possible_dispatch(SEXP call, SEXP op, SEXP args, SEXP rho,
 		for (a = args, b = s; a != R_NilValue; a = CDR(a), b = CDR(b))
 		    IF_PROMSXP_SET_PRVALUE(CAR(b), CAR(a));
 		value =  applyClosure(call, value, s, rho, suppliedvars, TRUE);
-		UNPROTECT(2);
-		return value;
+		UNPROTECT(1);
 	    } else {
 		/* INC/DEC of REFCNT needed for non-tracking args */
 		for (SEXP a = args; a != R_NilValue; a = CDR(a))
@@ -1659,16 +1684,12 @@ R_possible_dispatch(SEXP call, SEXP op, SEXP args, SEXP rho,
 				     suppliedvars, FALSE);
 		for (SEXP a = args; a != R_NilValue; a = CDR(a))
 		    DECREMENT_REFCNT(CAR(a));
-                UNPROTECT(1);
-                return value;
-            }
+	    }
+	    UNPROTECT(2);
+	    return value;
 	}
 	/* else, need to perform full method search */
     }
-    fundef = prim_generics[offset];
-    if(!fundef || TYPEOF(fundef) != CLOSXP)
-	error(_("primitive function \"%s\" has been set for methods but no generic function supplied"),
-	      PRIMNAME(op));
     /* To do:  arrange for the setting to be restored in case of an
        error in method search */
     if(!promisedArgs) {
