@@ -3471,6 +3471,7 @@ SEXP GE_LTYget(unsigned int lty)
 	l = l >> 4;
     }
     for(i = 0 ; i < ndash ; i++) cbuf[i] = HexDigits[dash[i]];
+    cbuf[ndash] = '\0';
     return mkString(cbuf);
 }
 
