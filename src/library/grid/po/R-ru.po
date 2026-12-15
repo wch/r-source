@@ -1,5 +1,5 @@
 # Russian translations for R
-# Русский перевод для R
+# п═я┐я│я│п╨п╦п╧ п©п╣я─п╣п╡п╬п╢ п╢п╩я▐ R
 #
 # Copyright (C) 2008 The R Foundation
 # This file is distributed under the same license as the R package.
@@ -15,686 +15,686 @@ msgstr ""
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=KOI8-R\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 3.2.2\n"
 
 msgid "invalid 'at' location in 'axis'"
-msgstr "неправильная позиция 'at' в 'axis'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п©п╬п╥п╦я├п╦я▐ 'at' п╡ 'axis'"
 
 msgid "invalid to specify axis labels when 'at' is NULL"
-msgstr "не могу определить метки осей, если 'at' является NULL"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬п©я─п╣п╢п╣п╩п╦я┌я▄ п╪п╣я┌п╨п╦ п╬я│п╣п╧, п╣я│п╩п╦ 'at' я▐п╡п╩я▐п╣я┌я│я▐ NULL"
 
 msgid "'labels' and 'at' locations must have same length"
-msgstr "положения 'labels' и 'at' должны иметь одинаковую длину"
+msgstr "п©п╬п╩п╬п╤п╣п╫п╦я▐ 'labels' п╦ 'at' п╢п╬п╩п╤п╫я▀ п╦п╪п╣я┌я▄ п╬п╢п╦п╫п╟п╨п╬п╡я┐я▌ п╢п╩п╦п╫я┐"
 
 msgid "logical 'label' supplied of length 0"
-msgstr "предложенная логическая 'label' нулевой длины"
+msgstr "п©я─п╣п╢п╩п╬п╤п╣п╫п╫п╟я▐ п╩п╬пЁп╦я┤п╣я│п╨п╟я▐ 'label' п╫я┐п╩п╣п╡п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "Invalid coordinates"
-msgstr "Неправильные координаты"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╨п╬п╬я─п╢п╦п╫п╟я┌я▀"
 
 msgid "Invalid grob coordinates"
-msgstr "Неправильные координаты 'grob'"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╨п╬п╬я─п╢п╦п╫п╟я┌я▀ 'grob'"
 
 msgid "Invalid gTree coordinates"
-msgstr "Неправильные координаты 'gTree'"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╨п╬п╬я─п╢п╦п╫п╟я┌я▀ 'gTree'"
 
 #, fuzzy
 msgid "Closed must be length 1 and must not be a missing value"
-msgstr "'closed' не должно быть пропущенным"
+msgstr "'closed' п╫п╣ п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п©я─п╬п©я┐я┴п╣п╫п╫я▀п╪"
 
 msgid "end points must not be identical"
-msgstr "конечные точки не должны быть одинаковы"
+msgstr "п╨п╬п╫п╣я┤п╫я▀п╣ я┌п╬я┤п╨п╦ п╫п╣ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╬п╢п╦п╫п╟п╨п╬п╡я▀"
 
 msgid "'x1', 'y1', 'x2', and 'y2' must be units"
-msgstr "'x1', 'y1' ,'x2', и 'y2' должны быть единицами"
+msgstr "'x1', 'y1' ,'x2', п╦ 'y2' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦"
 
 msgid "'shape' must be between -1 and 1"
-msgstr "'shape' должен быть между -1 и 1"
+msgstr "'shape' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╪п╣п╤п╢я┐ -1 п╦ 1"
 
 msgid "'squareShape' must be between -1 and 1"
-msgstr "'squareShape' должен быть между -1 и 1"
+msgstr "'squareShape' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╪п╣п╤п╢я┐ -1 п╦ 1"
 
 msgid "'arrow' must be an arrow object or NULL"
-msgstr "'arrow' должен быть объектом-стрелкой или NULL"
+msgstr "'arrow' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╠я┼п╣п╨я┌п╬п╪-я│я┌я─п╣п╩п╨п╬п╧ п╦п╩п╦ NULL"
 
 msgid "how did we get here?"
-msgstr "как мы сюда попали?"
+msgstr "п╨п╟п╨ п╪я▀ я│я▌п╢п╟ п©п╬п©п╟п╩п╦?"
 
 msgid "must start new page if showing leaves separately"
-msgstr "если листья показываются отдельно, надо запустить новую страницу"
+msgstr "п╣я│п╩п╦ п╩п╦я│я┌я▄я▐ п©п╬п╨п╟п╥я▀п╡п╟я▌я┌я│я▐ п╬я┌п╢п╣п╩я▄п╫п╬, п╫п╟п╢п╬ п╥п╟п©я┐я│я┌п╦я┌я▄ п╫п╬п╡я┐я▌ я│я┌я─п╟п╫п╦я├я┐"
 
 msgid "invalid 'edit' information"
-msgstr "неправильная информация 'edit'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╦п╫я└п╬я─п╪п╟я├п╦я▐ 'edit'"
 
 msgid "'gEditList' can only contain 'gEdit' objects"
-msgstr "'gEditList' может содержать лишь объекты 'gEdit'"
+msgstr "'gEditList' п╪п╬п╤п╣я┌ я│п╬п╢п╣я─п╤п╟я┌я▄ п╩п╦я┬я▄ п╬п╠я┼п╣п╨я┌я▀ 'gEdit'"
 
 msgid "invalid 'frame'"
-msgstr "неправильная 'frame'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ 'frame'"
 
 msgid "invalid 'grob'"
-msgstr "неправильный 'grob'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'grob'"
 
 msgid "invalid 'row' and/or 'col' (no such cell in frame layout)"
-msgstr "неправильный 'row' и/или 'col' (нет такой клетки в эскизе рамки)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'row' п╦/п╦п╩п╦ 'col' (п╫п╣я┌ я┌п╟п╨п╬п╧ п╨п╩п╣я┌п╨п╦ п╡ я█я│п╨п╦п╥п╣ я─п╟п╪п╨п╦)"
 
 msgid "'col' can only be a range of existing columns"
-msgstr "'col' может быть только рангом из существующих колонок"
+msgstr "'col' п╪п╬п╤п╣я┌ п╠я▀я┌я▄ я┌п╬п╩я▄п╨п╬ я─п╟п╫пЁп╬п╪ п╦п╥ я│я┐я┴п╣я│я┌п╡я┐я▌я┴п╦я┘ п╨п╬п╩п╬п╫п╬п╨"
 
 msgid "invalid 'col' specification"
-msgstr "неправильное указание 'col'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ 'col'"
 
 msgid "'row' can only be a range of existing rows"
-msgstr "'row' может быть только рангом из существующих строк"
+msgstr "'row' п╪п╬п╤п╣я┌ п╠я▀я┌я▄ я┌п╬п╩я▄п╨п╬ я─п╟п╫пЁп╬п╪ п╦п╥ я│я┐я┴п╣я│я┌п╡я┐я▌я┴п╦я┘ я│я┌я─п╬п╨"
 
 msgid "invalid 'row' specification"
-msgstr "неправильное указание 'row'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ 'row'"
 
 msgid "cannot specify more than one of 'side=[\"left\", \"right\"]', 'col', 'col.before', or 'col.after'"
-msgstr "не могу задать больше чем один 'side=[\"left\", \"right\"]', 'col', 'col.before', или 'col.after'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п╢п╟я┌я▄ п╠п╬п╩я▄я┬п╣ я┤п╣п╪ п╬п╢п╦п╫ 'side=[\"left\", \"right\"]', 'col', 'col.before', п╦п╩п╦ 'col.after'"
 
 msgid "must specify exactly one of 'side=[\"top\", \"bottom\"]', 'row', 'row.before', or 'row.after'"
-msgstr "надо задать в точности один из 'side=[\"top\", \"bottom\"]', 'row', 'row.before', или 'row.after'"
+msgstr "п╫п╟п╢п╬ п╥п╟п╢п╟я┌я▄ п╡ я┌п╬я┤п╫п╬я│я┌п╦ п╬п╢п╦п╫ п╦п╥ 'side=[\"top\", \"bottom\"]', 'row', 'row.before', п╦п╩п╦ 'row.after'"
 
 msgid "invalid 'n'"
-msgstr "неправильный 'n'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'n'"
 
 msgid "invalid 'f'"
-msgstr "неправильный 'f'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'f'"
 
 msgid "'gpar' element '%s' must not be length 0"
-msgstr "элемент 'gpar' '%s' не должен быть нулевой длины"
+msgstr "я█п╩п╣п╪п╣п╫я┌ 'gpar' '%s' п╫п╣ п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫я┐п╩п╣п╡п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "mixture of missing and non-missing values for %s"
-msgstr "в %s сместь пропущенных и непропущенных значений"
+msgstr "п╡ %s я│п╪п╣я│я┌я▄ п©я─п╬п©я┐я┴п╣п╫п╫я▀я┘ п╦ п╫п╣п©я─п╬п©я┐я┴п╣п╫п╫я▀я┘ п╥п╫п╟я┤п╣п╫п╦п╧"
 
 msgid "'gamma' 'gpar' element is defunct"
-msgstr "элемент 'gamma' 'gpar' больше не существует"
+msgstr "я█п╩п╣п╪п╣п╫я┌ 'gamma' 'gpar' п╠п╬п╩я▄я┬п╣ п╫п╣ я│я┐я┴п╣я│я┌п╡я┐п╣я┌"
 
 msgid "'fill' gpar list components must all be patterns"
-msgstr "компоненты списка 'gpar$fill' все должны быть паттернами"
+msgstr "п╨п╬п╪п©п╬п╫п╣п╫я┌я▀ я│п©п╦я│п╨п╟ 'gpar$fill' п╡я│п╣ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п©п╟я┌я┌п╣я─п╫п╟п╪п╦"
 
 msgid "invalid 'linemitre' value"
-msgstr "неправильное значение 'linemitre'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'linemitre'"
 
 msgid "invalid 'alpha' value"
-msgstr "неправильное значение  'alpha'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣  'alpha'"
 
 msgid "must specify only one of 'font' and 'fontface'"
-msgstr "надо задать только один из 'font' или 'fontface'"
+msgstr "п╫п╟п╢п╬ п╥п╟п╢п╟я┌я▄ я┌п╬п╩я▄п╨п╬ п╬п╢п╦п╫ п╦п╥ 'font' п╦п╩п╦ 'fontface'"
 
 msgid "invalid fontface"
-msgstr "неправильное начертание шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╫п╟я┤п╣я─я┌п╟п╫п╦п╣ я┬я─п╦я└я┌п╟"
 
 msgid "argument must be a 'gpar' object"
-msgstr "аргумент должен быть 'gpar'-объектом"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ 'gpar'-п╬п╠я┼п╣п╨я┌п╬п╪"
 
 msgid "must specify only valid 'gpar' names"
-msgstr "надо задавать только правильные имена 'gpar'"
+msgstr "п╫п╟п╢п╬ п╥п╟п╢п╟п╡п╟я┌я▄ я┌п╬п╩я▄п╨п╬ п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╦п╪п╣п╫п╟ 'gpar'"
 
 msgid "invalid display list element"
-msgstr "неправильный элемент списка изображений"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я█п╩п╣п╪п╣п╫я┌ я│п©п╦я│п╨п╟ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦п╧"
 
 msgid "one or more grobs overwritten (grab WILL not be faithful; try 'wrap.grobs = TRUE')"
-msgstr "один или больше grobs переписан (grab НЕ будет точным; попробуйте 'wrap.grobs = TRUE')"
+msgstr "п╬п╢п╦п╫ п╦п╩п╦ п╠п╬п╩я▄я┬п╣ grobs п©п╣я─п╣п©п╦я│п╟п╫ (grab п²п∙ п╠я┐п╢п╣я┌ я┌п╬я┤п╫я▀п╪; п©п╬п©я─п╬п╠я┐п╧я┌п╣ 'wrap.grobs = TRUE')"
 
 msgid "viewport overwritten (grab MAY not be faithful)"
-msgstr "оконница переписана (grab, ВОЗМОЖНО, не будет точным)"
+msgstr "п╬п╨п╬п╫п╫п╦я├п╟ п©п╣я─п╣п©п╦я│п╟п╫п╟ (grab, п▓п·п≈п°п·п√п²п·, п╫п╣ п╠я┐п╢п╣я┌ я┌п╬я┤п╫я▀п╪)"
 
 msgid "grob pushed viewports and did not pop/up them (grab MAY not be faithful)"
-msgstr "grob задвинул оконницы и не извлек/переместил вверх (grab, ВОЗМОЖНО, не будет точным)"
+msgstr "grob п╥п╟п╢п╡п╦п╫я┐п╩ п╬п╨п╬п╫п╫п╦я├я▀ п╦ п╫п╣ п╦п╥п╡п╩п╣п╨/п©п╣я─п╣п╪п╣я│я┌п╦п╩ п╡п╡п╣я─я┘ (grab, п▓п·п≈п°п·п√п²п·, п╫п╣ п╠я┐п╢п╣я┌ я┌п╬я┤п╫я▀п╪)"
 
 msgid "only valid to push viewports"
-msgstr "правильно только для задвигания оконниц"
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ п╢п╩я▐ п╥п╟п╢п╡п╦пЁп╟п╫п╦я▐ п╬п╨п╬п╫п╫п╦я├"
 
 msgid "must specify at least one viewport"
-msgstr "надо определить по крайней мере одну оконницу"
+msgstr "п╫п╟п╢п╬ п╬п©я─п╣п╢п╣п╩п╦я┌я▄ п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ п╬п╢п╫я┐ п╬п╨п╬п╫п╫п╦я├я┐"
 
 msgid "Down viewport failed to record on display list"
-msgstr "Нижняя оконница не записана в список изображений"
+msgstr "п²п╦п╤п╫я▐я▐ п╬п╨п╬п╫п╫п╦я├п╟ п╫п╣ п╥п╟п©п╦я│п╟п╫п╟ п╡ я│п©п╦я│п╬п╨ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦п╧"
 
 msgid "Down viewport incorrectly recorded on display list"
-msgstr "Нижняя оконница неправильно записана в список изображений"
+msgstr "п²п╦п╤п╫я▐я▐ п╬п╨п╬п╫п╫п╦я├п╟ п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬ п╥п╟п©п╦я│п╟п╫п╟ п╡ я│п©п╦я│п╬п╨ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦п╧"
 
 msgid "must pop at least one viewport"
-msgstr "нужно извлечь как минимум одну оконницу"
+msgstr "п╫я┐п╤п╫п╬ п╦п╥п╡п╩п╣я┤я▄ п╨п╟п╨ п╪п╦п╫п╦п╪я┐п╪ п╬п╢п╫я┐ п╬п╨п╬п╫п╫п╦я├я┐"
 
 msgid "must navigate up at least one viewport"
-msgstr "нужно управлять как минимум одной оконницей"
+msgstr "п╫я┐п╤п╫п╬ я┐п©я─п╟п╡п╩я▐я┌я▄ п╨п╟п╨ п╪п╦п╫п╦п╪я┐п╪ п╬п╢п╫п╬п╧ п╬п╨п╬п╫п╫п╦я├п╣п╧"
 
 msgid "Invalid number of generations"
-msgstr "Неправильное количество генераций"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╨п╬п╩п╦я┤п╣я│я┌п╡п╬ пЁп╣п╫п╣я─п╟я├п╦п╧"
 
 msgid "Invalid 'clearGroups' argument"
-msgstr "Неправильный аргумент 'clearGroups'"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'clearGroups'"
 
 msgid "invalid object inserted on the display list"
-msgstr "неправильный объект вставлен в список изображений"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╬п╠я┼п╣п╨я┌ п╡я│я┌п╟п╡п╩п╣п╫ п╡ я│п©п╦я│п╬п╨ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦п╧"
 
 msgid "invalid modification of the display list"
-msgstr "неправильное изменение в списке изображений"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╥п╪п╣п╫п╣п╫п╦п╣ п╡ я│п©п╦я│п╨п╣ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦п╧"
 
 msgid "'expr' must return a grob or gList"
-msgstr "'expr' должен вернуть grob или gList"
+msgstr "'expr' п╢п╬п╩п╤п╣п╫ п╡п╣я─п╫я┐я┌я▄ grob п╦п╩п╦ gList"
 
 msgid "invalid 'grob' argument"
-msgstr "неправильный аргумент 'grob'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'grob'"
 
 msgid "invalid 'vp' slot"
-msgstr "неправильный слот 'vp'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я│п╩п╬я┌ 'vp'"
 
 msgid "invalid 'gp' slot"
-msgstr "неправильный слот 'gp'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я│п╩п╬я┌ 'gp'"
 
 msgid "invalid 'grob' class"
-msgstr "неправильный класс 'grob'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╨п╩п╟я│я│ 'grob'"
 
 msgid "a 'grob' path must contain at least one 'grob' name"
-msgstr "путь к 'grob' должен содержать по крайней мере одно 'grob'-имя"
+msgstr "п©я┐я┌я▄ п╨ 'grob' п╢п╬п╩п╤п╣п╫ я│п╬п╢п╣я─п╤п╟я┌я▄ п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ п╬п╢п╫п╬ 'grob'-п╦п╪я▐"
 
 msgid "unable to coerce to \"gList\""
-msgstr "не могу преобразовать в \"gList\""
+msgstr "п╫п╣ п╪п╬пЁя┐ п©я─п╣п╬п╠я─п╟п╥п╬п╡п╟я┌я▄ п╡ \"gList\""
 
 msgid "only 'grobs' allowed in \"gList\""
-msgstr "только 'grobs' разрешены в \"gList\""
+msgstr "я┌п╬п╩я▄п╨п╬ 'grobs' я─п╟п╥я─п╣я┬п╣п╫я▀ п╡ \"gList\""
 
 msgid "invalid element to add to \"gList\""
-msgstr "неправильный элемент для добавки в \"gList\""
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я█п╩п╣п╪п╣п╫я┌ п╢п╩я▐ п╢п╬п╠п╟п╡п╨п╦ п╡ \"gList\""
 
 msgid "can only set 'children' for a \"gTree\""
-msgstr "могу только определить 'children' для \"gTree\""
+msgstr "п╪п╬пЁя┐ я┌п╬п╩я▄п╨п╬ п╬п©я─п╣п╢п╣п╩п╦я┌я▄ 'children' п╢п╩я▐ \"gTree\""
 
 msgid "'children' must be a \"gList\""
-msgstr "'children' должны быть \"gList\""
+msgstr "'children' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ \"gList\""
 
 msgid "it is only valid to get 'children' from a \"gTree\""
-msgstr "правильно только получать 'children' из \"gTree\""
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ п©п╬п╩я┐я┤п╟я┌я▄ 'children' п╦п╥ \"gTree\""
 
 msgid "invalid \"gTree\" class"
-msgstr "неправильный класс \"gTree\""
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╨п╩п╟я│я│ \"gTree\""
 
 msgid "'allDevices' not yet implemented"
-msgstr "'allDevices' еще не разработано"
+msgstr "'allDevices' п╣я┴п╣ п╫п╣ я─п╟п╥я─п╟п╠п╬я┌п╟п╫п╬"
 
 msgid "invalid 'gPath'"
-msgstr "неправильный 'gPath'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'gPath'"
 
 msgid "invalid 'grep' value"
-msgstr "неправильное значение 'grep'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'grep'"
 
 msgid "it is only valid to get a child from a \"gTree\""
-msgstr "правильно только получать child из \"gTree\""
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ п©п╬п╩я┐я┤п╟я┌я▄ child п╦п╥ \"gTree\""
 
 msgid "'gPath' does not specify a valid child"
-msgstr "'gPath' не определяет правильного 'child'"
+msgstr "'gPath' п╫п╣ п╬п©я─п╣п╢п╣п╩я▐п╣я┌ п©я─п╟п╡п╦п╩я▄п╫п╬пЁп╬ 'child'"
 
 msgid "it is only valid to set a child of a \"gTree\""
-msgstr "правильно только устанавливать child для \"gTree\""
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я┌я▄ child п╢п╩я▐ \"gTree\""
 
 msgid "it is only valid to set a 'grob' as child of a \"gTree\""
-msgstr "правильно только устанавливать 'grob' в качестве child для \"gTree\""
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я┌я▄ 'grob' п╡ п╨п╟я┤п╣я│я┌п╡п╣ child п╢п╩я▐ \"gTree\""
 
 msgid "New 'grob' name (%s) does not match 'gPath' (%s)"
-msgstr "Новое имя 'grob' (%s) не соответствует 'gPath' (%s)"
+msgstr "п²п╬п╡п╬п╣ п╦п╪я▐ 'grob' (%s) п╫п╣ я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐п╣я┌ 'gPath' (%s)"
 
 msgid "it is only valid to add a 'grob' to a \"gTree\""
-msgstr "правильно только добавлять 'grob' к \"gTree\""
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ п╢п╬п╠п╟п╡п╩я▐я┌я▄ 'grob' п╨ \"gTree\""
 
 msgid "it is only valid to add a child to a \"gTree\""
-msgstr "правильно только добавлять child к \"gTree\""
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ п╢п╬п╠п╟п╡п╩я▐я┌я▄ child п╨ \"gTree\""
 
 msgid "'gPath' (%s) not found"
-msgstr "'gPath' (%s) не найден"
+msgstr "'gPath' (%s) п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "it is only valid to remove a child from a \"gTree\""
-msgstr "правильно только удалять child из \"gTree\""
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ я┐п╢п╟п╩я▐я┌я▄ child п╦п╥ \"gTree\""
 
 msgid "it is only valid to edit a child of a \"gTree\""
-msgstr "правильно только редактировать child из \"gTree\""
+msgstr "п©я─п╟п╡п╦п╩я▄п╫п╬ я┌п╬п╩я▄п╨п╬ я─п╣п╢п╟п╨я┌п╦я─п╬п╡п╟я┌я▄ child п╦п╥ \"gTree\""
 
 msgid "it is invalid to directly edit the 'children' or 'childrenOrder' slot"
-msgstr "неправильно напрямую редактировать 'children' или 'childrenOrder' слот"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬ п╫п╟п©я─я▐п╪я┐я▌ я─п╣п╢п╟п╨я┌п╦я─п╬п╡п╟я┌я▄ 'children' п╦п╩п╦ 'childrenOrder' я│п╩п╬я┌"
 
 msgid "invalid 'result'"
-msgstr "неправильный 'result'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'result'"
 
 msgid "the new 'grob' must have the same name as the old 'grob'"
-msgstr "новый 'grob' должен иметь то же имя, что и старый 'grob'"
+msgstr "п╫п╬п╡я▀п╧ 'grob' п╢п╬п╩п╤п╣п╫ п╦п╪п╣я┌я▄ я┌п╬ п╤п╣ п╦п╪я▐, я┤я┌п╬ п╦ я│я┌п╟я─я▀п╧ 'grob'"
 
 msgid "slot '%s' not found"
-msgstr "слот '%s' не найден"
+msgstr "я│п╩п╬я┌ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "gPath (%s) not found"
-msgstr "gPath (%s) не найден"
+msgstr "gPath (%s) п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "grob '%s' not found"
-msgstr "grob '%s' не найден"
+msgstr "grob '%s' п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "Invalid force target"
-msgstr "Неправильная прямая цель"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п©я─я▐п╪п╟я▐ я├п╣п╩я▄"
 
 msgid "Invalid revert target"
-msgstr "Неправильная обратная цель"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╬п╠я─п╟я┌п╫п╟я▐ я├п╣п╩я▄"
 
 msgid "can only reorder 'children' for a \"gTree\""
-msgstr "могу только переопределить 'children' для \"gTree\""
+msgstr "п╪п╬пЁя┐ я┌п╬п╩я▄п╨п╬ п©п╣я─п╣п╬п©я─п╣п╢п╣п╩п╦я┌я▄ 'children' п╢п╩я▐ \"gTree\""
 
 msgid "Invalid 'order'"
-msgstr "Неправильный 'order'"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'order'"
 
 msgid "Group definition failed"
-msgstr "Не удалось задать группу"
+msgstr "п²п╣ я┐п╢п╟п╩п╬я│я▄ п╥п╟п╢п╟я┌я▄ пЁя─я┐п©п©я┐"
 
 msgid "Invalid source"
-msgstr "Неправильный источник"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╦я│я┌п╬я┤п╫п╦п╨"
 
 msgid "Invalid destination"
-msgstr "Неправильное назначение"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╫п╟п╥п╫п╟я┤п╣п╫п╦п╣"
 
 msgid "Unknown group:"
-msgstr "Неизвестная группа:"
+msgstr "п²п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ пЁя─я┐п©п©п╟:"
 
 msgid "Invalid transform (nothing drawn)"
-msgstr "Неправильное преобразование (ничего не нарисовано)"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п©я─п╣п╬п╠я─п╟п╥п╬п╡п╟п╫п╦п╣ (п╫п╦я┤п╣пЁп╬ п╫п╣ п╫п╟я─п╦я│п╬п╡п╟п╫п╬)"
 
 msgid "Invalid transform"
-msgstr "Неверное преобразование"
+msgstr "п²п╣п╡п╣я─п╫п╬п╣ п©я─п╣п╬п╠я─п╟п╥п╬п╡п╟п╫п╦п╣"
 
 msgid "'l' must be a layout"
-msgstr "'l' должен быть эскизом"
+msgstr "'l' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я█я│п╨п╦п╥п╬п╪"
 
 msgid "'pch' and 'labels' not the same length"
-msgstr "'pch' и 'labels' разной длины"
+msgstr "'pch' п╦ 'labels' я─п╟п╥п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "'hgap' must be single unit"
-msgstr "'hgap' должен быть одиночной единицей"
+msgstr "'hgap' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╢п╦п╫п╬я┤п╫п╬п╧ п╣п╢п╦п╫п╦я├п╣п╧"
 
 msgid "'vgap' must be single unit"
-msgstr "'vgap' должен быть одиночной единицей"
+msgstr "'vgap' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╢п╦п╫п╬я┤п╫п╬п╧ п╣п╢п╦п╫п╦я├п╣п╧"
 
 msgid "'nrow' must be >= 1"
-msgstr "'nrow' должен быть >= 1"
+msgstr "'nrow' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ >= 1"
 
 msgid "'ncol' must be >= 1"
-msgstr "'ncol' должен быть >= 1"
+msgstr "'ncol' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ >= 1"
 
 msgid "nrow * ncol < #{legend labels}"
 msgstr "nrow * ncol < #{legend labels}"
 
 msgid "invalid justification"
-msgstr "неправильное выравнивание"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╡я▀я─п╟п╡п╫п╦п╡п╟п╫п╦п╣"
 
 msgid "invalid horizontal justification"
-msgstr "неправильное горизонтальное выравнивание"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ пЁп╬я─п╦п╥п╬п╫я┌п╟п╩я▄п╫п╬п╣ п╡я▀я─п╟п╡п╫п╦п╡п╟п╫п╦п╣"
 
 msgid "invalid vertical justification"
-msgstr "неправильное вертикальное выравнивание"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╡п╣я─я┌п╦п╨п╟п╩я▄п╫п╬п╣ п╡я▀я─п╟п╡п╫п╦п╡п╟п╫п╦п╣"
 
 msgid "'respect' must be logical or an 'nrow' by 'ncol' matrix"
-msgstr "'respect' должен быть логическим или матрицей 'nrow' x 'ncol'"
+msgstr "'respect' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╩п╬пЁп╦я┤п╣я│п╨п╦п╪ п╦п╩п╦ п╪п╟я┌я─п╦я├п╣п╧ 'nrow' x 'ncol'"
 
 msgid "invalid 'print' argument"
-msgstr "неправильный аргумент 'print'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'print'"
 
 msgid "invalid object in 'listing'"
-msgstr "неправильный объект в 'listing'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╬п╠я┼п╣п╨я┌ п╡ 'listing'"
 
 msgid "invalid listing"
-msgstr "неправильный 'listing'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'listing'"
 
 msgid "invalid 'listing'"
-msgstr "неправильный список"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я│п©п╦я│п╬п╨"
 
 msgid "Only a grob can be converted to a mask"
-msgstr "Только 'grob' можно преобразовать в маску"
+msgstr "п╒п╬п╩я▄п╨п╬ 'grob' п╪п╬п╤п╫п╬ п©я─п╣п╬п╠я─п╟п╥п╬п╡п╟я┌я▄ п╡ п╪п╟я│п╨я┐"
 
 msgid "invalid 'origin'"
-msgstr "неправильный 'origin'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'origin'"
 
 msgid "Only a grob can be converted to a path"
-msgstr "Только 'grob' можно преобразовать в контур"
+msgstr "п╒п╬п╩я▄п╨п╬ 'grob' п╪п╬п╤п╫п╬ п©я─п╣п╬п╠я─п╟п╥п╬п╡п╟я┌я▄ п╡ п╨п╬п╫я┌я┐я─"
 
 msgid "colours and stops must be at least length 1"
-msgstr "'colours' и 'stops' должны быть длины 1 или больше"
+msgstr "'colours' п╦ 'stops' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╢п╩п╦п╫я▀ 1 п╦п╩п╦ п╠п╬п╩я▄я┬п╣"
 
 msgid "x1, y1, x2, and y2 must all be length 1"
-msgstr "x1, y1, x2 и y2 все должны быть длины 1"
+msgstr "x1, y1, x2 п╦ y2 п╡я│п╣ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╢п╩п╦п╫я▀ 1"
 
 msgid "cx1, cy1, cx2, cy2, r1, and r2 must all be length 1"
-msgstr "cx1, cy1, cx2 и cy2 все должны быть длины 1"
+msgstr "cx1, cy1, cx2 п╦ cy2 п╡я│п╣ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╢п╩п╦п╫я▀ 1"
 
 msgid "x, y, width, and height must all be length 1"
-msgstr "'x', 'y', 'width', и 'height' должны иметь длину 1"
+msgstr "'x', 'y', 'width', п╦ 'height' п╢п╬п╩п╤п╫я▀ п╦п╪п╣я┌я▄ п╢п╩п╦п╫я┐ 1"
 
 msgid "Pattern must be based on grob"
-msgstr "Паттерн должен основываться на grob"
+msgstr "п÷п╟я┌я┌п╣я─п╫ п╢п╬п╩п╤п╣п╫ п╬я│п╫п╬п╡я▀п╡п╟я┌я▄я│я▐ п╫п╟ grob"
 
 msgid "Missing pattern fill has been set to transparent"
-msgstr "Пропущенный паттерн заливки определен как прозрачный"
+msgstr "п÷я─п╬п©я┐я┴п╣п╫п╫я▀п╧ п©п╟я┌я┌п╣я─п╫ п╥п╟п╩п╦п╡п╨п╦ п╬п©я─п╣п╢п╣п╩п╣п╫ п╨п╟п╨ п©я─п╬п╥я─п╟я┤п╫я▀п╧"
 
 msgid ""
 "grob drawing produces more shapes than grob coords\n"
 "(recycling coords)"
 msgstr ""
-"рисование данного 'grob' дало больше фигур, чем дано координат\n"
-"(рециркулирую координаты)"
+"я─п╦я│п╬п╡п╟п╫п╦п╣ п╢п╟п╫п╫п╬пЁп╬ 'grob' п╢п╟п╩п╬ п╠п╬п╩я▄я┬п╣ я└п╦пЁя┐я─, я┤п╣п╪ п╢п╟п╫п╬ п╨п╬п╬я─п╢п╦п╫п╟я┌\n"
+"(я─п╣я├п╦я─п╨я┐п╩п╦я─я┐я▌ п╨п╬п╬я─п╢п╦п╫п╟я┌я▀)"
 
 msgid "Pattern fill applied to object with no inside"
-msgstr "Заливка паттерном применена к объекту без внутренностей"
+msgstr "п≈п╟п╩п╦п╡п╨п╟ п©п╟я┌я┌п╣я─п╫п╬п╪ п©я─п╦п╪п╣п╫п╣п╫п╟ п╨ п╬п╠я┼п╣п╨я┌я┐ п╠п╣п╥ п╡п╫я┐я┌я─п╣п╫п╫п╬я│я┌п╣п╧"
 
 msgid "'length' must be a 'unit' object"
-msgstr "'length' должен быть объектом-единицей"
+msgstr "'length' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╠я┼п╣п╨я┌п╬п╪-п╣п╢п╦п╫п╦я├п╣п╧"
 
 msgid "invalid 'ends' or 'type' argument"
-msgstr "неправильные аргументы 'ends' или 'type'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ 'ends' п╦п╩п╦ 'type'"
 
 msgid "'x' and 'y' must be units"
-msgstr "'x' и 'y' должен быть единицами"
+msgstr "'x' п╦ 'y' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦"
 
 msgid "'x' and 'y' must have length 1"
-msgstr "'x' и 'y' должны иметь длину 1"
+msgstr "'x' п╦ 'y' п╢п╬п╩п╤п╫я▀ п╦п╪п╣я┌я▄ п╢п╩п╦п╫я┐ 1"
 
 msgid "invalid 'arrow' argument"
-msgstr "неправильный аргумент 'arrow'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'arrow'"
 
 msgid "it is invalid to specify both 'id' and 'id.lengths'"
-msgstr "нельзя устанавливать одновременно и 'id', и 'id.lengths'"
+msgstr "п╫п╣п╩я▄п╥я▐ я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я┌я▄ п╬п╢п╫п╬п╡я─п╣п╪п╣п╫п╫п╬ п╦ 'id', п╦ 'id.lengths'"
 
 msgid "'x' and 'y' must be same length"
-msgstr "'x' и 'y' должны быть одной длины"
+msgstr "'x' п╦ 'y' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╬п╢п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "'x' and 'y' and 'id' must all be same length"
-msgstr "'x' и 'y' и 'id' должны быть одной длины"
+msgstr "'x' п╦ 'y' п╦ 'id' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╬п╢п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "'x' and 'y' and 'id.lengths' must specify same overall length"
-msgstr "'x' и 'y' и 'id.lenghts' должны определять одну и ту же общую длину"
+msgstr "'x' п╦ 'y' п╦ 'id.lenghts' п╢п╬п╩п╤п╫я▀ п╬п©я─п╣п╢п╣п╩я▐я┌я▄ п╬п╢п╫я┐ п╦ я┌я┐ п╤п╣ п╬п╠я┴я┐я▌ п╢п╩п╦п╫я┐"
 
 msgid "'x0', 'y0', 'x1', and 'y1' must be units"
-msgstr "'x0', 'y0', 'x1', и 'y1' должны быть единицами"
+msgstr "'x0', 'y0', 'x1', п╦ 'y1' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦"
 
 msgid "'x' and 'y' must be units or NULL"
-msgstr "'x' и 'y' должны быть единицами или NULL"
+msgstr "'x' п╦ 'y' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦ п╦п╩п╦ NULL"
 
 msgid "corrupt 'arrows' object"
-msgstr "поврежденный объект 'arrows'"
+msgstr "п©п╬п╡я─п╣п╤п╢п╣п╫п╫я▀п╧ п╬п╠я┼п╣п╨я┌ 'arrows'"
 
 msgid "'x' and 'y' and 'pathId.lengths' must specify same overall length"
-msgstr "'x', 'y' и 'pathId.lengths' должны определять одну и ту же общую длину"
+msgstr "'x', 'y' п╦ 'pathId.lengths' п╢п╬п╩п╤п╫я▀ п╬п©я─п╣п╢п╣п╩я▐я┌я▄ п╬п╢п╫я┐ п╦ я┌я┐ п╤п╣ п╬п╠я┴я┐я▌ п╢п╩п╦п╫я┐"
 
 msgid "x and y must be units"
-msgstr "x и y должны быть единицами"
+msgstr "x п╦ y п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦"
 
 msgid "must have exactly 4 control points"
-msgstr "должно быть ровно четыре контрольные точки"
+msgstr "п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ я─п╬п╡п╫п╬ я┤п╣я┌я▀я─п╣ п╨п╬п╫я┌я─п╬п╩я▄п╫я▀п╣ я┌п╬я┤п╨п╦"
 
 msgid "must have exactly 4 control points per Bezier curve"
-msgstr "для кривой Безье должно быть в точности четыре контрольные точки"
+msgstr "п╢п╩я▐ п╨я─п╦п╡п╬п╧ п▒п╣п╥я▄п╣ п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╡ я┌п╬я┤п╫п╬я│я┌п╦ я┤п╣я┌я▀я─п╣ п╨п╬п╫я┌я─п╬п╩я▄п╫я▀п╣ я┌п╬я┤п╨п╦"
 
 msgid "'x', 'y', and 'r' must be units"
-msgstr "'x', 'y', и 'r' должны быть единицами"
+msgstr "'x', 'y', п╦ 'r' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦"
 
 msgid "'x', 'y', 'width', and 'height' must be units"
-msgstr "'x', 'y', 'width', и 'height' должны быть единицами"
+msgstr "'x', 'y', 'width', п╦ 'height' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦"
 
 msgid "invalid 'rot' value"
-msgstr "неправильное значение 'rot'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'rot'"
 
 msgid "zero-length 'pch'"
-msgstr "'pch' нулевой длины"
+msgstr "'pch' п╫я┐п╩п╣п╡п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "'x', 'y' and 'size' must be units"
-msgstr "'x', 'y' и 'size' должны быть единицами"
+msgstr "'x', 'y' п╦ 'size' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦"
 
 msgid "'x' and 'y' must be 'unit' objects and have the same length"
-msgstr "'x' и 'y'  должны быть единицами и иметь одну длину"
+msgstr "'x' п╦ 'y'  п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦ п╦ п╦п╪п╣я┌я▄ п╬п╢п╫я┐ п╢п╩п╦п╫я┐"
 
 msgid "'x', 'y', 'width', and 'height' must all be units of length 1"
-msgstr "'x', 'y', 'width', и 'height' -- все должны быть единицами длиной 1"
+msgstr "'x', 'y', 'width', п╦ 'height' -- п╡я│п╣ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦ п╢п╩п╦п╫п╬п╧ 1"
 
 msgid "'x' and 'y' must all be units of length 1"
-msgstr "'x' и 'y' должны быть выражены в единицах единичной длины"
+msgstr "'x' п╦ 'y' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╡я▀я─п╟п╤п╣п╫я▀ п╡ п╣п╢п╦п╫п╦я├п╟я┘ п╣п╢п╦п╫п╦я┤п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "'r' must be a 'unit' object"
-msgstr "'r' должен быть объектом-единицей"
+msgstr "'r' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╠я┼п╣п╨я┌п╬п╪-п╣п╢п╦п╫п╦я├п╣п╧"
 
 msgid "'x', 'y', 'width', and 'height' must have length 1"
-msgstr "'x', 'y', 'width', и 'height' должны иметь длину 1"
+msgstr "'x', 'y', 'width', п╦ 'height' п╢п╬п╩п╤п╫я▀ п╦п╪п╣я┌я▄ п╢п╩п╦п╫я┐ 1"
 
 msgid "Invalid glyph info"
-msgstr "Неверная информация о глифе"
+msgstr "п²п╣п╡п╣я─п╫п╟я▐ п╦п╫я└п╬я─п╪п╟я├п╦я▐ п╬ пЁп╩п╦я└п╣"
 
 msgid "'x' and 'y' must have length > 0"
-msgstr "'x' и 'y' должны иметь длину > 0"
+msgstr "'x' п╦ 'y' п╢п╬п╩п╤п╫я▀ п╦п╪п╣я┌я▄ п╢п╩п╦п╫я┐ > 0"
 
 msgid "'hjust' and 'vjust' must be glyphJust() values"
-msgstr "'hjust' и 'vjust' должны быть значениями glyphJust()"
+msgstr "'hjust' п╦ 'vjust' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╥п╫п╟я┤п╣п╫п╦я▐п╪п╦ glyphJust()"
 
 msgid "'hjust' and 'vjust' must have length 1"
-msgstr "'hjust' и 'vjust' должны иметь длину 1"
+msgstr "'hjust' п╦ 'vjust' п╢п╬п╩п╤п╫я▀ п╦п╪п╣я┌я▄ п╢п╩п╦п╫я┐ 1"
 
 msgid "Unknown width; using first width"
-msgstr "Неизвестная ширина; использую первую ширину"
+msgstr "п²п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ я┬п╦я─п╦п╫п╟; п╦я│п©п╬п╩я▄п╥я┐я▌ п©п╣я─п╡я┐я▌ я┬п╦я─п╦п╫я┐"
 
 msgid "Unknown anchor; using left justification"
-msgstr "Неизвестный якорь; использую горизонтальное выравнивание"
+msgstr "п²п╣п╦п╥п╡п╣я│я┌п╫я▀п╧ я▐п╨п╬я─я▄; п╦я│п©п╬п╩я▄п╥я┐я▌ пЁп╬я─п╦п╥п╬п╫я┌п╟п╩я▄п╫п╬п╣ п╡я▀я─п╟п╡п╫п╦п╡п╟п╫п╦п╣"
 
 msgid "Unknown height; using first height"
-msgstr "Неизвестная высота; использую первую высоту"
+msgstr "п²п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ п╡я▀я│п╬я┌п╟; п╦я│п©п╬п╩я▄п╥я┐я▌ п©п╣я─п╡я┐я▌ п╡я▀я│п╬я┌я┐"
 
 msgid "Unknown anchor; using bottom justification"
-msgstr "Неизвестный якорь; использую выравнивание по низу"
+msgstr "п²п╣п╦п╥п╡п╣я│я┌п╫я▀п╧ я▐п╨п╬я─я▄; п╦я│п©п╬п╩я▄п╥я┐я▌ п╡я▀я─п╟п╡п╫п╦п╡п╟п╫п╦п╣ п©п╬ п╫п╦п╥я┐"
 
 msgid "'x' and 'units' must have length > 0"
-msgstr "'x' и 'units' должен иметь длину > 0"
+msgstr "'x' п╦ 'units' п╢п╬п╩п╤п╣п╫ п╦п╪п╣я┌я▄ п╢п╩п╦п╫я┐ > 0"
 
 msgid "invalid 'axis' or 'type'"
-msgstr "неправильный 'axis' или 'type'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'axis' п╦п╩п╦ 'type'"
 
 msgid "'x' and 'y' must be units and 'device' must be logical"
-msgstr "'x' и 'y'  должны быть единицами, а 'device' должен быть логическим"
+msgstr "'x' п╦ 'y'  п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦, п╟ 'device' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╩п╬пЁп╦я┤п╣я│п╨п╦п╪"
 
 msgid "'w' and 'h' must be units and 'device' must be logical"
-msgstr "'w' и 'h'  должны быть единицами, а 'device' должен быть логическим"
+msgstr "'w' п╦ 'h'  п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦, п╟ 'device' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╩п╬пЁп╦я┤п╣я│п╨п╦п╪"
 
 msgid "Not a unit object"
-msgstr "Неправильный единичный объект"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╣п╢п╦п╫п╦я┤п╫я▀п╧ п╬п╠я┼п╣п╨я┌"
 
 msgid "'Summary' function '%s' not meaningful for units"
-msgstr "Функция 'Summary' '%s' не имеет значения для единиц"
+msgstr "п╓я┐п╫п╨я├п╦я▐ 'Summary' '%s' п╫п╣ п╦п╪п╣п╣я┌ п╥п╫п╟я┤п╣п╫п╦я▐ п╢п╩я▐ п╣п╢п╦п╫п╦я├"
 
 msgid "operator '%s' not meaningful for units"
-msgstr "оператор '%s' не имеет значения для единиц"
+msgstr "п╬п©п╣я─п╟я┌п╬я─ '%s' п╫п╣ п╦п╪п╣п╣я┌ п╥п╫п╟я┤п╣п╫п╦я▐ п╢п╩я▐ п╣п╢п╦п╫п╦я├"
 
 msgid "'*' or '/' cannot be used as a unary operator"
-msgstr "'*' и '/' нельзя использовать как односторонний оператор"
+msgstr "'*' п╦ '/' п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╨п╟п╨ п╬п╢п╫п╬я│я┌п╬я─п╬п╫п╫п╦п╧ п╬п©п╣я─п╟я┌п╬я─"
 
 msgid "only one operand may be a unit"
-msgstr "только один операнд может быть единицей"
+msgstr "я┌п╬п╩я▄п╨п╬ п╬п╢п╦п╫ п╬п©п╣я─п╟п╫п╢ п╪п╬п╤п╣я┌ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╣п╧"
 
 msgid "non-unit operand must be numeric"
-msgstr "операнды-не-единицы должны быть числовыми"
+msgstr "п╬п©п╣я─п╟п╫п╢я▀-п╫п╣-п╣п╢п╦п╫п╦я├я▀ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪п╦"
 
 msgid "can't divide with a unit"
-msgstr "не могу разделить с единицей"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╢п╣п╩п╦я┌я▄ я│ п╣п╢п╦п╫п╦я├п╣п╧"
 
 msgid "both operands must be units"
-msgstr "оба операнда должны быть единицами"
+msgstr "п╬п╠п╟ п╬п©п╣я─п╟п╫п╢п╟ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я├п╟п╪п╦"
 
 msgid "index out of bounds (\"unit\" subsetting)"
-msgstr "индекс за пределами (подмножество единиц)"
+msgstr "п╦п╫п╢п╣п╨я│ п╥п╟ п©я─п╣п╢п╣п╩п╟п╪п╦ (п©п╬п╢п╪п╫п╬п╤п╣я│я┌п╡п╬ п╣п╢п╦п╫п╦я├)"
 
 msgid "Cannot create zero-length unit vector (\"unit\" subsetting)"
-msgstr "Не могу создать единичный вектор нулевой длины (подмножество единиц)"
+msgstr "п²п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п╣п╢п╦п╫п╦я┤п╫я▀п╧ п╡п╣п╨я┌п╬я─ п╫я┐п╩п╣п╡п╬п╧ п╢п╩п╦п╫я▀ (п©п╬п╢п╪п╫п╬п╤п╣я│я┌п╡п╬ п╣п╢п╦п╫п╦я├)"
 
 msgid "index must be of length 1"
-msgstr "индекс должен быть единичной длины"
+msgstr "п╦п╫п╢п╣п╨я│ п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я┤п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "replacement must be of length 1"
-msgstr "замена должна быть нулевой длины"
+msgstr "п╥п╟п╪п╣п╫п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ п╫я┐п╩п╣п╡п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "invalid 'theta'"
-msgstr "неправильная theta"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ theta"
 
 msgid "'range' must be numeric"
-msgstr "'range' должен быть числовым"
+msgstr "'range' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪"
 
 msgid "invalid 'gp' value"
-msgstr "неправильное значение 'gp'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'gp'"
 
 msgid "invalid 'clip' value"
-msgstr "неправильное значение 'clip'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'clip'"
 
 msgid "invalid 'mask' value"
-msgstr "неправильное значение 'mask'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'mask'"
 
 msgid "invalid 'xscale' in viewport"
-msgstr "неправильное 'xscale' в оконнице"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ 'xscale' п╡ п╬п╨п╬п╫п╫п╦я├п╣"
 
 msgid "invalid 'yscale' in viewport"
-msgstr "неправильное 'yscale' в оконнице"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ 'yscale' п╡ п╬п╨п╬п╫п╫п╦я├п╣"
 
 msgid "invalid 'angle' in viewport"
-msgstr "неправильное 'angle' в оконнице"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ 'angle' п╡ п╬п╨п╬п╫п╫п╦я├п╣"
 
 msgid "invalid 'layout' in viewport"
-msgstr "неправильное 'layout' в оконнице"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ 'layout' п╡ п╬п╨п╬п╫п╫п╦я├п╣"
 
 msgid "invalid 'layout.pos.row' in viewport"
-msgstr "неправильное 'layout.pos.row' в оконнице"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ 'layout.pos.row' п╡ п╬п╨п╬п╫п╫п╦я├п╣"
 
 msgid "invalid 'layout.pos.col' in viewport"
-msgstr "неправильное 'layout.pos.col' в оконнице"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ 'layout.pos.col' п╡ п╬п╨п╬п╫п╫п╦я├п╣"
 
 msgid "only viewports allowed in 'vpList'"
-msgstr "только оконницы разрешены в 'vpList'"
+msgstr "я┌п╬п╩я▄п╨п╬ п╬п╨п╬п╫п╫п╦я├я▀ я─п╟п╥я─п╣я┬п╣п╫я▀ п╡ 'vpList'"
 
 msgid "only viewports allowed in 'vpStack'"
-msgstr "только оконницы разрешены в 'vpStack'"
+msgstr "я┌п╬п╩я▄п╨п╬ п╬п╨п╬п╫п╫п╦я├я▀ я─п╟п╥я─п╣я┬п╣п╫я▀ п╡ 'vpStack'"
 
 msgid "'parent' must be a viewport and 'children' must be a 'vpList' in 'vpTree'"
-msgstr "'parent' должен быть оконницей и 'children' должны быть 'vpList' в 'vpTree'"
+msgstr "'parent' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╨п╬п╫п╫п╦я├п╣п╧ п╦ 'children' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ 'vpList' п╡ 'vpTree'"
 
 msgid "a viewport path must contain at least one viewport name"
-msgstr "путь к оконнице должен должен содержать по меньшей мере одно имя оконницы"
+msgstr "п©я┐я┌я▄ п╨ п╬п╨п╬п╫п╫п╦я├п╣ п╢п╬п╩п╤п╣п╫ п╢п╬п╩п╤п╣п╫ я│п╬п╢п╣я─п╤п╟я┌я▄ п©п╬ п╪п╣п╫я▄я┬п╣п╧ п╪п╣я─п╣ п╬п╢п╫п╬ п╦п╪я▐ п╬п╨п╬п╫п╫п╦я├я▀"
 
 #, fuzzy
 msgid "must specify at least one of 'xData' or 'xscale'"
-msgstr "надо задать по крайней мере одно из 'x' или 'xscale'"
+msgstr "п╫п╟п╢п╬ п╥п╟п╢п╟я┌я▄ п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ п╬п╢п╫п╬ п╦п╥ 'x' п╦п╩п╦ 'xscale'"
 
 #, fuzzy
 msgid "must specify at least one of 'yData' or 'yscale'"
-msgstr "надо задать по крайней мере одно из 'y' или 'yscale'"
+msgstr "п╫п╟п╢п╬ п╥п╟п╢п╟я┌я▄ п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ п╬п╢п╫п╬ п╦п╥ 'y' п╦п╩п╦ 'yscale'"
 
 msgid "shutting down all devices when unloading 'grid' namespace"
-msgstr "выключаю все устройства после выгрузки пространства имен 'grid'"
+msgstr "п╡я▀п╨п╩я▌я┤п╟я▌ п╡я│п╣ я┐я│я┌я─п╬п╧я│я┌п╡п╟ п©п╬я│п╩п╣ п╡я▀пЁя─я┐п╥п╨п╦ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╟ п╦п╪п╣п╫ 'grid'"
 
 msgid "invalid grob name"
 msgid_plural "invalid grob names"
-msgstr[0] "неправильное имя 'grob'"
-msgstr[1] "неправильные имена 'grob'"
-msgstr[2] "неправильные имена 'grob'"
+msgstr[0] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ 'grob'"
+msgstr[1] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╦п╪п╣п╫п╟ 'grob'"
+msgstr[2] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╦п╪п╣п╫п╟ 'grob'"
 
 msgid "invalid viewport name"
 msgid_plural "invalid viewport names"
-msgstr[0] "неправильное имя оконницы"
-msgstr[1] "неправильные имена оконниц"
-msgstr[2] "неправильные имена оконниц"
+msgstr[0] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ п╬п╨п╬п╫п╫п╦я├я▀"
+msgstr[1] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╦п╪п╣п╫п╟ п╬п╨п╬п╫п╫п╦я├"
+msgstr[2] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╦п╪п╣п╫п╟ п╬п╨п╬п╫п╫п╦я├"
 
 #~ msgid "'x' argument must be a unit object"
-#~ msgstr "аргумент 'x' должен быть объектом-единицей"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'x' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╠я┼п╣п╨я┌п╬п╪-п╣п╢п╦п╫п╦я├п╣п╧"
 
 #~ msgid "no string supplied for 'strwidth/height' unit"
-#~ msgstr "не предложено строки для единицы 'strwidth/height'"
+#~ msgstr "п╫п╣ п©я─п╣п╢п╩п╬п╤п╣п╫п╬ я│я┌я─п╬п╨п╦ п╢п╩я▐ п╣п╢п╦п╫п╦я├я▀ 'strwidth/height'"
 
 #~ msgid "no 'grob' supplied for 'grobwidth/height' unit"
-#~ msgstr "не предложено 'grob' для единицы 'grobwidth/height'"
+#~ msgstr "п╫п╣ п©я─п╣п╢п╩п╬п╤п╣п╫п╬ 'grob' п╢п╩я▐ п╣п╢п╦п╫п╦я├я▀ 'grobwidth/height'"
 
 #~ msgid "'gPath' must have depth 1 in 'grobwidth/height' units"
-#~ msgstr "'gPath' должен иметь глубину 1 в единицах 'grobwidth/height'"
+#~ msgstr "'gPath' п╢п╬п╩п╤п╣п╫ п╦п╪п╣я┌я▄ пЁп╩я┐п╠п╦п╫я┐ 1 п╡ п╣п╢п╦п╫п╦я├п╟я┘ 'grobwidth/height'"
 
 #~ msgid "non-NULL value supplied for plain unit"
-#~ msgstr "для простой единицы указано не-NULL значение"
+#~ msgstr "п╢п╩я▐ п©я─п╬я│я┌п╬п╧ п╣п╢п╦п╫п╦я├я▀ я┐п╨п╟п╥п╟п╫п╬ п╫п╣-NULL п╥п╫п╟я┤п╣п╫п╦п╣"
 
 #~ msgid "no arguments where at least one expected"
-#~ msgstr "нет аргументов, ожидается хоть один"
+#~ msgstr "п╫п╣я┌ п╟я─пЁя┐п╪п╣п╫я┌п╬п╡, п╬п╤п╦п╢п╟п╣я┌я│я▐ я┘п╬я┌я▄ п╬п╢п╦п╫"
 
 #~ msgid "Zero arguments where at least one expected"
-#~ msgstr "Нет аргументов, ожидается хоть один"
+#~ msgstr "п²п╣я┌ п╟я─пЁя┐п╪п╣п╫я┌п╬п╡, п╬п╤п╦п╢п╟п╣я┌я│я▐ я┘п╬я┌я▄ п╬п╢п╦п╫"
 
 #~ msgid "cannot mix signs of indices"
-#~ msgstr "не могу смешивать знаки индексов"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ я│п╪п╣я┬п╦п╡п╟я┌я▄ п╥п╫п╟п╨п╦ п╦п╫п╢п╣п╨я│п╬п╡"
 
 #~ msgid "index out of bounds (unit arithmetic subsetting)"
-#~ msgstr "индекс за пределами (арифметическое подмножество единиц)"
+#~ msgstr "п╦п╫п╢п╣п╨я│ п╥п╟ п©я─п╣п╢п╣п╩п╟п╪п╦ (п╟я─п╦я└п╪п╣я┌п╦я┤п╣я│п╨п╬п╣ п©п╬п╢п╪п╫п╬п╤п╣я│я┌п╡п╬ п╣п╢п╦п╫п╦я├)"
 
 #~ msgid "index out of bounds (unit list subsetting)"
-#~ msgstr "индекс за пределами (списковое подмножество единиц)"
+#~ msgstr "п╦п╫п╢п╣п╨я│ п╥п╟ п©я─п╣п╢п╣п╩п╟п╪п╦ (я│п©п╦я│п╨п╬п╡п╬п╣ п©п╬п╢п╪п╫п╬п╤п╣я│я┌п╡п╬ п╣п╢п╦п╫п╦я├)"
 
 #~ msgid "Value being assigned must be a unit"
-#~ msgstr "Присваемое значение должно быть юнитом"
+#~ msgstr "п÷я─п╦я│п╡п╟п╣п╪п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ я▌п╫п╦я┌п╬п╪"
 
 #~ msgid "it is invalid to combine 'unit' objects with other types"
-#~ msgstr "нельзя комбинировать объекты-единицы с другими типами"
+#~ msgstr "п╫п╣п╩я▄п╥я▐ п╨п╬п╪п╠п╦п╫п╦я─п╬п╡п╟я┌я▄ п╬п╠я┼п╣п╨я┌я▀-п╣п╢п╦п╫п╦я├я▀ я│ п╢я─я┐пЁп╦п╪п╦ я┌п╦п©п╟п╪п╦"
 
 #~ msgid "invalid element in the display list"
-#~ msgstr "неправильный элемент в списке изображений"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я█п╩п╣п╪п╣п╫я┌ п╡ я│п©п╦я│п╨п╣ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦п╧"
 
 #~ msgid "Nothing on the display list"
-#~ msgstr "Ничего нет в списке изображений"
+#~ msgstr "п²п╦я┤п╣пЁп╬ п╫п╣я┌ п╡ я│п©п╦я│п╨п╣ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦п╧"
 
 #~ msgid "the 'vp' argument is deprecated"
-#~ msgstr "аргумент 'vp' не одобряется"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'vp' п╫п╣ п╬п╢п╬п╠я─я▐п╣я┌я│я▐"
 
 #~ msgid "grid.grob() is deprecated; please use grob() instead"
-#~ msgstr "grid.grob() не одобряется; используйте, пожалуйста, grob()"
+#~ msgstr "grid.grob() п╫п╣ п╬п╢п╬п╠я─я▐п╣я┌я│я▐; п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣, п©п╬п╤п╟п╩я┐п╧я│я┌п╟, grob()"
 
 #~ msgid "the 'grob' argument must be a 'line.to', 'lines', or 'segments' grob"
-#~ msgstr "аргумент 'grob' должен быть 'line.to', 'lines', или 'segments' grob"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'grob' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ 'line.to', 'lines', п╦п╩п╦ 'segments' grob"
 
 #~ msgid "Cannot mix signs of indices"
-#~ msgstr "Не могу смешивать знаки индексов"
+#~ msgstr "п²п╣ п╪п╬пЁя┐ я│п╪п╣я┬п╦п╡п╟я┌я▄ п╥п╫п╟п╨п╦ п╦п╫п╢п╣п╨я│п╬п╡"
 
 #~ msgid "It is only valid to remove a child from a \"gTree\""
-#~ msgstr "Правильно лишь удалять 'child' из 'gTree'"
+#~ msgstr "п÷я─п╟п╡п╦п╩я▄п╫п╬ п╩п╦я┬я▄ я┐п╢п╟п╩я▐я┌я▄ 'child' п╦п╥ 'gTree'"
 
 #~ msgid "This function is redundant and will disappear in future versions."
-#~ msgstr "Эта функция излишняя и исчезнет в будущих версиях."
+#~ msgstr "п╜я┌п╟ я└я┐п╫п╨я├п╦я▐ п╦п╥п╩п╦я┬п╫я▐я▐ п╦ п╦я│я┤п╣п╥п╫п╣я┌ п╡ п╠я┐п╢я┐я┴п╦я┘ п╡п╣я─я│п╦я▐я┘."
 
 #~ msgid "grid.arrows() has been deprecated;  use 'arrow' arguments to line drawing functions."
-#~ msgstr "grid.arrows() не одобряется;  используйте аргументы 'arrow' для функций, рисующих линии."
+#~ msgstr "grid.arrows() п╫п╣ п╬п╢п╬п╠я─я▐п╣я┌я│я▐;  п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ 'arrow' п╢п╩я▐ я└я┐п╫п╨я├п╦п╧, я─п╦я│я┐я▌я┴п╦я┘ п╩п╦п╫п╦п╦."
 
 #~ msgid "shape must be between -1 and 1"
-#~ msgstr "форма должна быть между -1 и 1"
+#~ msgstr "я└п╬я─п╪п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ п╪п╣п╤п╢я┐ -1 п╦ 1"
 
 #~ msgid "Non-unit operand must be numeric"
-#~ msgstr "Операнды-не-единицы должны быть числовыми"
+#~ msgstr "п·п©п╣я─п╟п╫п╢я▀-п╫п╣-п╣п╢п╦п╫п╦я├я▀ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪п╦"
 
 #~ msgid "unit.rep has been deprecated in favour of a unit method for the generic rep function"
-#~ msgstr "'unit.rep' не одобряется, используйте единичный метод для общей функции 'rep'"
+#~ msgstr "'unit.rep' п╫п╣ п╬п╢п╬п╠я─я▐п╣я┌я│я▐, п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ п╣п╢п╦п╫п╦я┤п╫я▀п╧ п╪п╣я┌п╬п╢ п╢п╩я▐ п╬п╠я┴п╣п╧ я└я┐п╫п╨я├п╦п╦ 'rep'"
 
 #~ msgid "unit.length has been deprecated in favour of a unit method for the generic length function"
-#~ msgstr "'unit.length' не одобряется, используйте единичный метод для общей функции 'length'"
+#~ msgstr "'unit.length' п╫п╣ п╬п╢п╬п╠я─я▐п╣я┌я│я▐, п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ п╣п╢п╦п╫п╦я┤п╫я▀п╧ п╪п╣я┌п╬п╢ п╢п╩я▐ п╬п╠я┴п╣п╧ я└я┐п╫п╨я├п╦п╦ 'length'"
 
 #~ msgid "invalid graphics parameters"
-#~ msgstr "Неправильные графические параметры"
+#~ msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ пЁя─п╟я└п╦я┤п╣я│п╨п╦п╣ п©п╟я─п╟п╪п╣я┌я─я▀"
 
 #~ msgid "at least one of 'width' and 'height' must be specified"
-#~ msgstr "по крайней мере 'width', и 'height' должны быть определены"
+#~ msgstr "п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ 'width', п╦ 'height' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╬п©я─п╣п╢п╣п╩п╣п╫я▀"
 
 #~ msgid "Viewport '%s' was not found"
-#~ msgstr "Оконница '%s' не найдена"
+#~ msgstr "п·п╨п╬п╫п╫п╦я├п╟ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫п╟"
 
 #~ msgid "Invalid"
-#~ msgstr "Неправильный"
+#~ msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧"
 
 #~ msgid "print"
-#~ msgstr "печать"
+#~ msgstr "п©п╣я┤п╟я┌я▄"
 
 #~ msgid "argument"
-#~ msgstr "аргумент"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌"
 
 #~ msgid "'x' must be numeric"
-#~ msgstr "'x' должен быть числом"
+#~ msgstr "'x' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╪"

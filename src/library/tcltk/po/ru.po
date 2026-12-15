@@ -1,5 +1,5 @@
 # Russian translations for R
-# Русский перевод для R
+# п═я┐я│я│п╨п╦п╧ п©п╣я─п╣п╡п╬п╢ п╢п╩я▐ R
 #
 # Copyright (C) 2007 The R Foundation
 # This file is distributed under the same license as the R package.
@@ -15,40 +15,40 @@ msgstr ""
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=KOI8-R\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 1.8.7.1\n"
 
 msgid "parse error in R expression"
-msgstr "ошибка разбора выражения R"
+msgstr "п╬я┬п╦п╠п╨п╟ я─п╟п╥п╠п╬я─п╟ п╡я▀я─п╟п╤п╣п╫п╦я▐ R"
 
 msgid "tcl error.\n"
-msgstr "ошибка tcl.\n"
+msgstr "п╬я┬п╦п╠п╨п╟ tcl.\n"
 
 msgid "invalid argument"
-msgstr "неправильный аргумент"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌"
 
 msgid "no such variable"
-msgstr "нет такой переменной"
+msgstr "п╫п╣я┌ я┌п╟п╨п╬п╧ п©п╣я─п╣п╪п╣п╫п╫п╬п╧"
 
 msgid "invalid tclObj -- perhaps saved from another session?"
-msgstr "неправильный tclObj -- может быть, сохраненный в другой сессии?"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ tclObj -- п╪п╬п╤п╣я┌ п╠я▀я┌я▄, я│п╬я┘я─п╟п╫п╣п╫п╫я▀п╧ п╡ п╢я─я┐пЁп╬п╧ я│п╣я│я│п╦п╦?"
 
 msgid "argument list is too long in tcltk internal function 'callback_closure'"
-msgstr "список аргументов слишком длинен во внутренней функции tcltk 'callback_closure'"
+msgstr "я│п©п╦я│п╬п╨ п╟я─пЁя┐п╪п╣п╫я┌п╬п╡ я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╣п╫ п╡п╬ п╡п╫я┐я┌я─п╣п╫п╫п╣п╧ я└я┐п╫п╨я├п╦п╦ tcltk 'callback_closure'"
 
 msgid "argument is not of correct type"
-msgstr "аргументы неправильного типа"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌я▀ п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬пЁп╬ я┌п╦п©п╟"
 
 msgid "no DISPLAY variable so Tk is not available"
-msgstr "нет переменной DISPLAY, поэтому Tk недоступен"
+msgstr "п╫п╣я┌ п©п╣я─п╣п╪п╣п╫п╫п╬п╧ DISPLAY, п©п╬я█я┌п╬п╪я┐ Tk п╫п╣п╢п╬я│я┌я┐п©п╣п╫"
 
 msgid "Tcl is not loaded"
-msgstr "Tcl не загружен"
+msgstr "Tcl п╫п╣ п╥п╟пЁя─я┐п╤п╣п╫"
 
 msgid "Tcl is not last loaded handler"
-msgstr "Tcl не является последней загруженной инструкцией"
+msgstr "Tcl п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ п©п╬я│п╩п╣п╢п╫п╣п╧ п╥п╟пЁя─я┐п╤п╣п╫п╫п╬п╧ п╦п╫я│я┌я─я┐п╨я├п╦п╣п╧"
 
 #~ msgid "Tcl already loaded"
-#~ msgstr "Tcl уже загружен"
+#~ msgstr "Tcl я┐п╤п╣ п╥п╟пЁя─я┐п╤п╣п╫"

@@ -1,5 +1,5 @@
 # Russian translations for R
-# Русский перевод для R
+# п═я┐я│я│п╨п╦п╧ п©п╣я─п╣п╡п╬п╢ п╢п╩я▐ R
 #
 # Copyright (C) 2011 The R Foundation
 # This file is distributed under the same license as the R package.
@@ -14,80 +14,80 @@ msgstr ""
 "Language-Team: Russian <ru@li.org>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=koi8-r\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 1.8.7.1\n"
 
 #, c-format
 msgid "unable to terminate child process: %s"
-msgstr "не могу завершить дочерний процесс: %s"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п╡п╣я─я┬п╦я┌я▄ п╢п╬я┤п╣я─п╫п╦п╧ п©я─п╬я├п╣я│я│: %s"
 
 #, c-format
 msgid "unable to terminate child: %s"
-msgstr "не могу завершить дочерний процесс: %s"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п╡п╣я─я┬п╦я┌я▄ п╢п╬я┤п╣я─п╫п╦п╧ п©я─п╬я├п╣я│я│: %s"
 
 msgid "memory allocation error"
-msgstr "ошибка распределения памяти"
+msgstr "п╬я┬п╦п╠п╨п╟ я─п╟я│п©я─п╣п╢п╣п╩п╣п╫п╦я▐ п©п╟п╪я▐я┌п╦"
 
 #, c-format
 msgid "invalid '%s' argument"
-msgstr "неправильный аргумент '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ '%s'"
 
 msgid "Error while shutting down parallel: unable to terminate some child processes\n"
-msgstr "Ошибка при завершении parallel: не могу завершить некоторые дочерние процессы\n"
+msgstr "п·я┬п╦п╠п╨п╟ п©я─п╦ п╥п╟п╡п╣я─я┬п╣п╫п╦п╦ parallel: п╫п╣ п╪п╬пЁя┐ п╥п╟п╡п╣я─я┬п╦я┌я▄ п╫п╣п╨п╬я┌п╬я─я▀п╣ п╢п╬я┤п╣я─п╫п╦п╣ п©я─п╬я├п╣я│я│я▀\n"
 
 msgid "unable to create a pipe"
-msgstr "не могу создать трубу"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ я┌я─я┐п╠я┐"
 
 #, c-format
 msgid "unable to fork, possible reason: %s"
-msgstr "не могу разветвить, возможная причина: %s"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╡п╣я┌п╡п╦я┌я▄, п╡п╬п╥п╪п╬п╤п╫п╟я▐ п©я─п╦я┤п╦п╫п╟: %s"
 
 msgid "only children can send data to the master process"
-msgstr "только дочерние процессы могут посылать данные мастер-процессу"
+msgstr "я┌п╬п╩я▄п╨п╬ п╢п╬я┤п╣я─п╫п╦п╣ п©я─п╬я├п╣я│я│я▀ п╪п╬пЁя┐я┌ п©п╬я│я▀п╩п╟я┌я▄ п╢п╟п╫п╫я▀п╣ п╪п╟я│я┌п╣я─-п©я─п╬я├п╣я│я│я┐"
 
 msgid "there is no pipe to the master process"
-msgstr "нет трубы к мастер-процессу"
+msgstr "п╫п╣я┌ я┌я─я┐п╠я▀ п╨ п╪п╟я│я┌п╣я─-п©я─п╬я├п╣я│я│я┐"
 
 msgid "content to send must be RAW, use serialize() if needed"
-msgstr "посылаемый контент должен быть RAW, используйте serialize(), если надо"
+msgstr "п©п╬я│я▀п╩п╟п╣п╪я▀п╧ п╨п╬п╫я┌п╣п╫я┌ п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ RAW, п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ serialize(), п╣я│п╩п╦ п╫п╟п╢п╬"
 
 msgid "write error, closing pipe to the master"
-msgstr "ошибка записи, закрываю трубу к мастеру"
+msgstr "п╬я┬п╦п╠п╨п╟ п╥п╟п©п╦я│п╦, п╥п╟п╨я─я▀п╡п╟я▌ я┌я─я┐п╠я┐ п╨ п╪п╟я│я┌п╣я─я┐"
 
 msgid "only the master process can send data to a child process"
-msgstr "только мастер-процесс может посылать данные дочернему процессу"
+msgstr "я┌п╬п╩я▄п╨п╬ п╪п╟я│я┌п╣я─-п©я─п╬я├п╣я│я│ п╪п╬п╤п╣я┌ п©п╬я│я▀п╩п╟я┌я▄ п╢п╟п╫п╫я▀п╣ п╢п╬я┤п╣я─п╫п╣п╪я┐ п©я─п╬я├п╣я│я│я┐"
 
 #, c-format
 msgid "child %d does not exist"
-msgstr "дочерний процесс %d не существует"
+msgstr "п╢п╬я┤п╣я─п╫п╦п╧ п©я─п╬я├п╣я│я│ %d п╫п╣ я│я┐я┴п╣я│я┌п╡я┐п╣я┌"
 
 msgid "write error"
-msgstr "ошибка записи"
+msgstr "п╬я┬п╦п╠п╨п╟ п╥п╟п©п╦я│п╦"
 
 #, c-format
 msgid "cannot wait for child %d as it does not exist"
-msgstr "не могу дождаться дочернего процесса %d , потому что его нет"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╢п╬п╤п╢п╟я┌я▄я│я▐ п╢п╬я┤п╣я─п╫п╣пЁп╬ п©я─п╬я├п╣я│я│п╟ %d , п©п╬я┌п╬п╪я┐ я┤я┌п╬ п╣пЁп╬ п╫п╣я┌"
 
 #, c-format
 msgid "error '%s' in select"
-msgstr "ошибка '%s' в выборе"
+msgstr "п╬я┬п╦п╠п╨п╟ '%s' п╡ п╡я▀п╠п╬я─п╣"
 
 msgid "'mckill' failed"
-msgstr "'mckill' не удался"
+msgstr "'mckill' п╫п╣ я┐п╢п╟п╩я│я▐"
 
 msgid "'mcexit' can only be used in a child process"
-msgstr "'mcexit' может быть использован только в дочернем процессе"
+msgstr "'mcexit' п╪п╬п╤п╣я┌ п╠я▀я┌я▄ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫ я┌п╬п╩я▄п╨п╬ п╡ п╢п╬я┤п╣я─п╫п╣п╪ п©я─п╬я├п╣я│я│п╣"
 
 msgid "'mcexit' failed"
-msgstr "'mcexit' не удался"
+msgstr "'mcexit' п╫п╣ я┐п╢п╟п╩я│я▐"
 
 msgid "invalid CPU affinity specification"
-msgstr "неправильное описание привязки CPU"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╬п©п╦я│п╟п╫п╦п╣ п©я─п╦п╡я▐п╥п╨п╦ CPU"
 
 msgid "requested CPU set is too large for this system"
-msgstr "запрошенная установка CPU слишком велика для этой системы"
+msgstr "п╥п╟п©я─п╬я┬п╣п╫п╫п╟я▐ я┐я│я┌п╟п╫п╬п╡п╨п╟ CPU я│п╩п╦я┬п╨п╬п╪ п╡п╣п╩п╦п╨п╟ п╢п╩я▐ я█я┌п╬п╧ я│п╦я│я┌п╣п╪я▀"
 
 msgid "retrieving CPU affinity set failed"
-msgstr "загрузка привязки установки CPU не удалась"
+msgstr "п╥п╟пЁя─я┐п╥п╨п╟ п©я─п╦п╡я▐п╥п╨п╦ я┐я│я┌п╟п╫п╬п╡п╨п╦ CPU п╫п╣ я┐п╢п╟п╩п╟я│я▄"

@@ -1,5 +1,5 @@
 # Russian translations for R
-# Русский перевод для R
+# п═я┐я│я│п╨п╦п╧ п©п╣я─п╣п╡п╬п╢ п╢п╩я▐ R
 #
 # Copyright (C) 2008 The R Foundation
 # This file is distributed under the same license as the R package.
@@ -16,148 +16,148 @@ msgstr ""
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=KOI8-R\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 3.2.2\n"
 
 msgid "bandwidth/span of running medians is larger than n"
-msgstr "диапазон/пересечение скользящих медиан больше чем n"
+msgstr "п╢п╦п╟п©п╟п╥п╬п╫/п©п╣я─п╣я│п╣я┤п╣п╫п╦п╣ я│п╨п╬п╩я▄п╥я▐я┴п╦я┘ п╪п╣п╢п╦п╟п╫ п╠п╬п╩я▄я┬п╣ я┤п╣п╪ n"
 
 #, c-format
 msgid "runmed(x, .., na.action=\"na.fail\"): have NAs starting at x[%lld]"
-msgstr "runmed(x, .., na.action=\"na.fail\"): есть NAs начиная с x[%lld]"
+msgstr "runmed(x, .., na.action=\"na.fail\"): п╣я│я┌я▄ NAs п╫п╟я┤п╦п╫п╟я▐ я│ x[%lld]"
 
 msgid "runmed(): invalid 'na.action'"
-msgstr "runmed(): неправильная 'na.action'"
+msgstr "runmed(): п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ 'na.action'"
 
 #, c-format
 msgid "na_action logic error (%d), please report!"
-msgstr "логическая ошибка в na_action (%d), пожалуйста, сообщите!"
+msgstr "п╩п╬пЁп╦я┤п╣я│п╨п╟я▐ п╬я┬п╦п╠п╨п╟ п╡ na_action (%d), п©п╬п╤п╟п╩я┐п╧я│я┌п╟, я│п╬п╬п╠я┴п╦я┌п╣!"
 
 msgid "probabilities outside [0,1] in qansari()"
-msgstr "вероятности вне [0,1] в qansari()"
+msgstr "п╡п╣я─п╬я▐я┌п╫п╬я│я┌п╦ п╡п╫п╣ [0,1] п╡ qansari()"
 
 msgid "approx(): invalid f value"
-msgstr "approx(): неправильное значение f"
+msgstr "approx(): п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ f"
 
 msgid "approx(): invalid interpolation method"
-msgstr "approx(): неправильный метод интерполяции"
+msgstr "approx(): п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╪п╣я┌п╬п╢ п╦п╫я┌п╣я─п©п╬п╩я▐я├п╦п╦"
 
 msgid "approx(): attempted to interpolate NA values"
-msgstr "approx(): попытка интерполировать пропущенные значения"
+msgstr "approx(): п©п╬п©я▀я┌п╨п╟ п╦п╫я┌п╣я─п©п╬п╩п╦я─п╬п╡п╟я┌я▄ п©я─п╬п©я┐я┴п╣п╫п╫я▀п╣ п╥п╫п╟я┤п╣п╫п╦я▐"
 
 msgid "approx(x,y, .., na.rm=FALSE): NA values in x are not allowed"
-msgstr "approx(x,y, .., na.rm=FALSE): пропущенные значения в x не разрешены"
+msgstr "approx(x,y, .., na.rm=FALSE): п©я─п╬п©я┐я┴п╣п╫п╫я▀п╣ п╥п╫п╟я┤п╣п╫п╦я▐ п╡ x п╫п╣ я─п╟п╥я─п╣я┬п╣п╫я▀"
 
 msgid "invalid argument type"
-msgstr "неправильный тип аргумента"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© п╟я─пЁя┐п╪п╣п╫я┌п╟"
 
 msgid "can only transform 100 pars in arima0"
-msgstr "могу трансформировать только 100 пар в arima0"
+msgstr "п╪п╬пЁя┐ я┌я─п╟п╫я│я└п╬я─п╪п╦я─п╬п╡п╟я┌я▄ я┌п╬п╩я▄п╨п╬ 100 п©п╟я─ п╡ arima0"
 
 msgid "maximum supported lag is 350"
-msgstr "максимальный поддерживаемый лаг -- 350"
+msgstr "п╪п╟п╨я│п╦п╪п╟п╩я▄п╫я▀п╧ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣п╪я▀п╧ п╩п╟пЁ -- 350"
 
 #, c-format
 msgid "non-finite x[%d] in bandwidth calculation"
-msgstr "не конечное x[%d] при вычислении диапазона"
+msgstr "п╫п╣ п╨п╬п╫п╣я┤п╫п╬п╣ x[%d] п©я─п╦ п╡я▀я┤п╦я│п╩п╣п╫п╦п╦ п╢п╦п╟п©п╟п╥п╬п╫п╟"
 
 #, fuzzy
 msgid "data are constant in bandwidth calculation"
-msgstr "не конечное x[%d] при вычислении диапазона"
+msgstr "п╫п╣ п╨п╬п╫п╣я┤п╫п╬п╣ x[%d] п©я─п╦ п╡я▀я┤п╦я│п╩п╣п╫п╦п╦ п╢п╦п╟п©п╟п╥п╬п╫п╟"
 
 #, c-format
 msgid "invalid 'type' (%s) of argument"
-msgstr "неправильный 'type' (%s) аргумента"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'type' (%s) п╟я─пЁя┐п╪п╣п╫я┌п╟"
 
 msgid "no input has determined the number of cases"
-msgstr "ввод не определил количество классов"
+msgstr "п╡п╡п╬п╢ п╫п╣ п╬п©я─п╣п╢п╣п╩п╦п╩ п╨п╬п╩п╦я┤п╣я│я┌п╡п╬ п╨п╩п╟я│я│п╬п╡"
 
 msgid "not all arguments have the same length"
-msgstr "не все аргументы имеют одинаковую длину"
+msgstr "п╫п╣ п╡я│п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╦п╪п╣я▌я┌ п╬п╢п╦п╫п╟п╨п╬п╡я┐я▌ п╢п╩п╦п╫я┐"
 
 msgid "missing observations in cov/cor"
-msgstr "пропущенные наблюдения в cov/cor"
+msgstr "п©я─п╬п©я┐я┴п╣п╫п╫я▀п╣ п╫п╟п╠п╩я▌п╢п╣п╫п╦я▐ п╡ cov/cor"
 
 msgid "'x' is NULL"
-msgstr "'x' -- это NULL"
+msgstr "'x' -- я█я┌п╬ NULL"
 
 msgid "incompatible dimensions"
-msgstr "несовместимые размерности"
+msgstr "п╫п╣я│п╬п╡п╪п╣я│я┌п╦п╪я▀п╣ я─п╟п╥п╪п╣я─п╫п╬я│я┌п╦"
 
 msgid "no complete element pairs"
-msgstr "нет полных пар элементов"
+msgstr "п╫п╣я┌ п©п╬п╩п╫я▀я┘ п©п╟я─ я█п╩п╣п╪п╣п╫я┌п╬п╡"
 
 msgid "invalid 'use' (computational method)"
-msgstr "неправильный 'use' (метод вычисления)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'use' (п╪п╣я┌п╬п╢ п╡я▀я┤п╦я│п╩п╣п╫п╦я▐)"
 
 msgid "'x' is empty"
-msgstr "'x' пусто"
+msgstr "'x' п©я┐я│я┌п╬"
 
 msgid "the standard deviation is zero"
-msgstr "стандартное отклонение нулевое"
+msgstr "я│я┌п╟п╫п╢п╟я─я┌п╫п╬п╣ п╬я┌п╨п╩п╬п╫п╣п╫п╦п╣ п╫я┐п╩п╣п╡п╬п╣"
 
 msgid "invalid form in unary minus check"
-msgstr "неправильная форма при проверке унарного минуса"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ я└п╬я─п╪п╟ п©я─п╦ п©я─п╬п╡п╣я─п╨п╣ я┐п╫п╟я─п╫п╬пЁп╬ п╪п╦п╫я┐я│п╟"
 
 #, c-format
 msgid "Function '%s' is not in the derivatives table"
-msgstr "Функция '%s' отсутствует в таблице производных"
+msgstr "п╓я┐п╫п╨я├п╦я▐ '%s' п╬я┌я│я┐я┌я│я┌п╡я┐п╣я┌ п╡ я┌п╟п╠п╩п╦я├п╣ п©я─п╬п╦п╥п╡п╬п╢п╫я▀я┘"
 
 #, c-format
 msgid "expression must not be type '%s'"
-msgstr "выражение не должно быть типа '%s'"
+msgstr "п╡я▀я─п╟п╤п╣п╫п╦п╣ п╫п╣ п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ я┌п╦п©п╟ '%s'"
 
 msgid "variable must be a character string"
-msgstr "переменная должна быть текстовой строкой"
+msgstr "п©п╣я─п╣п╪п╣п╫п╫п╟я▐ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 msgid "only the first element is used as variable name"
-msgstr "только первый элемент использован как имя переменной"
+msgstr "я┌п╬п╩я▄п╨п╬ п©п╣я─п╡я▀п╧ я█п╩п╣п╪п╣п╫я┌ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫ п╨п╟п╨ п╦п╪я▐ п©п╣я─п╣п╪п╣п╫п╫п╬п╧"
 
 #, c-format
 msgid "invalid expression in '%s'"
-msgstr "неправильное выражение в '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╡я▀я─п╟п╤п╣п╫п╦п╣ п╡ '%s'"
 
 msgid "too many variables"
-msgstr "слишком много переменных"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╪п╫п╬пЁп╬ п©п╣я─п╣п╪п╣п╫п╫я▀я┘"
 
 msgid "invalid variable names"
-msgstr "неправильные имена переменных"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╦п╪п╣п╫п╟ п©п╣я─п╣п╪п╣п╫п╫я▀я┘"
 
 msgid "invalid tag"
-msgstr "неправильный тег"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╣пЁ"
 
 msgid "treating non-finite values as NA"
-msgstr "обрабатываю не-конечные значения как NA"
+msgstr "п╬п╠я─п╟п╠п╟я┌я▀п╡п╟я▌ п╫п╣-п╨п╬п╫п╣я┤п╫я▀п╣ п╥п╫п╟я┤п╣п╫п╦я▐ п╨п╟п╨ NA"
 
 msgid "distance(): invalid p"
-msgstr "distance(): неправильный p"
+msgstr "distance(): п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ p"
 
 msgid "distance(): invalid distance"
-msgstr "distance(): неправильное расстояние"
+msgstr "distance(): п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я─п╟я│я│я┌п╬я▐п╫п╦п╣"
 
 msgid "NaNs produced"
-msgstr "созданы NaN"
+msgstr "я│п╬п╥п╢п╟п╫я▀ NaN"
 
 msgid "Non-numeric argument to mathematical function"
-msgstr "Нечисловой аргумент для математической функции"
+msgstr "п²п╣я┤п╦я│п╩п╬п╡п╬п╧ п╟я─пЁя┐п╪п╣п╫я┌ п╢п╩я▐ п╪п╟я┌п╣п╪п╟я┌п╦я┤п╣я│п╨п╬п╧ я└я┐п╫п╨я├п╦п╦"
 
 #, c-format
 msgid "Value %g out of range (0, 1)"
-msgstr "Значение %g вне промежутка (0, 1)"
+msgstr "п≈п╫п╟я┤п╣п╫п╦п╣ %g п╡п╫п╣ п©я─п╬п╪п╣п╤я┐я┌п╨п╟ (0, 1)"
 
 #, c-format
 msgid "Argument %s must be a nonempty numeric vector"
-msgstr "Аргумент %s должен быть непустым числовым вектором"
+msgstr "п░я─пЁя┐п╪п╣п╫я┌ %s п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌я▀п╪ я┤п╦я│п╩п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪"
 
 #, c-format
 msgid "argument %s must be a numeric vector of length 1 or length %d"
-msgstr "аргумент %s должен быть числовым вектором длины 1 или %d"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ %s п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪ п╢п╩п╦п╫я▀ 1 п╦п╩п╦ %d"
 
 #, c-format
 msgid "integer overflow would happen in 'mult * ldkey' = %g"
-msgstr "может произойти целочисленное переполнение в 'mult * ldkey' = %g"
+msgstr "п╪п╬п╤п╣я┌ п©я─п╬п╦п╥п╬п╧я┌п╦ я├п╣п╩п╬я┤п╦я│п╩п╣п╫п╫п╬п╣ п©п╣я─п╣п©п╬п╩п╫п╣п╫п╦п╣ п╡ 'mult * ldkey' = %g"
 
 #, c-format
 msgid ""
@@ -165,17 +165,17 @@ msgid ""
 "  (ii := key2[itp=%d] = %d, ldstp=%d)\n"
 "Try increasing the size of the workspace and possibly 'mult'"
 msgstr ""
-"FEXACT ошибка 6.  LDKEY=%d слишком мал для этой проблемы,\n"
+"FEXACT п╬я┬п╦п╠п╨п╟ 6.  LDKEY=%d я│п╩п╦я┬п╨п╬п╪ п╪п╟п╩ п╢п╩я▐ я█я┌п╬п╧ п©я─п╬п╠п╩п╣п╪я▀,\n"
 "  (ii := key2[itp=%d] = %d, ldstp=%d)\n"
-"Попробуйте увеличить размер рабочего пространства и, возможно, 'mult'"
+"п÷п╬п©я─п╬п╠я┐п╧я┌п╣ я┐п╡п╣п╩п╦я┤п╦я┌я▄ я─п╟п╥п╪п╣я─ я─п╟п╠п╬я┤п╣пЁп╬ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╟ п╦, п╡п╬п╥п╪п╬п╤п╫п╬, 'mult'"
 
 #, c-format
 msgid ""
 "FEXACT[f3xact()] error: hash key %.0g > INT_MAX, kyy=%d, it[i (= nco = %d)]= %d.\n"
 "Rather set 'simulate.p.value=TRUE'\n"
 msgstr ""
-"ошибка FEXACT[f3xact()]: ключ %.0g > INT_MAX, kyy=%d, it[i (= nco = %d)]= %d.\n"
-"Пожалуйста, задайте 'simulate.p.value=TRUE'\n"
+"п╬я┬п╦п╠п╨п╟ FEXACT[f3xact()]: п╨п╩я▌я┤ %.0g > INT_MAX, kyy=%d, it[i (= nco = %d)]= %d.\n"
+"п÷п╬п╤п╟п╩я┐п╧я│я┌п╟, п╥п╟п╢п╟п╧я┌п╣ 'simulate.p.value=TRUE'\n"
 
 #, c-format
 msgid ""
@@ -183,17 +183,17 @@ msgid ""
 "  (ldst=%d, key=%d, ipn=%d, itp=%d, ist[ii=%d]=%d).\n"
 "Increase workspace or consider using 'simulate.p.value=TRUE'"
 msgstr ""
-"FEXACT ошибка 30.  Превышена длина стека в f3xact,\n"
+"FEXACT п╬я┬п╦п╠п╨п╟ 30.  п÷я─п╣п╡я▀я┬п╣п╫п╟ п╢п╩п╦п╫п╟ я│я┌п╣п╨п╟ п╡ f3xact,\n"
 "  (ldst=%d, key=%d, ipn=%d, itp=%d, ist[ii=%d]=%d).\n"
-"Увеличьте рабочее пространство или попробуйте использовать 'simulate.p.value=TRUE'"
+"пёп╡п╣п╩п╦я┤я▄я┌п╣ я─п╟п╠п╬я┤п╣п╣ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╬ п╦п╩п╦ п©п╬п©я─п╬п╠я┐п╧я┌п╣ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ 'simulate.p.value=TRUE'"
 
 #, c-format
 msgid ""
 "FEXACT error 6 (f5xact).  LDKEY=%d is too small for this problem: kval=%d.\n"
 "Try increasing the size of the workspace."
 msgstr ""
-"FEXACT ошибка 6 (f5xact).  LDKEY=%d слишком мал для этой проблемы: kval=%d.\n"
-"Попробуйте увеличить размер рабочего пространства."
+"FEXACT п╬я┬п╦п╠п╨п╟ 6 (f5xact).  LDKEY=%d я│п╩п╦я┬п╨п╬п╪ п╪п╟п╩ п╢п╩я▐ я█я┌п╬п╧ п©я─п╬п╠п╩п╣п╪я▀: kval=%d.\n"
+"п÷п╬п©я─п╬п╠я┐п╧я┌п╣ я┐п╡п╣п╩п╦я┤п╦я┌я▄ я─п╟п╥п╪п╣я─ я─п╟п╠п╬я┤п╣пЁп╬ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╟."
 
 #, c-format
 msgid ""
@@ -201,9 +201,9 @@ msgid ""
 "  (kval=%d, itop-ldstp=%d).\n"
 "Increase workspace or consider using 'simulate.p.value=TRUE'."
 msgstr ""
-"FEXACT ошибка 7(%s). LDSTP=%d слишком маленький для этой проблемы,\n"
+"FEXACT п╬я┬п╦п╠п╨п╟ 7(%s). LDSTP=%d я│п╩п╦я┬п╨п╬п╪ п╪п╟п╩п╣п╫я▄п╨п╦п╧ п╢п╩я▐ я█я┌п╬п╧ п©я─п╬п╠п╩п╣п╪я▀,\n"
 "  (kval=%d, itop-ldstp=%d).\n"
-"Увеличьте рабочее пространство или попробуйте использовать 'simulate.p.value=TRUE'."
+"пёп╡п╣п╩п╦я┤я▄я┌п╣ я─п╟п╠п╬я┤п╣п╣ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╬ п╦п╩п╦ п©п╬п©я─п╬п╠я┐п╧я┌п╣ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ 'simulate.p.value=TRUE'."
 
 #, c-format
 msgid ""
@@ -211,432 +211,432 @@ msgid ""
 "  (pastp=%g, ipn_0:=ipoin[itp=%d]=%d, stp[ipn_0]=%g).\n"
 "Increase workspace or consider using 'simulate.p.value=TRUE'"
 msgstr ""
-"FEXACT ошибка 7(%s). LDSTP=%d слишком маленький для этой проблемы,\n"
+"FEXACT п╬я┬п╦п╠п╨п╟ 7(%s). LDSTP=%d я│п╩п╦я┬п╨п╬п╪ п╪п╟п╩п╣п╫я▄п╨п╦п╧ п╢п╩я▐ я█я┌п╬п╧ п©я─п╬п╠п╩п╣п╪я▀,\n"
 "  (pastp=%g, ipn_0:=ipoin[itp=%d]=%d, stp[ipn_0]=%g).\n"
-"Увеличьте рабочее пространство или попробуйте использовать 'simulate.p.value=TRUE'"
+"пёп╡п╣п╩п╦я┤я▄я┌п╣ я─п╟п╠п╬я┤п╣п╣ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╬ п╦п╩п╦ п©п╬п©я─п╬п╠я┐п╧я┌п╣ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ 'simulate.p.value=TRUE'"
 
 msgid "non-numeric argument"
-msgstr "нечисловой аргумент"
+msgstr "п╫п╣я┤п╦я│п╩п╬п╡п╬п╧ п╟я─пЁя┐п╪п╣п╫я┌"
 
 msgid "fft factorization error"
-msgstr "ошибка факторизации в fft"
+msgstr "п╬я┬п╦п╠п╨п╟ я└п╟п╨я┌п╬я─п╦п╥п╟я├п╦п╦ п╡ fft"
 
 msgid "vector-valued (multivariate) series required"
-msgstr "требуются векторнозначные серии (многомерные)"
+msgstr "я┌я─п╣п╠я┐я▌я┌я│я▐ п╡п╣п╨я┌п╬я─п╫п╬п╥п╫п╟я┤п╫я▀п╣ я│п╣я─п╦п╦ (п╪п╫п╬пЁп╬п╪п╣я─п╫я▀п╣)"
 
 #, c-format
 msgid "nextn() found no solution < %d = INT_MAX (the maximal integer); pass '0+ n' instead of 'n'"
-msgstr "nextn() не нашла решения < %d = INT_MAX (максимальное целое число); дайте ей '0+ n' вместо 'n'"
+msgstr "nextn() п╫п╣ п╫п╟я┬п╩п╟ я─п╣я┬п╣п╫п╦я▐ < %d = INT_MAX (п╪п╟п╨я│п╦п╪п╟п╩я▄п╫п╬п╣ я├п╣п╩п╬п╣ я┤п╦я│п╩п╬); п╢п╟п╧я┌п╣ п╣п╧ '0+ n' п╡п╪п╣я│я┌п╬ 'n'"
 
 #, c-format
 msgid "nextn<64>() found no solution < %llu = UINT64_MAX (the maximal integer)"
-msgstr "nextn<64>() не нашла решения < %llu = UINT64_MAX (максимальное целое число)"
+msgstr "nextn<64>() п╫п╣ п╫п╟я┬п╩п╟ я─п╣я┬п╣п╫п╦я▐ < %llu = UINT64_MAX (п╪п╟п╨я│п╦п╪п╟п╩я▄п╫п╬п╣ я├п╣п╩п╬п╣ я┤п╦я│п╩п╬)"
 
 msgid "no factors"
-msgstr "нет факторов"
+msgstr "п╫п╣я┌ я└п╟п╨я┌п╬я─п╬п╡"
 
 msgid "too many factors"
-msgstr "слишком много факторов"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╪п╫п╬пЁп╬ я└п╟п╨я┌п╬я─п╬п╡"
 
 msgid "invalid factors"
-msgstr "неправильные факторы"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ я└п╟п╨я┌п╬я─я▀"
 
 msgid "'n' must have typeof(.) \"integer\" or \"double\""
-msgstr "'n' должен иметь typeof(.) \"integer\" или \"double\""
+msgstr "'n' п╢п╬п╩п╤п╣п╫ п╦п╪п╣я┌я▄ typeof(.) \"integer\" п╦п╩п╦ \"double\""
 
 #, c-format
 msgid "nextn() = %<PRIu64> > 2^53 may not be exactly representable in R (as \"double\")"
-msgstr "nextn() = %<PRIu64> > 2^53 возможно, не удастся отобразать в R (как \"double\")"
+msgstr "nextn() = %<PRIu64> > 2^53 п╡п╬п╥п╪п╬п╤п╫п╬, п╫п╣ я┐п╢п╟я│я┌я│я▐ п╬я┌п╬п╠я─п╟п╥п╟я┌я▄ п╡ R (п╨п╟п╨ \"double\")"
 
 #, c-format
 msgid "'%s' must be of length one"
-msgstr "'%s' должен быть единичной длины"
+msgstr "'%s' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я┤п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 #, c-format
 msgid "non-finite sum(y) == %g is not allowed"
-msgstr "sum(y) == %g, а должна быть конечной"
+msgstr "sum(y) == %g, п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ п╨п╬п╫п╣я┤п╫п╬п╧"
 
 msgid "only 2500 rows are allowed for sm.method=\"spline\""
-msgstr "только 2500 строк разрешается для sm.method=\"spline\""
+msgstr "я┌п╬п╩я▄п╨п╬ 2500 я│я┌я─п╬п╨ я─п╟п╥я─п╣я┬п╟п╣я┌я│я▐ п╢п╩я▐ sm.method=\"spline\""
 
 msgid "'x' is not a matrix"
-msgstr "'x' -- не матрица"
+msgstr "'x' -- п╫п╣ п╪п╟я┌я─п╦я├п╟"
 
 #, c-format
 msgid "dimensions of 'x' (%d,%d) and 'y' (%lld) do not match"
-msgstr "измерения 'x' (%d,%d) и 'y' (%lld) не соответствуют друг другу"
+msgstr "п╦п╥п╪п╣я─п╣п╫п╦я▐ 'x' (%d,%d) п╦ 'y' (%lld) п╫п╣ я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐я▌я┌ п╢я─я┐пЁ п╢я─я┐пЁя┐"
 
 #, c-format
 msgid "NA/NaN/Inf in '%s'"
-msgstr "NA/NaN/Inf в '%s'"
+msgstr "NA/NaN/Inf п╡ '%s'"
 
 msgid "span is too small"
-msgstr "перекрытие слишком мало"
+msgstr "п©п╣я─п╣п╨я─я▀я┌п╦п╣ я│п╩п╦я┬п╨п╬п╪ п╪п╟п╩п╬"
 
 #, c-format
 msgid "workspace required (%.0f) is too large%s."
-msgstr "требуемое рабочее пространство (%.0f) слишком велико%s."
+msgstr "я┌я─п╣п╠я┐п╣п╪п╬п╣ я─п╟п╠п╬я┤п╣п╣ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╬ (%.0f) я│п╩п╦я┬п╨п╬п╪ п╡п╣п╩п╦п╨п╬%s."
 
 msgid " probably because of setting 'se = TRUE'"
-msgstr " возможно, потому что 'se = TRUE'"
+msgstr " п╡п╬п╥п╪п╬п╤п╫п╬, п©п╬я┌п╬п╪я┐ я┤я┌п╬ 'se = TRUE'"
 
 msgid "this should not happen"
-msgstr "быть такого не может"
+msgstr "п╠я▀я┌я▄ я┌п╟п╨п╬пЁп╬ п╫п╣ п╪п╬п╤п╣я┌"
 
 msgid "algorithm did not converge"
-msgstr "алгоритм не сошелся"
+msgstr "п╟п╩пЁп╬я─п╦я┌п╪ п╫п╣ я│п╬я┬п╣п╩я│я▐"
 
 msgid "incorrect specification of 'table' or 'start'"
-msgstr "неправильное описание 'table' или 'start'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╬п©п╦я│п╟п╫п╦п╣ 'table' п╦п╩п╦ 'start'"
 
 msgid "'f' must be finite and > 0"
-msgstr "'f' должно быть конечным и > 0"
+msgstr "'f' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╨п╬п╫п╣я┤п╫я▀п╪ п╦ > 0"
 
 msgid "'iter' must be finite and >= 0"
-msgstr "'iter' должен быть конечен и неотрицателен"
+msgstr "'iter' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╨п╬п╫п╣я┤п╣п╫ п╦ п╫п╣п╬я┌я─п╦я├п╟я┌п╣п╩п╣п╫"
 
 msgid "'delta' must be finite and > 0"
-msgstr "'delta' должно быть конечным и > 0"
+msgstr "'delta' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╨п╬п╫п╣я┤п╫я▀п╪ п╦ > 0"
 
 msgid "assert failed in src/library/ts/src/carray.c"
-msgstr "высказывание не получилось в src/library/ts/src/carray.c"
+msgstr "п╡я▀я│п╨п╟п╥я▀п╡п╟п╫п╦п╣ п╫п╣ п©п╬п╩я┐я┤п╦п╩п╬я│я▄ п╡ src/library/ts/src/carray.c"
 
 msgid "Singular matrix in qr_solve"
-msgstr "Сингулярная матрица в qr_solve"
+msgstr "п║п╦п╫пЁя┐п╩я▐я─п╫п╟я▐ п╪п╟я┌я─п╦я├п╟ п╡ qr_solve"
 
 msgid "Singular matrix in ldet"
-msgstr "Сингулярная матрица в ldet"
+msgstr "п║п╦п╫пЁя┐п╩я▐я─п╫п╟я▐ п╪п╟я┌я─п╦я├п╟ п╡ ldet"
 
 msgid "Invalid vmethod"
-msgstr "Неправильный vmethod"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ vmethod"
 
 msgid "Burg's algorithm failed to find partial correlation"
-msgstr "Алгоритм Бурга не смог найти частную корреляцию"
+msgstr "п░п╩пЁп╬я─п╦я┌п╪ п▒я┐я─пЁп╟ п╫п╣ я│п╪п╬пЁ п╫п╟п╧я┌п╦ я┤п╟я│я┌п╫я┐я▌ п╨п╬я─я─п╣п╩я▐я├п╦я▌"
 
 msgid "invalid variables"
-msgstr "неправильные переменные"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п©п╣я─п╣п╪п╣п╫п╫я▀п╣"
 
 msgid "number of variables != number of variable names"
-msgstr "количество переменных != количеству имен переменных"
+msgstr "п╨п╬п╩п╦я┤п╣я│я┌п╡п╬ п©п╣я─п╣п╪п╣п╫п╫я▀я┘ != п╨п╬п╩п╦я┤п╣я│я┌п╡я┐ п╦п╪п╣п╫ п©п╣я─п╣п╪п╣п╫п╫я▀я┘"
 
 msgid "invalid extra variables"
-msgstr "неправильные добавочные переменные"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╢п╬п╠п╟п╡п╬я┤п╫я▀п╣ п©п╣я─п╣п╪п╣п╫п╫я▀п╣"
 
 msgid "invalid extra variable names"
-msgstr "неправильное имя добавочной переменной"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ п╢п╬п╠п╟п╡п╬я┤п╫п╬п╧ п©п╣я─п╣п╪п╣п╫п╫п╬п╧"
 
 #, c-format
 msgid "overlong names in '%s'"
-msgstr "слишком длинное имя в '%s'"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ п╡ '%s'"
 
 #, c-format
 msgid "invalid type (%s) for variable '%s'"
-msgstr "неправильный (%s) тип переменной '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ (%s) я┌п╦п© п©п╣я─п╣п╪п╣п╫п╫п╬п╧ '%s'"
 
 #, c-format
 msgid "variable lengths differ (found for '%s')"
-msgstr "длины переменных различаются (найдено в '%s')"
+msgstr "п╢п╩п╦п╫я▀ п©п╣я─п╣п╪п╣п╫п╫я▀я┘ я─п╟п╥п╩п╦я┤п╟я▌я┌я│я▐ (п╫п╟п╧п╢п╣п╫п╬ п╡ '%s')"
 
 msgid "invalid result from na.action"
-msgstr "неправильный результат 'na.action'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я─п╣п╥я┐п╩я▄я┌п╟я┌ 'na.action'"
 
 #, c-format
 msgid "invalid '%s' argument"
-msgstr "неправильный аргумент '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ '%s'"
 
 msgid "invalid model frame"
-msgstr "неправильный модельный фрейм"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╪п╬п╢п╣п╩я▄п╫я▀п╧ я└я─п╣п╧п╪"
 
 msgid "do not know how many cases"
-msgstr "не знаю, сколько строк"
+msgstr "п╫п╣ п╥п╫п╟я▌, я│п╨п╬п╩я▄п╨п╬ я│я┌я─п╬п╨"
 
 #, c-format
 msgid "variable lengths differ (found for variable %d)"
-msgstr "длины переменных различаются (найдено для переменной %d)"
+msgstr "п╢п╩п╦п╫я▀ п©п╣я─п╣п╪п╣п╫п╫я▀я┘ я─п╟п╥п╩п╦я┤п╟я▌я┌я│я▐ (п╫п╟п╧п╢п╣п╫п╬ п╢п╩я▐ п©п╣я─п╣п╪п╣п╫п╫п╬п╧ %d)"
 
 #, c-format
 msgid "variable %d has no levels"
-msgstr "у переменной %d нет уровней"
+msgstr "я┐ п©п╣я─п╣п╪п╣п╫п╫п╬п╧ %d п╫п╣я┌ я┐я─п╬п╡п╫п╣п╧"
 
 msgid "the response appeared on the right-hand side and was dropped"
-msgstr "отклик появился справа и поэтому был удален"
+msgstr "п╬я┌п╨п╩п╦п╨ п©п╬я▐п╡п╦п╩я│я▐ я│п©я─п╟п╡п╟ п╦ п©п╬я█я┌п╬п╪я┐ п╠я▀п╩ я┐п╢п╟п╩п╣п╫"
 
 #, c-format
 msgid "term %d would require %.0g columns"
-msgstr "ермин %d требует %.0g колонок"
+msgstr "п╣я─п╪п╦п╫ %d я┌я─п╣п╠я┐п╣я┌ %.0g п╨п╬п╩п╬п╫п╬п╨"
 
 #, c-format
 msgid "matrix would require %.0g columns"
-msgstr "матрица требует %.0g колонок"
+msgstr "п╪п╟я┌я─п╦я├п╟ я┌я─п╣п╠я┐п╣я┌ %.0g п╨п╬п╩п╬п╫п╬п╨"
 
 #, c-format
 msgid "problem with term %d in model.matrix: no columns are assigned"
-msgstr "проблема с термом %d в 'model.matrix': не присвоены колонки"
+msgstr "п©я─п╬п╠п╩п╣п╪п╟ я│ я┌п╣я─п╪п╬п╪ %d п╡ 'model.matrix': п╫п╣ п©я─п╦я│п╡п╬п╣п╫я▀ п╨п╬п╩п╬п╫п╨п╦"
 
 msgid "term names will be truncated"
-msgstr "имена термов будут укорочены"
+msgstr "п╦п╪п╣п╫п╟ я┌п╣я─п╪п╬п╡ п╠я┐п╢я┐я┌ я┐п╨п╬я─п╬я┤п╣п╫я▀"
 
 msgid "complex variables are not currently allowed in model matrices"
-msgstr "комплексные переменные в модельных матрицах сейчас не разрешены"
+msgstr "п╨п╬п╪п©п╩п╣п╨я│п╫я▀п╣ п©п╣я─п╣п╪п╣п╫п╫я▀п╣ п╡ п╪п╬п╢п╣п╩я▄п╫я▀я┘ п╪п╟я┌я─п╦я├п╟я┘ я│п╣п╧я┤п╟я│ п╫п╣ я─п╟п╥я─п╣я┬п╣п╫я▀"
 
 #, c-format
 msgid "variables of type '%s' are not allowed in model matrices"
-msgstr "переменные типа '%s' в модельных матрицах не разрешены"
+msgstr "п©п╣я─п╣п╪п╣п╫п╫я▀п╣ я┌п╦п©п╟ '%s' п╡ п╪п╬п╢п╣п╩я▄п╫я▀я┘ п╪п╟я┌я─п╦я├п╟я┘ п╫п╣ я─п╟п╥я─п╣я┬п╣п╫я▀"
 
 msgid "invalid formula in 'update'"
-msgstr "неправильная формула в 'update'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ я└п╬я─п╪я┐п╩п╟ п╡ 'update'"
 
 msgid "formula expected"
-msgstr "ожидается формула"
+msgstr "п╬п╤п╦п╢п╟п╣я┌я│я▐ я└п╬я─п╪я┐п╩п╟"
 
 msgid "invalid term in model formula"
-msgstr "неправильный терм в модельной формуле"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╣я─п╪ п╡ п╪п╬п╢п╣п╩я▄п╫п╬п╧ я└п╬я─п╪я┐п╩п╣"
 
 msgid "invalid model formula"
-msgstr "неправильная модельная формула"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╪п╬п╢п╣п╩я▄п╫п╟я▐ я└п╬я─п╪я┐п╩п╟"
 
 msgid "invalid power in formula"
-msgstr "неправильная степень в формуле"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ я│я┌п╣п©п╣п╫я▄ п╡ я└п╬я─п╪я┐п╩п╣"
 
 msgid "invalid model formula in ExtractVars"
-msgstr "неправильная модельная формула в ExtractVars"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╪п╬п╢п╣п╩я▄п╫п╟я▐ я└п╬я─п╪я┐п╩п╟ п╡ ExtractVars"
 
 #, c-format
 msgid "duplicated name '%s' in data frame using '.'"
-msgstr "повторяющееся имя '%s' в таблице данных, использую '.'"
+msgstr "п©п╬п╡я┌п╬я─я▐я▌я┴п╣п╣я│я▐ п╦п╪я▐ '%s' п╡ я┌п╟п╠п╩п╦я├п╣ п╢п╟п╫п╫я▀я┘, п╦я│п©п╬п╩я▄п╥я┐я▌ '.'"
 
 msgid "invalid model formula in EncodeVars"
-msgstr "неправильная модельная формула в EncodeVars"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╪п╬п╢п╣п╩я▄п╫п╟я▐ я└п╬я─п╪я┐п╩п╟ п╡ EncodeVars"
 
 msgid "argument is not a valid model"
-msgstr "аргумент не является правильной моделью"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ п©я─п╟п╡п╦п╩я▄п╫п╬п╧ п╪п╬п╢п╣п╩я▄я▌"
 
 msgid "'specials' must be NULL or a character vector"
-msgstr "'specials' должен быть NULL или текстовым вектором"
+msgstr "'specials' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ NULL п╦п╩п╦ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪"
 
 msgid "'data' argument is of the wrong type"
-msgstr "аргумент 'data' неправильного типа"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'data' п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬пЁп╬ я┌п╦п©п╟"
 
 #, c-format
 msgid "'varlist' has changed (from nvar=%d) to new %d after EncodeVars() -- should no longer happen!"
-msgstr "'varlist' изменился (из nvar=%d) в новый %d в результате EncodeVars() -- такое больше не должно случаться!"
+msgstr "'varlist' п╦п╥п╪п╣п╫п╦п╩я│я▐ (п╦п╥ nvar=%d) п╡ п╫п╬п╡я▀п╧ %d п╡ я─п╣п╥я┐п╩я▄я┌п╟я┌п╣ EncodeVars() -- я┌п╟п╨п╬п╣ п╠п╬п╩я▄я┬п╣ п╫п╣ п╢п╬п╩п╤п╫п╬ я│п╩я┐я┤п╟я┌я▄я│я▐!"
 
 msgid "'.' in formula and no 'data' argument"
-msgstr "'.' в формуле и нет аргумента 'data'"
+msgstr "'.' п╡ я└п╬я─п╪я┐п╩п╣ п╦ п╫п╣я┌ п╟я─пЁя┐п╪п╣п╫я┌п╟ 'data'"
 
 msgid "n must be at least two"
-msgstr "m должен быть по крайней мере 2"
+msgstr "m п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ 2"
 
 msgid "Argument m must be numeric"
-msgstr "Аргумент m должен быть числовым"
+msgstr "п░я─пЁя┐п╪п╣п╫я┌ m п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪"
 
 msgid "length(m) must be at least two"
-msgstr "length(m) должна быть по меньшей мере 2"
+msgstr "length(m) п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ п©п╬ п╪п╣п╫я▄я┬п╣п╧ п╪п╣я─п╣ 2"
 
 msgid "Argument Sx must be numeric vector one shorter than m[]"
-msgstr "Аргумент Sx должен быть числовым вектором короче m[]"
+msgstr "п░я─пЁя┐п╪п╣п╫я┌ Sx п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪ п╨п╬я─п╬я┤п╣ m[]"
 
 msgid "'control' must be a list"
-msgstr "'control' должен быть списком"
+msgstr "'control' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я│п©п╦я│п╨п╬п╪"
 
 msgid "'m' must be a list"
-msgstr "'m' должен быть списком"
+msgstr "'m' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я│п©п╦я│п╨п╬п╪"
 
 #, c-format
 msgid "'%s' absent"
-msgstr "'%s' отсутствует"
+msgstr "'%s' п╬я┌я│я┐я┌я│я┌п╡я┐п╣я┌"
 
 msgid "singular gradient"
-msgstr "сингулярный градиент"
+msgstr "я│п╦п╫пЁя┐п╩я▐я─п╫я▀п╧ пЁя─п╟п╢п╦п╣п╫я┌"
 
 #, c-format
 msgid "step factor %g reduced below 'minFactor' of %g"
-msgstr "фактор шага %g стал меньше 'minFactor' %g"
+msgstr "я└п╟п╨я┌п╬я─ я┬п╟пЁп╟ %g я│я┌п╟п╩ п╪п╣п╫я▄я┬п╣ 'minFactor' %g"
 
 #, c-format
 msgid "number of iterations exceeded maximum of %d"
-msgstr "число итераций превысило максимум = %d"
+msgstr "я┤п╦я│п╩п╬ п╦я┌п╣я─п╟я├п╦п╧ п©я─п╣п╡я▀я│п╦п╩п╬ п╪п╟п╨я│п╦п╪я┐п╪ = %d"
 
 msgid "converged"
-msgstr "сошлось"
+msgstr "я│п╬я┬п╩п╬я│я▄"
 
 msgid "'theta' should be of type character"
-msgstr "'theta' должна быть текстового типа"
+msgstr "'theta' п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬пЁп╬ я┌п╦п©п╟"
 
 msgid "use of NULL environment is defunct"
-msgstr "использование окружения NULL больше не работает"
+msgstr "п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╦п╣ п╬п╨я─я┐п╤п╣п╫п╦я▐ NULL п╠п╬п╩я▄я┬п╣ п╫п╣ я─п╟п╠п╬я┌п╟п╣я┌"
 
 msgid "'rho' should be an environment"
-msgstr "'rho' должно быть окружением"
+msgstr "'rho' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╬п╨я─я┐п╤п╣п╫п╦п╣п╪"
 
 msgid "'dir' is not a numeric vector of the correct length"
-msgstr "'dir' не является числовым вектором вектор правильной длины длина"
+msgstr "'dir' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ я┤п╦я│п╩п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪ п╡п╣п╨я┌п╬я─ п©я─п╟п╡п╦п╩я▄п╫п╬п╧ п╢п╩п╦п╫я▀ п╢п╩п╦п╫п╟"
 
 msgid "'central' is NA, but must be TRUE or FALSE"
-msgstr "'central' является NA, а должна быть TRUE или FALSE"
+msgstr "'central' я▐п╡п╩я▐п╣я┌я│я▐ NA, п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ TRUE п╦п╩п╦ FALSE"
 
 msgid "Missing value or an infinity produced when evaluating the model"
-msgstr "Пропущенное значение или неопределенность получено при вычислении модели"
+msgstr "п÷я─п╬п©я┐я┴п╣п╫п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ п╦п╩п╦ п╫п╣п╬п©я─п╣п╢п╣п╩п╣п╫п╫п╬я│я┌я▄ п©п╬п╩я┐я┤п╣п╫п╬ п©я─п╦ п╡я▀я┤п╦я│п╩п╣п╫п╦п╦ п╪п╬п╢п╣п╩п╦"
 
 #, c-format
 msgid "variable '%s' is integer, not numeric"
-msgstr "переменная '%s' -- целое число, не 'numeric'"
+msgstr "п©п╣я─п╣п╪п╣п╫п╫п╟я▐ '%s' -- я├п╣п╩п╬п╣ я┤п╦я│п╩п╬, п╫п╣ 'numeric'"
 
 #, c-format
 msgid "variable '%s' is not numeric"
-msgstr "переменная '%s' не является числовой"
+msgstr "п©п╣я─п╣п╪п╣п╫п╫п╟я▐ '%s' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ я┤п╦я│п╩п╬п╡п╬п╧"
 
 msgid "non-finite value supplied by optim"
-msgstr "бесконечное значение передано из 'optim'"
+msgstr "п╠п╣я│п╨п╬п╫п╣я┤п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ п©п╣я─п╣п╢п╟п╫п╬ п╦п╥ 'optim'"
 
 #, c-format
 msgid "objective function in optim evaluates to length %d not 1"
-msgstr "целевая функция в 'optim' возвращает объект длины %d, а не 1"
+msgstr "я├п╣п╩п╣п╡п╟я▐ я└я┐п╫п╨я├п╦я▐ п╡ 'optim' п╡п╬п╥п╡я─п╟я┴п╟п╣я┌ п╬п╠я┼п╣п╨я┌ п╢п╩п╦п╫я▀ %d, п╟ п╫п╣ 1"
 
 #, c-format
 msgid "gradient in optim evaluated to length %d not %d"
-msgstr "полученная длина градиента в 'optim' -- %d, а не %d"
+msgstr "п©п╬п╩я┐я┤п╣п╫п╫п╟я▐ п╢п╩п╦п╫п╟ пЁя─п╟п╢п╦п╣п╫я┌п╟ п╡ 'optim' -- %d, п╟ п╫п╣ %d"
 
 #, c-format
 msgid "non-finite finite-difference value [%d]"
-msgstr "не-конечное конечно-разностное значение [%d]"
+msgstr "п╫п╣-п╨п╬п╫п╣я┤п╫п╬п╣ п╨п╬п╫п╣я┤п╫п╬-я─п╟п╥п╫п╬я│я┌п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ [%d]"
 
 msgid "'fn' is not a function"
-msgstr "'fn' не является функцией"
+msgstr "'fn' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ я└я┐п╫п╨я├п╦п╣п╧"
 
 msgid "'parscale' is of the wrong length"
-msgstr "'parscale' неправильной длины"
+msgstr "'parscale' п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "'maxit' is not an integer"
-msgstr "'maxit' не является целым числом"
+msgstr "'maxit' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ я├п╣п╩я▀п╪ я┤п╦я│п╩п╬п╪"
 
 msgid "'tmax' is not a positive integer"
-msgstr "'tmax' не является положительным целым числом"
+msgstr "'tmax' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫я▀п╪ я├п╣п╩я▀п╪ я┤п╦я│п╩п╬п╪"
 
 msgid "'gr' is not a function"
-msgstr "'gr' не является функцией"
+msgstr "'gr' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ я└я┐п╫п╨я├п╦п╣п╧"
 
 msgid "'ndeps' is of the wrong length"
-msgstr "'ndeps' неправильной длины"
+msgstr "'ndeps' п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "unknown 'method'"
-msgstr "неизвестный 'method'"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫я▀п╧ 'method'"
 
 msgid "NA replaced by maximum positive value"
-msgstr "NA заменены максимальным положительным значением"
+msgstr "NA п╥п╟п╪п╣п╫п╣п╫я▀ п╪п╟п╨я│п╦п╪п╟п╩я▄п╫я▀п╪ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫я▀п╪ п╥п╫п╟я┤п╣п╫п╦п╣п╪"
 
 msgid "-Inf replaced by maximally negative value"
-msgstr "-Inf заменены максимальным отрицательным значением"
+msgstr "-Inf п╥п╟п╪п╣п╫п╣п╫я▀ п╪п╟п╨я│п╦п╪п╟п╩я▄п╫я▀п╪ п╬я┌я─п╦я├п╟я┌п╣п╩я▄п╫я▀п╪ п╥п╫п╟я┤п╣п╫п╦п╣п╪"
 
 #, fuzzy, c-format
 msgid "%s replaced by maximum positive value"
-msgstr "NA заменены максимальным положительным значением"
+msgstr "NA п╥п╟п╪п╣п╫п╣п╫я▀ п╪п╟п╨я│п╦п╪п╟п╩я▄п╫я▀п╪ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫я▀п╪ п╥п╫п╟я┤п╣п╫п╦п╣п╪"
 
 msgid "invalid function value in 'optimize'"
-msgstr "неправильное значение функции в 'optimize'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ я└я┐п╫п╨я├п╦п╦ п╡ 'optimize'"
 
 msgid "attempt to minimize non-function"
-msgstr "попытка минимизировать не-функцию"
+msgstr "п©п╬п©я▀я┌п╨п╟ п╪п╦п╫п╦п╪п╦п╥п╦я─п╬п╡п╟я┌я▄ п╫п╣-я└я┐п╫п╨я├п╦я▌"
 
 #, c-format
 msgid "invalid '%s' value"
-msgstr "неправильное значение '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ '%s'"
 
 msgid "'xmin' not less than 'xmax'"
-msgstr "'xmin' не меньше чем 'xmax'"
+msgstr "'xmin' п╫п╣ п╪п╣п╫я▄я┬п╣ я┤п╣п╪ 'xmax'"
 
 msgid "invalid function value in 'zeroin'"
-msgstr "неправильное значение функции в 'zeroin'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ я└я┐п╫п╨я├п╦п╦ п╡ 'zeroin'"
 
 #, c-format
 msgid "NA value for '%s' is not allowed"
-msgstr "NA в '%s' не разрешается"
+msgstr "NA п╡ '%s' п╫п╣ я─п╟п╥я─п╣я┬п╟п╣я┌я│я▐"
 
 msgid "'maxiter' must be positive"
-msgstr "'maxiter' должен быть положителен"
+msgstr "'maxiter' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п©п╬п╩п╬п╤п╦я┌п╣п╩п╣п╫"
 
 msgid "non-finite value supplied by 'nlm'"
-msgstr "для 'nlm' установлено не конечное значение"
+msgstr "п╢п╩я▐ 'nlm' я┐я│я┌п╟п╫п╬п╡п╩п╣п╫п╬ п╫п╣ п╨п╬п╫п╣я┤п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣"
 
 msgid "invalid function value in 'nlm' optimizer"
-msgstr "неправильное значение функции в оптимизаторе 'nlm'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ я└я┐п╫п╨я├п╦п╦ п╡ п╬п©я┌п╦п╪п╦п╥п╟я┌п╬я─п╣ 'nlm'"
 
 msgid "function value caching for optimization is seriously confused"
-msgstr "не удалось получить предвычисленное значение функции"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п©п╬п╩я┐я┤п╦я┌я▄ п©я─п╣п╢п╡я▀я┤п╦я│п╩п╣п╫п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ я└я┐п╫п╨я├п╦п╦"
 
 msgid "numeric parameter expected"
-msgstr "ожидается числовой параметр"
+msgstr "п╬п╤п╦п╢п╟п╣я┌я│я▐ я┤п╦я│п╩п╬п╡п╬п╧ п©п╟я─п╟п╪п╣я┌я─"
 
 msgid "conflicting parameter lengths"
-msgstr "конфликтующие длины параметров"
+msgstr "п╨п╬п╫я└п╩п╦п╨я┌я┐я▌я┴п╦п╣ п╢п╩п╦п╫я▀ п©п╟я─п╟п╪п╣я┌я─п╬п╡"
 
 msgid "invalid parameter length"
-msgstr "неправильный параметр длины"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╟я─п╟п╪п╣я┌я─ п╢п╩п╦п╫я▀"
 
 msgid "missing value in parameter"
-msgstr "пропущенное значение в параметре"
+msgstr "п©я─п╬п©я┐я┴п╣п╫п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ п╡ п©п╟я─п╟п╪п╣я┌я─п╣"
 
 msgid "invalid parameter type"
-msgstr "неправильный параметр типа"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╟я─п╟п╪п╣я┌я─ я┌п╦п©п╟"
 
 msgid "non-positive number of parameters in nlm"
-msgstr "не положительное количество параметров в nlm"
+msgstr "п╫п╣ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫п╬п╣ п╨п╬п╩п╦я┤п╣я│я┌п╡п╬ п©п╟я─п╟п╪п╣я┌я─п╬п╡ п╡ nlm"
 
 msgid "nlm is inefficient for 1-d problems"
-msgstr "'nlm' неэффективен для одномерных проблем"
+msgstr "'nlm' п╫п╣я█я└я└п╣п╨я┌п╦п╡п╣п╫ п╢п╩я▐ п╬п╢п╫п╬п╪п╣я─п╫я▀я┘ п©я─п╬п╠п╩п╣п╪"
 
 msgid "invalid gradient tolerance in nlm"
-msgstr "неправильный допуск градиента в nlm"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╢п╬п©я┐я│п╨ пЁя─п╟п╢п╦п╣п╫я┌п╟ п╡ nlm"
 
 msgid "invalid iteration limit in nlm"
-msgstr "неправильный лимит итераций в nlm"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╩п╦п╪п╦я┌ п╦я┌п╣я─п╟я├п╦п╧ п╡ nlm"
 
 msgid "minimization function has no good digits in nlm"
-msgstr "у функции минимизации в nlm нет хороших чисел"
+msgstr "я┐ я└я┐п╫п╨я├п╦п╦ п╪п╦п╫п╦п╪п╦п╥п╟я├п╦п╦ п╡ nlm п╫п╣я┌ я┘п╬я─п╬я┬п╦я┘ я┤п╦я│п╣п╩"
 
 msgid "no analytic gradient to check in nlm!"
-msgstr "в nlm нет аналитического градиента для проверки!"
+msgstr "п╡ nlm п╫п╣я┌ п╟п╫п╟п╩п╦я┌п╦я┤п╣я│п╨п╬пЁп╬ пЁя─п╟п╢п╦п╣п╫я┌п╟ п╢п╩я▐ п©я─п╬п╡п╣я─п╨п╦!"
 
 msgid "no analytic Hessian to check in nlm!"
-msgstr "в nlm нет аналитического гессиана для проверки!"
+msgstr "п╡ nlm п╫п╣я┌ п╟п╫п╟п╩п╦я┌п╦я┤п╣я│п╨п╬пЁп╬ пЁп╣я│я│п╦п╟п╫п╟ п╢п╩я▐ п©я─п╬п╡п╣я─п╨п╦!"
 
 msgid "probable coding error in analytic gradient"
-msgstr "возможно, ошибка кодирования в аналитическом градиенте"
+msgstr "п╡п╬п╥п╪п╬п╤п╫п╬, п╬я┬п╦п╠п╨п╟ п╨п╬п╢п╦я─п╬п╡п╟п╫п╦я▐ п╡ п╟п╫п╟п╩п╦я┌п╦я┤п╣я│п╨п╬п╪ пЁя─п╟п╢п╦п╣п╫я┌п╣"
 
 msgid "probable coding error in analytic Hessian"
-msgstr "возможно, ошибка кодирования в аналитическом гессиане"
+msgstr "п╡п╬п╥п╪п╬п╤п╫п╬, п╬я┬п╦п╠п╨п╟ п╨п╬п╢п╦я─п╬п╡п╟п╫п╦я▐ п╡ п╟п╫п╟п╩п╦я┌п╦я┤п╣я│п╨п╬п╪ пЁп╣я│я│п╦п╟п╫п╣"
 
 #, c-format
 msgid ""
 "*** unknown error message (msg = %d) in nlm()\n"
 "*** should not happen!"
 msgstr ""
-"*** неизвестное сообщение об ошибке (msg = %d) в nlm()\n"
-"*** не должно происходить!"
+"*** п╫п╣п╦п╥п╡п╣я│я┌п╫п╬п╣ я│п╬п╬п╠я┴п╣п╫п╦п╣ п╬п╠ п╬я┬п╦п╠п╨п╣ (msg = %d) п╡ nlm()\n"
+"*** п╫п╣ п╢п╬п╩п╤п╫п╬ п©я─п╬п╦я│я┘п╬п╢п╦я┌я▄!"
 
 msgid "Relative gradient close to zero.\n"
-msgstr "Относительный градиент близок к 0.\n"
+msgstr "п·я┌п╫п╬я│п╦я┌п╣п╩я▄п╫я▀п╧ пЁя─п╟п╢п╦п╣п╫я┌ п╠п╩п╦п╥п╬п╨ п╨ 0.\n"
 
 msgid "Current iterate is probably solution.\n"
-msgstr "Текущая итерация, возможно, является решением.\n"
+msgstr "п╒п╣п╨я┐я┴п╟я▐ п╦я┌п╣я─п╟я├п╦я▐, п╡п╬п╥п╪п╬п╤п╫п╬, я▐п╡п╩я▐п╣я┌я│я▐ я─п╣я┬п╣п╫п╦п╣п╪.\n"
 
 msgid "Successive iterates within tolerance.\n"
-msgstr "Последовательные итерации внутри допуска.\n"
+msgstr "п÷п╬я│п╩п╣п╢п╬п╡п╟я┌п╣п╩я▄п╫я▀п╣ п╦я┌п╣я─п╟я├п╦п╦ п╡п╫я┐я┌я─п╦ п╢п╬п©я┐я│п╨п╟.\n"
 
 msgid "Last global step failed to locate a point lower than x.\n"
-msgstr "Последнему глобальному шагу не удалось определить точку, меньшую чем x.\n"
+msgstr "п÷п╬я│п╩п╣п╢п╫п╣п╪я┐ пЁп╩п╬п╠п╟п╩я▄п╫п╬п╪я┐ я┬п╟пЁя┐ п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╬п©я─п╣п╢п╣п╩п╦я┌я▄ я┌п╬я┤п╨я┐, п╪п╣п╫я▄я┬я┐я▌ я┤п╣п╪ x.\n"
 
 msgid ""
 "Either x is an approximate local minimum of the function,\n"
 "the function is too non-linear for this algorithm,\n"
 "or steptol is too large.\n"
 msgstr ""
-"Либо x является приближенным локальным минимумом функции,\n"
-"либо функция для этого алгоритма слишкомнелинейна,\n"
-"либо 'steptol' слишком велико.\n"
+"п⌡п╦п╠п╬ x я▐п╡п╩я▐п╣я┌я│я▐ п©я─п╦п╠п╩п╦п╤п╣п╫п╫я▀п╪ п╩п╬п╨п╟п╩я▄п╫я▀п╪ п╪п╦п╫п╦п╪я┐п╪п╬п╪ я└я┐п╫п╨я├п╦п╦,\n"
+"п╩п╦п╠п╬ я└я┐п╫п╨я├п╦я▐ п╢п╩я▐ я█я┌п╬пЁп╬ п╟п╩пЁп╬я─п╦я┌п╪п╟ я│п╩п╦я┬п╨п╬п╪п╫п╣п╩п╦п╫п╣п╧п╫п╟,\n"
+"п╩п╦п╠п╬ 'steptol' я│п╩п╦я┬п╨п╬п╪ п╡п╣п╩п╦п╨п╬.\n"
 
 msgid "Iteration limit exceeded.  Algorithm failed.\n"
-msgstr "Лимит итераций превышен. Алгоритм завершился ошибкой.\n"
+msgstr "п⌡п╦п╪п╦я┌ п╦я┌п╣я─п╟я├п╦п╧ п©я─п╣п╡я▀я┬п╣п╫. п░п╩пЁп╬я─п╦я┌п╪ п╥п╟п╡п╣я─я┬п╦п╩я│я▐ п╬я┬п╦п╠п╨п╬п╧.\n"
 
 msgid ""
 "Maximum step size exceeded 5 consecutive times.\n"
@@ -645,157 +645,157 @@ msgid ""
 "from above in some direction,\n"
 "or stepmx is too small.\n"
 msgstr ""
-"Максимальный размер шага превышен 5 раз подряд.\n"
-"Либо функция неограничена снизу,\n"
-"либо стремится асимптотически к конечному значению\n"
-"сверху в том же направлении,\n"
-"либо 'stepmx' слишком мало.\n"
+"п°п╟п╨я│п╦п╪п╟п╩я▄п╫я▀п╧ я─п╟п╥п╪п╣я─ я┬п╟пЁп╟ п©я─п╣п╡я▀я┬п╣п╫ 5 я─п╟п╥ п©п╬п╢я─я▐п╢.\n"
+"п⌡п╦п╠п╬ я└я┐п╫п╨я├п╦я▐ п╫п╣п╬пЁя─п╟п╫п╦я┤п╣п╫п╟ я│п╫п╦п╥я┐,\n"
+"п╩п╦п╠п╬ я│я┌я─п╣п╪п╦я┌я│я▐ п╟я│п╦п╪п©я┌п╬я┌п╦я┤п╣я│п╨п╦ п╨ п╨п╬п╫п╣я┤п╫п╬п╪я┐ п╥п╫п╟я┤п╣п╫п╦я▌\n"
+"я│п╡п╣я─я┘я┐ п╡ я┌п╬п╪ п╤п╣ п╫п╟п©я─п╟п╡п╩п╣п╫п╦п╦,\n"
+"п╩п╦п╠п╬ 'stepmx' я│п╩п╦я┬п╨п╬п╪ п╪п╟п╩п╬.\n"
 
 msgid "invalid NA value in parameter"
-msgstr "неправильное NA-значение в параметре"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ NA-п╥п╫п╟я┤п╣п╫п╦п╣ п╡ п©п╟я─п╟п╪п╣я┌я─п╣"
 
 msgid "hessian supplied is of the wrong length or mode, so ignored"
-msgstr "переданный гессиан неправильной длины или типа, и поэтому пропущен"
+msgstr "п©п╣я─п╣п╢п╟п╫п╫я▀п╧ пЁп╣я│я│п╦п╟п╫ п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╧ п╢п╩п╦п╫я▀ п╦п╩п╦ я┌п╦п©п╟, п╦ п©п╬я█я┌п╬п╪я┐ п©я─п╬п©я┐я┴п╣п╫"
 
 msgid "gradient supplied is of the wrong length or mode, so ignored"
-msgstr "переданный градиент неправильной длины или типа, и поэтому пропущен"
+msgstr "п©п╣я─п╣п╢п╟п╫п╫я▀п╧ пЁя─п╟п╢п╦п╣п╫я┌ п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╧ п╢п╩п╦п╫я▀ п╦п╩п╦ я┌п╦п©п╟, п╦ п©п╬я█я┌п╬п╪я┐ п©я─п╬п©я┐я┴п╣п╫"
 
 msgid "bad Starma struct"
-msgstr "неправильная структура 'Starma'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ я│я┌я─я┐п╨я┌я┐я─п╟ 'Starma'"
 
 #, c-format
 msgid "starma error code %d"
-msgstr "ошибка 'starma' с кодом %d"
+msgstr "п╬я┬п╦п╠п╨п╟ 'starma' я│ п╨п╬п╢п╬п╪ %d"
 
 #, c-format
 msgid "forkal error code %d"
-msgstr "ошибка 'forkal' с кодом %d"
+msgstr "п╬я┬п╦п╠п╨п╟ 'forkal' я│ п╨п╬п╢п╬п╪ %d"
 
 msgid "invalid value of lag.max"
-msgstr "неправильное значение 'lag.max'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'lag.max'"
 
 #, c-format
 msgid "Rf_divset: alg = %d must be 1, 2, 3, or 4"
-msgstr "Rf_divset: alg = %d должен быть 1, 2, 3 или 4"
+msgstr "Rf_divset: alg = %d п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ 1, 2, 3 п╦п╩п╦ 4"
 
 msgid "port algorithms 3 or higher are not supported"
-msgstr "алгоритмы портов 3 или выше не поддерживаются"
+msgstr "п╟п╩пЁп╬я─п╦я┌п╪я▀ п©п╬я─я┌п╬п╡ 3 п╦п╩п╦ п╡я▀я┬п╣ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟я▌я┌я│я▐"
 
 #, c-format
 msgid "gradient function must return a numeric vector of length %d"
-msgstr "градиентная функция должна возвращать числовой вектор длины %d"
+msgstr "пЁя─п╟п╢п╦п╣п╫я┌п╫п╟я▐ я└я┐п╫п╨я├п╦я▐ п╢п╬п╩п╤п╫п╟ п╡п╬п╥п╡я─п╟я┴п╟я┌я▄ я┤п╦я│п╩п╬п╡п╬п╧ п╡п╣п╨я┌п╬я─ п╢п╩п╦п╫я▀ %d"
 
 #, c-format
 msgid "Hessian function must return a square numeric matrix of order %d"
-msgstr "Функция гессиана должна возвращать квадратную числовую матрицу порядка %d"
+msgstr "п╓я┐п╫п╨я├п╦я▐ пЁп╣я│я│п╦п╟п╫п╟ п╢п╬п╩п╤п╫п╟ п╡п╬п╥п╡я─п╟я┴п╟я┌я▄ п╨п╡п╟п╢я─п╟я┌п╫я┐я▌ я┤п╦я│п╩п╬п╡я┐я▌ п╪п╟я┌я─п╦я├я┐ п©п╬я─я▐п╢п╨п╟ %d"
 
 msgid "'rho' must be an environment"
-msgstr "'rho' должно быть окружением"
+msgstr "'rho' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╬п╨я─я┐п╤п╣п╫п╦п╣п╪"
 
 #, fuzzy
 msgid "'d' must be a nonempty numeric (double) vector"
-msgstr "'d' должен быть непустым числовым вектором"
+msgstr "'d' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌я▀п╪ я┤п╦я│п╩п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪"
 
 msgid "When Hessian defined must also have gradient defined"
-msgstr "Когда определяется функция, вычисляющая гессиан, должен быть определен и градиент"
+msgstr "п п╬пЁп╢п╟ п╬п©я─п╣п╢п╣п╩я▐п╣я┌я│я▐ я└я┐п╫п╨я├п╦я▐, п╡я▀я┤п╦я│п╩я▐я▌я┴п╟я▐ пЁп╣я│я│п╦п╟п╫, п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п©я─п╣п╢п╣п╩п╣п╫ п╦ пЁя─п╟п╢п╦п╣п╫я┌"
 
 #, fuzzy, c-format
 msgid "environment 'rho' must contain a numeric (double) vector '.par' of length %d"
-msgstr "окружение 'rho' должно содержать числовой вектор '.par' длины %d"
+msgstr "п╬п╨я─я┐п╤п╣п╫п╦п╣ 'rho' п╢п╬п╩п╤п╫п╬ я│п╬п╢п╣я─п╤п╟я┌я▄ я┤п╦я│п╩п╬п╡п╬п╧ п╡п╣п╨я┌п╬я─ '.par' п╢п╩п╦п╫я▀ %d"
 
 #, fuzzy
 msgid "'lower' and 'upper' must be numeric (double) vectors"
-msgstr "'lower' и 'upper' должны быть числовыми векторами"
+msgstr "'lower' п╦ 'upper' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪п╦ п╡п╣п╨я┌п╬я─п╟п╪п╦"
 
 msgid "'getElement' applies only to named lists"
-msgstr "'getElement' применяется лишь к именованным спискам"
+msgstr "'getElement' п©я─п╦п╪п╣п╫я▐п╣я┌я│я▐ п╩п╦я┬я▄ п╨ п╦п╪п╣п╫п╬п╡п╟п╫п╫я▀п╪ я│п©п╦я│п╨п╟п╪"
 
 #, c-format
 msgid "%s$%s() not found"
-msgstr "%s$%s() не найден"
+msgstr "%s$%s() п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 #, c-format
 msgid "'gradient' must be a numeric matrix of dimension (%d,%d)"
-msgstr "'gradient' должен быть числовой матрицей с измерениями (%d,%d)"
+msgstr "'gradient' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡п╬п╧ п╪п╟я┌я─п╦я├п╣п╧ я│ п╦п╥п╪п╣я─п╣п╫п╦я▐п╪п╦ (%d,%d)"
 
 #, c-format
 msgid "fcn produced mode %d, length %d - wanted mode %d, length %d"
-msgstr "fcn выдала тип %d, длину %d - нужен тип %d, длина %d"
+msgstr "fcn п╡я▀п╢п╟п╩п╟ я┌п╦п© %d, п╢п╩п╦п╫я┐ %d - п╫я┐п╤п╣п╫ я┌п╦п© %d, п╢п╩п╦п╫п╟ %d"
 
 msgid "invalid type for eval_check_store"
-msgstr "неправильный тип 'eval_check_store'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© 'eval_check_store'"
 
 msgid "m must be a list"
-msgstr "m должен быть списком"
+msgstr "m п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я│п©п╦я│п╨п╬п╪"
 
 msgid "'lowerb' and 'upperb' must be numeric vectors"
-msgstr "'lowerb' и 'upperb' должны быть числовыми векторами"
+msgstr "'lowerb' п╦ 'upperb' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪п╦ п╡п╣п╨я┌п╬я─п╟п╪п╦"
 
 msgid "invalid sample size 'n' in C routine prho(n,s,*)"
-msgstr "неправильный размер выборки 'n' в C-функции prho(n,s,*)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я─п╟п╥п╪п╣я─ п╡я▀п╠п╬я─п╨п╦ 'n' п╡ C-я└я┐п╫п╨я├п╦п╦ prho(n,s,*)"
 
 msgid "inconsistent degrees of freedom and dimension"
-msgstr "несвязанные степени свободы и размерность"
+msgstr "п╫п╣я│п╡я▐п╥п╟п╫п╫я▀п╣ я│я┌п╣п©п╣п╫п╦ я│п╡п╬п╠п╬п╢я▀ п╦ я─п╟п╥п╪п╣я─п╫п╬я│я┌я▄"
 
 msgid "'scal' must be a square, real matrix"
-msgstr "'scal' должен быть настоящей квадратной матрицей"
+msgstr "'scal' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╟я│я┌п╬я▐я┴п╣п╧ п╨п╡п╟п╢я─п╟я┌п╫п╬п╧ п╪п╟я┌я─п╦я├п╣п╧"
 
 msgid "'scal' matrix is not positive-definite"
-msgstr "матрица 'scal' не положительно-определенная"
+msgstr "п╪п╟я┌я─п╦я├п╟ 'scal' п╫п╣ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫п╬-п╬п©я─п╣п╢п╣п╩п╣п╫п╫п╟я▐"
 
 msgid "NAs produced"
-msgstr "получились NA"
+msgstr "п©п╬п╩я┐я┤п╦п╩п╦я│я▄ NA"
 
 msgid "invalid arguments"
-msgstr "неправильные аргументы"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀"
 
 msgid "NA in probability vector"
-msgstr "NA в векторе вероятности"
+msgstr "NA п╡ п╡п╣п╨я┌п╬я─п╣ п╡п╣я─п╬я▐я┌п╫п╬я│я┌п╦"
 
 msgid "negative probability"
-msgstr "отрицательная вероятность"
+msgstr "п╬я┌я─п╦я├п╟я┌п╣п╩я▄п╫п╟я▐ п╡п╣я─п╬я▐я┌п╫п╬я│я┌я▄"
 
 msgid "no positive probabilities"
-msgstr "нет возможных вероятностей"
+msgstr "п╫п╣я┌ п╡п╬п╥п╪п╬п╤п╫я▀я┘ п╡п╣я─п╬я▐я┌п╫п╬я│я┌п╣п╧"
 
 msgid "invalid first argument 'n'"
-msgstr "неправильный первый аргумент 'n'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╣я─п╡я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'n'"
 
 msgid "invalid second argument 'size'"
-msgstr "неправильный второй аргумент 'size'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╡я┌п╬я─п╬п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'size'"
 
 #, c-format
 msgid "rcont2 [%d,%d]: exp underflow to 0; algorithm failure"
-msgstr "rcont2 [%d,%d]: exp недозаполнен в 0; ошибка алгоритма"
+msgstr "rcont2 [%d,%d]: exp п╫п╣п╢п╬п╥п╟п©п╬п╩п╫п╣п╫ п╡ 0; п╬я┬п╦п╠п╨п╟ п╟п╩пЁп╬я─п╦я┌п╪п╟"
 
 #, c-format
 msgid "invalid end-rule for running median of 3: %d"
-msgstr "неправильное конечное правило для бегущей медианы 3: %d"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╨п╬п╫п╣я┤п╫п╬п╣ п©я─п╟п╡п╦п╩п╬ п╢п╩я▐ п╠п╣пЁя┐я┴п╣п╧ п╪п╣п╢п╦п╟п╫я▀ 3: %d"
 
 #, c-format
 msgid "missing value in last %d observations"
-msgstr "пропущенное значение в последних %d наблюдениях"
+msgstr "п©я─п╬п©я┐я┴п╣п╫п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ п╡ п©п╬я│п╩п╣п╢п╫п╦я┘ %d п╫п╟п╠п╩я▌п╢п╣п╫п╦я▐я┘"
 
 #~ msgid "NA/Inf replaced by maximum positive value"
-#~ msgstr "NA/Inf заменены максимальным положительным значением"
+#~ msgstr "NA/Inf п╥п╟п╪п╣п╫п╣п╫я▀ п╪п╟п╨я│п╦п╪п╟п╩я▄п╫я▀п╪ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫я▀п╪ п╥п╫п╟я┤п╣п╫п╦п╣п╪"
 
 #~ msgid "Bug in fexact3, it[i=%d]=%d: negative key %d (kyy=%d)\n"
-#~ msgstr "Ошибка в fexact3, it[i=%d]=%d: отрицательный ключ %d (kyy=%d)\n"
+#~ msgstr "п·я┬п╦п╠п╨п╟ п╡ fexact3, it[i=%d]=%d: п╬я┌я─п╦я├п╟я┌п╣п╩я▄п╫я▀п╧ п╨п╩я▌я┤ %d (kyy=%d)\n"
 
 #~ msgid "'x' is a factor"
-#~ msgstr "'x' -- это фактор"
+#~ msgstr "'x' -- я█я┌п╬ я└п╟п╨я┌п╬я─"
 
 #~ msgid "'y' is a factor"
-#~ msgstr "'y' -- это фактор"
+#~ msgstr "'y' -- я█я┌п╬ я└п╟п╨я┌п╬я─"
 
 #~ msgid "'expr' must be an expression or call"
-#~ msgstr "'expr' должно быть выражением или вызовом"
+#~ msgstr "'expr' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╡я▀я─п╟п╤п╣п╫п╦п╣п╪ п╦п╩п╦ п╡я▀п╥п╬п╡п╬п╪"
 
 #~ msgid "allocation error in smooth(*, '3RSR')."
-#~ msgstr "ошибка выделения памяти в smooth(*, '3RSR')."
+#~ msgstr "п╬я┬п╦п╠п╨п╟ п╡я▀п╢п╣п╩п╣п╫п╦я▐ п©п╟п╪я▐я┌п╦ п╡ smooth(*, '3RSR')."
 
 #~ msgid "allocation error in smooth(*, '3RSS')."
-#~ msgstr "ошибка выделения памяти в smooth(*, '3RSS')."
+#~ msgstr "п╬я┬п╦п╠п╨п╟ п╡я▀п╢п╣п╩п╣п╫п╦я▐ п©п╟п╪я▐я┌п╦ п╡ smooth(*, '3RSS')."
 
 #~ msgid "allocation error in smooth(*, '3R')."
-#~ msgstr "ошибка выделения памяти в smooth(*, '3R')."
+#~ msgstr "п╬я┬п╦п╠п╨п╟ п╡я▀п╢п╣п╩п╣п╫п╦я▐ п©п╟п╪я▐я┌п╦ п╡ smooth(*, '3R')."

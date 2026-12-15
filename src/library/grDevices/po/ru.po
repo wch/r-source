@@ -1,5 +1,5 @@
 # Russian translations for R
-# Русский перевод для R
+# п═я┐я│я│п╨п╦п╧ п©п╣я─п╣п╡п╬п╢ п╢п╩я▐ R
 #
 # Copyright (C) 2008 The R Foundation
 # This file is distributed under the same license as the R package.
@@ -15,868 +15,868 @@ msgstr ""
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=KOI8-R\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 3.2.2\n"
 
 #, c-format
 msgid "'%s' must be numeric of length %d"
-msgstr "'%s' должен быть числовым длины %d"
+msgstr "'%s' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪ п╢п╩п╦п╫я▀ %d"
 
 msgid "Clipping path ignored (device is appending path)"
-msgstr "Игнорирую контур усечения (устройство дописывает контур)"
+msgstr "п≤пЁп╫п╬я─п╦я─я┐я▌ п╨п╬п╫я┌я┐я─ я┐я│п╣я┤п╣п╫п╦я▐ (я┐я│я┌я─п╬п╧я│я┌п╡п╬ п╢п╬п©п╦я│я▀п╡п╟п╣я┌ п╨п╬п╫я┌я┐я─)"
 
 #, c-format
 msgid "color intensity %s, not in [0,1]"
-msgstr "цветовая интенсивность %s, не в [0,1]"
+msgstr "я├п╡п╣я┌п╬п╡п╟я▐ п╦п╫я┌п╣п╫я│п╦п╡п╫п╬я│я┌я▄ %s, п╫п╣ п╡ [0,1]"
 
 #, c-format
 msgid "color intensity %g, not in [0,1]"
-msgstr "цветовая интенсивность %g, не в [0,1]"
+msgstr "я├п╡п╣я┌п╬п╡п╟я▐ п╦п╫я┌п╣п╫я│п╦п╡п╫п╬я│я┌я▄ %g, п╫п╣ п╡ [0,1]"
 
 #, c-format
 msgid "color intensity %s, not in 0:255"
-msgstr "цветовая интенсивность %s, не в 0:255"
+msgstr "я├п╡п╣я┌п╬п╡п╟я▐ п╦п╫я┌п╣п╫я│п╦п╡п╫п╬я│я┌я▄ %s, п╫п╣ п╡ 0:255"
 
 #, c-format
 msgid "color intensity %d, not in 0:255"
-msgstr "цветовая интенсивность %d, не в 0:255"
+msgstr "я├п╡п╣я┌п╬п╡п╟я▐ п╦п╫я┌п╣п╫я│п╦п╡п╫п╬я│я┌я▄ %d, п╫п╣ п╡ 0:255"
 
 #, c-format
 msgid "alpha level %s, not in [0,1]"
-msgstr "уровень альфа %s, не в [0,1]"
+msgstr "я┐я─п╬п╡п╣п╫я▄ п╟п╩я▄я└п╟ %s, п╫п╣ п╡ [0,1]"
 
 #, c-format
 msgid "alpha level %g, not in [0,1]"
-msgstr "уровень альфа %g, не в [0,1]"
+msgstr "я┐я─п╬п╡п╣п╫я▄ п╟п╩я▄я└п╟ %g, п╫п╣ п╡ [0,1]"
 
 #, c-format
 msgid "alpha level %s, not in 0:255"
-msgstr "уровень альфа %s не в 0:255"
+msgstr "я┐я─п╬п╡п╣п╫я▄ п╟п╩я▄я└п╟ %s п╫п╣ п╡ 0:255"
 
 #, c-format
 msgid "alpha level %d, not in 0:255"
-msgstr "уровень альфа %d, не в 0:255"
+msgstr "я┐я─п╬п╡п╣п╫я▄ п╟п╩я▄я└п╟ %d, п╫п╣ п╡ 0:255"
 
 msgid "inputs must be finite"
-msgstr "ввод должен быть конечным"
+msgstr "п╡п╡п╬п╢ п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╨п╬п╫п╣я┤п╫я▀п╪"
 
 msgid "bad hsv to rgb color conversion"
-msgstr "неправильное преобразование hsv в rgb"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п©я─п╣п╬п╠я─п╟п╥п╬п╡п╟п╫п╦п╣ hsv п╡ rgb"
 
 msgid "invalid hsv color"
-msgstr "неправильный цвет hsv"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я├п╡п╣я┌ hsv"
 
 msgid "invalid hcl color"
-msgstr "неправильный цвет hcl"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я├п╡п╣я┌ hcl"
 
 msgid "invalid value of 'maxColorValue'"
-msgstr "неправильное значение 'maxColorValue'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'maxColorValue'"
 
 msgid "invalid 'names' vector"
-msgstr "неправильный вектор 'names'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╡п╣п╨я┌п╬я─ 'names'"
 
 msgid "invalid gray level, must be in [0,1]."
-msgstr "неправильный уровень серого, должен быть в [0,1]."
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┐я─п╬п╡п╣п╫я▄ я│п╣я─п╬пЁп╬, п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╡ [0,1]."
 
 #, c-format
 msgid "invalid '%s' value"
-msgstr "неправильное значение '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ '%s'"
 
 msgid "invalid hex digit in 'color' or 'lty'"
-msgstr "неправильная шестнадцатеричная цифра в 'color' или 'lty'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ я┬п╣я│я┌п╫п╟п╢я├п╟я┌п╣я─п╦я┤п╫п╟я▐ я├п╦я└я─п╟ п╡ 'color' п╦п╩п╦ 'lty'"
 
 msgid "invalid RGB specification"
-msgstr "неправильное указание RGB"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ RGB"
 
 #, c-format
 msgid "invalid color name '%s'"
-msgstr "неправильное название цвета '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╫п╟п╥п╡п╟п╫п╦п╣ я├п╡п╣я┌п╟ '%s'"
 
 #, c-format
 msgid "invalid color specification \"%s\""
-msgstr "неправильное указание цвета \"%s\""
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ я├п╡п╣я┌п╟ \"%s\""
 
 msgid "supplied color is neither numeric nor character"
-msgstr "заданный цвет не число и не текст"
+msgstr "п╥п╟п╢п╟п╫п╫я▀п╧ я├п╡п╣я┌ п╫п╣ я┤п╦я│п╩п╬ п╦ п╫п╣ я┌п╣п╨я│я┌"
 
 #, c-format
 msgid "numerical color values must be >= 0, found %d"
-msgstr "числовые значения цветов должны быть >= 0, а они %d"
+msgstr "я┤п╦я│п╩п╬п╡я▀п╣ п╥п╫п╟я┤п╣п╫п╦я▐ я├п╡п╣я┌п╬п╡ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ >= 0, п╟ п╬п╫п╦ %d"
 
 msgid "invalid argument type"
-msgstr "неправильный тип аргумента"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© п╟я─пЁя┐п╪п╣п╫я┌п╟"
 
 msgid "unknown palette (need >= 2 colors)"
-msgstr "неправильная палитра (надо >= 2 цветов)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п©п╟п╩п╦я┌я─п╟ (п╫п╟п╢п╬ >= 2 я├п╡п╣я┌п╬п╡)"
 
 #, c-format
 msgid "maximum number of colors is %d"
-msgstr "максимальное количество цветов %d"
+msgstr "п╪п╟п╨я│п╦п╪п╟п╩я▄п╫п╬п╣ п╨п╬п╩п╦я┤п╣я│я┌п╡п╬ я├п╡п╣я┌п╬п╡ %d"
 
 #, c-format
 msgid "afm file '%s' could not be opened"
-msgstr "afm-файл '%s' не открывается"
+msgstr "afm-я└п╟п╧п╩ '%s' п╫п╣ п╬я┌п╨я─я▀п╡п╟п╣я┌я│я▐"
 
 msgid "unknown AFM entity encountered"
-msgstr "встречен неизвестный раздел AFM"
+msgstr "п╡я│я┌я─п╣я┤п╣п╫ п╫п╣п╦п╥п╡п╣я│я┌п╫я▀п╧ я─п╟п╥п╢п╣п╩ AFM"
 
 #, c-format
 msgid "invalid string in '%s'"
-msgstr "неправильная строка в '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ я│я┌я─п╬п╨п╟ п╡ '%s'"
 
 #, c-format
 msgid "font width unknown for character 0x%02x in encoding %s"
-msgstr "неизвестна ширина символа 0x%02x в кодировке %s"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫п╟ я┬п╦я─п╦п╫п╟ я│п╦п╪п╡п╬п╩п╟ 0x%02x п╡ п╨п╬п╢п╦я─п╬п╡п╨п╣ %s"
 
 #, c-format
 msgid "font metrics unknown for Unicode character U+%04X"
-msgstr "неизвестны шрифтовые метрики для символа Юникода U+%04X"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫я▀ я┬я─п╦я└я┌п╬п╡я▀п╣ п╪п╣я┌я─п╦п╨п╦ п╢п╩я▐ я│п╦п╪п╡п╬п╩п╟ п╝п╫п╦п╨п╬п╢п╟ U+%04X"
 
 #, c-format
 msgid "unknown encoding '%s' in 'PostScriptMetricInfo'"
-msgstr "неизвестная кодировка '%s' в 'PostScriptMetricInfo'"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ п╨п╬п╢п╦я─п╬п╡п╨п╟ '%s' п╡ 'PostScriptMetricInfo'"
 
 #, c-format
 msgid "Unicode character %lc (U+%04X) cannot be converted"
-msgstr "Не могу перевести символ Юникода %lc (U+%04X)"
+msgstr "п²п╣ п╪п╬пЁя┐ п©п╣я─п╣п╡п╣я│я┌п╦ я│п╦п╪п╡п╬п╩ п╝п╫п╦п╨п╬п╢п╟ %lc (U+%04X)"
 
 #, c-format
 msgid "font metrics unknown for character 0x%02x in encoding %s"
-msgstr "неизвестны шрифтовые метрики для символа 0x%02x в кодировке %s"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫я▀ я┬я─п╦я└я┌п╬п╡я▀п╣ п╪п╣я┌я─п╦п╨п╦ п╢п╩я▐ я│п╦п╪п╡п╬п╩п╟ 0x%02x п╡ п╨п╬п╢п╦я─п╬п╡п╨п╣ %s"
 
 #, c-format
 msgid "invalid character (%04X) sent to 'PostScriptCIDMetricInfo' in a single-byte locale"
-msgstr "неправильный символ (%04X) передан в 'PostScriptCIDMetricInfo' на однобайтной локали"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я│п╦п╪п╡п╬п╩ (%04X) п©п╣я─п╣п╢п╟п╫ п╡ 'PostScriptCIDMetricInfo' п╫п╟ п╬п╢п╫п╬п╠п╟п╧я┌п╫п╬п╧ п╩п╬п╨п╟п╩п╦"
 
 msgid "invalid character sent to 'PostScriptCIDMetricInfo' in a single-byte locale"
-msgstr "неправильный символ послан в 'PostScriptCIDMetricInfo' на однобайтной локали"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я│п╦п╪п╡п╬п╩ п©п╬я│п╩п╟п╫ п╡ 'PostScriptCIDMetricInfo' п╫п╟ п╬п╢п╫п╬п╠п╟п╧я┌п╫п╬п╧ п╩п╬п╨п╟п╩п╦"
 
 msgid "failed to allocate CID font info"
-msgstr "не могу разместить информацию CID-шрифта"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ п╦п╫я└п╬я─п╪п╟я├п╦я▌ CID-я┬я─п╦я└я┌п╟"
 
 msgid "failed to allocate Type 1 font info"
-msgstr "не могу разместить информацию шрифта Type 1"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ п╦п╫я└п╬я─п╪п╟я├п╦я▌ я┬я─п╦я└я┌п╟ Type 1"
 
 msgid "failed to allocate encoding info"
-msgstr "не могу разместить информацию о кодировке"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ п╦п╫я└п╬я─п╪п╟я├п╦я▌ п╬ п╨п╬п╢п╦я─п╬п╡п╨п╣"
 
 msgid "failed to allocate CID font family"
-msgstr "не могу разместить семейство CID-шрифтов"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ я│п╣п╪п╣п╧я│я┌п╡п╬ CID-я┬я─п╦я└я┌п╬п╡"
 
 msgid "failed to allocate Type 1 font family"
-msgstr "не могу разместить семейство шрифтов Type 1"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ я│п╣п╪п╣п╧я│я┌п╡п╬ я┬я─п╦я└я┌п╬п╡ Type 1"
 
 msgid "failed to allocate font list"
-msgstr "не могу разместить список шрифтов"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ я│п©п╦я│п╬п╨ я┬я─п╦я└я┌п╬п╡"
 
 msgid "failed to allocated encoding list"
-msgstr "не могу разместить список кодировок"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ я│п©п╦я│п╬п╨ п╨п╬п╢п╦я─п╬п╡п╬п╨"
 
 msgid "truncated string which was too long for copy"
-msgstr "обрезана строка, слишком длинная для копирования"
+msgstr "п╬п╠я─п╣п╥п╟п╫п╟ я│я┌я─п╬п╨п╟, я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╟я▐ п╢п╩я▐ п╨п╬п©п╦я─п╬п╡п╟п╫п╦я▐"
 
 #, c-format
 msgid "failed to load encoding file '%s'"
-msgstr "не могу загрузить файл кодировки '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟пЁя─я┐п╥п╦я┌я▄ я└п╟п╧п╩ п╨п╬п╢п╦я─п╬п╡п╨п╦ '%s'"
 
 msgid "invalid font name or more than one font name"
-msgstr "неправильное имя шрифта или больше одного имени шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ я┬я─п╦я└я┌п╟ п╦п╩п╦ п╠п╬п╩я▄я┬п╣ п╬п╢п╫п╬пЁп╬ п╦п╪п╣п╫п╦ я┬я─п╦я└я┌п╟"
 
 #, c-format
 msgid "font family '%s' not found in PostScript font database"
-msgstr "семейство шрифтов '%s' не найдено в базе данных шрифтов PostScript"
+msgstr "я│п╣п╪п╣п╧я│я┌п╡п╬ я┬я─п╦я└я┌п╬п╡ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫п╬ п╡ п╠п╟п╥п╣ п╢п╟п╫п╫я▀я┘ я┬я─п╦я└я┌п╬п╡ PostScript"
 
 #, c-format
 msgid "font encoding for family '%s' not found in font database"
-msgstr "кодировка шрифта семейства '%s' не найдена в базе данных"
+msgstr "п╨п╬п╢п╦я─п╬п╡п╨п╟ я┬я─п╦я└я┌п╟ я│п╣п╪п╣п╧я│я┌п╡п╟ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫п╟ п╡ п╠п╟п╥п╣ п╢п╟п╫п╫я▀я┘"
 
 #, c-format
 msgid "font CMap for family '%s' not found in font database"
-msgstr "шрифтовая CMap семейства '%s' не найдена в базе данных шрифтов"
+msgstr "я┬я─п╦я└я┌п╬п╡п╟я▐ CMap я│п╣п╪п╣п╧я│я┌п╡п╟ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫п╟ п╡ п╠п╟п╥п╣ п╢п╟п╫п╫я▀я┘ я┬я─п╦я└я┌п╬п╡"
 
 #, c-format
 msgid "cannot load afm file '%s'"
-msgstr "не могу загрузить afm-файл '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟пЁя─я┐п╥п╦я┌я▄ afm-я└п╟п╧п╩ '%s'"
 
 msgid "corrupt loaded encodings;  encoding not recorded"
-msgstr "повреждены загруженные кодировки; кодировка не записана"
+msgstr "п©п╬п╡я─п╣п╤п╢п╣п╫я▀ п╥п╟пЁя─я┐п╤п╣п╫п╫я▀п╣ п╨п╬п╢п╦я─п╬п╡п╨п╦; п╨п╬п╢п╦я─п╬п╡п╨п╟ п╫п╣ п╥п╟п©п╦я│п╟п╫п╟"
 
 msgid "failed to record device encoding"
-msgstr "не вышло записать кодировку устройства"
+msgstr "п╫п╣ п╡я▀я┬п╩п╬ п╥п╟п©п╦я│п╟я┌я▄ п╨п╬п╢п╦я─п╬п╡п╨я┐ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 msgid "object '.ps.prolog' is not a character vector"
-msgstr "объект '.ps.prolog' не является текстовым вектором"
+msgstr "п╬п╠я┼п╣п╨я┌ '.ps.prolog' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪"
 
 msgid "invalid line end"
-msgstr "неправильный конец строки"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╨п╬п╫п╣я├ я│я┌я─п╬п╨п╦"
 
 msgid "invalid line join"
-msgstr "неправильное соединение линий"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я│п╬п╣п╢п╦п╫п╣п╫п╦п╣ п╩п╦п╫п╦п╧"
 
 msgid "invalid line mitre"
-msgstr "неправильный конец линии"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╨п╬п╫п╣я├ п╩п╦п╫п╦п╦"
 
 #, c-format
 msgid "attempt to use invalid font %d replaced by font 1"
-msgstr "попытка использования неправильного шрифта %d; заменил шрифтом 1"
+msgstr "п©п╬п©я▀я┌п╨п╟ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╦я▐ п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬пЁп╬ я┬я─п╦я└я┌п╟ %d; п╥п╟п╪п╣п╫п╦п╩ я┬я─п╦я└я┌п╬п╪ 1"
 
 #, c-format
 msgid "filename too long in %s()"
-msgstr "слишком длинное имя файла в вызове %s()"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ я└п╟п╧п╩п╟ п╡ п╡я▀п╥п╬п╡п╣ %s()"
 
 #, c-format
 msgid "memory allocation problem in %s()"
-msgstr "проблема с выделением памяти в %s()"
+msgstr "п©я─п╬п╠п╩п╣п╪п╟ я│ п╡я▀п╢п╣п╩п╣п╫п╦п╣п╪ п©п╟п╪я▐я┌п╦ п╡ %s()"
 
 #, c-format
 msgid "encoding path is too long in %s()"
-msgstr "путь к кодировке слишком длинный в %s()"
+msgstr "п©я┐я┌я▄ п╨ п╨п╬п╢п╦я─п╬п╡п╨п╣ я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫я▀п╧ п╡ %s()"
 
 #, c-format
 msgid "failed to load encoding file in %s()"
-msgstr "не могу загрузить файл кодировки в %s()"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟пЁя─я┐п╥п╦я┌я▄ я└п╟п╧п╩ п╨п╬п╢п╦я─п╬п╡п╨п╦ п╡ %s()"
 
 msgid "invalid font type"
-msgstr "неправильный тип шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© я┬я─п╦я└я┌п╟"
 
 msgid "failed to initialise default PostScript font"
-msgstr "не удалось инициализировать шрифт PostScript по умолчанию"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╦п╫п╦я├п╦п╟п╩п╦п╥п╦я─п╬п╡п╟я┌я▄ я┬я─п╦я└я┌ PostScript п©п╬ я┐п╪п╬п╩я┤п╟п╫п╦я▌"
 
 msgid "failed to initialise additional PostScript fonts"
-msgstr "не удалось инициализировать дополнительные шрифты PostScript"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╦п╫п╦я├п╦п╟п╩п╦п╥п╦я─п╬п╡п╟я┌я▄ п╢п╬п©п╬п╩п╫п╦я┌п╣п╩я▄п╫я▀п╣ я┬я─п╦я└я┌я▀ PostScript"
 
 msgid "invalid foreground/background color (postscript)"
-msgstr "неправильный цвет переднего/заднего плана (postscript)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я├п╡п╣я┌ п©п╣я─п╣п╢п╫п╣пЁп╬/п╥п╟п╢п╫п╣пЁп╬ п©п╩п╟п╫п╟ (postscript)"
 
 msgid "'command' is too long"
-msgstr "'command' слишком длинная"
+msgstr "'command' я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╟я▐"
 
 msgid "'postscript(print.it=TRUE)' used with an empty 'print' command"
-msgstr "'postscript(print.it=TRUE)' использован с пустой командой печати"
+msgstr "'postscript(print.it=TRUE)' п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫ я│ п©я┐я│я┌п╬п╧ п╨п╬п╪п╟п╫п╢п╬п╧ п©п╣я┤п╟я┌п╦"
 
 #, c-format
 msgid "invalid page type '%s' (postscript)"
-msgstr "неправильный тип страницы '%s' (postscript)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© я│я┌я─п╟п╫п╦я├я▀ '%s' (postscript)"
 
 msgid "semi-transparency is not supported on this device: reported only once per page"
-msgstr "полупрозрачность не поддерживается этим устройством: сообщается раз на страницу"
+msgstr "п©п╬п╩я┐п©я─п╬п╥я─п╟я┤п╫п╬я│я┌я▄ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐ я█я┌п╦п╪ я┐я│я┌я─п╬п╧я│я┌п╡п╬п╪: я│п╬п╬п╠я┴п╟п╣я┌я│я▐ я─п╟п╥ п╫п╟ я│я┌я─п╟п╫п╦я├я┐"
 
 #, fuzzy, c-format
 msgid "cannot open 'postscript' pipe to '%s' (reason: %s)"
-msgstr "не могу открыть канал 'postscript' в '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ п╨п╟п╫п╟п╩ 'postscript' п╡ '%s'"
 
 #, c-format
 msgid "cannot open file '%s'"
-msgstr "не могу открыть файл '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ я└п╟п╧п╩ '%s'"
 
 #, c-format
 msgid ""
 "error from postscript() in running:\n"
 "    %s"
 msgstr ""
-"ошибка postscript(), выполняющего:\n"
+"п╬я┬п╦п╠п╨п╟ postscript(), п╡я▀п©п╬п╩п╫я▐я▌я┴п╣пЁп╬:\n"
 "    %s"
 
 #, c-format
 msgid "CID family '%s' not included in postscript() device"
-msgstr "CID-семейство '%s' не включено в postscript() устройство"
+msgstr "CID-я│п╣п╪п╣п╧я│я┌п╡п╬ '%s' п╫п╣ п╡п╨п╩я▌я┤п╣п╫п╬ п╡ postscript() я┐я│я┌я─п╬п╧я│я┌п╡п╬"
 
 #, c-format
 msgid "family '%s' not included in postscript() device"
-msgstr "семейство '%s' не включено в postscript() устройство"
+msgstr "я│п╣п╪п╣п╧я│я┌п╡п╬ '%s' п╫п╣ п╡п╨п╩я▌я┤п╣п╫п╬ п╡ postscript() я┐я│я┌я─п╬п╧я│я┌п╡п╬"
 
 #, c-format
 msgid "unknown encoding '%s' in 'mbcsToSbcs'"
-msgstr "неизвестная кодировка '%s' в 'mbcsToSbcs'"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ п╨п╬п╢п╦я─п╬п╡п╨п╟ '%s' п╡ 'mbcsToSbcs'"
 
 #, c-format
 msgid "conversion failure on '%s' in 'mbcsToSbcs': for <%02x>"
-msgstr "ошибка конвертации '%s' в 'mbcsToSbcs': для <%02x>"
+msgstr "п╬я┬п╦п╠п╨п╟ п╨п╬п╫п╡п╣я─я┌п╟я├п╦п╦ '%s' п╡ 'mbcsToSbcs': п╢п╩я▐ <%02x>"
 
 #, c-format
 msgid "conversion failure on '%s' in 'mbcsToSbcs': dot substituted for <%02x>"
-msgstr "ошибка конвертации '%s' в 'mbcsToSbcs': <%02x> заменено на точку"
+msgstr "п╬я┬п╦п╠п╨п╟ п╨п╬п╫п╡п╣я─я┌п╟я├п╦п╦ '%s' п╡ 'mbcsToSbcs': <%02x> п╥п╟п╪п╣п╫п╣п╫п╬ п╫п╟ я┌п╬я┤п╨я┐"
 
 #, c-format
 msgid "failed open converter to encoding '%s'"
-msgstr "не удалась конверсия в кодировку '%s'"
+msgstr "п╫п╣ я┐п╢п╟п╩п╟я│я▄ п╨п╬п╫п╡п╣я─я│п╦я▐ п╡ п╨п╬п╢п╦я─п╬п╡п╨я┐ '%s'"
 
 #, c-format
 msgid "failed in text conversion to encoding '%s'"
-msgstr "не удалась конверсия текста в кодировку '%s'"
+msgstr "п╫п╣ я┐п╢п╟п╩п╟я│я▄ п╨п╬п╫п╡п╣я─я│п╦я▐ я┌п╣п╨я│я┌п╟ п╡ п╨п╬п╢п╦я─п╬п╡п╨я┐ '%s'"
 
 msgid "Failed to allocate PDF definition string"
-msgstr "Не могу выделить строку определения PDF"
+msgstr "п²п╣ п╪п╬пЁя┐ п╡я▀п╢п╣п╩п╦я┌я▄ я│я┌я─п╬п╨я┐ п╬п©я─п╣п╢п╣п╩п╣п╫п╦я▐ PDF"
 
 msgid "failed to increase definition string (shut down PDF device)"
-msgstr "не могу увеличить строку определений: пожалуйста, выключите устройство PDF"
+msgstr "п╫п╣ п╪п╬пЁя┐ я┐п╡п╣п╩п╦я┤п╦я┌я▄ я│я┌я─п╬п╨я┐ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╧: п©п╬п╤п╟п╩я┐п╧я│я┌п╟, п╡я▀п╨п╩я▌я┤п╦я┌п╣ я┐я│я┌я─п╬п╧я│я┌п╡п╬ PDF"
 
 msgid "failed to increase 'maxDefns'"
-msgstr "не могу увеличить 'maxDefns'"
+msgstr "п╫п╣ п╪п╬пЁя┐ я┐п╡п╣п╩п╦я┤п╦я┌я▄ 'maxDefns'"
 
 msgid "Drawing not appended to path (contains text)"
-msgstr "Не добавляю объект к контуру (текущий контур содержит текст)"
+msgstr "п²п╣ п╢п╬п╠п╟п╡п╩я▐я▌ п╬п╠я┼п╣п╨я┌ п╨ п╨п╬п╫я┌я┐я─я┐ (я┌п╣п╨я┐я┴п╦п╧ п╨п╬п╫я┌я┐я─ я│п╬п╢п╣я─п╤п╦я┌ я┌п╣п╨я│я┌)"
 
 msgid "Compositing operator has no corresponding blend mode; defaulting to Normal"
-msgstr "Не задан режим смешения для оператора композиции; выбираю Normal"
+msgstr "п²п╣ п╥п╟п╢п╟п╫ я─п╣п╤п╦п╪ я│п╪п╣я┬п╣п╫п╦я▐ п╢п╩я▐ п╬п©п╣я─п╟я┌п╬я─п╟ п╨п╬п╪п©п╬п╥п╦я├п╦п╦; п╡я▀п╠п╦я─п╟я▌ Normal"
 
 msgid "Failed to write PDF clipping path"
-msgstr "Не удалось записать контур усечения PDF"
+msgstr "п²п╣ я┐п╢п╟п╩п╬я│я▄ п╥п╟п©п╦я│п╟я┌я▄ п╨п╬п╫я┌я┐я─ я┐я│п╣я┤п╣п╫п╦я▐ PDF"
 
 msgid "Failed to write PDF stroke"
-msgstr "Не удалось записать штрих PDF"
+msgstr "п²п╣ я┐п╢п╟п╩п╬я│я▄ п╥п╟п©п╦я│п╟я┌я▄ я┬я┌я─п╦я┘ PDF"
 
 msgid "Failed to write PDF fill"
-msgstr "Не удалось записать заливку PDF"
+msgstr "п²п╣ я┐п╢п╟п╩п╬я│я▄ п╥п╟п©п╦я│п╟я┌я▄ п╥п╟п╩п╦п╡п╨я┐ PDF"
 
 msgid "Failed to write PDF fillStroke"
-msgstr "Не удалось записать PDF fillStroke"
+msgstr "п²п╣ я┐п╢п╟п╩п╬я│я▄ п╥п╟п©п╦я│п╟я┌я▄ PDF fillStroke"
 
 msgid "Glyph ID larger than 0xFFFF; output will be incorrect"
-msgstr "Номер глифа превышает 0xFFFF; результат будет некорректен"
+msgstr "п²п╬п╪п╣я─ пЁп╩п╦я└п╟ п©я─п╣п╡я▀я┬п╟п╣я┌ 0xFFFF; я─п╣п╥я┐п╩я▄я┌п╟я┌ п╠я┐п╢п╣я┌ п╫п╣п╨п╬я─я─п╣п╨я┌п╣п╫"
 
 msgid "invalid 'alpha' value in PDF"
-msgstr "неправильное значение 'alpha' в PDF"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'alpha' п╡ PDF"
 
 msgid "failed to increase 'maxRaster'"
-msgstr "не могу увеличить 'maxRaster'"
+msgstr "п╫п╣ п╪п╬пЁя┐ я┐п╡п╣п╩п╦я┤п╦я┌я▄ 'maxRaster'"
 
 msgid "unable to allocate raster image"
-msgstr "не могу разместить растровое изображение"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ я─п╟я│я┌я─п╬п╡п╬п╣ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦п╣"
 
 msgid "write failed"
-msgstr "запись не удалась"
+msgstr "п╥п╟п©п╦я│я▄ п╫п╣ я┐п╢п╟п╩п╟я│я▄"
 
 msgid "corrupt loaded encodings;  font not added"
-msgstr "повреждены загруженные кодировки; шрифт не добавлен"
+msgstr "п©п╬п╡я─п╣п╤п╢п╣п╫я▀ п╥п╟пЁя─я┐п╤п╣п╫п╫я▀п╣ п╨п╬п╢п╦я─п╬п╡п╨п╦; я┬я─п╦я└я┌ п╫п╣ п╢п╬п╠п╟п╡п╩п╣п╫"
 
 msgid "failed to record device encoding; font not added"
-msgstr "не могу записать кодировку устройства; шрифт не добавлен"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©п╦я│п╟я┌я▄ п╨п╬п╢п╦я─п╬п╡п╨я┐ я┐я│я┌я─п╬п╧я│я┌п╡п╟; я┬я─п╦я└я┌ п╫п╣ п╢п╬п╠п╟п╡п╩п╣п╫"
 
 msgid "increasing the PDF version to 1.2"
-msgstr "увеличиваю версию PDF до 1.2"
+msgstr "я┐п╡п╣п╩п╦я┤п╦п╡п╟я▌ п╡п╣я─я│п╦я▌ PDF п╢п╬ 1.2"
 
 msgid "failed to load default encoding"
-msgstr "не могу загрузить кодировку по умолчанию"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟пЁя─я┐п╥п╦я┌я▄ п╨п╬п╢п╦я─п╬п╡п╨я┐ п©п╬ я┐п╪п╬п╩я┤п╟п╫п╦я▌"
 
 msgid "failed to initialise default PDF font"
-msgstr "не удалось инициализировать шрифт PDF по умолчанию"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╦п╫п╦я├п╦п╟п╩п╦п╥п╦я─п╬п╡п╟я┌я▄ я┬я─п╦я└я┌ PDF п©п╬ я┐п╪п╬п╩я┤п╟п╫п╦я▌"
 
 msgid "failed to initialise additional PDF fonts"
-msgstr "не удалось инициализировать дополнительные шрифты PDF"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╦п╫п╦я├п╦п╟п╩п╦п╥п╦я─п╬п╡п╟я┌я▄ п╢п╬п©п╬п╩п╫п╦я┌п╣п╩я▄п╫я▀п╣ я┬я─п╦я└я┌я▀ PDF"
 
 msgid "failed to allocate rasters"
-msgstr "не могу разместить растры"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ я─п╟я│я┌я─я▀"
 
 msgid "failed to allocate masks"
-msgstr "не могу разместить маски"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ п╪п╟я│п╨п╦"
 
 msgid "failed to allocate definitions"
-msgstr "не могу разместить определения"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ п╬п©я─п╣п╢п╣п╩п╣п╫п╦я▐"
 
 #, c-format
 msgid "invalid paper type '%s' (pdf)"
-msgstr "неправильный тип бумаги '%s' (pdf)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© п╠я┐п╪п╟пЁп╦ '%s' (pdf)"
 
 msgid "invalid foreground/background color (pdf)"
-msgstr "неправильный цвет переднего/заднего плана (pdf)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я├п╡п╣я┌ п©п╣я─п╣п╢п╫п╣пЁп╬/п╥п╟п╢п╫п╣пЁп╬ п©п╩п╟п╫п╟ (pdf)"
 
 msgid "increasing the PDF version to 1.4"
-msgstr "увеличиваю версию PDF до 1.4"
+msgstr "я┐п╡п╣п╩п╦я┤п╦п╡п╟я▌ п╡п╣я─я│п╦я▌ PDF п╢п╬ 1.4"
 
 msgid "unknown 'colormodel', using 'srgb'"
-msgstr "неизвестная 'colormodel', использую 'srgb'"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ 'colormodel', п╦я│п©п╬п╩я▄п╥я┐я▌ 'srgb'"
 
 msgid "failed to load sRGB colorspace file"
-msgstr "не удалось загрузить файл цветового пространства sRGB"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╥п╟пЁя─я┐п╥п╦я┌я▄ я└п╟п╧п╩ я├п╡п╣я┌п╬п╡п╬пЁп╬ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╟ sRGB"
 
 msgid "corrupt encodings in PDF device"
-msgstr "поврежденные кодировки в устройстве PDF"
+msgstr "п©п╬п╡я─п╣п╤п╢п╣п╫п╫я▀п╣ п╨п╬п╢п╦я─п╬п╡п╨п╦ п╡ я┐я│я┌я─п╬п╧я│я┌п╡п╣ PDF"
 
 msgid "increasing the PDF version to 1.3"
-msgstr "увеличиваю версию PDF до 1.3"
+msgstr "я┐п╡п╣п╩п╦я┤п╦п╡п╟я▌ п╡п╣я─я│п╦я▌ PDF п╢п╬ 1.3"
 
 #, fuzzy, c-format
 msgid "cannot open 'pdf' pipe to '%s' (reason: %s)"
-msgstr "не могу открыть канал 'pdf' в '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ п╨п╟п╫п╟п╩ 'pdf' п╡ '%s'"
 
 msgid "file = \"|cmd\" implies 'onefile = TRUE'"
-msgstr "file = \"|cmd\" предполагает 'onefile = TRUE'"
+msgstr "file = \"|cmd\" п©я─п╣п╢п©п╬п╩п╟пЁп╟п╣я┌ 'onefile = TRUE'"
 
 #, c-format
 msgid ""
 "cannot open 'pdf' file argument '%s'\n"
 "  please shut down the PDF device"
 msgstr ""
-"не могу открыть 'pdf'-файл аргумента '%s'\n"
-"  пожалуйста, выключите PDFdevice"
+"п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ 'pdf'-я└п╟п╧п╩ п╟я─пЁя┐п╪п╣п╫я┌п╟ '%s'\n"
+"  п©п╬п╤п╟п╩я┐п╧я│я┌п╟, п╡я▀п╨п╩я▌я┤п╦я┌п╣ PDFdevice"
 
 #, c-format
 msgid "Cannot open temporary file '%s' for compression (reason: %s); compression has been turned off for this device"
-msgstr "Не могу открыть временный файл '%s' для сжатия (причина: %s); сжатие для этого устройства выключено"
+msgstr "п²п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ п╡я─п╣п╪п╣п╫п╫я▀п╧ я└п╟п╧п╩ '%s' п╢п╩я▐ я│п╤п╟я┌п╦я▐ (п©я─п╦я┤п╦п╫п╟: %s); я│п╤п╟я┌п╦п╣ п╢п╩я▐ я█я┌п╬пЁп╬ я┐я│я┌я─п╬п╧я│я┌п╡п╟ п╡я▀п╨п╩я▌я┤п╣п╫п╬"
 
 msgid "failed to find or load PDF font"
-msgstr "не удалось найти или загрузить шрифт PDF"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟п╧я┌п╦ п╦п╩п╦ п╥п╟пЁя─я┐п╥п╦я┌я▄ я┬я─п╦я└я┌ PDF"
 
 msgid "Text not added to path containing other drawing"
-msgstr "Не добавляю текст к контуру, содержащему другие объекты"
+msgstr "п²п╣ п╢п╬п╠п╟п╡п╩я▐я▌ я┌п╣п╨я│я┌ п╨ п╨п╬п╫я┌я┐я─я┐, я│п╬п╢п╣я─п╤п╟я┴п╣п╪я┐ п╢я─я┐пЁп╦п╣ п╬п╠я┼п╣п╨я┌я▀"
 
 msgid "failed to find or load PDF CID font"
-msgstr "не удалось найти или загрузить CID-шрифт PDF"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟п╧я┌п╦ п╦п╩п╦ п╥п╟пЁя─я┐п╥п╦я┌я▄ CID-я┬я─п╦я└я┌ PDF"
 
 #, c-format
 msgid "invalid 'file' parameter in %s"
-msgstr "неправильный параметр 'file' в %s"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╟я─п╟п╪п╣я┌я─ 'file' п╡ %s"
 
 #, c-format
 msgid "invalid 'family' parameter in %s"
-msgstr "неправильный параметр 'family' в %s"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╟я─п╟п╪п╣я┌я─ 'family' п╡ %s"
 
 #, c-format
 msgid "invalid 'fonts' parameter in %s"
-msgstr "неправильный параметр 'fonts' в %s"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╟я─п╟п╪п╣я┌я─ 'fonts' п╡ %s"
 
 #, c-format
 msgid "invalid value of '%s'"
-msgstr "неправильное значение '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ '%s'"
 
 #, c-format
 msgid "unable to start %s() device"
-msgstr "не могу запустить устройство %s()"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©я┐я│я┌п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ %s()"
 
 msgid "Quartz gradients exhausted (failed to increase maxPatterns)"
-msgstr "Закончились градиенты Quartz (не удалось нарастить maxPatterns)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ пЁя─п╟п╢п╦п╣п╫я┌я▀ Quartz (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxPatterns)"
 
 msgid "Quartz patterns exhausted (failed to increase maxPatterns)"
-msgstr "Закончились паттерны Quartz (не удалось нарастить maxPatterns)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п©п╟я┌я┌п╣я─п╫я▀ Quartz (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxPatterns)"
 
 msgid "Attempt to release non-existent pattern"
-msgstr "Попытка закрыть несуществующий паттерн"
+msgstr "п÷п╬п©я▀я┌п╨п╟ п╥п╟п╨я─я▀я┌я▄ п╫п╣я│я┐я┴п╣я│я┌п╡я┐я▌я┴п╦п╧ п©п╟я┌я┌п╣я─п╫"
 
 msgid "Quartz patterns exhausted"
-msgstr "Закончились паттерны Quartz"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п©п╟я┌я┌п╣я─п╫я▀ Quartz"
 
 msgid "Failed to create gradient"
-msgstr "Не могу создать градиент"
+msgstr "п²п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ пЁя─п╟п╢п╦п╣п╫я┌"
 
 msgid "Unsupported gradient fill extend type; using 'pad'"
-msgstr "Неподдерживаемый тип расширения заливки; использую 'pad'"
+msgstr "п²п╣п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣п╪я▀п╧ я┌п╦п© я─п╟я│я┬п╦я─п╣п╫п╦я▐ п╥п╟п╩п╦п╡п╨п╦; п╦я│п©п╬п╩я▄п╥я┐я▌ 'pad'"
 
 msgid "Failed to create pattern"
-msgstr "Не могу создать паттерн"
+msgstr "п²п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п©п╟я┌я┌п╣я─п╫"
 
 msgid "Unsupported pattern extend mode;  using \"repeat\""
-msgstr "Неподдерживаемый режим расширения паттерна; использую \"repeat\""
+msgstr "п²п╣п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣п╪я▀п╧ я─п╣п╤п╦п╪ я─п╟я│я┬п╦я─п╣п╫п╦я▐ п©п╟я┌я┌п╣я─п╫п╟; п╦я│п©п╬п╩я▄п╥я┐я▌ \"repeat\""
 
 msgid "Quartz clipping paths exhausted (failed to increase maxClipPaths)"
-msgstr "Закончились контуры усечения Quartz (не удалось нарастить maxClipPaths)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п╨п╬п╫я┌я┐я─я▀ я┐я│п╣я┤п╣п╫п╦я▐ Quartz (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxClipPaths)"
 
 msgid "Quartz clipping paths exhausted"
-msgstr "Закончились контуры усечения Quartz"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п╨п╬п╫я┌я┐я─я▀ я┐я│п╣я┤п╣п╫п╦я▐ Quartz"
 
 msgid "Failed to create clipping path"
-msgstr "Не могу создать путь усечения"
+msgstr "п²п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п©я┐я┌я▄ я┐я│п╣я┤п╣п╫п╦я▐"
 
 msgid "Quartz masks exhausted (failed to increase maxMasks)"
-msgstr "Закончились маски Quartz (не удалось нарастить maxMasks)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п╪п╟я│п╨п╦ Quartz (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxMasks)"
 
 msgid "Quartz masks exhausted"
-msgstr "Закончились маски Quartz"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п╪п╟я│п╨п╦ Quartz"
 
 msgid "Failed to create Quartz mask"
-msgstr "Не могу создать маску Quartz"
+msgstr "п²п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п╪п╟я│п╨я┐ Quartz"
 
 msgid "Quartz groups exhausted (failed to increase maxGroups)"
-msgstr "Закончились группы Quartz (не удалось нарастить maxGroups)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ пЁя─я┐п©п©я▀ Quartz (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxGroups)"
 
 msgid "Attempt to release non-existent group"
-msgstr "Попытка закрыть несуществующую группу"
+msgstr "п÷п╬п©я▀я┌п╨п╟ п╥п╟п╨я─я▀я┌я▄ п╫п╣я│я┐я┴п╣я│я┌п╡я┐я▌я┴я┐я▌ пЁя─я┐п©п©я┐"
 
 msgid "Quartz groups exhausted"
-msgstr "Закончились группы Quartz"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ пЁя─я┐п©п©я▀ Quartz"
 
 msgid "Add compositing operator not supported; falling back to over"
-msgstr "Композиция сложением не поддерживается; использую перезапись"
+msgstr "п п╬п╪п©п╬п╥п╦я├п╦я▐ я│п╩п╬п╤п╣п╫п╦п╣п╪ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐; п╦я│п©п╬п╩я▄п╥я┐я▌ п©п╣я─п╣п╥п╟п©п╦я│я▄"
 
 msgid "Groups exhausted"
-msgstr "Закончились группы"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ пЁя─я┐п©п©я▀"
 
 #, c-format
 msgid "font \"%s\" could not be found for family \"%s\""
-msgstr "шрифт \"%s\" нельзя найти в семействе \"%s\""
+msgstr "я┬я─п╦я└я┌ \"%s\" п╫п╣п╩я▄п╥я▐ п╫п╟п╧я┌п╦ п╡ я│п╣п╪п╣п╧я│я┌п╡п╣ \"%s\""
 
 msgid "font family name is too long"
-msgstr "слишком длинное имя семейства шрифтов"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ я│п╣п╪п╣п╧я│я┌п╡п╟ я┬я─п╦я└я┌п╬п╡"
 
 #, c-format
 msgid "no font could be found for family \"%s\""
-msgstr "нельзя найти шрифт семейства \"%s\""
+msgstr "п╫п╣п╩я▄п╥я▐ п╫п╟п╧я┌п╦ я┬я─п╦я└я┌ я│п╣п╪п╣п╧я│я┌п╡п╟ \"%s\""
 
 msgid "Attempt to reuse non-existent clipping path"
-msgstr "Попытка повторно использовать несуществующий контур усечения"
+msgstr "п÷п╬п©я▀я┌п╨п╟ п©п╬п╡я┌п╬я─п╫п╬ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╫п╣я│я┐я┴п╣я│я┌п╡я┐я▌я┴п╦п╧ п╨п╬п╫я┌я┐я─ я┐я│п╣я┤п╣п╫п╦я▐"
 
 msgid "Attempt to release non-existent clipping path"
-msgstr "Попытка закрыть несуществующий контур усечения"
+msgstr "п÷п╬п©я▀я┌п╨п╟ п╥п╟п╨я─я▀я┌я▄ п╫п╣я│я┐я┴п╣я│я┌п╡я┐я▌я┴п╦п╧ п╨п╬п╫я┌я┐я─ я┐я│п╣я┤п╣п╫п╦я▐"
 
 msgid "Attempt to release non-existent mask"
-msgstr "Попытка закрыть несуществующую маску"
+msgstr "п÷п╬п©я▀я┌п╨п╟ п╥п╟п╨я─я▀я┌я▄ п╫п╣я│я┐я┴п╣я│я┌п╡я┐я▌я┴я┐я▌ п╪п╟я│п╨я┐"
 
 #, c-format
 msgid "Invalid font path: \"%s\""
-msgstr "неправильный путь к шрифту: \"%s\""
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©я┐я┌я▄ п╨ я┬я─п╦я└я┌я┐: \"%s\""
 
 msgid "Failed to load font"
-msgstr "Не могу загрузить шрифт"
+msgstr "п²п╣ п╪п╬пЁя┐ п╥п╟пЁя─я┐п╥п╦я┌я▄ я┬я─п╦я└я┌"
 
 msgid "invalid 'file' argument"
-msgstr "неправильный аргумент 'file'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'file'"
 
 msgid "invalid quartz() device size"
-msgstr "неправильный размер устройства quartz()"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я─п╟п╥п╪п╣я─ я┐я│я┌я─п╬п╧я│я┌п╡п╟ quartz()"
 
 msgid "unable to create device description"
-msgstr "не могу создать описание устройства"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п╬п©п╦я│п╟п╫п╦п╣ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 msgid "unable to create quartz() device target, given type may not be supported"
-msgstr "не могу создать целевое устройство quartz(), указанный тип не может быть поддержан"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ я├п╣п╩п╣п╡п╬п╣ я┐я│я┌я─п╬п╧я│я┌п╡п╬ quartz(), я┐п╨п╟п╥п╟п╫п╫я▀п╧ я┌п╦п© п╫п╣ п╪п╬п╤п╣я┌ п╠я▀я┌я▄ п©п╬п╢п╢п╣я─п╤п╟п╫"
 
 msgid "Quartz device is not available on this platform"
-msgstr "Устройство Quartz на этой платформе недоступно"
+msgstr "пёя│я┌я─п╬п╧я│я┌п╡п╬ Quartz п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣ п╫п╣п╢п╬я│я┌я┐п©п╫п╬"
 
 msgid "Not enough memory to copy graphics window"
-msgstr "Не хватает памяти, чтобы скопировать окно графики"
+msgstr "п²п╣ я┘п╡п╟я┌п╟п╣я┌ п©п╟п╪я▐я┌п╦, я┤я┌п╬п╠я▀ я│п╨п╬п©п╦я─п╬п╡п╟я┌я▄ п╬п╨п╫п╬ пЁя─п╟я└п╦п╨п╦"
 
 msgid "No device available to copy graphics window"
-msgstr "Нет устройства, чтобы скопировать окно графики"
+msgstr "п²п╣я┌ я┐я│я┌я─п╬п╧я│я┌п╡п╟, я┤я┌п╬п╠я▀ я│п╨п╬п©п╦я─п╬п╡п╟я┌я▄ п╬п╨п╫п╬ пЁя─п╟я└п╦п╨п╦"
 
 #, c-format
 msgid "'%%' is not allowed in file name"
-msgstr "'%%' в имени файла не разрешается"
+msgstr "'%%' п╡ п╦п╪п╣п╫п╦ я└п╟п╧п╩п╟ п╫п╣ я─п╟п╥я─п╣я┬п╟п╣я┌я│я▐"
 
 msgid "invalid font specification"
-msgstr "неправильное указание шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ я┬я─п╦я└я┌п╟"
 
 msgid "font family not found in Windows font database"
-msgstr "семейство шрифтов не найдено в базе данных шрифтов Windows"
+msgstr "я│п╣п╪п╣п╧я│я┌п╡п╬ я┬я─п╦я└я┌п╬п╡ п╫п╣ п╫п╟п╧п╢п╣п╫п╬ п╡ п╠п╟п╥п╣ п╢п╟п╫п╫я▀я┘ я┬я─п╦я└я┌п╬п╡ Windows"
 
 msgid "plot history seems corrupted"
-msgstr "история графиков, похоже, повреждена"
+msgstr "п╦я│я┌п╬я─п╦я▐ пЁя─п╟я└п╦п╨п╬п╡, п©п╬я┘п╬п╤п╣, п©п╬п╡я─п╣п╤п╢п╣п╫п╟"
 
 msgid "no plot history!"
-msgstr "нет истории графиков!"
+msgstr "п╫п╣я┌ п╦я│я┌п╬я─п╦п╦ пЁя─п╟я└п╦п╨п╬п╡!"
 
 #, c-format
 msgid "filename too long in %s() call"
-msgstr "слишком длинное имя файла в вызове %s()"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ я└п╟п╧п╩п╟ п╡ п╡я▀п╥п╬п╡п╣ %s()"
 
 #, c-format
 msgid "'width=%d, height=%d' are unlikely values in pixels"
-msgstr "не похоже, что 'width=%d, height=%d' в пикселях"
+msgstr "п╫п╣ п©п╬я┘п╬п╤п╣, я┤я┌п╬ 'width=%d, height=%d' п╡ п©п╦п╨я│п╣п╩я▐я┘"
 
 msgid "unable to allocate bitmap"
-msgstr "не могу разместить bitmap"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ bitmap"
 
 #, c-format
 msgid "unable to open file '%s' for writing"
-msgstr "не могу открыть файл '%s' для записи"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ я└п╟п╧п╩ '%s' п╢п╩я▐ п╥п╟п©п╦я│п╦"
 
 msgid "filename too long in jpeg() call"
-msgstr "слишком длинное имя файла в вызове jpeg()"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ я└п╟п╧п╩п╟ п╡ п╡я▀п╥п╬п╡п╣ jpeg()"
 
 msgid "filename too long in tiff() call"
-msgstr "слишком длинное имя файла в вызове tiff()"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ я└п╟п╧п╩п╟ п╡ п╡я▀п╥п╬п╡п╣ tiff()"
 
 msgid "filename too long in win.metafile() call"
-msgstr "слишком длинное имя файла в вызове win.metafile()"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ я└п╟п╧п╩п╟ п╡ п╡я▀п╥п╬п╡п╣ win.metafile()"
 
 #, c-format
 msgid "unable to open metafile '%s' for writing"
-msgstr "не могу открыть метафайл '%s' для записи"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ п╪п╣я┌п╟я└п╟п╧п╩ '%s' п╢п╩я▐ п╥п╟п©п╦я│п╦"
 
 msgid "unable to open clipboard to write metafile"
-msgstr "не могу открыть буфер обмена для записи метафайла"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ п╠я┐я└п╣я─ п╬п╠п╪п╣п╫п╟ п╢п╩я▐ п╥п╟п©п╦я│п╦ п╪п╣я┌п╟я└п╟п╧п╩п╟"
 
 msgid "Insufficient memory for resize. Killing device"
-msgstr "Не хватает памяти для масштабирования. Убиваю устройство"
+msgstr "п²п╣ я┘п╡п╟я┌п╟п╣я┌ п©п╟п╪я▐я┌п╦ п╢п╩я▐ п╪п╟я│я┬я┌п╟п╠п╦я─п╬п╡п╟п╫п╦я▐. пёп╠п╦п╡п╟я▌ я┐я│я┌я─п╬п╧я│я┌п╡п╬"
 
 msgid "Insufficient memory for resize. Disabling alpha blending"
-msgstr "Не хватает памяти для масштабирования. Отключаю alpha-blending"
+msgstr "п²п╣ я┘п╡п╟я┌п╟п╣я┌ п©п╟п╪я▐я┌п╦ п╢п╩я▐ п╪п╟я│я┬я┌п╟п╠п╦я─п╬п╡п╟п╫п╦я▐. п·я┌п╨п╩я▌я┤п╟я▌ alpha-blending"
 
 msgid "a clipboard metafile can store only one figure."
-msgstr "метафайл в буфере обмена может хранить только одну фигуру."
+msgstr "п╪п╣я┌п╟я└п╟п╧п╩ п╡ п╠я┐я└п╣я─п╣ п╬п╠п╪п╣п╫п╟ п╪п╬п╤п╣я┌ я┘я─п╟п╫п╦я┌я▄ я┌п╬п╩я▄п╨п╬ п╬п╢п╫я┐ я└п╦пЁя┐я─я┐."
 
 #, c-format
 msgid "metafile '%s' could not be created"
-msgstr "метафайл '%s' не получается создать"
+msgstr "п╪п╣я┌п╟я└п╟п╧п╩ '%s' п╫п╣ п©п╬п╩я┐я┤п╟п╣я┌я│я▐ я│п╬п╥п╢п╟я┌я▄"
 
 msgid "R Graphics"
-msgstr "R-графика"
+msgstr "R-пЁя─п╟я└п╦п╨п╟"
 
 msgid "attempt to use the locator after dev.hold()"
-msgstr "попытка использовать locator после dev.hold()"
+msgstr "п©п╬п©я▀я┌п╨п╟ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ locator п©п╬я│п╩п╣ dev.hold()"
 
 msgid "graphics device closed during call to locator or identify"
-msgstr "графическое устройство закрыто во время вызова locator или identify"
+msgstr "пЁя─п╟я└п╦я┤п╣я│п╨п╬п╣ я┐я│я┌я─п╬п╧я│я┌п╡п╬ п╥п╟п╨я─я▀я┌п╬ п╡п╬ п╡я─п╣п╪я▐ п╡я▀п╥п╬п╡п╟ locator п╦п╩п╦ identify"
 
 msgid "option 'windowsTimeouts' should be integer"
-msgstr "опция 'windowsTimeouts' должна быть целым числом"
+msgstr "п╬п©я├п╦я▐ 'windowsTimeouts' п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я├п╣п╩я▀п╪ я┤п╦я│п╩п╬п╪"
 
 msgid "invalid device number in 'savePlot'"
-msgstr "неправильный номер устройства в 'savePlot'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╫п╬п╪п╣я─ я┐я│я┌я─п╬п╧я│я┌п╡п╟ п╡ 'savePlot'"
 
 msgid "invalid device in 'savePlot'"
-msgstr "неправильное устройство в 'savePlot'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐я│я┌я─п╬п╧я│я┌п╡п╬ п╡ 'savePlot'"
 
 msgid "invalid filename argument in 'savePlot'"
-msgstr "неправильный аргумент имени файла в 'savePlot'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ п╦п╪п╣п╫п╦ я└п╟п╧п╩п╟ п╡ 'savePlot'"
 
 msgid "invalid type argument in 'savePlot'"
-msgstr "неправильный тип аргумента в 'savePlot'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© п╟я─пЁя┐п╪п╣п╫я┌п╟ п╡ 'savePlot'"
 
 msgid "unknown type in savePlot"
-msgstr "неизвестный тип в savePlot"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫я▀п╧ я┌п╦п© п╡ savePlot"
 
 msgid "processing of the plot ran out of memory"
-msgstr "обработка графика исчерпала память"
+msgstr "п╬п╠я─п╟п╠п╬я┌п╨п╟ пЁя─п╟я└п╦п╨п╟ п╦я│я┤п╣я─п©п╟п╩п╟ п©п╟п╪я▐я┌я▄"
 
 msgid "Impossible to open "
-msgstr "Нельзя открыть "
+msgstr "п²п╣п╩я▄п╥я▐ п╬я┌п╨я─я▀я┌я▄ "
 
 msgid "invalid 'width' or 'height'"
-msgstr "неправильная 'width' или 'height'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ 'width' п╦п╩п╦ 'height'"
 
 msgid "argument must have positive length"
-msgstr "аргумент должен иметь положительную длину"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ п╢п╬п╩п╤п╣п╫ п╦п╪п╣я┌я▄ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫я┐я▌ п╢п╩п╦п╫я┐"
 
 msgid "invalid argument"
-msgstr "неправильный аргумент"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌"
 
 msgid "NA argument is invalid"
-msgstr "аргумент NA неправильный"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ NA п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧"
 
 msgid "Killing locked device"
 msgstr ""
 
 msgid "Group definition ignored (device is appending path)"
-msgstr "Игнорирую определение группы (устройство дописывает контур)"
+msgstr "п≤пЁп╫п╬я─п╦я─я┐я▌ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╣ пЁя─я┐п©п©я▀ (я┐я│я┌я─п╬п╧я│я┌п╡п╬ п╢п╬п©п╦я│я▀п╡п╟п╣я┌ п╨п╬п╫я┌я┐я─)"
 
 msgid "Group use ignored (device is appending path)"
-msgstr "Игнорирую применение группы (устройство дописывает контур)"
+msgstr "п≤пЁп╫п╬я─п╦я─я┐я▌ п©я─п╦п╪п╣п╫п╣п╫п╦п╣ пЁя─я┐п©п©я▀ (я┐я│я┌я─п╬п╧я│я┌п╡п╬ п╢п╬п©п╦я│я▀п╡п╟п╣я┌ п╨п╬п╫я┌я┐я─)"
 
 msgid "Mask ignored (device is appending path)"
-msgstr "Игнорирую маску (устройство дописывает контур)"
+msgstr "п≤пЁп╫п╬я─п╦я─я┐я▌ п╪п╟я│п╨я┐ (я┐я│я┌я─п╬п╧я│я┌п╡п╬ п╢п╬п©п╦я│я▀п╡п╟п╣я┌ п╨п╬п╫я┌я┐я─)"
 
 #, fuzzy
 msgid "QuartzBitmap_Output - filename is empty!"
-msgstr "QuartzBitmap_Output - не могу открыть файл '%s'"
+msgstr "QuartzBitmap_Output - п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ я└п╟п╧п╩ '%s'"
 
 #, c-format
 msgid "QuartzBitmap_Output - unable to open file '%s'"
-msgstr "QuartzBitmap_Output - не могу открыть файл '%s'"
+msgstr "QuartzBitmap_Output - п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ я└п╟п╧п╩ '%s'"
 
 msgid "not a supported scheme, no image data written"
-msgstr "схема не поддерживается, данные изображения не записаны"
+msgstr "я│я┘п╣п╪п╟ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐, п╢п╟п╫п╫я▀п╣ п╦п╥п╬п╠я─п╟п╤п╣п╫п╦я▐ п╫п╣ п╥п╟п©п╦я│п╟п╫я▀"
 
 #, c-format
 msgid "invalid '%s' argument"
-msgstr "неправильный аргумент %s"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ %s"
 
 msgid "unimplemented cairo-based device"
-msgstr "не реализованное устройство на базе Cairo"
+msgstr "п╫п╣ я─п╣п╟п╩п╦п╥п╬п╡п╟п╫п╫п╬п╣ я┐я│я┌я─п╬п╧я│я┌п╡п╬ п╫п╟ п╠п╟п╥п╣ Cairo"
 
 #, c-format
 msgid "could not open file '%s'"
-msgstr "не могу открыть файл '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ я└п╟п╧п╩ '%s'"
 
 #, c-format
 msgid "unable to start device '%s'"
-msgstr "не могу запустить устройство '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©я┐я│я┌п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ '%s'"
 
 msgid "Cairo patterns exhausted (failed to increase maxPatterns)"
-msgstr "Закончились паттерны Cairo (не удалось нарастить maxPatterns)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п©п╟я┌я┌п╣я─п╫я▀ Cairo (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxPatterns)"
 
 msgid "Cairo patterns exhausted"
-msgstr "Закончились паттерны Cairo"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п©п╟я┌я┌п╣я─п╫я▀ Cairo"
 
 msgid "Cairo clipping paths exhausted (failed to increase maxClipPaths)"
-msgstr "Закончились контуры усечения Cairo (не удалось нарастить maxClipPaths)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п╨п╬п╫я┌я┐я─я▀ я┐я│п╣я┤п╣п╫п╦я▐ Cairo (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxClipPaths)"
 
 msgid "Cairo clipping paths exhausted"
-msgstr "Закончились контуры усечения Cairo"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п╨п╬п╫я┌я┐я─я▀ я┐я│п╣я┤п╣п╫п╦я▐ Cairo"
 
 msgid "Cairo masks exhausted (failed to increase maxMasks)"
-msgstr "Закончились маски Cairo (не удалось нарастить maxMasks)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п╪п╟я│п╨п╦ Cairo (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxMasks)"
 
 msgid "Cairo masks exhausted"
-msgstr "Закончились маски Cairo"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ п╪п╟я│п╨п╦ Cairo"
 
 msgid "Ignored luminance mask (not supported on this device)"
-msgstr "Игнорирую маску светимости (не поддерживается этим устройством)"
+msgstr "п≤пЁп╫п╬я─п╦я─я┐я▌ п╪п╟я│п╨я┐ я│п╡п╣я┌п╦п╪п╬я│я┌п╦ (п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐ я█я┌п╦п╪ я┐я│я┌я─п╬п╧я│я┌п╡п╬п╪)"
 
 msgid "Cairo groups exhausted (failed to increase maxGroups)"
-msgstr "Закончились группы Cairo (не удалось нарастить maxGroups)"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ пЁя─я┐п©п©я▀ Cairo (п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╫п╟я─п╟я│я┌п╦я┌я▄ maxGroups)"
 
 msgid "Cairo groups exhausted"
-msgstr "Закончились группы Cairo"
+msgstr "п≈п╟п╨п╬п╫я┤п╦п╩п╦я│я▄ пЁя─я┐п©п©я▀ Cairo"
 
 #, fuzzy
 msgid "Font variations too long"
-msgstr "слишком длинное имя семейства шрифтов"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ я│п╣п╪п╣п╧я│я┌п╡п╟ я┬я─п╦я└я┌п╬п╡"
 
 #, fuzzy
 msgid "Failed to apply font variations"
-msgstr "не могу разместить определения"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ п╬п©я─п╣п╢п╣п╩п╣п╫п╦я▐"
 
 msgid "Variable fonts not supported (requires Cairo >= 1.16.0)"
 msgstr ""
 
 msgid "Font file not found; matching font family and face"
-msgstr "Файл шрифта не найден; ищу по семейству и названию шрифта"
+msgstr "п╓п╟п╧п╩ я┬я─п╦я└я┌п╟ п╫п╣ п╫п╟п╧п╢п╣п╫; п╦я┴я┐ п©п╬ я│п╣п╪п╣п╧я│я┌п╡я┐ п╦ п╫п╟п╥п╡п╟п╫п╦я▌ я┬я─п╦я└я┌п╟"
 
 #~ msgid "ran out of colors in xfig()"
-#~ msgstr "не хватило цветов в xfig()"
+#~ msgstr "п╫п╣ я┘п╡п╟я┌п╦п╩п╬ я├п╡п╣я┌п╬п╡ п╡ xfig()"
 
 #, c-format
 #~ msgid "unimplemented line texture %08x: using Dash-double-dotted"
-#~ msgstr "не разработанная текстура линии %08x: использую Dash-double-dotted"
+#~ msgstr "п╫п╣ я─п╟п╥я─п╟п╠п╬я┌п╟п╫п╫п╟я▐ я┌п╣п╨я│я┌я┐я─п╟ п╩п╦п╫п╦п╦ %08x: п╦я│п©п╬п╩я▄п╥я┐я▌ Dash-double-dotted"
 
 #, c-format
 #~ msgid "unknown postscript font family '%s', using Helvetica"
-#~ msgstr "неизвестное семейство postscript-шрифтов '%s', использую Helvetica"
+#~ msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫п╬п╣ я│п╣п╪п╣п╧я│я┌п╡п╬ postscript-я┬я─п╦я└я┌п╬п╡ '%s', п╦я│п©п╬п╩я▄п╥я┐я▌ Helvetica"
 
 #~ msgid "invalid foreground/background color (xfig)"
-#~ msgstr "неправильный цвет переднего/заднего плана (xfig)"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я├п╡п╣я┌ п©п╣я─п╣п╢п╫п╣пЁп╬/п╥п╟п╢п╫п╣пЁп╬ п©п╩п╟п╫п╟ (xfig)"
 
 #~ msgid "only Type 1 fonts supported for XFig"
-#~ msgstr "только шрифты Type 1 поддерживаются в XFig"
+#~ msgstr "я┌п╬п╩я▄п╨п╬ я┬я─п╦я└я┌я▀ Type 1 п©п╬п╢п╢п╣я─п╤п╦п╡п╟я▌я┌я│я▐ п╡ XFig"
 
 #~ msgid "failed to initialise default XFig font"
-#~ msgstr "не удалось инициализировать шрифт XFig по умолчанию"
+#~ msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╦п╫п╦я├п╦п╟п╩п╦п╥п╦я─п╬п╡п╟я┌я▄ я┬я─п╦я└я┌ XFig п©п╬ я┐п╪п╬п╩я┤п╟п╫п╦я▌"
 
 #, c-format
 #~ msgid "invalid page type '%s' (xfig)"
-#~ msgstr "неправильный тип страницы '%s' (xfig)"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© я│я┌я─п╟п╫п╦я├я▀ '%s' (xfig)"
 
 #, c-format
 #~ msgid "xfig(%s, onefile=FALSE) will only return the last plot"
-#~ msgstr "xfig(%s, onefile=FALSE) вернет только последний график"
+#~ msgstr "xfig(%s, onefile=FALSE) п╡п╣я─п╫п╣я┌ я┌п╬п╩я▄п╨п╬ п©п╬я│п╩п╣п╢п╫п╦п╧ пЁя─п╟я└п╦п╨"
 
 #~ msgid "empty file name"
-#~ msgstr "пустое имя файла"
+#~ msgstr "п©я┐я│я┌п╬п╣ п╦п╪я▐ я└п╟п╧п╩п╟"
 
 #, c-format
 #~ msgid "unable to use encoding '%s'"
-#~ msgstr "не могу использовать кодировку '%s'"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╨п╬п╢п╦я─п╬п╡п╨я┐ '%s'"
 
 #~ msgid "Ignored alpha mask (not supported on this device)"
-#~ msgstr "Игнорирую маску прозрачности (не поддерживается этим устройством)"
+#~ msgstr "п≤пЁп╫п╬я─п╦я─я┐я▌ п╪п╟я│п╨я┐ п©я─п╬п╥я─п╟я┤п╫п╬я│я┌п╦ (п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐ я█я┌п╦п╪ я┐я│я┌я─п╬п╧я│я┌п╡п╬п╪)"
 
 #~ msgid "Impossible to load Rbitmap.dll"
-#~ msgstr "Невозможно загрузить Rbitmap.dll"
+#~ msgstr "п²п╣п╡п╬п╥п╪п╬п╤п╫п╬ п╥п╟пЁя─я┐п╥п╦я┌я▄ Rbitmap.dll"
 
 #~ msgid "Invalid line end"
-#~ msgstr "Неправильный конец строки"
+#~ msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╨п╬п╫п╣я├ я│я┌я─п╬п╨п╦"
 
 #~ msgid "Invalid line join"
-#~ msgstr "Неправильное соединение линий"
+#~ msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я│п╬п╣п╢п╦п╫п╣п╫п╦п╣ п╩п╦п╫п╦п╧"
 
 #~ msgid "Unable to load Rbitmap.dll"
-#~ msgstr "Не могу загрузить Rbitmap.dll"
+#~ msgstr "п²п╣ п╪п╬пЁя┐ п╥п╟пЁя─я┐п╥п╦я┌я▄ Rbitmap.dll"
 
 #~ msgid "Unable to load winCairo.dll: was it built?"
-#~ msgstr "Не могу загрузить winCairo.dll: его действительно собрали?"
+#~ msgstr "п²п╣ п╪п╬пЁя┐ п╥п╟пЁя─я┐п╥п╦я┌я▄ winCairo.dll: п╣пЁп╬ п╢п╣п╧я│я┌п╡п╦я┌п╣п╩я▄п╫п╬ я│п╬п╠я─п╟п╩п╦?"
 
 #~ msgid "FontBBox could not be parsed"
-#~ msgstr "FontBBox не разбирается"
+#~ msgstr "FontBBox п╫п╣ я─п╟п╥п╠п╦я─п╟п╣я┌я│я▐"
 
 #~ msgid "CharInfo could not be parsed"
-#~ msgstr "CharInfo не разбирается"
+#~ msgstr "CharInfo п╫п╣ я─п╟п╥п╠п╦я─п╟п╣я┌я│я▐"
 
 #~ msgid "unable to start NULL device"
-#~ msgstr "не могу запустить NULL-устройство"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©я┐я│я┌п╦я┌я▄ NULL-я┐я│я┌я─п╬п╧я│я┌п╡п╬"
 
 #~ msgid "printing via file = \"\" is not implemented in this version"
-#~ msgstr "печать через file = \"\" недоступна в этой версии"
+#~ msgstr "п©п╣я┤п╟я┌я▄ я┤п╣я─п╣п╥ file = \"\" п╫п╣п╢п╬я│я┌я┐п©п╫п╟ п╡ я█я┌п╬п╧ п╡п╣я─я│п╦п╦"
 
 #~ msgid "file = \"|cmd\" is not implemented in this version"
-#~ msgstr "file = \"|cmd\" недоступен в этой версии"
+#~ msgstr "file = \"|cmd\" п╫п╣п╢п╬я│я┌я┐п©п╣п╫ п╡ я█я┌п╬п╧ п╡п╣я─я│п╦п╦"
 
 #~ msgid "%s not available for this device"
-#~ msgstr "%s недоступен для этого устройства"
+#~ msgstr "%s п╫п╣п╢п╬я│я┌я┐п©п╣п╫ п╢п╩я▐ я█я┌п╬пЁп╬ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 #~ msgid "Too many raster images"
-#~ msgstr "Слишком много растровых картинок"
+#~ msgstr "п║п╩п╦я┬п╨п╬п╪ п╪п╫п╬пЁп╬ я─п╟я│я┌я─п╬п╡я▀я┘ п╨п╟я─я┌п╦п╫п╬п╨"
 
 #~ msgid "cannot allocate pd->pos"
-#~ msgstr "не могу разместить pd->pos"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ pd->pos"
 
 #~ msgid "cannot allocate pd->pageobj"
-#~ msgstr "не могу разместить pd->pageobj"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╥п╪п╣я│я┌п╦я┌я▄ pd->pageobj"
 
 #~ msgid "invalid 'maxRasters' parameter in %s"
-#~ msgstr "неправильный параметр 'maxRasters' в %s"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╟я─п╟п╪п╣я┌я─ 'maxRasters' п╡ %s"
 
 #~ msgid "only gray colors are allowed in this color model"
-#~ msgstr "в этой цветовой модели разрешены только оттенки серого"
+#~ msgstr "п╡ я█я┌п╬п╧ я├п╡п╣я┌п╬п╡п╬п╧ п╪п╬п╢п╣п╩п╦ я─п╟п╥я─п╣я┬п╣п╫я▀ я┌п╬п╩я▄п╨п╬ п╬я┌я┌п╣п╫п╨п╦ я│п╣я─п╬пЁп╬"
 
 #~ msgid "cannot open 'postscript' file argument '%s'"
-#~ msgstr "не могу открыть 'postscript'-файл аргумента '%s'"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ 'postscript'-я└п╟п╧п╩ п╟я─пЁя┐п╪п╣п╫я┌п╟ '%s'"
 
 #~ msgid "cannot open 'pdf' file argument '%s'"
-#~ msgstr "не могу открыть 'pdf'-файл в аргументе '%s'"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨я─я▀я┌я▄ 'pdf'-я└п╟п╧п╩ п╡ п╟я─пЁя┐п╪п╣п╫я┌п╣ '%s'"
 
 #~ msgid "filename too long in postscript"
-#~ msgstr "имя файла слишком длинно для postscript"
+#~ msgstr "п╦п╪я▐ я└п╟п╧п╩п╟ я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬ п╢п╩я▐ postscript"
 
 #~ msgid "filename too long in xfig"
-#~ msgstr "имя файла слишком длинное для xfig"
+#~ msgstr "п╦п╪я▐ я└п╟п╧п╩п╟ я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╢п╩я▐ xfig"
 
 #~ msgid "filename too long in pdf"
-#~ msgstr "слишком длинное имя файла для pdf"
+#~ msgstr "я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫п╬п╣ п╦п╪я▐ я└п╟п╧п╩п╟ п╢п╩я▐ pdf"
 
 #~ msgid "unable to start device PostScript"
-#~ msgstr "не могу запустить устройство PostScript"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©я┐я│я┌п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ PostScript"
 
 #~ msgid "unable to start device xfig"
-#~ msgstr "не могу запустить устройство xfig"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©я┐я│я┌п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ xfig"
 
 #~ msgid "unable to start device PicTeX"
-#~ msgstr "не могу запустить устройство PicTeX"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©я┐я│я┌п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ PicTeX"
 
 #~ msgid "recursive use of getGraphicsEvent not supported"
-#~ msgstr "рекурсивное использование getGraphicsEvent не поддерживается"
+#~ msgstr "я─п╣п╨я┐я─я│п╦п╡п╫п╬п╣ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╦п╣ getGraphicsEvent п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐"
 
 #~ msgid "CID fonts are not supported on this platform"
-#~ msgstr "шрифты CID не поддерживаются на этой платформе"
+#~ msgstr "я┬я─п╦я└я┌я▀ CID п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟я▌я┌я│я▐ п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣"
 
 #~ msgid "re-encoding is not possible on this system"
-#~ msgstr "в этой системе перекодировка невозможна"
+#~ msgstr "п╡ я█я┌п╬п╧ я│п╦я│я┌п╣п╪п╣ п©п╣я─п╣п╨п╬п╢п╦я─п╬п╡п╨п╟ п╫п╣п╡п╬п╥п╪п╬п╤п╫п╟"
 
 #~ msgid "invalid value of 'record' in devWindows"
-#~ msgstr "неправильное значение 'record' в devWindows"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'record' п╡ devWindows"
 
 #~ msgid "invalid value of 'rescale' in devWindows"
-#~ msgstr "неправильное значение 'rescale' в devWindows"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'rescale' п╡ devWindows"
 
 #~ msgid "invalid value of 'canvas' in devWindows"
-#~ msgstr "неправильное значение 'canvas' в devWindows"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'canvas' п╡ devWindows"
 
 #~ msgid "invalid value of 'buffered' in devWindows"
-#~ msgstr "неправильное значение 'buffered' в devWindows"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'buffered' п╡ devWindows"
 
 #~ msgid "invalid value of 'title' in devWindows"
-#~ msgstr "неправильное значение 'title' в devWindows"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'title' п╡ devWindows"
 
 #~ msgid "unable to start device devWindows"
-#~ msgstr "не могу запустить устройство devWindows"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©я┐я│я┌п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ devWindows"
 
 #~ msgid "can't find any fonts"
-#~ msgstr "не могу найти никаких шрифтов"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╫п╟п╧я┌п╦ п╫п╦п╨п╟п╨п╦я┘ я┬я─п╦я└я┌п╬п╡"
 
 #~ msgid "invalid width or height in quartz"
-#~ msgstr "неправильная ширина или высота в quartz"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ я┬п╦я─п╦п╫п╟ п╦п╩п╦ п╡я▀я│п╬я┌п╟ п╡ quartz"
 
 #~ msgid "unable to start device Quartz"
-#~ msgstr "не могу запустить устройство Quartz"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╥п╟п©я┐я│я┌п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ Quartz"

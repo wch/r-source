@@ -1,5 +1,5 @@
 # Russian translations for R package
-# Русский перевод для пакета R
+# п═я┐я│я│п╨п╦п╧ п©п╣я─п╣п╡п╬п╢ п╢п╩я▐ п©п╟п╨п╣я┌п╟ R
 #
 # Copyright (C) 2008 The R Foundation
 # Copyright (C) 2005 Dmitri I GOULIAEV <dmitri.gouliaev@telkel.net>
@@ -16,104 +16,104 @@ msgstr ""
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=KOI8-R\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "First-Translator: Dmitri I GOULIAEV <dmitri.gouliaev@telkel.net\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 1.8.7.1\n"
 
 msgid "cannot handle object of mode '%s'"
-msgstr "не могу работать с объектом вида '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟п╠п╬я┌п╟я┌я▄ я│ п╬п╠я┼п╣п╨я┌п╬п╪ п╡п╦п╢п╟ '%s'"
 
 msgid "cannot change names on Tcl array"
-msgstr "нельзя изменить имя массива Tcl"
+msgstr "п╫п╣п╩я▄п╥я▐ п╦п╥п╪п╣п╫п╦я┌я▄ п╦п╪я▐ п╪п╟я│я│п╦п╡п╟ Tcl"
 
 msgid "cannot set length of Tcl array"
-msgstr "нельзя задать длину массива Tcl"
+msgstr "п╫п╣п╩я▄п╥я▐ п╥п╟п╢п╟я┌я▄ п╢п╩п╦п╫я┐ п╪п╟я│я│п╦п╡п╟ Tcl"
 
 msgid "Tcl package '%s' not found"
-msgstr "пакет Tcl '%s' не найден"
+msgstr "п©п╟п╨п╣я┌ Tcl '%s' п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "The tkGUI is not available under Windows"
-msgstr "tkGUI недоступна под Windows"
+msgstr "tkGUI п╫п╣п╢п╬я│я┌я┐п©п╫п╟ п©п╬п╢ Windows"
 
 msgid "File"
-msgstr "Файл"
+msgstr "п╓п╟п╧п╩"
 
 msgid "Demos"
-msgstr "Примеры"
+msgstr "п÷я─п╦п╪п╣я─я▀"
 
 msgid "Packages"
-msgstr "Пакеты"
+msgstr "п÷п╟п╨п╣я┌я▀"
 
 msgid "Help"
-msgstr "Помощь"
+msgstr "п÷п╬п╪п╬я┴я▄"
 
 msgid "Source R code"
-msgstr "Исходный код R"
+msgstr "п≤я│я┘п╬п╢п╫я▀п╧ п╨п╬п╢ R"
 
 msgid "Quit"
-msgstr "Выход"
+msgstr "п▓я▀я┘п╬п╢"
 
 msgid "Save workspace"
-msgstr "Сохранить рабочее пространство"
+msgstr "п║п╬я┘я─п╟п╫п╦я┌я▄ я─п╟п╠п╬я┤п╣п╣ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╬"
 
 msgid "Don't save workspace"
-msgstr "Не сохранять рабочее пространство"
+msgstr "п²п╣ я│п╬я┘я─п╟п╫я▐я┌я▄ я─п╟п╠п╬я┤п╣п╣ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╬"
 
 msgid "t test"
-msgstr "t тест"
+msgstr "t я┌п╣я│я┌"
 
 msgid "Density"
-msgstr "Плотность"
+msgstr "п÷п╩п╬я┌п╫п╬я│я┌я▄"
 
 msgid "Interactive linear fitting"
-msgstr "Интерактивная линейная подгонка"
+msgstr "п≤п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╟я▐ п╩п╦п╫п╣п╧п╫п╟я▐ п©п╬п╢пЁп╬п╫п╨п╟"
 
 msgid "R FAQ"
 msgstr "R FAQ"
 
 msgid "Load"
-msgstr "Загрузить"
+msgstr "п≈п╟пЁя─я┐п╥п╦я┌я▄"
 
 msgid "Go get them!"
-msgstr "Взять их!"
+msgstr "п▓п╥я▐я┌я▄ п╦я┘!"
 
 msgid "Load packages"
-msgstr "Загрузить пакеты"
+msgstr "п≈п╟пЁя─я┐п╥п╦я┌я▄ п©п╟п╨п╣я┌я▀"
 
 msgid "Install packages from CRAN"
-msgstr "Установить пакеты с CRAN"
+msgstr "пёя│я┌п╟п╫п╬п╡п╦я┌я▄ п©п╟п╨п╣я┌я▀ я│ CRAN"
 
 msgid "Help topic:"
-msgstr "Раздел помощи:"
+msgstr "п═п╟п╥п╢п╣п╩ п©п╬п╪п╬я┴п╦:"
 
 msgid "Manuals in PDF format"
-msgstr "Руководства в формате PDF"
+msgstr "п═я┐п╨п╬п╡п╬п╢я│я┌п╡п╟ п╡ я└п╬я─п╪п╟я┌п╣ PDF"
 
 msgid "OK"
-msgstr "Да"
+msgstr "п■п╟"
 
 msgid "Cancel"
-msgstr "Отменить"
+msgstr "п·я┌п╪п╣п╫п╦я┌я▄"
 
 msgid "'pb' is not from class %s"
-msgstr "'pb' не из класса %s"
+msgstr "'pb' п╫п╣ п╦п╥ п╨п╩п╟я│я│п╟ %s"
 
 msgid "'filters' must be a 2-column character matrix"
-msgstr "'filters' должны быть символьной матрицей из двух колонок"
+msgstr "'filters' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ я│п╦п╪п╡п╬п╩я▄п╫п╬п╧ п╪п╟я┌я─п╦я├п╣п╧ п╦п╥ п╢п╡я┐я┘ п╨п╬п╩п╬п╫п╬п╨"
 
 msgid "tcltk DLL is linked to"
-msgstr "библиотека tcltk связана с"
+msgstr "п╠п╦п╠п╩п╦п╬я┌п╣п╨п╟ tcltk я│п╡я▐п╥п╟п╫п╟ я│"
 
 msgid "Tcl/Tk support is not available on this system"
-msgstr "Эта система не пододдерживает Tcl/Tk"
+msgstr "п╜я┌п╟ я│п╦я│я┌п╣п╪п╟ п╫п╣ п©п╬п╢п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌ Tcl/Tk"
 
 msgid "Tcl/Tk support files were not installed"
-msgstr "файлы поддержки Tcl/Tk не установлены"
+msgstr "я└п╟п╧п╩я▀ п©п╬п╢п╢п╣я─п╤п╨п╦ Tcl/Tk п╫п╣ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫я▀"
 
 #~ msgid "Loading Tcl/Tk interface ..."
-#~ msgstr "Загружаю интерфейс Tcl/Tk..."
+#~ msgstr "п≈п╟пЁя─я┐п╤п╟я▌ п╦п╫я┌п╣я─я└п╣п╧я│ Tcl/Tk..."
 
 #~ msgid "done"
-#~ msgstr "готово"
+#~ msgstr "пЁп╬я┌п╬п╡п╬"

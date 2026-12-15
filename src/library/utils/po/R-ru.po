@@ -1,5 +1,5 @@
 # Russian translations for R
-# Русский перевод для R
+# п═я┐я│я│п╨п╦п╧ п©п╣я─п╣п╡п╬п╢ п╢п╩я▐ R
 #
 # Copyright (C) 2008 The R Foundation
 # This file is distributed under the same license as the R package.
@@ -16,7 +16,7 @@ msgstr ""
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=KOI8-R\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 3.2.2\n"
@@ -25,407 +25,407 @@ msgid ""
 "RShowDoc() should be used with a character string argument specifying\n"
 "   a documentation file"
 msgstr ""
-"RShowDoc() должен быть использован с аргументом-текстовой строкой, указывающим на\n"
-"   файл документации"
+"RShowDoc() п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫ я│ п╟я─пЁя┐п╪п╣п╫я┌п╬п╪-я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧, я┐п╨п╟п╥я▀п╡п╟я▌я┴п╦п╪ п╫п╟\n"
+"   я└п╟п╧п╩ п╢п╬п╨я┐п╪п╣п╫я┌п╟я├п╦п╦"
 
 msgid "no documentation for %s found in package %s"
-msgstr "для функции %s из пакета %s нет документации"
+msgstr "п╢п╩я▐ я└я┐п╫п╨я├п╦п╦ %s п╦п╥ п©п╟п╨п╣я┌п╟ %s п╫п╣я┌ п╢п╬п╨я┐п╪п╣п╫я┌п╟я├п╦п╦"
 
 msgid "document not found"
-msgstr "документ не найден"
+msgstr "п╢п╬п╨я┐п╪п╣п╫я┌ п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "some options in argument 'restrict' were not recognized and hence ignored"
-msgstr "не могу распознать и поэтому игнорирую некоторые опции в аргументе 'restrict'"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╟я│п©п╬п╥п╫п╟я┌я▄ п╦ п©п╬я█я┌п╬п╪я┐ п╦пЁп╫п╬я─п╦я─я┐я▌ п╫п╣п╨п╬я┌п╬я─я▀п╣ п╬п©я├п╦п╦ п╡ п╟я─пЁя┐п╪п╣п╫я┌п╣ 'restrict'"
 
 #, fuzzy
 msgid "argument 'format' is deprecated and has no effect on search results"
-msgstr "аргумент 'format' больше не работает (и не влияет на результаты поиска)"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'format' п╠п╬п╩я▄я┬п╣ п╫п╣ я─п╟п╠п╬я┌п╟п╣я┌ (п╦ п╫п╣ п╡п╩п╦я▐п╣я┌ п╫п╟ я─п╣п╥я┐п╩я▄я┌п╟я┌я▀ п©п╬п╦я│п╨п╟)"
 
 msgid "A search query has been submitted to %s"
-msgstr "Поисковый запрос должен быть послан в %s"
+msgstr "п÷п╬п╦я│п╨п╬п╡я▀п╧ п╥п╟п©я─п╬я│ п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п©п╬я│п╩п╟п╫ п╡ %s"
 
 msgid "The results page should open in your browser shortly"
-msgstr "Страница с результатами должна скоро открыться в браузере"
+msgstr "п║я┌я─п╟п╫п╦я├п╟ я│ я─п╣п╥я┐п╩я▄я┌п╟я┌п╟п╪п╦ п╢п╬п╩п╤п╫п╟ я│п╨п╬я─п╬ п╬я┌п╨я─я▀я┌я▄я│я▐ п╡ п╠я─п╟я┐п╥п╣я─п╣"
 
 msgid "reference to unknown chunk %s"
-msgstr "ссылка на неизвестный фрагмент %s"
+msgstr "я│я│я▀п╩п╨п╟ п╫п╟ п╫п╣п╦п╥п╡п╣я│я┌п╫я▀п╧ я└я─п╟пЁп╪п╣п╫я┌ %s"
 
 msgid "no Sweave file with name %s found"
-msgstr "Sweave-файл с именем %s не найден"
+msgstr "Sweave-я└п╟п╧п╩ я│ п╦п╪п╣п╫п╣п╪ %s п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "more than one syntax specification found, using the first one"
-msgstr "найдено более одного указания на синтаксис, использую первое"
+msgstr "п╫п╟п╧п╢п╣п╫п╬ п╠п╬п╩п╣п╣ п╬п╢п╫п╬пЁп╬ я┐п╨п╟п╥п╟п╫п╦я▐ п╫п╟ я│п╦п╫я┌п╟п╨я│п╦я│, п╦я│п©п╬п╩я▄п╥я┐я▌ п©п╣я─п╡п╬п╣"
 
 msgid "object %s does not have class \"SweaveSyntax\""
-msgstr "у объекта %s нет класса \"SweaveSyntax\""
+msgstr "я┐ п╬п╠я┼п╣п╨я┌п╟ %s п╫п╣я┌ п╨п╩п╟я│я│п╟ \"SweaveSyntax\""
 
 msgid "recursive Sweave input %s in stack"
-msgstr "рекурсивный Sweave-ввод %s в стек"
+msgstr "я─п╣п╨я┐я─я│п╦п╡п╫я▀п╧ Sweave-п╡п╡п╬п╢ %s п╡ я│я┌п╣п╨"
 
 msgid "target syntax not of class %s"
-msgstr "целевой синтаксис не имеет класса %s"
+msgstr "я├п╣п╩п╣п╡п╬п╧ я│п╦п╫я┌п╟п╨я│п╦я│ п╫п╣ п╦п╪п╣п╣я┌ п╨п╩п╟я│я│п╟ %s"
 
 msgid "target syntax contains no translation table"
-msgstr "целевой синтаксис не содержит таблицы перевода"
+msgstr "я├п╣п╩п╣п╡п╬п╧ я│п╦п╫я┌п╟п╨я│п╦я│ п╫п╣ я│п╬п╢п╣я─п╤п╦я┌ я┌п╟п╠п╩п╦я├я▀ п©п╣я─п╣п╡п╬п╢п╟"
 
 msgid ""
 "parse error or empty option in\n"
 "%s"
 msgstr ""
-"ошибка разбора или пустая опция в\n"
+"п╬я┬п╦п╠п╨п╟ я─п╟п╥п╠п╬я─п╟ п╦п╩п╦ п©я┐я│я┌п╟я▐ п╬п©я├п╦я▐ п╡\n"
 "%s"
 
 msgid "Warning: unknown option '--clean='%s"
-msgstr "Предупреждение: неизвестная опция '--clean='%s"
+msgstr "п÷я─п╣п╢я┐п©я─п╣п╤п╢п╣п╫п╦п╣: п╫п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ п╬п©я├п╦я▐ '--clean='%s"
 
 msgid "Warning: unknown option %s"
-msgstr "Предупреждение: неизвестная опция %s"
+msgstr "п÷я─п╣п╢я┐п©я─п╣п╤п╢п╣п╫п╦п╣: п╫п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ п╬п©я├п╦я▐ %s"
 
 msgid "Compacting PDF document"
-msgstr "Сжимаю документ PDF"
+msgstr "п║п╤п╦п╪п╟я▌ п╢п╬п╨я┐п╪п╣п╫я┌ PDF"
 
 msgid "path to %s contains spaces,"
-msgstr "путь у %s содержит пробелы,"
+msgstr "п©я┐я┌я▄ я┐ %s я│п╬п╢п╣я─п╤п╦я┌ п©я─п╬п╠п╣п╩я▀,"
 
 msgid "this may cause problems when running LaTeX"
-msgstr "это может привести к проблемам с LaTeX"
+msgstr "я█я┌п╬ п╪п╬п╤п╣я┌ п©я─п╦п╡п╣я│я┌п╦ п╨ п©я─п╬п╠п╩п╣п╪п╟п╪ я│ LaTeX"
 
 msgid "the output file '%s' has disappeared"
-msgstr "файл вывода '%s' пропал :("
+msgstr "я└п╟п╧п╩ п╡я▀п╡п╬п╢п╟ '%s' п©я─п╬п©п╟п╩ :("
 
 msgid "invalid value for %s : %s"
-msgstr "неправильное значение %s: %s"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ %s: %s"
 
 #, fuzzy
 msgid "value of option 'results' should be lowercase"
-msgstr "значение опции 'results' должно быть в нижнем регистре"
+msgstr "п╥п╫п╟я┤п╣п╫п╦п╣ п╬п©я├п╦п╦ 'results' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╡ п╫п╦п╤п╫п╣п╪ я─п╣пЁп╦я│я┌я─п╣"
 
 #, fuzzy
 msgid "value of option 'strip.white' should be lowercase"
-msgstr "значение опции 'strip.white' должно быть в нижнем регистре"
+msgstr "п╥п╫п╟я┤п╣п╫п╦п╣ п╬п©я├п╦п╦ 'strip.white' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╡ п╫п╦п╤п╫п╣п╪ я─п╣пЁп╦я│я┌я─п╣"
 
 msgid "using default value %s"
 msgstr ""
 
 #, fuzzy
 msgid "this function cannot be used from an interactive session"
-msgstr "winDialog() нельзя использовать неинтерактивно"
+msgstr "winDialog() п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬"
 
 #, fuzzy
 msgid "unrecognized Sweave call"
-msgstr "Нераспознанное значение индикатора"
+msgstr "п²п╣я─п╟я│п©п╬п╥п╫п╟п╫п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ п╦п╫п╢п╦п╨п╟я┌п╬я─п╟"
 
 msgid "elements of 'what' after the first will be ignored"
-msgstr "элементы 'what' после первого будут пропущены"
+msgstr "я█п╩п╣п╪п╣п╫я┌я▀ 'what' п©п╬я│п╩п╣ п©п╣я─п╡п╬пЁп╬ п╠я┐п╢я┐я┌ п©я─п╬п©я┐я┴п╣п╫я▀"
 
 msgid "Yes"
-msgstr "Да"
+msgstr "п■п╟"
 
 msgid "No"
-msgstr "Нет"
+msgstr "п²п╣я┌"
 
 msgid "Cancel"
-msgstr "Отмена"
+msgstr "п·я┌п╪п╣п╫п╟"
 
 msgid "Unrecognized response"
-msgstr "Нераспознанный ответ"
+msgstr "п²п╣я─п╟я│п©п╬п╥п╫п╟п╫п╫я▀п╧ п╬я┌п╡п╣я┌"
 
 msgid "No suitable spell-checker program found"
-msgstr "Не найдено подходящей программы проверки грамматики"
+msgstr "п²п╣ п╫п╟п╧п╢п╣п╫п╬ п©п╬п╢я┘п╬п╢я▐я┴п╣п╧ п©я─п╬пЁя─п╟п╪п╪я▀ п©я─п╬п╡п╣я─п╨п╦ пЁя─п╟п╪п╪п╟я┌п╦п╨п╦"
 
 msgid "Filter '%s' is not available."
-msgstr "Фильтр '%s' недоступен."
+msgstr "п╓п╦п╩я▄я┌я─ '%s' п╫п╣п╢п╬я│я┌я┐п©п╣п╫."
 
 msgid "Invalid 'filter' argument."
-msgstr "Неправильный аргумент 'filter'."
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'filter'."
 
 msgid ""
 "The following dictionaries were not found:\n"
 "%s"
 msgstr ""
-"Следующие словари не найдены:\n"
+"п║п╩п╣п╢я┐я▌я┴п╦п╣ я│п╩п╬п╡п╟я─п╦ п╫п╣ п╫п╟п╧п╢п╣п╫я▀:\n"
 "%s"
 
 msgid "Processing file %s"
-msgstr "Обрабатываю файл %s"
+msgstr "п·п╠я─п╟п╠п╟я┌я▀п╡п╟я▌ я└п╟п╧п╩ %s"
 
 msgid ""
 "Running aspell failed with diagnostics:\n"
 "%s"
 msgstr ""
-"Запуск aspell не удался с причиной:\n"
+"п≈п╟п©я┐я│п╨ aspell п╫п╣ я┐п╢п╟п╩я│я▐ я│ п©я─п╦я┤п╦п╫п╬п╧:\n"
 "%s"
 
 msgid "No suitable spell check program found."
-msgstr "Не найдено подходящей программы проверки грамматики."
+msgstr "п²п╣ п╫п╟п╧п╢п╣п╫п╬ п©п╬п╢я┘п╬п╢я▐я┴п╣п╧ п©я─п╬пЁя─п╟п╪п╪я▀ п©я─п╬п╡п╣я─п╨п╦ пЁя─п╟п╪п╪п╟я┌п╦п╨п╦."
 
 msgid "Performing query %s"
-msgstr "Выполняю запрос %s"
+msgstr "п▓я▀п©п╬п╩п╫я▐я▌ п╥п╟п©я─п╬я│ %s"
 
 #, fuzzy
 msgid "Unsupported object"
-msgstr "неподдерживаемый тип записи"
+msgstr "п╫п╣п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣п╪я▀п╧ я┌п╦п© п╥п╟п©п╦я│п╦"
 
 msgid ""
 "Use <code> %s </code> \n"
 " to list the vignettes in all <strong>available</strong> packages."
 msgstr ""
-"Использую <code> %s </code> \n"
-" для перечисления миниатюр во всех <strong>доступных</strong> пакетах."
+"п≤я│п©п╬п╩я▄п╥я┐я▌ <code> %s </code> \n"
+" п╢п╩я▐ п©п╣я─п╣я┤п╦я│п╩п╣п╫п╦я▐ п╪п╦п╫п╦п╟я┌я▌я─ п╡п╬ п╡я│п╣я┘ <strong>п╢п╬я│я┌я┐п©п╫я▀я┘</strong> п©п╟п╨п╣я┌п╟я┘."
 
 msgid "No vignettes found by %s"
-msgstr "Не найдено миниатюр в %s"
+msgstr "п²п╣ п╫п╟п╧п╢п╣п╫п╬ п╪п╦п╫п╦п╟я┌я▌я─ п╡ %s"
 
 msgid "Package %s: DESCRIPTION file not found"
-msgstr "Пакет %s: файл DESCRIPTION не найден"
+msgstr "п÷п╟п╨п╣я┌ %s: я└п╟п╧п╩ DESCRIPTION п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "'file' must be NULL, a character string or a connection"
-msgstr "'file' должен быть NULL, текстовой строкой или соединением"
+msgstr "'file' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ NULL, я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧ п╦п╩п╦ я│п╬п╣п╢п╦п╫п╣п╫п╦п╣п╪"
 
 msgid "'full.names' must be TRUE for multiple paths."
-msgstr "'full.names' должны быть TRUE для множественных путей."
+msgstr "'full.names' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ TRUE п╢п╩я▐ п╪п╫п╬п╤п╣я│я┌п╡п╣п╫п╫я▀я┘ п©я┐я┌п╣п╧."
 
 msgid "Timestamp file no longer exists."
-msgstr "Timestamp-файл больше не существует."
+msgstr "Timestamp-я└п╟п╧п╩ п╠п╬п╩я▄я┬п╣ п╫п╣ я│я┐я┴п╣я│я┌п╡я┐п╣я┌."
 
 msgid "Not all arguments are of the same length, the following need to be recycled: %s"
-msgstr "Не все аргументы имеют одну длину, следующие надо зациклить: %s"
+msgstr "п²п╣ п╡я│п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╦п╪п╣я▌я┌ п╬п╢п╫я┐ п╢п╩п╦п╫я┐, я│п╩п╣п╢я┐я▌я┴п╦п╣ п╫п╟п╢п╬ п╥п╟я├п╦п╨п╩п╦я┌я▄: %s"
 
 msgid "Use either %s or %s/%s but not both."
-msgstr "Используйте либо %s, либо %s/%s, но не оба сразу."
+msgstr "п≤я│п©п╬п╩я▄п╥я┐п╧я┌п╣ п╩п╦п╠п╬ %s, п╩п╦п╠п╬ %s/%s, п╫п╬ п╫п╣ п╬п╠п╟ я│я─п╟п╥я┐."
 
 msgid "It is recommended to use %s instead of %s."
-msgstr "Рекомендуется использовать %s вместо %s."
+msgstr "п═п╣п╨п╬п╪п╣п╫п╢я┐п╣я┌я│я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ %s п╡п╪п╣я│я┌п╬ %s."
 
 msgid "Use either %s or %s but not both."
-msgstr "Используйте либо %s, либо %s, но не оба сразу."
+msgstr "п≤я│п©п╬п╩я▄п╥я┐п╧я┌п╣ п╩п╦п╠п╬ %s, п╩п╦п╠п╬ %s, п╫п╬ п╫п╣ п╬п╠п╟ я│я─п╟п╥я┐."
 
 #, fuzzy
 msgid "Arguments of person() should be character or NULL"
-msgstr "'priority' должен быть текстом или NULL"
+msgstr "'priority' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╪ п╦п╩п╦ NULL"
 
 msgid "subscript out of bounds"
-msgstr "индекс за границами"
+msgstr "п╦п╫п╢п╣п╨я│ п╥п╟ пЁя─п╟п╫п╦я├п╟п╪п╦"
 
 msgid "must have some non-empty fields"
 msgstr ""
 
 msgid "method is only applicable to %s objects"
-msgstr "метод не подходит для объектов %s"
+msgstr "п╪п╣я┌п╬п╢ п╫п╣ п©п╬п╢я┘п╬п╢п╦я┌ п╢п╩я▐ п╬п╠я┼п╣п╨я┌п╬п╡ %s"
 
 msgid "all arguments must be of class %s"
-msgstr "все аргументы должны быть класса %s"
+msgstr "п╡я│п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╨п╩п╟я│я│п╟ %s"
 
 msgid "all fields have to be named"
-msgstr "все поля надо поименовать"
+msgstr "п╡я│п╣ п©п╬п╩я▐ п╫п╟п╢п╬ п©п╬п╦п╪п╣п╫п╬п╡п╟я┌я▄"
 
 msgid "%s has to be one of %s"
-msgstr "%s должен быть одним из %s"
+msgstr "%s п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╢п╫п╦п╪ п╦п╥ %s"
 
 msgid "%s should be one of %s"
-msgstr "%s должен быть одним из %s"
+msgstr "%s п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╢п╫п╦п╪ п╦п╥ %s"
 
 msgid "To cite package %s in publications use:"
-msgstr "Чтобы процитировать пакет %s в публикации, используйте:"
+msgstr "п╖я┌п╬п╠я▀ п©я─п╬я├п╦я┌п╦я─п╬п╡п╟я┌я▄ п©п╟п╨п╣я┌ %s п╡ п©я┐п╠п╩п╦п╨п╟я├п╦п╦, п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣:"
 
 msgid "A BibTeX entry for LaTeX users is"
-msgstr "BibTeX запись для пользователей LaTeX"
+msgstr "BibTeX п╥п╟п©п╦я│я▄ п╢п╩я▐ п©п╬п╩я▄п╥п╬п╡п╟я┌п╣п╩п╣п╧ LaTeX"
 
 msgid ""
 "Dropping invalid entry %d:\n"
 "%s"
 msgstr ""
-"Выбрасываю неправильную запись %d:\n"
+"п▓я▀п╠я─п╟я│я▀п╡п╟я▌ п╫п╣п©я─п╟п╡п╦п╩я▄п╫я┐я▌ п╥п╟п©п╦я│я▄ %d:\n"
 "%s"
 
 msgid "package %s has no %s file: only auto-generation is possible"
 msgstr ""
 
 msgid "could not determine year for %s from package DESCRIPTION file"
-msgstr "не могу определить год для %s из файла DESCRIPTION пакета"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬п©я─п╣п╢п╣п╩п╦я┌я▄ пЁп╬п╢ п╢п╩я▐ %s п╦п╥ я└п╟п╧п╩п╟ DESCRIPTION п©п╟п╨п╣я┌п╟"
 
 msgid "ATTENTION: This citation information has been auto-generated from the package DESCRIPTION file and may need manual editing, see %s."
-msgstr "ВНИМАНИЕ: Эта информация для цитирования создана из файла DESCRIPTION пакета и, возможно, требует редактирования, см. %s."
+msgstr "п▓п²п≤п°п░п²п≤п∙: п╜я┌п╟ п╦п╫я└п╬я─п╪п╟я├п╦я▐ п╢п╩я▐ я├п╦я┌п╦я─п╬п╡п╟п╫п╦я▐ я│п╬п╥п╢п╟п╫п╟ п╦п╥ я└п╟п╧п╩п╟ DESCRIPTION п©п╟п╨п╣я┌п╟ п╦, п╡п╬п╥п╪п╬п╤п╫п╬, я┌я─п╣п╠я┐п╣я┌ я─п╣п╢п╟п╨я┌п╦я─п╬п╡п╟п╫п╦я▐, я│п╪. %s."
 
 msgid "'FUN' must be a function or NULL"
-msgstr "'FUN' должен быть функцией или NULL"
+msgstr "'FUN' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я└я┐п╫п╨я├п╦п╣п╧ п╦п╩п╦ NULL"
 
 msgid "cannot handle S4 methods yet"
-msgstr "пока не могу работать с методами S4"
+msgstr "п©п╬п╨п╟ п╫п╣ п╪п╬пЁя┐ я─п╟п╠п╬я┌п╟я┌я▄ я│ п╪п╣я┌п╬п╢п╟п╪п╦ S4"
 
 msgid "'package' must be a character vector or NULL"
-msgstr "'package' должен быть текстовой строкой или NULL"
+msgstr "'package' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧ п╦п╩п╦ NULL"
 
 msgid "data index for package %s is invalid and will be ignored"
-msgstr "индекс данных пакета %s неправильный и будет пропущен"
+msgstr "п╦п╫п╢п╣п╨я│ п╢п╟п╫п╫я▀я┘ п©п╟п╨п╣я┌п╟ %s п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╦ п╠я┐п╢п╣я┌ п©я─п╬п©я┐я┴п╣п╫"
 
 msgid "data set %s not found"
-msgstr "данные %s не найдены"
+msgstr "п╢п╟п╫п╫я▀п╣ %s п╫п╣ п╫п╟п╧п╢п╣п╫я▀"
 
 msgid "an object named %s already exists and will not be overwritten"
-msgstr "объект с именем %s уже есть и не может быть перезаписан"
+msgstr "п╬п╠я┼п╣п╨я┌ я│ п╦п╪п╣п╫п╣п╪ %s я┐п╤п╣ п╣я│я┌я▄ п╦ п╫п╣ п╪п╬п╤п╣я┌ п╠я▀я┌я▄ п©п╣я─п╣п╥п╟п©п╦я│п╟п╫"
 
 msgid "only 'html = TRUE' is supported on this platform"
-msgstr "только 'html = TRUE' поддерживается на этой платформе"
+msgstr "я┌п╬п╩я▄п╨п╬ 'html = TRUE' п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐ п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣"
 
 msgid "kind '%s' not yet implemented"
-msgstr "'%s' еще не реализован"
+msgstr "'%s' п╣я┴п╣ п╫п╣ я─п╣п╟п╩п╦п╥п╬п╡п╟п╫"
 
 msgid "wrong number of table row entries"
-msgstr "неправильное количество записей строк таблицы"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╨п╬п╩п╦я┤п╣я│я┌п╡п╬ п╥п╟п©п╦я│п╣п╧ я│я┌я─п╬п╨ я┌п╟п╠п╩п╦я├я▀"
 
 msgid "wrong argument to 'dataentry'"
-msgstr "неправильный аргумент для 'dataentry'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ п╢п╩я▐ 'dataentry'"
 
 msgid "could not restore type information"
-msgstr "не могу восстановить информацию о типе"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╡п╬я│я│я┌п╟п╫п╬п╡п╦я┌я▄ п╦п╫я└п╬я─п╪п╟я├п╦я▌ п╬ я┌п╦п©п╣"
 
 msgid "'modes' argument ignored"
-msgstr "аргумент 'modes' пропущен"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'modes' п©я─п╬п©я┐я┴п╣п╫"
 
 msgid "'names' argument ignored"
-msgstr "аргумент 'names' пропущен"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'names' п©я─п╬п©я┐я┴п╣п╫"
 
 msgid "could not restore variables properly"
-msgstr "не могу полностью восстановить переменные"
+msgstr "п╫п╣ п╪п╬пЁя┐ п©п╬п╩п╫п╬я│я┌я▄я▌ п╡п╬я│я│я┌п╟п╫п╬п╡п╦я┌я▄ п©п╣я─п╣п╪п╣п╫п╫я▀п╣"
 
 msgid "did not assign() anything"
-msgstr "не могу ничего assign()"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╫п╦я┤п╣пЁп╬ assign()"
 
 msgid "Cannot debug primitive functions unless they are implicit generics (requires loading the methods package)"
-msgstr "Не могу проверить функции-примитивы, если они не явные общие (требуется загрузить пакет methods)"
+msgstr "п²п╣ п╪п╬пЁя┐ п©я─п╬п╡п╣я─п╦я┌я▄ я└я┐п╫п╨я├п╦п╦-п©я─п╦п╪п╦я┌п╦п╡я▀, п╣я│п╩п╦ п╬п╫п╦ п╫п╣ я▐п╡п╫я▀п╣ п╬п╠я┴п╦п╣ (я┌я─п╣п╠я┐п╣я┌я│я▐ п╥п╟пЁя─я┐п╥п╦я┌я▄ п©п╟п╨п╣я┌ methods)"
 
 msgid "error in trying to evaluate the expression for argument %s (%s)"
-msgstr "ошибка при попытке выполнить выражение для аргумента %s (%s)"
+msgstr "п╬я┬п╦п╠п╨п╟ п©я─п╦ п©п╬п©я▀я┌п╨п╣ п╡я▀п©п╬п╩п╫п╦я┌я▄ п╡я▀я─п╟п╤п╣п╫п╦п╣ п╢п╩я▐ п╟я─пЁя┐п╪п╣п╫я┌п╟ %s (%s)"
 
 msgid "Browsing in the environment with call:"
-msgstr "Просмотр окружения с вызовом:"
+msgstr "п÷я─п╬я│п╪п╬я┌я─ п╬п╨я─я┐п╤п╣п╫п╦я▐ я│ п╡я▀п╥п╬п╡п╬п╪:"
 
 msgid "'dump' is not an object of class %s"
-msgstr "'dump' не является объектом класса %s"
+msgstr "'dump' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ п╬п╠я┼п╣п╨я┌п╬п╪ п╨п╩п╟я│я│п╟ %s"
 
 msgid "Message:"
-msgstr "Сообщение:"
+msgstr "п║п╬п╬п╠я┴п╣п╫п╦п╣:"
 
 msgid "'dump' is empty"
-msgstr "'dump' пуст"
+msgstr "'dump' п©я┐я│я┌"
 
 msgid "Available environments had calls:"
-msgstr "Доступные окружения имеют вызовы:"
+msgstr "п■п╬я│я┌я┐п©п╫я▀п╣ п╬п╨я─я┐п╤п╣п╫п╦я▐ п╦п╪п╣я▌я┌ п╡я▀п╥п╬п╡я▀:"
 
 msgid "Enter an environment number, or 0 to exit"
-msgstr "Введите номер окружения или 0 для выхода"
+msgstr "п▓п╡п╣п╢п╦я┌п╣ п╫п╬п╪п╣я─ п╬п╨я─я┐п╤п╣п╫п╦я▐ п╦п╩п╦ 0 п╢п╩я▐ п╡я▀я┘п╬п╢п╟"
 
 msgid "recover called non-interactively; frames dumped, use debugger() to view"
-msgstr "восстановление вызвано неинтерактивно; кадры сброшены, используйте debugger(), чтобы их просмотреть"
+msgstr "п╡п╬я│я│я┌п╟п╫п╬п╡п╩п╣п╫п╦п╣ п╡я▀п╥п╡п╟п╫п╬ п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬; п╨п╟п╢я─я▀ я│п╠я─п╬я┬п╣п╫я▀, п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ debugger(), я┤я┌п╬п╠я▀ п╦я┘ п©я─п╬я│п╪п╬я┌я─п╣я┌я▄"
 
 #, fuzzy
 msgid "Enter a frame number, or 0 to exit"
-msgstr "Введите номер окружения или 0 для выхода"
+msgstr "п▓п╡п╣п╢п╦я┌п╣ п╫п╬п╪п╣я─ п╬п╨я─я┐п╤п╣п╫п╦я▐ п╦п╩п╦ 0 п╢п╩я▐ п╡я▀я┘п╬п╢п╟"
 
 msgid "No suitable frames for recover()"
-msgstr "Нет подходящих кадров для recover()"
+msgstr "п²п╣я┌ п©п╬п╢я┘п╬п╢я▐я┴п╦я┘ п╨п╟п╢я─п╬п╡ п╢п╩я▐ recover()"
 
 msgid "No demo found for topic %s"
-msgstr "Для темы %s не найден демо"
+msgstr "п■п╩я▐ я┌п╣п╪я▀ %s п╫п╣ п╫п╟п╧п╢п╣п╫ п╢п╣п╪п╬"
 
 msgid ""
 "Demo for topic %s' found more than once,\n"
 "using the one found in %s"
 msgstr ""
-"Для темы %s' найдено более одного демо,\n"
-"использую тот, который найден в %s"
+"п■п╩я▐ я┌п╣п╪я▀ %s' п╫п╟п╧п╢п╣п╫п╬ п╠п╬п╩п╣п╣ п╬п╢п╫п╬пЁп╬ п╢п╣п╪п╬,\n"
+"п╦я│п©п╬п╩я▄п╥я┐я▌ я┌п╬я┌, п╨п╬я┌п╬я─я▀п╧ п╫п╟п╧п╢п╣п╫ п╡ %s"
 
 msgid "invalid 'data' argument"
-msgstr "неправильный аргумент 'data'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'data'"
 
 msgid "invalid 'modes' argument"
-msgstr "неправильный аргумент 'modes'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'modes'"
 
 msgid "invalid 'x' argument"
-msgstr "неправильный аргумент 'x'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'x'"
 
 msgid "can only handle vector and factor elements"
-msgstr "могу работать только с элементами векторов и факторов"
+msgstr "п╪п╬пЁя┐ я─п╟п╠п╬я┌п╟я┌я▄ я┌п╬п╩я▄п╨п╬ я│ я█п╩п╣п╪п╣п╫я┌п╟п╪п╦ п╡п╣п╨я┌п╬я─п╬п╡ п╦ я└п╟п╨я┌п╬я─п╬п╡"
 
 msgid "invalid factor levels in '%s'"
-msgstr "неправильные уровни фактора в '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ я┐я─п╬п╡п╫п╦ я└п╟п╨я┌п╬я─п╟ п╡ '%s'"
 
 msgid "added factor levels in '%s'"
-msgstr "в '%s' добавлены уровни фактора"
+msgstr "п╡ '%s' п╢п╬п╠п╟п╡п╩п╣п╫я▀ я┐я─п╬п╡п╫п╦ я└п╟п╨я┌п╬я─п╟"
 
 msgid "edited row names contain duplicates and will be ignored"
-msgstr "отредактированные имена строк имеют дубли и будут пропущены"
+msgstr "п╬я┌я─п╣п╢п╟п╨я┌п╦я─п╬п╡п╟п╫п╫я▀п╣ п╦п╪п╣п╫п╟ я│я┌я─п╬п╨ п╦п╪п╣я▌я┌ п╢я┐п╠п╩п╦ п╦ п╠я┐п╢я┐я┌ п©я─п╬п©я┐я┴п╣п╫я▀"
 
 msgid "invalid input matrix"
-msgstr "неправильная вводная матрица"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╡п╡п╬п╢п╫п╟я▐ п╪п╟я┌я─п╦я├п╟"
 
 msgid "class of 'name' will be discarded"
-msgstr "класс у 'name' будут пропущен"
+msgstr "п╨п╩п╟я│я│ я┐ 'name' п╠я┐п╢я┐я┌ п©я─п╬п©я┐я┴п╣п╫"
 
 msgid "cannot edit NULL row names"
-msgstr "не могу редактировать NULL-имена строк"
+msgstr "п╫п╣ п╪п╬пЁя┐ я─п╣п╢п╟п╨я┌п╦я─п╬п╡п╟я┌я▄ NULL-п╦п╪п╣п╫п╟ я│я┌я─п╬п╨"
 
 msgid "no help found for %s"
-msgstr "в %s не найдено помощи"
+msgstr "п╡ %s п╫п╣ п╫п╟п╧п╢п╣п╫п╬ п©п╬п╪п╬я┴п╦"
 
 msgid "%s has a help file but no examples"
-msgstr "у %s есть файл помощи, но нет примеров"
+msgstr "я┐ %s п╣я│я┌я▄ я└п╟п╧п╩ п©п╬п╪п╬я┴п╦, п╫п╬ п╫п╣я┌ п©я─п╦п╪п╣я─п╬п╡"
 
 msgid "Line number missing"
-msgstr "Пропущен номер строки"
+msgstr "п÷я─п╬п©я┐я┴п╣п╫ п╫п╬п╪п╣я─ я│я┌я─п╬п╨п╦"
 
 msgid "'fix' requires a name"
-msgstr "для 'fix' нужно имя"
+msgstr "п╢п╩я▐ 'fix' п╫я┐п╤п╫п╬ п╦п╪я▐"
 
 msgid "too many list items (at most up to %d)"
-msgstr "слишком много элементов в списке (самое большее %d)"
+msgstr "я│п╩п╦я┬п╨п╬п╪ п╪п╫п╬пЁп╬ я█п╩п╣п╪п╣п╫я┌п╬п╡ п╡ я│п©п╦я│п╨п╣ (я│п╟п╪п╬п╣ п╠п╬п╩я▄я┬п╣п╣ %d)"
 
 msgid "no vector columns were selected"
-msgstr "нет выбранных векторных колонок"
+msgstr "п╫п╣я┌ п╡я▀п╠я─п╟п╫п╫я▀я┘ п╡п╣п╨я┌п╬я─п╫я▀я┘ п╨п╬п╩п╬п╫п╬п╨"
 
 msgid "non-vector columns will be ignored"
-msgstr "не-векторные колонки будут пропущены"
+msgstr "п╫п╣-п╡п╣п╨я┌п╬я─п╫я▀п╣ п╨п╬п╩п╬п╫п╨п╦ п╠я┐п╢я┐я┌ п©я─п╬п©я┐я┴п╣п╫я▀"
 
 msgid "at least one vector element is required"
-msgstr "нужен по крайней мере один векторный элемент"
+msgstr "п╫я┐п╤п╣п╫ п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ п╬п╢п╦п╫ п╡п╣п╨я┌п╬я─п╫я▀п╧ я█п╩п╣п╪п╣п╫я┌"
 
 msgid "non-vector elements will be ignored"
-msgstr "не-векторные элементы будут пропущены"
+msgstr "п╫п╣-п╡п╣п╨я┌п╬я─п╫я▀п╣ я█п╩п╣п╪п╣п╫я┌я▀ п╠я┐п╢я┐я┌ п©я─п╬п©я┐я┴п╣п╫я▀"
 
 msgid "'form' must be a two-sided formula"
-msgstr "'form' должен быть двусторонней формулой"
+msgstr "'form' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╢п╡я┐я│я┌п╬я─п╬п╫п╫п╣п╧ я└п╬я─п╪я┐п╩п╬п╧"
 
 msgid "'form' must be a two-sided formula with one term on each side"
-msgstr "'form' должен быть двусторонней формулой с одним термином на каждой стороне"
+msgstr "'form' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╢п╡я┐я│я┌п╬я─п╬п╫п╫п╣п╧ я└п╬я─п╪я┐п╩п╬п╧ я│ п╬п╢п╫п╦п╪ я┌п╣я─п╪п╦п╫п╬п╪ п╫п╟ п╨п╟п╤п╢п╬п╧ я│я┌п╬я─п╬п╫п╣"
 
 msgid "invalid object for 'as.environment'"
-msgstr "неправильный аргумент для 'as.environment'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ п╢п╩я▐ 'as.environment'"
 
 msgid "invalid 'n' - must contain at least one non-missing element, got none."
-msgstr "неправильный 'n' - должен иметь хотя бы один не-пропущенный элемент, но таких нет."
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'n' - п╢п╬п╩п╤п╣п╫ п╦п╪п╣я┌я▄ я┘п╬я┌я▐ п╠я▀ п╬п╢п╦п╫ п╫п╣-п©я─п╬п©я┐я┴п╣п╫п╫я▀п╧ я█п╩п╣п╪п╣п╫я┌, п╫п╬ я┌п╟п╨п╦я┘ п╫п╣я┌."
 
 msgid "invalid 'n' - must be numeric, possibly NA."
-msgstr "неправильный 'n' - должен быть численным, возможно NA."
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'n' - п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╣п╫п╫я▀п╪, п╡п╬п╥п╪п╬п╤п╫п╬ NA."
 
 msgid "invalid 'n' - must have length one when dim(x) is NULL, got %d"
-msgstr "неправильный 'n' - должен быть длиной 1 в случае если dim(x) является NULL, но он %d"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'n' - п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╢п╩п╦п╫п╬п╧ 1 п╡ я│п╩я┐я┤п╟п╣ п╣я│п╩п╦ dim(x) я▐п╡п╩я▐п╣я┌я│я▐ NULL, п╫п╬ п╬п╫ %d"
 
 msgid "invalid 'n' - length(n) must be <= length(dim(x)), got %d > %d"
-msgstr "неправильный 'n' - length(n) должна быть <= length(dim(x)), но она %d > %d"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'n' - length(n) п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ <= length(dim(x)), п╫п╬ п╬п╫п╟ %d > %d"
 
 msgid "no method found for %s(., n=%s) and class %s"
-msgstr "для %s(., n=%s) и класса %s не найдено метода"
+msgstr "п╢п╩я▐ %s(., n=%s) п╦ п╨п╩п╟я│я│п╟ %s п╫п╣ п╫п╟п╧п╢п╣п╫п╬ п╪п╣я┌п╬п╢п╟"
 
 msgid ""
 "tail(., addrownums = V) is deprecated.\n"
 "Use"
 msgstr ""
-"tail(., addrownums = V) не разрешается.\n"
-"Используйте"
+"tail(., addrownums = V) п╫п╣ я─п╟п╥я─п╣я┬п╟п╣я┌я│я▐.\n"
+"п≤я│п©п╬п╩я▄п╥я┐п╧я┌п╣"
 
 msgid "tail(., keepnums = V) instead."
-msgstr "вместо этого tail(., keepnums = V)."
+msgstr "п╡п╪п╣я│я┌п╬ я█я┌п╬пЁп╬ tail(., keepnums = V)."
 
 msgid "tail(., addrownums=.) is"
 msgstr "tail(., addrownums=.)"
@@ -434,150 +434,150 @@ msgid ""
 "deprecated.\n"
 "Use"
 msgstr ""
-"не разрешается.\n"
-"Используйте"
+"п╫п╣ я─п╟п╥я─п╣я┬п╟п╣я┌я│я▐.\n"
+"п≤я│п©п╬п╩я▄п╥я┐п╧я┌п╣"
 
 msgid "tail(., keepnums=.) instead."
-msgstr "вместо этого tail(., keepnums=.)."
+msgstr "п╡п╪п╣я│я┌п╬ я█я┌п╬пЁп╬ tail(., keepnums=.)."
 
 msgid "'topic' should be a name, length-one character vector or reserved word"
-msgstr "'topic' должен быть именем, текстовой строкой единичной длины или зарезервированным словом"
+msgstr "'topic' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╦п╪п╣п╫п╣п╪, я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧ п╣п╢п╦п╫п╦я┤п╫п╬п╧ п╢п╩п╦п╫я▀ п╦п╩п╦ п╥п╟я─п╣п╥п╣я─п╡п╦я─п╬п╡п╟п╫п╫я▀п╪ я│п╩п╬п╡п╬п╪"
 
 msgid "No documentation for %s in specified packages and libraries:"
-msgstr "В указанных пакетах и библиотеках нет документации для %s:"
+msgstr "п▓ я┐п╨п╟п╥п╟п╫п╫я▀я┘ п©п╟п╨п╣я┌п╟я┘ п╦ п╠п╦п╠п╩п╦п╬я┌п╣п╨п╟я┘ п╫п╣я┌ п╢п╬п╨я┐п╪п╣п╫я┌п╟я├п╦п╦ п╢п╩я▐ %s:"
 
 msgid "you could try %s"
-msgstr "можете попробовать %s"
+msgstr "п╪п╬п╤п╣я┌п╣ п©п╬п©я─п╬п╠п╬п╡п╟я┌я▄ %s"
 
 msgid "Help for topic %s is not in any loaded package but can be found in the following packages:"
-msgstr "Справки по %s нет в загруженных пакетах, но она может быть найдена в следующих пакетах:"
+msgstr "п║п©я─п╟п╡п╨п╦ п©п╬ %s п╫п╣я┌ п╡ п╥п╟пЁя─я┐п╤п╣п╫п╫я▀я┘ п©п╟п╨п╣я┌п╟я┘, п╫п╬ п╬п╫п╟ п╪п╬п╤п╣я┌ п╠я▀я┌я▄ п╫п╟п╧п╢п╣п╫п╟ п╡ я│п╩п╣п╢я┐я▌я┴п╦я┘ п©п╟п╨п╣я┌п╟я┘:"
 
 msgid "Package"
-msgstr "Пакет"
+msgstr "п÷п╟п╨п╣я┌"
 
 msgid "Library"
-msgstr "Библиотека"
+msgstr "п▒п╦п╠п╩п╦п╬я┌п╣п╨п╟"
 
 msgid "Help on topic %s was found in the following packages:"
-msgstr "Справка по %s найдена в следующих пакетах:"
+msgstr "п║п©я─п╟п╡п╨п╟ п©п╬ %s п╫п╟п╧п╢п╣п╫п╟ п╡ я│п╩п╣п╢я┐я▌я┴п╦я┘ п©п╟п╨п╣я┌п╟я┘:"
 
 msgid "Choose one"
-msgstr "Выберите один"
+msgstr "п▓я▀п╠п╣я─п╦я┌п╣ п╬п╢п╦п╫"
 
 msgid "Using the first match ..."
-msgstr "Использую первое совпадение..."
+msgstr "п≤я│п©п╬п╩я▄п╥я┐я▌ п©п╣я─п╡п╬п╣ я│п╬п╡п©п╟п╢п╣п╫п╦п╣..."
 
 msgid "HTML help is unavailable"
-msgstr "Помощь HTML недоступна"
+msgstr "п÷п╬п╪п╬я┴я▄ HTML п╫п╣п╢п╬я│я┌я┐п©п╫п╟"
 
 msgid "R Help on %s"
-msgstr "Помощь R по %s"
+msgstr "п÷п╬п╪п╬я┴я▄ R п©п╬ %s"
 
 msgid "invalid %s argument"
-msgstr "неправильный аргумент %s"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ %s"
 
 msgid "package %s exists but was not installed under R >= 2.10.0 so help cannot be accessed"
-msgstr "пакет %s существует, но не установлен под R >= 2.10.0, поэтому помощь недоступна"
+msgstr "п©п╟п╨п╣я┌ %s я│я┐я┴п╣я│я┌п╡я┐п╣я┌, п╫п╬ п╫п╣ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫ п©п╬п╢ R >= 2.10.0, п©п╬я█я┌п╬п╪я┐ п©п╬п╪п╬я┴я▄ п╫п╣п╢п╬я│я┌я┐п©п╫п╟"
 
 msgid "creation of %s failed"
-msgstr "создание %s не удалось"
+msgstr "я│п╬п╥п╢п╟п╫п╦п╣ %s п╫п╣ я┐п╢п╟п╩п╬я│я▄"
 
 msgid "Saving help page to %s"
-msgstr "Сохраняю страницу помощи в %s"
+msgstr "п║п╬я┘я─п╟п╫я▐я▌ я│я┌я─п╟п╫п╦я├я┐ п©п╬п╪п╬я┴п╦ п╡ %s"
 
 msgid "Cancelled by user"
-msgstr "Отменено пользователем"
+msgstr "п·я┌п╪п╣п╫п╣п╫п╬ п©п╬п╩я▄п╥п╬п╡п╟я┌п╣п╩п╣п╪"
 
 msgid "Unable to connect to CRAN to check R version."
-msgstr "Не могу соединиться с CRAN, чтобы проверить версию R."
+msgstr "п²п╣ п╪п╬пЁя┐ я│п╬п╣п╢п╦п╫п╦я┌я▄я│я▐ я│ CRAN, я┤я┌п╬п╠я▀ п©я─п╬п╡п╣я─п╦я┌я▄ п╡п╣я─я│п╦я▌ R."
 
 msgid "'%s' must be a character string"
-msgstr "'%s' должен быть текстовой строкой"
+msgstr "'%s' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 msgid "incorrect field specification"
-msgstr "неправильное указание поля"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ п©п╬п╩я▐"
 
 msgid "do not know what to search"
-msgstr "непонятно, что искать"
+msgstr "п╫п╣п©п╬п╫я▐я┌п╫п╬, я┤я┌п╬ п╦я│п╨п╟я┌я▄"
 
 msgid "argument 'help.db' is deprecated"
-msgstr "аргумент 'help.db' устарел"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'help.db' я┐я│я┌п╟я─п╣п╩"
 
 msgid "incorrect type specification"
-msgstr "неправильное указание типа"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ я┌п╦п©п╟"
 
 msgid "no information in the database for package %s: need 'rebuild = TRUE'?"
-msgstr "в базе данных нет информации о пакете %s: надо 'rebuild = TRUE'?"
+msgstr "п╡ п╠п╟п╥п╣ п╢п╟п╫п╫я▀я┘ п╫п╣я┌ п╦п╫я└п╬я─п╪п╟я├п╦п╦ п╬ п©п╟п╨п╣я┌п╣ %s: п╫п╟п╢п╬ 'rebuild = TRUE'?"
 
 msgid "incorrect 'agrep' specification"
-msgstr "неправильное указание 'agrep'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ 'agrep'"
 
 msgid "package %s has empty hsearch data - strangely"
-msgstr "пакет %s странным образом имеет пустые данные hsearch"
+msgstr "п©п╟п╨п╣я┌ %s я│я┌я─п╟п╫п╫я▀п╪ п╬п╠я─п╟п╥п╬п╪ п╦п╪п╣п╣я┌ п©я┐я│я┌я▀п╣ п╢п╟п╫п╫я▀п╣ hsearch"
 
 msgid "removing all entries with invalid multi-byte character data"
-msgstr "удаляю все вхождения с неправильными многобайтными данными"
+msgstr "я┐п╢п╟п╩я▐я▌ п╡я│п╣ п╡я┘п╬п╤п╢п╣п╫п╦я▐ я│ п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╪п╦ п╪п╫п╬пЁп╬п╠п╟п╧я┌п╫я▀п╪п╦ п╢п╟п╫п╫я▀п╪п╦"
 
 msgid "invalid browser name, check options(\"browser\")."
-msgstr "неправильное имя броузера, проверьте options(\"browser\")."
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ п╠я─п╬я┐п╥п╣я─п╟, п©я─п╬п╡п╣я─я▄я┌п╣ options(\"browser\")."
 
 msgid "help.start() requires the HTTP server to be running"
-msgstr "help.start() требует запуска сервера HTTP"
+msgstr "help.start() я┌я─п╣п╠я┐п╣я┌ п╥п╟п©я┐я│п╨п╟ я│п╣я─п╡п╣я─п╟ HTTP"
 
 msgid ""
 "If nothing happens, you should open\n"
 "%s yourself"
 msgstr ""
-"Если ничего не произойдет, надо открыть\n"
-"%s самостоятельно"
+"п∙я│п╩п╦ п╫п╦я┤п╣пЁп╬ п╫п╣ п©я─п╬п╦п╥п╬п╧п╢п╣я┌, п╫п╟п╢п╬ п╬я┌п╨я─я▀я┌я▄\n"
+"%s я│п╟п╪п╬я│я┌п╬я▐я┌п╣п╩я▄п╫п╬"
 
 msgid "If the browser launched by '%s' is already running, it is *not* restarted, and you must switch to its window."
-msgstr "Если браузер, запущенный '%s', уже работает, он *не* перезагрузился, и Вы должны перейти в его окно."
+msgstr "п∙я│п╩п╦ п╠я─п╟я┐п╥п╣я─, п╥п╟п©я┐я┴п╣п╫п╫я▀п╧ '%s', я┐п╤п╣ я─п╟п╠п╬я┌п╟п╣я┌, п╬п╫ *п╫п╣* п©п╣я─п╣п╥п╟пЁя─я┐п╥п╦п╩я│я▐, п╦ п▓я▀ п╢п╬п╩п╤п╫я▀ п©п╣я─п╣п╧я┌п╦ п╡ п╣пЁп╬ п╬п╨п╫п╬."
 
 msgid "Otherwise, be patient ..."
-msgstr "Если нет, ждите..."
+msgstr "п∙я│п╩п╦ п╫п╣я┌, п╤п╢п╦я┌п╣..."
 
 msgid "'%s' must be a non-empty character string"
-msgstr "'%s' должен быть непустой текстовой строкой"
+msgstr "'%s' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌п╬п╧ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 msgid "no package '%s' was found"
-msgstr "не найден пакет '%s'"
+msgstr "п╫п╣ п╫п╟п╧п╢п╣п╫ п©п╟п╨п╣я┌ '%s'"
 
 msgid "metadata of package '%s' is corrupt"
-msgstr "метаданные пакета '%s' повреждены"
+msgstr "п╪п╣я┌п╟п╢п╟п╫п╫я▀п╣ п©п╟п╨п╣я┌п╟ '%s' п©п╬п╡я─п╣п╤п╢п╣п╫я▀"
 
 msgid "DESCRIPTION file of package '%s' is corrupt"
-msgstr "файл DESCRIPTION пакета '%s' поврежден"
+msgstr "я└п╟п╧п╩ DESCRIPTION п©п╟п╨п╣я┌п╟ '%s' п©п╬п╡я─п╣п╤п╢п╣п╫"
 
 msgid "'DESCRIPTION' file has an 'Encoding' field and re-encoding is not possible"
-msgstr "у файла 'DESCRIPTION' есть поле 'Encoding' и перекодировка невозможна"
+msgstr "я┐ я└п╟п╧п╩п╟ 'DESCRIPTION' п╣я│я┌я▄ п©п╬п╩п╣ 'Encoding' п╦ п©п╣я─п╣п╨п╬п╢п╦я─п╬п╡п╨п╟ п╫п╣п╡п╬п╥п╪п╬п╤п╫п╟"
 
 msgid "DESCRIPTION file of package '%s' is missing or broken"
-msgstr "файл DESCRIPTION пакета '%s' пропущен или поврежден"
+msgstr "я└п╟п╧п╩ DESCRIPTION п©п╟п╨п╣я┌п╟ '%s' п©я─п╬п©я┐я┴п╣п╫ п╦п╩п╦ п©п╬п╡я─п╣п╤п╢п╣п╫"
 
 msgid "Invalid \"Built\":"
-msgstr "Неправильный \"Built\":"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ \"Built\":"
 
 msgid "Built: value is not a string"
 msgstr ""
 
 msgid "unable to create temporary directory %s"
-msgstr "не могу создать временную директорию %s"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п╡я─п╣п╪п╣п╫п╫я┐я▌ п╢п╦я─п╣п╨я┌п╬я─п╦я▌ %s"
 
 #, fuzzy
 msgid "file %s is not a binary package"
-msgstr "файл %s -- не бинарный пакет macOS"
+msgstr "я└п╟п╧п╩ %s -- п╫п╣ п╠п╦п╫п╟я─п╫я▀п╧ п©п╟п╨п╣я┌ macOS"
 
 msgid "binary package %s is not compatible with this build of R"
 msgstr ""
 
 #, fuzzy
 msgid "package %s successfully unpacked and %s sums checked"
-msgstr "пакет %s успешно распакован, MD5-суммы проверены"
+msgstr "п©п╟п╨п╣я┌ %s я┐я│п©п╣я┬п╫п╬ я─п╟я│п©п╟п╨п╬п╡п╟п╫, MD5-я│я┐п╪п╪я▀ п©я─п╬п╡п╣я─п╣п╫я▀"
 
 #, fuzzy
 msgid "package %s signature verified (%s %s)"
-msgstr "пакет '%s' недоступен (%s)"
+msgstr "п©п╟п╨п╣я┌ '%s' п╫п╣п╢п╬я│я┌я┐п©п╣п╫ (%s)"
 
 msgid "Valid signature is required, but package %s could not be successfully verified."
 msgstr ""
@@ -586,270 +586,270 @@ msgid ""
 "ERROR: failed to lock directory %s for modifying\n"
 "Try removing %s"
 msgstr ""
-"ОШИБКА: невозможно заблокировать каталог %s для модификации\n"
-"Попробуйте удалить %s"
+"п·п╗п≤п▒п п░: п╫п╣п╡п╬п╥п╪п╬п╤п╫п╬ п╥п╟п╠п╩п╬п╨п╦я─п╬п╡п╟я┌я▄ п╨п╟я┌п╟п╩п╬пЁ %s п╢п╩я▐ п╪п╬п╢п╦я└п╦п╨п╟я├п╦п╦\n"
+"п÷п╬п©я─п╬п╠я┐п╧я┌п╣ я┐п╢п╟п╩п╦я┌я▄ %s"
 
 msgid "ERROR: failed to create lock directory %s"
-msgstr "ОШИБКА: не могу создать каталог для блокировки %s"
+msgstr "п·п╗п≤п▒п п░: п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п╨п╟я┌п╟п╩п╬пЁ п╢п╩я▐ п╠п╩п╬п╨п╦я─п╬п╡п╨п╦ %s"
 
 msgid "restored %s"
-msgstr "восстановлен %s"
+msgstr "п╡п╬я│я│я┌п╟п╫п╬п╡п╩п╣п╫ %s"
 
 msgid "unable to move temporary installation %s to %s"
-msgstr "не могу перенести временную установку из %s в %s"
+msgstr "п╫п╣ п╪п╬пЁя┐ п©п╣я─п╣п╫п╣я│я┌п╦ п╡я─п╣п╪п╣п╫п╫я┐я▌ я┐я│я┌п╟п╫п╬п╡п╨я┐ п╦п╥ %s п╡ %s"
 
 msgid "cannot remove prior installation of package %s"
-msgstr "не могу удалить прежнюю установку пакета %s"
+msgstr "п╫п╣ п╪п╬пЁя┐ я┐п╢п╟п╩п╦я┌я▄ п©я─п╣п╤п╫я▌я▌ я┐я│я┌п╟п╫п╬п╡п╨я┐ п©п╟п╨п╣я┌п╟ %s"
 
 msgid ""
 "The downloaded binary packages are in\n"
 "\t%s"
 msgstr ""
-"Скачанные бинарные пакеты находятся в\n"
+"п║п╨п╟я┤п╟п╫п╫я▀п╣ п╠п╦п╫п╟я─п╫я▀п╣ п©п╟п╨п╣я┌я▀ п╫п╟я┘п╬п╢я▐я┌я│я▐ п╡\n"
 "\t%s"
 
 msgid "cannot update HTML package index"
-msgstr "не могу обновить HTML-индекс пакетов"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬п╠п╫п╬п╡п╦я┌я▄ HTML-п╦п╫п╢п╣п╨я│ п©п╟п╨п╣я┌п╬п╡"
 
 msgid "done"
-msgstr "готово"
+msgstr "пЁп╬я┌п╬п╡п╬"
 
 msgid "Source must be a seekable connection"
-msgstr "Исходный файл должно быть возможно перематывать"
+msgstr "п≤я│я┘п╬п╢п╫я▀п╧ я└п╟п╧п╩ п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╡п╬п╥п╪п╬п╤п╫п╬ п©п╣я─п╣п╪п╟я┌я▀п╡п╟я┌я▄"
 
 msgid "menu() cannot be used non-interactively"
-msgstr "menu() нельзя использовать неинтерактивно"
+msgstr "menu() п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬"
 
 msgid "Enter an item from the menu, or 0 to exit"
-msgstr "Введите пункт из меню или 0 для выхода"
+msgstr "п▓п╡п╣п╢п╦я┌п╣ п©я┐п╫п╨я┌ п╦п╥ п╪п╣п╫я▌ п╦п╩п╦ 0 п╢п╩я▐ п╡я▀я┘п╬п╢п╟"
 
 msgid "%d errors caught in %s.  The error messages and their frequencies are"
-msgstr "%d ошибок найдено в %s.  Сообщения об ошибках и их частоты:"
+msgstr "%d п╬я┬п╦п╠п╬п╨ п╫п╟п╧п╢п╣п╫п╬ п╡ %s.  п║п╬п╬п╠я┴п╣п╫п╦я▐ п╬п╠ п╬я┬п╦п╠п╨п╟я┘ п╦ п╦я┘ я┤п╟я│я┌п╬я┌я▀:"
 
 msgid "invalid query"
-msgstr "неправильный запрос"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╥п╟п©я─п╬я│"
 
 msgid "For SI units, specify 'standard = \"SI\"'"
-msgstr "Чтобы использовать единицы СИ, укажите 'standard = \"SI\"'"
+msgstr "п╖я┌п╬п╠я▀ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╣п╢п╦п╫п╦я├я▀ п║п≤, я┐п╨п╟п╤п╦я┌п╣ 'standard = \"SI\"'"
 
 msgid "Unit \"%s\" is not part of standard \"%s\""
-msgstr "Единица \"%s\" не относится к стандарту \"%s\""
+msgstr "п∙п╢п╦п╫п╦я├п╟ \"%s\" п╫п╣ п╬я┌п╫п╬я│п╦я┌я│я▐ п╨ я│я┌п╟п╫п╢п╟я─я┌я┐ \"%s\""
 
 msgid "'%s' is a formal generic function; S3 methods will not likely be found"
-msgstr "'%s' -- это формальная общая функция; не похоже, что найдутся методы S3"
+msgstr "'%s' -- я█я┌п╬ я└п╬я─п╪п╟п╩я▄п╫п╟я▐ п╬п╠я┴п╟я▐ я└я┐п╫п╨я├п╦я▐; п╫п╣ п©п╬я┘п╬п╤п╣, я┤я┌п╬ п╫п╟п╧п╢я┐я┌я│я▐ п╪п╣я┌п╬п╢я▀ S3"
 
 msgid "some methods may be unavailable outside of their namespace"
 msgstr ""
 
 msgid "no function '%s' is visible"
-msgstr "не видна функция '%s'"
+msgstr "п╫п╣ п╡п╦п╢п╫п╟ я└я┐п╫п╨я├п╦я▐ '%s'"
 
 msgid "generic function '%s' dispatches methods for generic '%s'"
-msgstr "общая функция '%s' отправляет методы для общей '%s'"
+msgstr "п╬п╠я┴п╟я▐ я└я┐п╫п╨я├п╦я▐ '%s' п╬я┌п©я─п╟п╡п╩я▐п╣я┌ п╪п╣я┌п╬п╢я▀ п╢п╩я▐ п╬п╠я┴п╣п╧ '%s'"
 
 msgid "function '%s' appears not to be S3 generic; found functions that look like S3 methods"
-msgstr "функция '%s', видимо, не S3-общая; найдены функции, похожие на методы S3"
+msgstr "я└я┐п╫п╨я├п╦я▐ '%s', п╡п╦п╢п╦п╪п╬, п╫п╣ S3-п╬п╠я┴п╟я▐; п╫п╟п╧п╢п╣п╫я▀ я└я┐п╫п╨я├п╦п╦, п©п╬я┘п╬п╤п╦п╣ п╫п╟ п╪п╣я┌п╬п╢я▀ S3"
 
 msgid "'class' is of length > 1; only the first element will be used"
-msgstr "размер 'class' > 1; будет использован только первый элемент"
+msgstr "я─п╟п╥п╪п╣я─ 'class' > 1; п╠я┐п╢п╣я┌ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫ я┌п╬п╩я▄п╨п╬ п©п╣я─п╡я▀п╧ я█п╩п╣п╪п╣п╫я┌"
 
 msgid "must supply 'generic.function' or 'class'"
-msgstr "надо указать 'generic.function' или 'class'"
+msgstr "п╫п╟п╢п╬ я┐п╨п╟п╥п╟я┌я▄ 'generic.function' п╦п╩п╦ 'class'"
 
 msgid "no function '%s' could be found"
-msgstr "не найдена функция '%s'"
+msgstr "п╫п╣ п╫п╟п╧п╢п╣п╫п╟ я└я┐п╫п╨я├п╦я▐ '%s'"
 
 msgid "S3 method '%s' not found"
-msgstr "метод S3 '%s' не найден"
+msgstr "п╪п╣я┌п╬п╢ S3 '%s' п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "environment specified is not a package"
-msgstr "указанное окружение не является пакетом"
+msgstr "я┐п╨п╟п╥п╟п╫п╫п╬п╣ п╬п╨я─я┐п╤п╣п╫п╦п╣ п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ п©п╟п╨п╣я┌п╬п╪"
 
 msgid "changing locked binding for %s in %s whilst loading %s"
-msgstr "изменяю заблокированную привязку для %s в %s во время загрузки %s"
+msgstr "п╦п╥п╪п╣п╫я▐я▌ п╥п╟п╠п╩п╬п╨п╦я─п╬п╡п╟п╫п╫я┐я▌ п©я─п╦п╡я▐п╥п╨я┐ п╢п╩я▐ %s п╡ %s п╡п╬ п╡я─п╣п╪я▐ п╥п╟пЁя─я┐п╥п╨п╦ %s"
 
 msgid "changing locked binding for %s in %s"
-msgstr "изменяю заблокированную привязку для %s в %s"
+msgstr "п╦п╥п╪п╣п╫я▐я▌ п╥п╟п╠п╩п╬п╨п╦я─п╬п╡п╟п╫п╫я┐я▌ п©я─п╦п╡я▐п╥п╨я┐ п╢п╩я▐ %s п╡ %s"
 
 msgid "'fixInNamespace' requires a name"
-msgstr "'fixInNamespace' требует имя"
+msgstr "'fixInNamespace' я┌я─п╣п╠я┐п╣я┌ п╦п╪я▐"
 
 msgid "only numeric indices can be used"
-msgstr "можно использовать только числовые индексы"
+msgstr "п╪п╬п╤п╫п╬ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ я┌п╬п╩я▄п╨п╬ я┤п╦я│п╩п╬п╡я▀п╣ п╦п╫п╢п╣п╨я│я▀"
 
 msgid "Malformed package name."
-msgstr "Неправильное название пакета."
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╫п╟п╥п╡п╟п╫п╦п╣ п©п╟п╨п╣я┌п╟."
 
 msgid "cannot create directory '%s'"
-msgstr "не могу создать папку '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п©п╟п©п╨я┐ '%s'"
 
 msgid "'code_files' must be a character vector"
-msgstr "'code_files' должны быть текстовым вектором"
+msgstr "'code_files' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪"
 
 msgid "'list' must be a character vector naming R objects"
-msgstr "'список' должен быть текстовым вектором, именующим R-объекты"
+msgstr "'я│п©п╦я│п╬п╨' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪, п╦п╪п╣п╫я┐я▌я┴п╦п╪ R-п╬п╠я┼п╣п╨я┌я▀"
 
 msgid "directory '%s' already exists"
-msgstr "папка '%s' уже есть"
+msgstr "п©п╟п©п╨п╟ '%s' я┐п╤п╣ п╣я│я┌я▄"
 
 msgid "generic functions and other S4 objects (e.g., '%s') cannot be dumped; use the 'code_files' argument"
-msgstr "не могу сохранить как текст общие функции и другие объекты S4 (например, '%s'); используйте аргумент 'code_files'"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬я┘я─п╟п╫п╦я┌я▄ п╨п╟п╨ я┌п╣п╨я│я┌ п╬п╠я┴п╦п╣ я└я┐п╫п╨я├п╦п╦ п╦ п╢я─я┐пЁп╦п╣ п╬п╠я┼п╣п╨я┌я▀ S4 (п╫п╟п©я─п╦п╪п╣я─, '%s'); п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ п╟я─пЁя┐п╪п╣п╫я┌ 'code_files'"
 
 msgid "'download.file()' error code '%d'"
-msgstr "'download.file()' код ошибки '%d'"
+msgstr "'download.file()' п╨п╬п╢ п╬я┬п╦п╠п╨п╦ '%d'"
 
 msgid "unable to access index for repository %s"
-msgstr "недоступен индекс для хранилища %s"
+msgstr "п╫п╣п╢п╬я│я┌я┐п©п╣п╫ п╦п╫п╢п╣п╨я│ п╢п╩я▐ я┘я─п╟п╫п╦п╩п╦я┴п╟ %s"
 
 msgid "invalid 'filters' argument."
-msgstr "неправильный аргумент 'filter'."
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'filter'."
 
 msgid "specifying 'contriburl' or 'available' requires a single type, not type = \"both\""
-msgstr "определение 'contriburl' или 'available' требует single тип, а не type = \"both\""
+msgstr "п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╣ 'contriburl' п╦п╩п╦ 'available' я┌я─п╣п╠я┐п╣я┌ single я┌п╦п©, п╟ п╫п╣ type = \"both\""
 
 msgid "package '%s' in library '%s' will not be updated"
-msgstr "пакет '%s' в библиотеке %s не будет обновлен"
+msgstr "п©п╟п╨п╣я┌ '%s' п╡ п╠п╦п╠п╩п╦п╬я┌п╣п╨п╣ %s п╫п╣ п╠я┐п╢п╣я┌ п╬п╠п╫п╬п╡п╩п╣п╫"
 
 msgid "invalid 'oldPkgs'; must be a character vector or a result from old.packages()"
-msgstr "неверное значение oldPkgs; должна быть текстовая строка или результат old.packages()"
+msgstr "п╫п╣п╡п╣я─п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ oldPkgs; п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╟я▐ я│я┌я─п╬п╨п╟ п╦п╩п╦ я─п╣п╥я┐п╩я▄я┌п╟я┌ old.packages()"
 
 msgid "ill-formed 'instPkgs' matrix"
-msgstr "неверная матрица 'instPkgs'"
+msgstr "п╫п╣п╡п╣я─п╫п╟я▐ п╪п╟я┌я─п╦я├п╟ 'instPkgs'"
 
 msgid "no installed packages for (invalid?) 'lib.loc=%s'"
-msgstr "нет установленных пакетов для (неправильного?) 'lib.loc=%s'"
+msgstr "п╫п╣я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫п╫я▀я┘ п©п╟п╨п╣я┌п╬п╡ п╢п╩я▐ (п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬пЁп╬?) 'lib.loc=%s'"
 
 msgid "no new packages are available"
-msgstr "нет новых пакетов"
+msgstr "п╫п╣я┌ п╫п╬п╡я▀я┘ п©п╟п╨п╣я┌п╬п╡"
 
 msgid "metadata of %s is corrupt"
-msgstr "метаданные пакета %s повреждены"
+msgstr "п╪п╣я┌п╟п╢п╟п╫п╫я▀п╣ п©п╟п╨п╣я┌п╟ %s п©п╬п╡я─п╣п╤п╢п╣п╫я▀"
 
 msgid "'priority' must be character or NULL"
-msgstr "'priority' должен быть текстом или NULL"
+msgstr "'priority' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╪ п╦п╩п╦ NULL"
 
 msgid "Updating HTML index of packages in '.Library'"
-msgstr "Обновляю HTML-список пакетов в '.Library'"
+msgstr "п·п╠п╫п╬п╡п╩я▐я▌ HTML-я│п©п╦я│п╬п╨ п©п╟п╨п╣я┌п╬п╡ п╡ '.Library'"
 
 msgid "'destdir' is not a directory"
-msgstr "'destdir' не является папкой"
+msgstr "'destdir' п╫п╣ я▐п╡п╩я▐п╣я┌я│я▐ п©п╟п©п╨п╬п╧"
 
 msgid "no package %s at the repositories"
-msgstr "в хранилищах нет пакета %s"
+msgstr "п╡ я┘я─п╟п╫п╦п╩п╦я┴п╟я┘ п╫п╣я┌ п©п╟п╨п╣я┌п╟ %s"
 
 msgid "package %s does not exist on the local repository"
-msgstr "в локальном хранилище нет пакета %s"
+msgstr "п╡ п╩п╬п╨п╟п╩я▄п╫п╬п╪ я┘я─п╟п╫п╦п╩п╦я┴п╣ п╫п╣я┌ п©п╟п╨п╣я┌п╟ %s"
 
 msgid "download of package %s failed"
-msgstr "скачивание пакета %s не удалось"
+msgstr "я│п╨п╟я┤п╦п╡п╟п╫п╦п╣ п©п╟п╨п╣я┌п╟ %s п╫п╣ я┐п╢п╟п╩п╬я│я▄"
 
 msgid "--- Please select a CRAN mirror for use in this session ---"
-msgstr "--- Пожалуйста, выберите зеркало CRAN для использования в этой сессии ---"
+msgstr "--- п÷п╬п╤п╟п╩я┐п╧я│я┌п╟, п╡я▀п╠п╣я─п╦я┌п╣ п╥п╣я─п╨п╟п╩п╬ CRAN п╢п╩я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╦я▐ п╡ я█я┌п╬п╧ я│п╣я│я│п╦п╦ ---"
 
 msgid "trying to use CRAN without setting a mirror"
-msgstr "пробую использовать CRAN без установки зеркала"
+msgstr "п©я─п╬п╠я┐я▌ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ CRAN п╠п╣п╥ я┐я│я┌п╟п╫п╬п╡п╨п╦ п╥п╣я─п╨п╟п╩п╟"
 
 msgid "invalid 'type'"
-msgstr "неправильный 'type'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'type'"
 
 msgid "failed to download mirrors file (%s); using local file '%s'"
-msgstr "не удалось скачать файл зеркал (%s); использую локальный файл '%s'"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ я│п╨п╟я┤п╟я┌я▄ я└п╟п╧п╩ п╥п╣я─п╨п╟п╩ (%s); п╦я│п©п╬п╩я▄п╥я┐я▌ п╩п╬п╨п╟п╩я▄п╫я▀п╧ я└п╟п╧п╩ '%s'"
 
 msgid "cannot choose a"
-msgstr "не могу выбрать"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╡я▀п╠я─п╟я┌я▄"
 
 msgid "mirror non-interactively"
-msgstr "использую зеркало неинтерактивно"
+msgstr "п╦я│п©п╬п╩я▄п╥я┐я▌ п╥п╣я─п╨п╟п╩п╬ п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬"
 
 msgid "cannot set repositories non-interactively"
-msgstr "не могу установить хранилища неинтерактивно"
+msgstr "п╫п╣ п╪п╬пЁя┐ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ я┘я─п╟п╫п╦п╩п╦я┴п╟ п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬"
 
 msgid "invalid options(\"pkgType\"); must be a character string"
-msgstr "неправильная options(\"pkgType\"); должна быть текстовой строкой"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ options(\"pkgType\"); п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 msgid "No matching repositories found for"
-msgstr "Не нашлось соответствующих репозиториев для"
+msgstr "п²п╣ п╫п╟я┬п╩п╬я│я▄ я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐я▌я┴п╦я┘ я─п╣п©п╬п╥п╦я┌п╬я─п╦п╣п╡ п╢п╩я▐"
 
 msgid ","
 msgstr ","
 
 msgid "--- Please select repositories for use in this session ---"
-msgstr "--- Пожалуйста, выберите хранилища для использования в этой сессии ---"
+msgstr "--- п÷п╬п╤п╟п╩я┐п╧я│я┌п╟, п╡я▀п╠п╣я─п╦я┌п╣ я┘я─п╟п╫п╦п╩п╦я┴п╟ п╢п╩я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╦я▐ п╡ я█я┌п╬п╧ я│п╣я│я│п╦п╦ ---"
 
 msgid "%s must be supplied"
-msgstr "надо указать %s"
+msgstr "п╫п╟п╢п╬ я┐п╨п╟п╥п╟я┌я▄ %s"
 
 msgid "every package depends on at least one other"
-msgstr "каждый пакет зависит по меньшей мере от одного другого"
+msgstr "п╨п╟п╤п╢я▀п╧ п©п╟п╨п╣я┌ п╥п╟п╡п╦я│п╦я┌ п©п╬ п╪п╣п╫я▄я┬п╣п╧ п╪п╣я─п╣ п╬я┌ п╬п╢п╫п╬пЁп╬ п╢я─я┐пЁп╬пЁп╬"
 
 msgid "packages %s are mutually dependent"
-msgstr "пакеты %s обоюдозависимы"
+msgstr "п©п╟п╨п╣я┌я▀ %s п╬п╠п╬я▌п╢п╬п╥п╟п╡п╦я│п╦п╪я▀"
 
 msgid ""
 "Do not know which element of 'lib' to install dependencies into\n"
 "skipping dependencies"
 msgstr ""
-"Не знаю, в какой элемент 'lib' устанавливать зависимости\n"
-"пропускаю зависимости"
+"п²п╣ п╥п╫п╟я▌, п╡ п╨п╟п╨п╬п╧ я█п╩п╣п╪п╣п╫я┌ 'lib' я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я┌я▄ п╥п╟п╡п╦я│п╦п╪п╬я│я┌п╦\n"
+"п©я─п╬п©я┐я│п╨п╟я▌ п╥п╟п╡п╦я│п╦п╪п╬я│я┌п╦"
 
 msgid "type 'binary' is not supported on this platform"
-msgstr "тип 'binary' на этой платформе не поддерживается"
+msgstr "я┌п╦п© 'binary' п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐"
 
 msgid "no packages were specified"
-msgstr "не указаны пакеты"
+msgstr "п╫п╣ я┐п╨п╟п╥п╟п╫я▀ п©п╟п╨п╣я┌я▀"
 
 msgid "'lib = \"%s\"' is not writable"
-msgstr "'lib = \"%s\"' не для записи"
+msgstr "'lib = \"%s\"' п╫п╣ п╢п╩я▐ п╥п╟п©п╦я│п╦"
 
 msgid "Would you like to use a personal library instead?"
-msgstr "Не хотите ли использовать персональную библиотеку?"
+msgstr "п²п╣ я┘п╬я┌п╦я┌п╣ п╩п╦ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п©п╣я─я│п╬п╫п╟п╩я▄п╫я┐я▌ п╠п╦п╠п╩п╦п╬я┌п╣п╨я┐?"
 
 msgid "unable to install packages"
-msgstr "не могу установить пакеты"
+msgstr "п╫п╣ п╪п╬пЁя┐ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ п©п╟п╨п╣я┌я▀"
 
 msgid ""
 "Would you like to create a personal library\n"
 "%s\n"
 "to install packages into?"
 msgstr ""
-"Не хотите ли Вы создать персональную библиотеку\n"
+"п²п╣ я┘п╬я┌п╦я┌п╣ п╩п╦ п▓я▀ я│п╬п╥п╢п╟я┌я▄ п©п╣я─я│п╬п╫п╟п╩я▄п╫я┐я▌ п╠п╦п╠п╩п╦п╬я┌п╣п╨я┐\n"
 "%s\n"
-"для того чтобы инсталлировать пакеты в нее?"
+"п╢п╩я▐ я┌п╬пЁп╬ я┤я┌п╬п╠я▀ п╦п╫я│я┌п╟п╩п╩п╦я─п╬п╡п╟я┌я▄ п©п╟п╨п╣я┌я▀ п╡ п╫п╣п╣?"
 
 msgid "unable to create %s"
-msgstr "не удалось создать %s"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ я│п╬п╥п╢п╟я┌я▄ %s"
 
 msgid "inferring 'repos = NULL' from 'pkgs'"
-msgstr "выставляю 'repos = NULL' на основе 'pkgs'"
+msgstr "п╡я▀я│я┌п╟п╡п╩я▐я▌ 'repos = NULL' п╫п╟ п╬я│п╫п╬п╡п╣ 'pkgs'"
 
 msgid "type == \"both\" can only be used in R builds that have well-defined binary type (e.g., CRAN binary releases)"
 msgstr ""
 
 msgid "type == \"both\" cannot be used with 'repos = NULL'"
-msgstr "type == \"both\" нельзя использовать вместе с 'repos = NULL'"
+msgstr "type == \"both\" п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╡п╪п╣я│я┌п╣ я│ 'repos = NULL'"
 
 msgid "source repository is unavailable to check versions"
-msgstr "репозиторий исходников недоступен для того, чтобы проверить версии"
+msgstr "я─п╣п©п╬п╥п╦я┌п╬я─п╦п╧ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡ п╫п╣п╢п╬я│я┌я┐п©п╣п╫ п╢п╩я▐ я┌п╬пЁп╬, я┤я┌п╬п╠я▀ п©я─п╬п╡п╣я─п╦я┌я▄ п╡п╣я─я│п╦п╦"
 
 #, fuzzy
 msgid "cannot install binary packages from other operating systems on Windows"
-msgstr "не могу установить бинарные пакеты macOS под Windows"
+msgstr "п╫п╣ п╪п╬пЁя┐ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ п╠п╦п╫п╟я─п╫я▀п╣ п©п╟п╨п╣я┌я▀ macOS п©п╬п╢ Windows"
 
 msgid "cannot install Windows binary packages on this platform"
-msgstr "не могу установить бинарные пакеты Windows на этой платформе"
+msgstr "п╫п╣ п╪п╬пЁя┐ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ п╠п╦п╫п╟я─п╫я▀п╣ п©п╟п╨п╣я┌я▀ Windows п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣"
 
 msgid ""
 "This version of R is not set up to install source packages\n"
 "If it was installed from an RPM, you may need the R-devel RPM"
 msgstr ""
-"Эта версия R не подготовлена для инсталляции пакетов из исходников\n"
-"Если она была поставлена из RPM, Вам, возможно, потребуется R-devel RPM"
+"п╜я┌п╟ п╡п╣я─я│п╦я▐ R п╫п╣ п©п╬п╢пЁп╬я┌п╬п╡п╩п╣п╫п╟ п╢п╩я▐ п╦п╫я│я┌п╟п╩п╩я▐я├п╦п╦ п©п╟п╨п╣я┌п╬п╡ п╦п╥ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡\n"
+"п∙я│п╩п╦ п╬п╫п╟ п╠я▀п╩п╟ п©п╬я│я┌п╟п╡п╩п╣п╫п╟ п╦п╥ RPM, п▓п╟п╪, п╡п╬п╥п╪п╬п╤п╫п╬, п©п╬я┌я─п╣п╠я┐п╣я┌я│я▐ R-devel RPM"
 
 msgid "system (cmd0): %s"
 msgstr "system (cmd0): %s"
 
 msgid "installation of package %s had non-zero exit status"
-msgstr "установка пакета %s имеет ненулевой статус выхода"
+msgstr "я┐я│я┌п╟п╫п╬п╡п╨п╟ п©п╟п╨п╣я┌п╟ %s п╦п╪п╣п╣я┌ п╫п╣п╫я┐п╩п╣п╡п╬п╧ я│я┌п╟я┌я┐я│ п╡я▀я┘п╬п╢п╟"
 
 msgid "foundpkgs: %s"
 msgstr "foundpkgs: %s"
@@ -858,258 +858,258 @@ msgid "files: %s"
 msgstr "files: %s"
 
 msgid "Windows default 'timeout' command is not usable for parallel installs"
-msgstr "Команда 'timeout' из Windows не подходит для параллельной установки пакетов"
+msgstr "п п╬п╪п╟п╫п╢п╟ 'timeout' п╦п╥ Windows п╫п╣ п©п╬п╢я┘п╬п╢п╦я┌ п╢п╩я▐ п©п╟я─п╟п╩п╩п╣п╩я▄п╫п╬п╧ я┐я│я┌п╟п╫п╬п╡п╨п╦ п©п╟п╨п╣я┌п╬п╡"
 
 msgid "timeouts for parallel installs require the 'timeout' command"
-msgstr "таймауты для параллельной инсталляции требуют команду 'timeout'"
+msgstr "я┌п╟п╧п╪п╟я┐я┌я▀ п╢п╩я▐ п©п╟я─п╟п╩п╩п╣п╩я▄п╫п╬п╧ п╦п╫я│я┌п╟п╩п╩я▐я├п╦п╦ я┌я─п╣п╠я┐я▌я┌ п╨п╬п╪п╟п╫п╢я┐ 'timeout'"
 
 msgid "installation of package %s failed"
-msgstr "установка пакета %s не удалась"
+msgstr "я┐я│я┌п╟п╫п╬п╡п╨п╟ п©п╟п╨п╣я┌п╟ %s п╫п╣ я┐п╢п╟п╩п╟я│я▄"
 
 msgid "installation of %d packages failed:  %s"
-msgstr "установка %d пакетов(а) завершилась с ошибкой:  %s"
+msgstr "я┐я│я┌п╟п╫п╬п╡п╨п╟ %d п©п╟п╨п╣я┌п╬п╡(п╟) п╥п╟п╡п╣я─я┬п╦п╩п╟я│я▄ я│ п╬я┬п╦п╠п╨п╬п╧:  %s"
 
 msgid ""
 "installation of %d packages failed:\n"
 "  %s"
 msgstr ""
-"установка %d пакетов(а) завершилась с ошибкой:\n"
+"я┐я│я┌п╟п╫п╬п╡п╨п╟ %d п©п╟п╨п╣я┌п╬п╡(п╟) п╥п╟п╡п╣я─я┬п╦п╩п╟я│я▄ я│ п╬я┬п╦п╠п╨п╬п╧:\n"
 "  %s"
 
 msgid ""
 "The downloaded source packages are in\n"
 "\t%s"
 msgstr ""
-"Скачанные исходники пакетов находятся в\n"
+"п║п╨п╟я┤п╟п╫п╫я▀п╣ п╦я│я┘п╬п╢п╫п╦п╨п╦ п©п╟п╨п╣я┌п╬п╡ п╫п╟я┘п╬п╢я▐я┌я│я▐ п╡\n"
 "\t%s"
 
 msgid "The namespace for package \"%s\" is locked; no changes in the global variables list may be made."
-msgstr "Пространство имен пакета \"%s\" блокировано; изменений в глобальных переменных сделать нельзя."
+msgstr "п÷я─п╬я│я┌я─п╟п╫я│я┌п╡п╬ п╦п╪п╣п╫ п©п╟п╨п╣я┌п╟ \"%s\" п╠п╩п╬п╨п╦я─п╬п╡п╟п╫п╬; п╦п╥п╪п╣п╫п╣п╫п╦п╧ п╡ пЁп╩п╬п╠п╟п╩я▄п╫я▀я┘ п©п╣я─п╣п╪п╣п╫п╫я▀я┘ я│п╢п╣п╩п╟я┌я▄ п╫п╣п╩я▄п╥я▐."
 
 msgid "'env' must be an environment"
-msgstr "'env' должно быть окружением"
+msgstr "'env' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п╬п╨я─я┐п╤п╣п╫п╦п╣п╪"
 
 msgid "no object named '%s' to show"
-msgstr "нет объекта с именем '%s' для показа"
+msgstr "п╫п╣я┌ п╬п╠я┼п╣п╨я┌п╟ я│ п╦п╪п╣п╫п╣п╪ '%s' п╢п╩я▐ п©п╬п╨п╟п╥п╟"
 
 msgid "'file' must be \"\" or an open connection object"
-msgstr "'file' должен быть \"\" или открытым соединением"
+msgstr "'file' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ \"\" п╦п╩п╦ п╬я┌п╨я─я▀я┌я▀п╪ я│п╬п╣п╢п╦п╫п╣п╫п╦п╣п╪"
 
 msgid "'char' must have a non-zero width"
-msgstr "'char' должен иметь ненулевую ширину"
+msgstr "'char' п╢п╬п╩п╤п╣п╫ п╦п╪п╣я┌я▄ п╫п╣п╫я┐п╩п╣п╡я┐я▌ я┬п╦я─п╦п╫я┐"
 
 msgid "must have 'max' > 'min'"
-msgstr "должен быть 'max' > 'min'"
+msgstr "п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ 'max' > 'min'"
 
 msgid "'pb' is not from class %s"
-msgstr "'pb' не из класса %s"
+msgstr "'pb' п╫п╣ п╦п╥ п╨п╩п╟я│я│п╟ %s"
 
 msgid "cannot determine a usable name"
-msgstr "не могу определить имя, которое можно использовать"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬п©я─п╣п╢п╣п╩п╦я┌я▄ п╦п╪я▐, п╨п╬я┌п╬я─п╬п╣ п╪п╬п╤п╫п╬ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄"
 
 msgid "Created file named %s."
-msgstr "Создан файл с именем %s."
+msgstr "п║п╬п╥п╢п╟п╫ я└п╟п╧п╩ я│ п╦п╪п╣п╫п╣п╪ %s."
 
 msgid "Edit the file and move it to the appropriate directory."
-msgstr "Отредактируйте файл и поместите его в подходящую папку."
+msgstr "п·я┌я─п╣п╢п╟п╨я┌п╦я─я┐п╧я┌п╣ я└п╟п╧п╩ п╦ п©п╬п╪п╣я│я┌п╦я┌п╣ п╣пЁп╬ п╡ п©п╬п╢я┘п╬п╢я▐я┴я┐я▌ п©п╟п©п╨я┐."
 
 msgid "cannot determine import name"
-msgstr "не могу определить имя, которое можно включить"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬п©я─п╣п╢п╣п╩п╦я┌я▄ п╦п╪я▐, п╨п╬я┌п╬я─п╬п╣ п╪п╬п╤п╫п╬ п╡п╨п╩я▌я┤п╦я┌я▄"
 
 msgid "no documentation of type %s and topic %s (or error in processing help)"
-msgstr "нет документации на тип %s и раздел %s (или ошибка в обработке помощи)"
+msgstr "п╫п╣я┌ п╢п╬п╨я┐п╪п╣п╫я┌п╟я├п╦п╦ п╫п╟ я┌п╦п© %s п╦ я─п╟п╥п╢п╣п╩ %s (п╦п╩п╦ п╬я┬п╦п╠п╨п╟ п╡ п╬п╠я─п╟п╠п╬я┌п╨п╣ п©п╬п╪п╬я┴п╦)"
 
 msgid "the object of class %s in the function call %s could not be used as a documentation topic"
-msgstr "объект класса %s в вызове функции %s нельзя использовать как раздел документации"
+msgstr "п╬п╠я┼п╣п╨я┌ п╨п╩п╟я│я│п╟ %s п╡ п╡я▀п╥п╬п╡п╣ я└я┐п╫п╨я├п╦п╦ %s п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╨п╟п╨ я─п╟п╥п╢п╣п╩ п╢п╬п╨я┐п╪п╣п╫я┌п╟я├п╦п╦"
 
 msgid "no methods for %s and no documentation for it as a function"
-msgstr "для %s нет методов и нет документации для него как функции"
+msgstr "п╢п╩я▐ %s п╫п╣я┌ п╪п╣я┌п╬п╢п╬п╡ п╦ п╫п╣я┌ п╢п╬п╨я┐п╪п╣п╫я┌п╟я├п╦п╦ п╢п╩я▐ п╫п╣пЁп╬ п╨п╟п╨ я└я┐п╫п╨я├п╦п╦"
 
 msgid "no method defined for function %s and signature %s"
-msgstr "для функции %s и подписи %s не определено метода"
+msgstr "п╢п╩я▐ я└я┐п╫п╨я├п╦п╦ %s п╦ п©п╬п╢п©п╦я│п╦ %s п╫п╣ п╬п©я─п╣п╢п╣п╩п╣п╫п╬ п╪п╣я┌п╬п╢п╟"
 
 msgid "no documentation for function %s and signature %s"
-msgstr "для функции %s и подписи %s нет документации"
+msgstr "п╢п╩я▐ я└я┐п╫п╨я├п╦п╦ %s п╦ п©п╬п╢п©п╦я│п╦ %s п╫п╣я┌ п╢п╬п╨я┐п╪п╣п╫я┌п╟я├п╦п╦"
 
 msgid "No DIF data on clipboard"
-msgstr "В буфере обмена нет DIF-данных"
+msgstr "п▓ п╠я┐я└п╣я─п╣ п╬п╠п╪п╣п╫п╟ п╫п╣я┌ DIF-п╢п╟п╫п╫я▀я┘"
 
 msgid "file had no lines"
-msgstr "у файла нет строк"
+msgstr "я┐ я└п╟п╧п╩п╟ п╫п╣я┌ я│я┌я─п╬п╨"
 
 msgid "row and column counts not found"
-msgstr "подсчет строк и колонок не найден"
+msgstr "п©п╬п╢я│я┤п╣я┌ я│я┌я─п╬п╨ п╦ п╨п╬п╩п╬п╫п╬п╨ п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "More rows than specified in header; maybe use 'transpose=TRUE'"
-msgstr "В заголовке больше строк, чем определено; возможно, надо использовать 'transpose=TRUE'"
+msgstr "п▓ п╥п╟пЁп╬п╩п╬п╡п╨п╣ п╠п╬п╩я▄я┬п╣ я│я┌я─п╬п╨, я┤п╣п╪ п╬п©я─п╣п╢п╣п╩п╣п╫п╬; п╡п╬п╥п╪п╬п╤п╫п╬, п╫п╟п╢п╬ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ 'transpose=TRUE'"
 
 msgid "Unrecognized special data value"
-msgstr "Нераспознанное специальное значение данных"
+msgstr "п²п╣я─п╟я│п©п╬п╥п╫п╟п╫п╫п╬п╣ я│п©п╣я├п╦п╟п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ п╢п╟п╫п╫я▀я┘"
 
 msgid "More columns than specified in header; maybe use 'transpose=TRUE'"
-msgstr "В заголовке больше колонок, чем определено; возможно, надо использовать 'transpose=TRUE'"
+msgstr "п▓ п╥п╟пЁп╬п╩п╬п╡п╨п╣ п╠п╬п╩я▄я┬п╣ п╨п╬п╩п╬п╫п╬п╨, я┤п╣п╪ п╬п©я─п╣п╢п╣п╩п╣п╫п╬; п╡п╬п╥п╪п╬п╤п╫п╬, п╫п╟п╢п╬ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ 'transpose=TRUE'"
 
 msgid "Unrecognized value indicator"
-msgstr "Нераспознанное значение индикатора"
+msgstr "п²п╣я─п╟я│п©п╬п╥п╫п╟п╫п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ п╦п╫п╢п╦п╨п╟я┌п╬я─п╟"
 
 msgid "no lines available in input"
-msgstr "во вводе нет строк"
+msgstr "п╡п╬ п╡п╡п╬п╢п╣ п╫п╣я┌ я│я┌я─п╬п╨"
 
 msgid "header and 'col.names' are of different lengths"
-msgstr "заголовок и 'col.names' разной длины"
+msgstr "п╥п╟пЁп╬п╩п╬п╡п╬п╨ п╦ 'col.names' я─п╟п╥п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "more columns than column names"
-msgstr "больше колонок, чем имен для них"
+msgstr "п╠п╬п╩я▄я┬п╣ п╨п╬п╩п╬п╫п╬п╨, я┤п╣п╪ п╦п╪п╣п╫ п╢п╩я▐ п╫п╦я┘"
 
 msgid "more column names than columns"
-msgstr "больше имен для колонок, чем самих колонок"
+msgstr "п╠п╬п╩я▄я┬п╣ п╦п╪п╣п╫ п╢п╩я▐ п╨п╬п╩п╬п╫п╬п╨, я┤п╣п╪ я│п╟п╪п╦я┘ п╨п╬п╩п╬п╫п╬п╨"
 
 msgid "rows are empty: giving up"
-msgstr "строки пусты: завязываю с этим"
+msgstr "я│я┌я─п╬п╨п╦ п©я┐я│я┌я▀: п╥п╟п╡я▐п╥я▀п╡п╟я▌ я│ я█я┌п╦п╪"
 
 msgid "not all columns named in 'colClasses' exist"
-msgstr "не все колонки, названные в 'colClasses', существуют"
+msgstr "п╫п╣ п╡я│п╣ п╨п╬п╩п╬п╫п╨п╦, п╫п╟п╥п╡п╟п╫п╫я▀п╣ п╡ 'colClasses', я│я┐я┴п╣я│я┌п╡я┐я▌я┌"
 
 msgid "invalid numeric 'as.is' expression"
-msgstr "неправильное числовое выражение 'as.is'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┤п╦я│п╩п╬п╡п╬п╣ п╡я▀я─п╟п╤п╣п╫п╦п╣ 'as.is'"
 
 msgid "not all columns named in 'as.is' exist"
-msgstr "не все колонки из 'as.is' существуют"
+msgstr "п╫п╣ п╡я│п╣ п╨п╬п╩п╬п╫п╨п╦ п╦п╥ 'as.is' я│я┐я┴п╣я│я┌п╡я┐я▌я┌"
 
 msgid "'as.is' has the wrong length %d  != cols = %d"
-msgstr "у 'as.is' -- неправильная длина %d != cols = %d"
+msgstr "я┐ 'as.is' -- п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╢п╩п╦п╫п╟ %d != cols = %d"
 
 msgid "invalid 'row.names' specification"
-msgstr "неправильное указание 'row.names'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ 'row.names'"
 
 msgid "invalid 'row.names' length"
-msgstr "неправильная длина 'row.names'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╢п╩п╦п╫п╟ 'row.names'"
 
 msgid "duplicate 'row.names' are not allowed"
-msgstr "повторяющиеся 'row.names' не разрешаются"
+msgstr "п©п╬п╡я┌п╬я─я▐я▌я┴п╦п╣я│я▐ 'row.names' п╫п╣ я─п╟п╥я─п╣я┬п╟я▌я┌я│я▐"
 
 msgid "missing values in 'row.names' are not allowed"
-msgstr "пропущенные значения в 'row.names' не разрешаются"
+msgstr "п©я─п╬п©я┐я┴п╣п╫п╫я▀п╣ п╥п╫п╟я┤п╣п╫п╦я▐ п╡ 'row.names' п╫п╣ я─п╟п╥я─п╣я┬п╟я▌я┌я│я▐"
 
 msgid "missing lengths for some fields"
-msgstr "в некоторых полях пропущены длины"
+msgstr "п╡ п╫п╣п╨п╬я┌п╬я─я▀я┘ п©п╬п╩я▐я┘ п©я─п╬п©я┐я┴п╣п╫я▀ п╢п╩п╦п╫я▀"
 
 msgid "invalid format"
-msgstr "неправильный формат"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я└п╬я─п╪п╟я┌"
 
 msgid "transfer failure"
-msgstr "передача не удалась"
+msgstr "п©п╣я─п╣п╢п╟я┤п╟ п╫п╣ я┐п╢п╟п╩п╟я│я▄"
 
 msgid "%s option must be a length one character vector or NULL"
-msgstr "%s должна быть единичным текстовым вектором или NULL"
+msgstr "%s п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ п╣п╢п╦п╫п╦я┤п╫я▀п╪ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪ п╦п╩п╦ NULL"
 
 msgid "'file' must be a character string or connection"
-msgstr "'file' должен быть текстовой строкой строка или соединением"
+msgstr "'file' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧ я│я┌я─п╬п╨п╟ п╦п╩п╦ я│п╬п╣п╢п╦п╫п╣п╫п╦п╣п╪"
 
 msgid "'as.is' should be specified by the caller; using TRUE"
-msgstr "'as.is' должен быть определен во время вызова; использую TRUE"
+msgstr "'as.is' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п©я─п╣п╢п╣п╩п╣п╫ п╡п╬ п╡я─п╣п╪я▐ п╡я▀п╥п╬п╡п╟; п╦я│п©п╬п╩я▄п╥я┐я▌ TRUE"
 
 msgid "empty beginning of file"
-msgstr "пустое начало файла"
+msgstr "п©я┐я│я┌п╬п╣ п╫п╟я┤п╟п╩п╬ я└п╟п╧п╩п╟"
 
 msgid "first five rows are empty: giving up"
-msgstr "первые пять строк пусты: завязываю с этим"
+msgstr "п©п╣я─п╡я▀п╣ п©я▐я┌я▄ я│я┌я─п╬п╨ п©я┐я│я┌я▀: п╥п╟п╡я▐п╥я▀п╡п╟я▌ я│ я█я┌п╦п╪"
 
 msgid "relist() requires recursively unlisted objects."
-msgstr "relist() требует объектов, преобразованных из списка рекурсивно."
+msgstr "relist() я┌я─п╣п╠я┐п╣я┌ п╬п╠я┼п╣п╨я┌п╬п╡, п©я─п╣п╬п╠я─п╟п╥п╬п╡п╟п╫п╫я▀я┘ п╦п╥ я│п©п╦я│п╨п╟ я─п╣п╨я┐я─я│п╦п╡п╫п╬."
 
 msgid "The 'flesh' argument does not contain a skeleton attribute."
-msgstr "Аргумент 'flesh' не содержит атрибута 'skeleton'."
+msgstr "п░я─пЁя┐п╪п╣п╫я┌ 'flesh' п╫п╣ я│п╬п╢п╣я─п╤п╦я┌ п╟я┌я─п╦п╠я┐я┌п╟ 'skeleton'."
 
 msgid "Either ensure you unlist a relistable object, or specify the skeleton separately."
-msgstr "Либо убедитесь в том, что Вы преобразовали из списка объект, который можно восстановить, либо определите 'skeleton' отдельно."
+msgstr "п⌡п╦п╠п╬ я┐п╠п╣п╢п╦я┌п╣я│я▄ п╡ я┌п╬п╪, я┤я┌п╬ п▓я▀ п©я─п╣п╬п╠я─п╟п╥п╬п╡п╟п╩п╦ п╦п╥ я│п©п╦я│п╨п╟ п╬п╠я┼п╣п╨я┌, п╨п╬я┌п╬я─я▀п╧ п╪п╬п╤п╫п╬ п╡п╬я│я│я┌п╟п╫п╬п╡п╦я┌я▄, п╩п╦п╠п╬ п╬п©я─п╣п╢п╣п╩п╦я┌п╣ 'skeleton' п╬я┌п╢п╣п╩я▄п╫п╬."
 
 msgid "cannot coerce 'x' to roman"
-msgstr "не могу перевести 'x' в римскую"
+msgstr "п╫п╣ п╪п╬пЁя┐ п©п╣я─п╣п╡п╣я│я┌п╦ 'x' п╡ я─п╦п╪я│п╨я┐я▌"
 
 msgid "Could not create file %s, aborting"
-msgstr "Не могу создать файл %s, прерываюсь"
+msgstr "п²п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ я└п╟п╧п╩ %s, п©я─п╣я─я▀п╡п╟я▌я│я▄"
 
 msgid "no valid packages were specified"
-msgstr "правильные пакеты не указаны"
+msgstr "п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п©п╟п╨п╣я┌я▀ п╫п╣ я┐п╨п╟п╥п╟п╫я▀"
 
 msgid "invalid 'socket' argument"
-msgstr "неправильный аргумент 'socket'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'socket'"
 
 msgid "'port' must be integer of length 1"
-msgstr "'port' должен быть целым длиной 1"
+msgstr "'port' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я├п╣п╩я▀п╪ п╢п╩п╦п╫п╬п╧ 1"
 
 msgid "'host' must be character of length 1"
-msgstr "'host' должен быть текстом длины 1"
+msgstr "'host' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╪ п╢п╩п╦п╫я▀ 1"
 
 msgid "can only receive calls on local machine"
-msgstr "могу принимать вызовы только на локальной машине"
+msgstr "п╪п╬пЁя┐ п©я─п╦п╫п╦п╪п╟я┌я▄ п╡я▀п╥п╬п╡я▀ я┌п╬п╩я▄п╨п╬ п╫п╟ п╩п╬п╨п╟п╩я▄п╫п╬п╧ п╪п╟я┬п╦п╫п╣"
 
 msgid "socket not established"
-msgstr "сокет не создан"
+msgstr "я│п╬п╨п╣я┌ п╫п╣ я│п╬п╥п╢п╟п╫"
 
 msgid "argument is not a function or language object:"
-msgstr "аргумент -- не функция или логический объект:"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ -- п╫п╣ я└я┐п╫п╨я├п╦я▐ п╦п╩п╦ п╩п╬пЁп╦я┤п╣я│п╨п╦п╧ п╬п╠я┼п╣п╨я┌:"
 
 msgid "str.data.frame() called with non-data.frame -- coercing to one."
-msgstr "str.data.frame() вызвана с не-data.frame -- соединяю в одно."
+msgstr "str.data.frame() п╡я▀п╥п╡п╟п╫п╟ я│ п╫п╣-data.frame -- я│п╬п╣п╢п╦п╫я▐я▌ п╡ п╬п╢п╫п╬."
 
 msgid "invalid options(\"str\") -- using defaults instead"
-msgstr "неправильная options(\"str\") -- использую вместо нее умолчания"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ options(\"str\") -- п╦я│п©п╬п╩я▄п╥я┐я▌ п╡п╪п╣я│я┌п╬ п╫п╣п╣ я┐п╪п╬п╩я┤п╟п╫п╦я▐"
 
 msgid "invalid components in options(\"str\"): %s"
-msgstr "неправильные компоненты в options('str'): %s"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╨п╬п╪п©п╬п╫п╣п╫я┌я▀ п╡ options('str'): %s"
 
 msgid "'str.default': 'le' is NA, so taken as 0"
-msgstr "'str.default': 'le' -- это NA, так что беру как 0"
+msgstr "'str.default': 'le' -- я█я┌п╬ NA, я┌п╟п╨ я┤я┌п╬ п╠п╣я─я┐ п╨п╟п╨ 0"
 
 msgid "'nchar.max = %d' is too small"
-msgstr "'nchar.max = %d' слишком маленький"
+msgstr "'nchar.max = %d' я│п╩п╦я┬п╨п╬п╪ п╪п╟п╩п╣п╫я▄п╨п╦п╧"
 
 msgid "Not a validObject():"
-msgstr "Не validObject():"
+msgstr "п²п╣ validObject():"
 
 msgid "'object' does not have valid levels()"
-msgstr "'object' не имеет правильных levels()"
+msgstr "'object' п╫п╣ п╦п╪п╣п╣я┌ п©я─п╟п╡п╦п╩я▄п╫я▀я┘ levels()"
 
 msgid "'digits' and 'digits.d' are both specified and the latter is not used"
-msgstr "определены и 'digits', и 'digits.d', последняя не используется"
+msgstr "п╬п©я─п╣п╢п╣п╩п╣п╫я▀ п╦ 'digits', п╦ 'digits.d', п©п╬я│п╩п╣п╢п╫я▐я▐ п╫п╣ п╦я│п©п╬п╩я▄п╥я┐п╣я┌я│я▐"
 
 msgid "The number of captures in 'pattern' != 'length(proto)'"
-msgstr "Число находок в 'pattern' != 'length(proto)'"
+msgstr "п╖п╦я│п╩п╬ п╫п╟я┘п╬п╢п╬п╨ п╡ 'pattern' != 'length(proto)'"
 
 msgid "The number of tokens != 'length(proto)'"
-msgstr "Количество токенов в 'pattern' != 'length(proto)'"
+msgstr "п п╬п╩п╦я┤п╣я│я┌п╡п╬ я┌п╬п╨п╣п╫п╬п╡ п╡ 'pattern' != 'length(proto)'"
 
 msgid "The number of tokens is not consistent across 'x'"
-msgstr "Количество токенов в пределах 'x' не согласовано"
+msgstr "п п╬п╩п╦я┤п╣я│я┌п╡п╬ я┌п╬п╨п╣п╫п╬п╡ п╡ п©я─п╣п╢п╣п╩п╟я┘ 'x' п╫п╣ я│п╬пЁп╩п╟я│п╬п╡п╟п╫п╬"
 
 msgid "cannot coerce %s to TRUE or FALSE"
-msgstr "не могу перевести %s в TRUE или FALSE"
+msgstr "п╫п╣ п╪п╬пЁя┐ п©п╣я─п╣п╡п╣я│я┌п╦ %s п╡ TRUE п╦п╩п╦ FALSE"
 
 msgid "no lines found in %s"
-msgstr "в '%s' нет строк"
+msgstr "п╡ '%s' п╫п╣я┌ я│я┌я─п╬п╨"
 
 msgid "profile does not contain memory information"
-msgstr "профиль не содержит информации о памяти"
+msgstr "п©я─п╬я└п╦п╩я▄ п╫п╣ я│п╬п╢п╣я─п╤п╦я┌ п╦п╫я└п╬я─п╪п╟я├п╦п╦ п╬ п©п╟п╪я▐я┌п╦"
 
 msgid "profile does not contain line information"
-msgstr "профиль не содержит информации о строке"
+msgstr "п©я─п╬я└п╦п╩я▄ п╫п╣ я│п╬п╢п╣я─п╤п╦я┌ п╦п╫я└п╬я─п╪п╟я├п╦п╦ п╬ я│я┌я─п╬п╨п╣"
 
 msgid "no events were recorded"
-msgstr "события не записаны"
+msgstr "я│п╬п╠я▀я┌п╦я▐ п╫п╣ п╥п╟п©п╦я│п╟п╫я▀"
 
 msgid "argument 'compressed' is ignored for the internal method"
-msgstr "аргумент 'compressed' пропущен в пользу внутреннего метода"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'compressed' п©я─п╬п©я┐я┴п╣п╫ п╡ п©п╬п╩я▄п╥я┐ п╡п╫я┐я┌я─п╣п╫п╫п╣пЁп╬ п╪п╣я┌п╬п╢п╟"
 
 msgid "invalid 'tarfile' argument"
-msgstr "неправильный аргумент 'tarfile'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'tarfile'"
 
 msgid "'compressed' must be logical or character"
-msgstr "'compressed' должен быть логическим или текстовым вектором"
+msgstr "'compressed' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╩п╬пЁп╦я┤п╣я│п╨п╦п╪ п╦п╩п╦ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪"
 
 msgid "No %s command found"
-msgstr "Команда '%s' не найдена"
+msgstr "п п╬п╪п╟п╫п╢п╟ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫п╟"
 
 msgid "gzip"
 msgstr "gzip"
@@ -1124,221 +1124,221 @@ msgid "zstd"
 msgstr ""
 
 msgid "failed to create directory %s"
-msgstr "не могу создать каталог %s"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п╨п╟я┌п╟п╩п╬пЁ %s"
 
 msgid "invalid octal digit"
-msgstr "неправильное восьмеричное число"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╡п╬я│я▄п╪п╣я─п╦я┤п╫п╬п╣ я┤п╦я│п╩п╬"
 
 #, fuzzy
 msgid "removing leading '/' from '%s'"
-msgstr "удаляю стартовую '/'"
+msgstr "я┐п╢п╟п╩я▐я▌ я│я┌п╟я─я┌п╬п╡я┐я▌ '/'"
 
 msgid "removing drive '%s'"
-msgstr "удаляю диск '%s'"
+msgstr "я┐п╢п╟п╩я▐я▌ п╢п╦я│п╨ '%s'"
 
 msgid "path starts with '~'"
-msgstr "путь начинается с '~'"
+msgstr "п©я┐я┌я▄ п╫п╟я┤п╦п╫п╟п╣я┌я│я▐ я│ '~'"
 
 msgid "path contains '..'"
-msgstr "путь содержит '..'"
+msgstr "п©я┐я┌я▄ я│п╬п╢п╣я─п╤п╦я┌ '..'"
 
 msgid "cannot extract through symlink"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
-msgstr "'tarfile' должен быть текстовой строкой или соединением"
+msgstr "'tarfile' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧ п╦п╩п╦ я│п╬п╣п╢п╦п╫п╣п╫п╦п╣п╪"
 
 msgid "incomplete block on file"
-msgstr "незавершенный блок в файле"
+msgstr "п╫п╣п╥п╟п╡п╣я─я┬п╣п╫п╫я▀п╧ п╠п╩п╬п╨ п╡ я└п╟п╧п╩п╣"
 
 msgid "incomplete block: rather use gzfile(.) created connection?"
-msgstr "неполный блок: может быть, использовать соединение, созданное с помощью gzfile(.)?"
+msgstr "п╫п╣п©п╬п╩п╫я▀п╧ п╠п╩п╬п╨: п╪п╬п╤п╣я┌ п╠я▀я┌я▄, п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ я│п╬п╣п╢п╦п╫п╣п╫п╦п╣, я│п╬п╥п╢п╟п╫п╫п╬п╣ я│ п©п╬п╪п╬я┴я▄я▌ gzfile(.)?"
 
 msgid "invalid name field in tarball"
-msgstr "в tar-архиве найдено неправильное имя"
+msgstr "п╡ tar-п╟я─я┘п╦п╡п╣ п╫п╟п╧п╢п╣п╫п╬ п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐"
 
 msgid "checksum error for entry '%s'"
-msgstr "ошибка контрольной суммы для записи '%s'"
+msgstr "п╬я┬п╦п╠п╨п╟ п╨п╬п╫я┌я─п╬п╩я▄п╫п╬п╧ я│я┐п╪п╪я▀ п╢п╩я▐ п╥п╟п©п╦я│п╦ '%s'"
 
 msgid "failed to copy %s to %s"
-msgstr "не удалось скопировать %s в %s"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ я│п╨п╬п©п╦я─п╬п╡п╟я┌я▄ %s п╡ %s"
 
 msgid "cannot restore symbolic link from %s to %s as a file copy, because the source doesn't exist; try extracting again?"
 msgstr ""
 
 msgid "unsupported entry type"
-msgstr "неподдерживаемый тип записи"
+msgstr "п╫п╣п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣п╪я▀п╧ я┌п╦п© п╥п╟п©п╦я│п╦"
 
 msgid "file '%s' not found"
-msgstr "файл '%s' не найден"
+msgstr "я└п╟п╧п╩ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "file '%s' did not have execute permissions: corrected"
-msgstr "у файла '%s' нет прав на исполнение: исправлено"
+msgstr "я┐ я└п╟п╧п╩п╟ '%s' п╫п╣я┌ п©я─п╟п╡ п╫п╟ п╦я│п©п╬п╩п╫п╣п╫п╦п╣: п╦я│п©я─п╟п╡п╩п╣п╫п╬"
 
 msgid "file size is limited to 8GB"
-msgstr "размер файла ограничен 8GB"
+msgstr "я─п╟п╥п╪п╣я─ я└п╟п╧п╩п╟ п╬пЁя─п╟п╫п╦я┤п╣п╫ 8GB"
 
 msgid "invalid uid value replaced by that for user 'nobody'"
-msgstr "неправильное значение uid заменено на таковое для пользователя 'nobody'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ uid п╥п╟п╪п╣п╫п╣п╫п╬ п╫п╟ я┌п╟п╨п╬п╡п╬п╣ п╢п╩я▐ п©п╬п╩я▄п╥п╬п╡п╟я┌п╣п╩я▐ 'nobody'"
 
 msgid "invalid gid value replaced by that for user 'nobody'"
-msgstr "неправильное значение gid заменено на таковое для пользователя 'nobody'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ gid п╥п╟п╪п╣п╫п╣п╫п╬ п╫п╟ я┌п╟п╨п╬п╡п╬п╣ п╢п╩я▐ п©п╬п╩я▄п╥п╬п╡п╟я┌п╣п╩я▐ 'nobody'"
 
 msgid ""
 "vignette %s found more than once,\n"
 "using the one found in %s"
 msgstr ""
-"миниатюра %s найдена больше одного раза,\n"
-"использую ту, которая найдена в %s"
+"п╪п╦п╫п╦п╟я┌я▌я─п╟ %s п╫п╟п╧п╢п╣п╫п╟ п╠п╬п╩я▄я┬п╣ п╬п╢п╫п╬пЁп╬ я─п╟п╥п╟,\n"
+"п╦я│п©п╬п╩я▄п╥я┐я▌ я┌я┐, п╨п╬я┌п╬я─п╟я▐ п╫п╟п╧п╢п╣п╫п╟ п╡ %s"
 
 msgid "vignette %s not found"
-msgstr "миниатюра %s не найдена"
+msgstr "п╪п╦п╫п╦п╟я┌я▌я─п╟ %s п╫п╣ п╫п╟п╧п╢п╣п╫п╟"
 
 msgid "vignette %s has no PDF/HTML"
-msgstr "у миниатюры %s нет PDF/HTML"
+msgstr "я┐ п╪п╦п╫п╦п╟я┌я▌я─я▀ %s п╫п╣я┌ PDF/HTML"
 
 msgid "vignette %s has no R code"
-msgstr "миниатюра %s не содержит кода R"
+msgstr "п╪п╦п╫п╦п╟я┌я▌я─п╟ %s п╫п╣ я│п╬п╢п╣я─п╤п╦я┌ п╨п╬п╢п╟ R"
 
 msgid "select.list() cannot be used non-interactively"
-msgstr "select.list() нельзя использовать неинтерактивно"
+msgstr "select.list() п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬"
 
 msgid "'title' must be NULL or a length-1 character vector"
-msgstr "'title' должны быть NULL или текстовым вектором единичной длины"
+msgstr "'title' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ NULL п╦п╩п╦ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪ п╣п╢п╦п╫п╦я┤п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "Enter one or more numbers separated by spaces and then ENTER, or 0 to cancel"
-msgstr "Введите одну или более цифр, разделенных пробелами, и затем ENTER или 0 для отмены"
+msgstr "п▓п╡п╣п╢п╦я┌п╣ п╬п╢п╫я┐ п╦п╩п╦ п╠п╬п╩п╣п╣ я├п╦я└я─, я─п╟п╥п╢п╣п╩п╣п╫п╫я▀я┘ п©я─п╬п╠п╣п╩п╟п╪п╦, п╦ п╥п╟я┌п╣п╪ ENTER п╦п╩п╦ 0 п╢п╩я▐ п╬я┌п╪п╣п╫я▀"
 
 msgid "Invalid input, please try again"
-msgstr "Неправильный ввод, пожалуйста, попробуйте опять"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╡п╡п╬п╢, п©п╬п╤п╟п╩я┐п╧я│я┌п╟, п©п╬п©я─п╬п╠я┐п╧я┌п╣ п╬п©я▐я┌я▄"
 
 msgid "'quote' must be 'TRUE', 'FALSE' or numeric"
-msgstr "'quote' должна быть 'TRUE', 'FALSE' или числом"
+msgstr "'quote' п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ 'TRUE', 'FALSE' п╦п╩п╦ я┤п╦я│п╩п╬п╪"
 
 msgid "invalid numbers in 'quote'"
-msgstr "неправильные номера в 'quote'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╫п╬п╪п╣я─п╟ п╡ 'quote'"
 
 msgid "invalid 'quote' specification"
-msgstr "неправильное указание 'quote'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ 'quote'"
 
 msgid "'col.names = NA' makes no sense when 'row.names = FALSE'"
-msgstr "'col.names = NA' не имеет смысла когда 'row.names = FALSE'"
+msgstr "'col.names = NA' п╫п╣ п╦п╪п╣п╣я┌ я│п╪я▀я│п╩п╟ п╨п╬пЁп╢п╟ 'row.names = FALSE'"
 
 msgid "invalid 'col.names' specification"
-msgstr "неправильное указание 'col.names'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ 'col.names'"
 
 msgid "appending column names to file"
-msgstr "добавление имен колонок к файлу"
+msgstr "п╢п╬п╠п╟п╡п╩п╣п╫п╦п╣ п╦п╪п╣п╫ п╨п╬п╩п╬п╫п╬п╨ п╨ я└п╟п╧п╩я┐"
 
 msgid "attempt to set '%s' ignored"
-msgstr "попытка установить '%s' пропущена"
+msgstr "п©п╬п©я▀я┌п╨п╟ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ '%s' п©я─п╬п©я┐я┴п╣п╫п╟"
 
 msgid "'files' must be a character vector specifying one or more filepaths"
-msgstr "'files' должен быть текстовым вектором, определяющим один или несколько путей к файлам"
+msgstr "'files' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪, п╬п©я─п╣п╢п╣п╩я▐я▌я┴п╦п╪ п╬п╢п╦п╫ п╦п╩п╦ п╫п╣я│п╨п╬п╩я▄п╨п╬ п©я┐я┌п╣п╧ п╨ я└п╟п╧п╩п╟п╪"
 
 msgid "cannot find program to open 'mailto:' URIs: reverting to 'method=\"none\"'"
-msgstr "не могу найти программу для открытия 'mailto:' URI: возвращаюсь к 'method=\"none\"'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╫п╟п╧я┌п╦ п©я─п╬пЁя─п╟п╪п╪я┐ п╢п╩я▐ п╬я┌п╨я─я▀я┌п╦я▐ 'mailto:' URI: п╡п╬п╥п╡я─п╟я┴п╟я▌я│я▄ п╨ 'method=\"none\"'"
 
 msgid "Using the browser to open a mailto: URI"
-msgstr "Использую браузер для открытия mailto: URI"
+msgstr "п≤я│п©п╬п╩я▄п╥я┐я▌ п╠я─п╟я┐п╥п╣я─ п╢п╩я▐ п╬я┌п╨я─я▀я┌п╦я▐ mailto: URI"
 
 msgid "must specify 'address'"
-msgstr "'address' должен быть указан"
+msgstr "'address' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┐п╨п╟п╥п╟п╫"
 
 msgid "'subject' is missing"
-msgstr "пропущен 'subject'"
+msgstr "п©я─п╬п©я┐я┴п╣п╫ 'subject'"
 
 msgid "'ccaddress' must be of length 1"
-msgstr "'ccaddress' должен быть длиной 1"
+msgstr "'ccaddress' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╢п╩п╦п╫п╬п╧ 1"
 
 msgid "'url' must be a length-one character vector"
-msgstr "'url' должен быть текстовым вектором единичной длины"
+msgstr "'url' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪ п╣п╢п╦п╫п╦я┤п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "'headers' must have names and must not be NA"
-msgstr "'headers' должны именть имена и не должны быть NA"
+msgstr "'headers' п╢п╬п╩п╤п╫я▀ п╦п╪п╣п╫я┌я▄ п╦п╪п╣п╫п╟ п╦ п╫п╣ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ NA"
 
 msgid "'destfile' must be a length-one character vector"
-msgstr "'destfile' должен быть текстовым вектором единичной длины"
+msgstr "'destfile' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪ п╣п╢п╦п╫п╦я┤п╫п╬п╧ п╢п╩п╦п╫я▀"
 
 msgid "'wget' call had nonzero exit status"
-msgstr "'wget' с ненулевым статусом выхода"
+msgstr "'wget' я│ п╫п╣п╫я┐п╩п╣п╡я▀п╪ я│я┌п╟я┌я┐я│п╬п╪ п╡я▀я┘п╬п╢п╟"
 
 msgid "'curl' call had nonzero exit status"
-msgstr "'curl' с ненулевым статусом выхода"
+msgstr "'curl' я│ п╫п╣п╫я┐п╩п╣п╡я▀п╪ я│я┌п╟я┌я┐я│п╬п╪ п╡я▀я┘п╬п╢п╟"
 
 msgid "invalid method:"
-msgstr "неправильный метод:"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╪п╣я┌п╬п╢:"
 
 msgid "download had nonzero exit status"
-msgstr "у скачивания ненулевой статус выхода"
+msgstr "я┐ я│п╨п╟я┤п╦п╡п╟п╫п╦я▐ п╫п╣п╫я┐п╩п╣п╡п╬п╧ я│я┌п╟я┌я┐я│ п╡я▀я┘п╬п╢п╟"
 
 msgid "'memory.size()' is no longer supported"
-msgstr "'memory.size()' больше не поддерживается"
+msgstr "'memory.size()' п╠п╬п╩я▄я┬п╣ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐"
 
 msgid "'memory.limit()' is no longer supported"
-msgstr "'memory.limit()' больше не поддерживается"
+msgstr "'memory.limit()' п╠п╬п╩я▄я┬п╣ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐"
 
 msgid "method 'mailx' is Unix-only"
-msgstr "метод 'mailx' только для Unix"
+msgstr "п╪п╣я┌п╬п╢ 'mailx' я┌п╬п╩я▄п╨п╬ п╢п╩я▐ Unix"
 
 msgid "zip file %s not found"
-msgstr "zip-файл %s не найден"
+msgstr "zip-я└п╟п╧п╩ %s п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 #, fuzzy
 msgid "cannot extract package from %s"
-msgstr "не могу создать HTML-индекс пакетов"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ HTML-п╦п╫п╢п╣п╨я│ п©п╟п╨п╣я┌п╬п╡"
 
 msgid "failed to create %s"
-msgstr "не удалось создать %s"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ я│п╬п╥п╢п╟я┌я▄ %s"
 
 msgid "there is no 'libs' directory in package %s"
-msgstr "нет директории 'libs' в пакете %s"
+msgstr "п╫п╣я┌ п╢п╦я─п╣п╨я┌п╬я─п╦п╦ 'libs' п╡ п©п╟п╨п╣я┌п╣ %s"
 
 msgid "unable to move temporary installation %s to %s, copying instead"
-msgstr "не могу перенести временную установку из %s в %s, вмсесто этого копирую"
+msgstr "п╫п╣ п╪п╬пЁя┐ п©п╣я─п╣п╫п╣я│я┌п╦ п╡я─п╣п╪п╣п╫п╫я┐я▌ я┐я│я┌п╟п╫п╬п╡п╨я┐ п╦п╥ %s п╡ %s, п╡п╪я│п╣я│я┌п╬ я█я┌п╬пЁп╬ п╨п╬п©п╦я─я┐я▌"
 
 msgid "unable to copy temporary installation %s to %s"
-msgstr "не могу скопировать временную установку из %s в %s"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╨п╬п©п╦я─п╬п╡п╟я┌я▄ п╡я─п╣п╪п╣п╫п╫я┐я▌ я┐я│я┌п╟п╫п╬п╡п╨я┐ п╦п╥ %s п╡ %s"
 
 msgid "Only '*.zip' and '*.tar.gz' files can be installed."
-msgstr "Можно устанавливать только файлы '*.zip' и '*.tar.gz'."
+msgstr "п°п╬п╤п╫п╬ я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я┌я▄ я┌п╬п╩я▄п╨п╬ я└п╟п╧п╩я▀ '*.zip' п╦ '*.tar.gz'."
 
 msgid "winDialog() cannot be used non-interactively"
-msgstr "winDialog() нельзя использовать неинтерактивно"
+msgstr "winDialog() п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬"
 
 msgid "winDialogString() cannot be used non-interactively"
-msgstr "winDialogString() нельзя использовать неинтерактивно"
+msgstr "winDialogString() п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬"
 
 msgid "%d Sweave file for basename %s found"
 msgid_plural "%d Sweave files for basename %s found"
-msgstr[0] "%d Sweave-файл с базовым именем %s найден"
-msgstr[1] "%d Sweave-файла с базовым именем %s найдены"
-msgstr[2] "%d Sweave-файлов с базовым именем %s найдены"
+msgstr[0] "%d Sweave-я└п╟п╧п╩ я│ п╠п╟п╥п╬п╡я▀п╪ п╦п╪п╣п╫п╣п╪ %s п╫п╟п╧п╢п╣п╫"
+msgstr[1] "%d Sweave-я└п╟п╧п╩п╟ я│ п╠п╟п╥п╬п╡я▀п╪ п╦п╪п╣п╫п╣п╪ %s п╫п╟п╧п╢п╣п╫я▀"
+msgstr[2] "%d Sweave-я└п╟п╧п╩п╬п╡ я│ п╠п╟п╥п╬п╡я▀п╪ п╦п╪п╣п╫п╣п╪ %s п╫п╟п╧п╢п╣п╫я▀"
 
 #, fuzzy
 msgid "Output file:  "
 msgid_plural "Output files:  "
-msgstr[0] "Файл вывода:"
-msgstr[1] "Файл вывода:"
-msgstr[2] "Файл вывода:"
+msgstr[0] "п╓п╟п╧п╩ п╡я▀п╡п╬п╢п╟:"
+msgstr[1] "п╓п╟п╧п╩ п╡я▀п╡п╬п╢п╟:"
+msgstr[2] "п╓п╟п╧п╩ п╡я▀п╡п╬п╢п╟:"
 
 msgid "Output/used file:  "
 msgid_plural "Output/used files:  "
-msgstr[0] "Файл вывода:  "
-msgstr[1] "Файлы вывода:  "
-msgstr[2] "Файлы вывода:  "
+msgstr[0] "п╓п╟п╧п╩ п╡я▀п╡п╬п╢п╟:  "
+msgstr[1] "п╓п╟п╧п╩я▀ п╡я▀п╡п╬п╢п╟:  "
+msgstr[2] "п╓п╟п╧п╩я▀ п╡я▀п╡п╬п╢п╟:  "
 
 msgid "%d occurrence in %s"
 msgid_plural "%d occurrences in %s"
-msgstr[0] "%d вхождение в %s"
-msgstr[1] "%d вхождения в %s"
-msgstr[2] "%d вхождений в %s"
+msgstr[0] "%d п╡я┘п╬п╤п╢п╣п╫п╦п╣ п╡ %s"
+msgstr[1] "%d п╡я┘п╬п╤п╢п╣п╫п╦я▐ п╡ %s"
+msgstr[2] "%d п╡я┘п╬п╤п╢п╣п╫п╦п╧ п╡ %s"
 
 msgid "Invalid role specification: %s."
 msgid_plural "Invalid role specifications: %s."
-msgstr[0] "Неправильное указание роли: %s."
-msgstr[1] "Неправильные указания ролей: %s."
-msgstr[2] "Неправильные указания ролей: %s."
+msgstr[0] "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ я─п╬п╩п╦: %s."
+msgstr[1] "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ я┐п╨п╟п╥п╟п╫п╦я▐ я─п╬п╩п╣п╧: %s."
+msgstr[2] "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ я┐п╨п╟п╥п╟п╫п╦я▐ я─п╬п╩п╣п╧: %s."
 
 msgid "Invalid ORCID iD: %s."
 msgid_plural "Invalid ORCID iDs: %s."
@@ -1354,39 +1354,39 @@ msgstr[2] ""
 
 msgid "A bibentry of bibtype %s has to specify the field: %s"
 msgid_plural "A bibentry of bibtype %s has to specify the fields: %s"
-msgstr[0] "Библиографическая запись типа %s должна определять поле: %s"
-msgstr[1] "Библиографическая запись типа %s должна определять поля: %s"
-msgstr[2] "Библиографическая запись типа %s должна определять поля: %s"
+msgstr[0] "п▒п╦п╠п╩п╦п╬пЁя─п╟я└п╦я┤п╣я│п╨п╟я▐ п╥п╟п©п╦я│я▄ я┌п╦п©п╟ %s п╢п╬п╩п╤п╫п╟ п╬п©я─п╣п╢п╣п╩я▐я┌я▄ п©п╬п╩п╣: %s"
+msgstr[1] "п▒п╦п╠п╩п╦п╬пЁя─п╟я└п╦я┤п╣я│п╨п╟я▐ п╥п╟п©п╦я│я▄ я┌п╦п©п╟ %s п╢п╬п╩п╤п╫п╟ п╬п©я─п╣п╢п╣п╩я▐я┌я▄ п©п╬п╩я▐: %s"
+msgstr[2] "п▒п╦п╠п╩п╦п╬пЁя─п╟я└п╦я┤п╣я│п╨п╟я▐ п╥п╟п©п╦я│я▄ я┌п╦п©п╟ %s п╢п╬п╩п╤п╫п╟ п╬п©я─п╣п╢п╣п╩я▐я┌я▄ п©п╬п╩я▐: %s"
 
 msgid "class discarded from column %s"
 msgid_plural "classes discarded from columns %s"
-msgstr[0] "класс удален из колонки %s"
-msgstr[1] "классы удалены из колонок %s"
-msgstr[2] "классы удалены из колонок %s"
+msgstr[0] "п╨п╩п╟я│я│ я┐п╢п╟п╩п╣п╫ п╦п╥ п╨п╬п╩п╬п╫п╨п╦ %s"
+msgstr[1] "п╨п╩п╟я│я│я▀ я┐п╢п╟п╩п╣п╫я▀ п╦п╥ п╨п╬п╩п╬п╫п╬п╨ %s"
+msgstr[2] "п╨п╩п╟я│я│я▀ я┐п╢п╟п╩п╣п╫я▀ п╦п╥ п╨п╬п╩п╬п╫п╬п╨ %s"
 
 msgid "matched %d object."
 msgid_plural "matched %d objects."
-msgstr[0] "соответствует %d объекту."
-msgstr[1] "соответствует %d объектам."
-msgstr[2] "соответствует %d объектам."
+msgstr[0] "я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐п╣я┌ %d п╬п╠я┼п╣п╨я┌я┐."
+msgstr[1] "я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐п╣я┌ %d п╬п╠я┼п╣п╨я┌п╟п╪."
+msgstr[2] "я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐п╣я┌ %d п╬п╠я┼п╣п╨я┌п╟п╪."
 
 msgid "%d error caught in %s: %s"
 msgid_plural "%d times caught the same error in %s: %s"
-msgstr[0] "%d ошибка найдена в %s: %s"
-msgstr[1] "%d ошибки найдены в %s: %s"
-msgstr[2] "%d ошибок найдено в %s: %s"
+msgstr[0] "%d п╬я┬п╦п╠п╨п╟ п╫п╟п╧п╢п╣п╫п╟ п╡ %s: %s"
+msgstr[1] "%d п╬я┬п╦п╠п╨п╦ п╫п╟п╧п╢п╣п╫я▀ п╡ %s: %s"
+msgstr[2] "%d п╬я┬п╦п╠п╬п╨ п╫п╟п╧п╢п╣п╫п╬ п╡ %s: %s"
 
 msgid "object '%s' not found"
 msgid_plural "objects '%s' not found"
-msgstr[0] "объект '%s' не найден"
-msgstr[1] "объекты '%s' не найдены"
-msgstr[2] "объекты '%s' не найдены"
+msgstr[0] "п╬п╠я┼п╣п╨я┌ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫"
+msgstr[1] "п╬п╠я┼п╣п╨я┌я▀ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫я▀"
+msgstr[2] "п╬п╠я┼п╣п╨я┌я▀ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫я▀"
 
 msgid "package %s is a base package, and cannot be removed"
 msgid_plural "packages %s are base packages, and cannot be removed"
-msgstr[0] "пакет '%s' -- это базовый пакет, он не будет удалён"
-msgstr[1] "пакеты '%s' -- это базовые пакеты, они не будут удалены"
-msgstr[2] "пакеты '%s' -- это базовые пакеты, они не будут удалены"
+msgstr[0] "п©п╟п╨п╣я┌ '%s' -- я█я┌п╬ п╠п╟п╥п╬п╡я▀п╧ п©п╟п╨п╣я┌, п╬п╫ п╫п╣ п╠я┐п╢п╣я┌ я┐п╢п╟п╩я▒п╫"
+msgstr[1] "п©п╟п╨п╣я┌я▀ '%s' -- я█я┌п╬ п╠п╟п╥п╬п╡я▀п╣ п©п╟п╨п╣я┌я▀, п╬п╫п╦ п╫п╣ п╠я┐п╢я┐я┌ я┐п╢п╟п╩п╣п╫я▀"
+msgstr[2] "п©п╟п╨п╣я┌я▀ '%s' -- я█я┌п╬ п╠п╟п╥п╬п╡я▀п╣ п©п╟п╨п╣я┌я▀, п╬п╫п╦ п╫п╣ п╠я┐п╢я┐я┌ я┐п╢п╟п╩п╣п╫я▀"
 
 msgid ""
 "Removing package from %s\n"
@@ -1395,20 +1395,20 @@ msgid_plural ""
 "Removing packages from %s\n"
 "(as %s is unspecified)"
 msgstr[0] ""
-"Удаляю пакеты из %s\n"
-"(потому что %s не определено)"
+"пёп╢п╟п╩я▐я▌ п©п╟п╨п╣я┌я▀ п╦п╥ %s\n"
+"(п©п╬я┌п╬п╪я┐ я┤я┌п╬ %s п╫п╣ п╬п©я─п╣п╢п╣п╩п╣п╫п╬)"
 msgstr[1] ""
-"Удаляю пакеты из %s\n"
-"(потому что %s не определено)"
+"пёп╢п╟п╩я▐я▌ п©п╟п╨п╣я┌я▀ п╦п╥ %s\n"
+"(п©п╬я┌п╬п╪я┐ я┤я┌п╬ %s п╫п╣ п╬п©я─п╣п╢п╣п╩п╣п╫п╬)"
 msgstr[2] ""
-"Удаляю пакеты из %s\n"
-"(потому что %s не определено)"
+"пёп╢п╟п╩я▐я▌ п©п╟п╨п╣я┌я▀ п╦п╥ %s\n"
+"(п©п╬я┌п╬п╪я┐ я┤я┌п╬ %s п╫п╣ п╬п©я─п╣п╢п╣п╩п╣п╫п╬)"
 
 msgid "package %s is a base package, and should not be updated"
 msgid_plural "packages %s are base packages, and should not be updated"
-msgstr[0] "пакет '%s' -- это базовый пакет, он не будет установлен"
-msgstr[1] "пакет '%s' -- это базовый пакеты, они не будут установлены"
-msgstr[2] "пакет '%s' -- это базовый пакеты, они не будут установлены"
+msgstr[0] "п©п╟п╨п╣я┌ '%s' -- я█я┌п╬ п╠п╟п╥п╬п╡я▀п╧ п©п╟п╨п╣я┌, п╬п╫ п╫п╣ п╠я┐п╢п╣я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫"
+msgstr[1] "п©п╟п╨п╣я┌ '%s' -- я█я┌п╬ п╠п╟п╥п╬п╡я▀п╧ п©п╟п╨п╣я┌я▀, п╬п╫п╦ п╫п╣ п╠я┐п╢я┐я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫я▀"
+msgstr[2] "п©п╟п╨п╣я┌ '%s' -- я█я┌п╬ п╠п╟п╥п╬п╡я▀п╧ п©п╟п╨п╣я┌я▀, п╬п╫п╦ п╫п╣ п╠я┐п╢я┐я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫я▀"
 
 msgid ""
 "A version of this package for your version of R might be available elsewhere,\n"
@@ -1417,38 +1417,38 @@ msgid_plural ""
 "Versions of these packages for your version of R might be available elsewhere,\n"
 "see the ideas at\n"
 msgstr[0] ""
-"Другая версия этого пакета может быть доступна для Вашей версии R из других источников,\n"
-"см. возможные варианты на\n"
+"п■я─я┐пЁп╟я▐ п╡п╣я─я│п╦я▐ я█я┌п╬пЁп╬ п©п╟п╨п╣я┌п╟ п╪п╬п╤п╣я┌ п╠я▀я┌я▄ п╢п╬я│я┌я┐п©п╫п╟ п╢п╩я▐ п▓п╟я┬п╣п╧ п╡п╣я─я│п╦п╦ R п╦п╥ п╢я─я┐пЁп╦я┘ п╦я│я┌п╬я┤п╫п╦п╨п╬п╡,\n"
+"я│п╪. п╡п╬п╥п╪п╬п╤п╫я▀п╣ п╡п╟я─п╦п╟п╫я┌я▀ п╫п╟\n"
 msgstr[1] ""
-"Другие версии этих пакетов могут быть доступны для Вашей версии R из других источников,\n"
-"см. возможные варианты на\n"
+"п■я─я┐пЁп╦п╣ п╡п╣я─я│п╦п╦ я█я┌п╦я┘ п©п╟п╨п╣я┌п╬п╡ п╪п╬пЁя┐я┌ п╠я▀я┌я▄ п╢п╬я│я┌я┐п©п╫я▀ п╢п╩я▐ п▓п╟я┬п╣п╧ п╡п╣я─я│п╦п╦ R п╦п╥ п╢я─я┐пЁп╦я┘ п╦я│я┌п╬я┤п╫п╦п╨п╬п╡,\n"
+"я│п╪. п╡п╬п╥п╪п╬п╤п╫я▀п╣ п╡п╟я─п╦п╟п╫я┌я▀ п╫п╟\n"
 msgstr[2] ""
-"Другие версии этих пакетов могут быть доступны для Вашей версии R из других источников,\n"
-"см. возможные варианты на\n"
+"п■я─я┐пЁп╦п╣ п╡п╣я─я│п╦п╦ я█я┌п╦я┘ п©п╟п╨п╣я┌п╬п╡ п╪п╬пЁя┐я┌ п╠я▀я┌я▄ п╢п╬я│я┌я┐п©п╫я▀ п╢п╩я▐ п▓п╟я┬п╣п╧ п╡п╣я─я│п╦п╦ R п╦п╥ п╢я─я┐пЁп╦я┘ п╦я│я┌п╬я┤п╫п╦п╨п╬п╡,\n"
+"я│п╪. п╡п╬п╥п╪п╬п╤п╫я▀п╣ п╡п╟я─п╦п╟п╫я┌я▀ п╫п╟\n"
 
 msgid "package %s is not available %s"
 msgid_plural "packages %s are not available %s"
-msgstr[0] "пакет '%s' недоступен (%s)"
-msgstr[1] "пакеты %s недоступны (%s)"
-msgstr[2] "пакеты %s недоступны (%s)"
+msgstr[0] "п©п╟п╨п╣я┌ '%s' п╫п╣п╢п╬я│я┌я┐п©п╣п╫ (%s)"
+msgstr[1] "п©п╟п╨п╣я┌я▀ %s п╫п╣п╢п╬я│я┌я┐п©п╫я▀ (%s)"
+msgstr[2] "п©п╟п╨п╣я┌я▀ %s п╫п╣п╢п╬я│я┌я┐п©п╫я▀ (%s)"
 
 msgid "dependency %s is not available"
 msgid_plural "dependencies %s are not available"
-msgstr[0] "зависимость '%s' недоступна"
-msgstr[1] "зависимости '%s' недоступны"
-msgstr[2] "зависимости '%s' недоступны"
+msgstr[0] "п╥п╟п╡п╦я│п╦п╪п╬я│я┌я▄ '%s' п╫п╣п╢п╬я│я┌я┐п©п╫п╟"
+msgstr[1] "п╥п╟п╡п╦я│п╦п╪п╬я│я┌п╦ '%s' п╫п╣п╢п╬я│я┌я┐п©п╫я▀"
+msgstr[2] "п╥п╟п╡п╦я│п╦п╪п╬я│я┌п╦ '%s' п╫п╣п╢п╬я│я┌я┐п©п╫я▀"
 
 msgid "also installing the dependency %s"
 msgid_plural "also installing the dependencies %s"
-msgstr[0] "устанавливаю также зависимость %s"
-msgstr[1] "устанавливаю также зависимости %s"
-msgstr[2] "устанавливаю также зависимости %s"
+msgstr[0] "я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ я┌п╟п╨п╤п╣ п╥п╟п╡п╦я│п╦п╪п╬я│я┌я▄ %s"
+msgstr[1] "я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ я┌п╟п╨п╤п╣ п╥п╟п╡п╦я│п╦п╪п╬я│я┌п╦ %s"
+msgstr[2] "я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ я┌п╟п╨п╤п╣ п╥п╟п╡п╦я│п╦п╪п╬я│я┌п╦ %s"
 
 msgid "package %s is in use and will not be installed"
 msgid_plural "packages %s are in use and will not be installed"
-msgstr[0] "пакет '%s' сейчас используется и не будет установлен"
-msgstr[1] "пакеты '%s' сейчас используются и не будут установлены"
-msgstr[2] "пакеты '%s' сейчас используются и не будут установлены"
+msgstr[0] "п©п╟п╨п╣я┌ '%s' я│п╣п╧я┤п╟я│ п╦я│п©п╬п╩я▄п╥я┐п╣я┌я│я▐ п╦ п╫п╣ п╠я┐п╢п╣я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫"
+msgstr[1] "п©п╟п╨п╣я┌я▀ '%s' я│п╣п╧я┤п╟я│ п╦я│п©п╬п╩я▄п╥я┐я▌я┌я│я▐ п╦ п╫п╣ п╠я┐п╢я┐я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫я▀"
+msgstr[2] "п©п╟п╨п╣я┌я▀ '%s' я│п╣п╧я┤п╟я│ п╦я│п©п╬п╩я▄п╥я┐я▌я┌я│я▐ п╦ п╫п╣ п╠я┐п╢я┐я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫я▀"
 
 msgid ""
 "Installing package into %s\n"
@@ -1457,168 +1457,168 @@ msgid_plural ""
 "Installing packages into %s\n"
 "(as %s is unspecified)"
 msgstr[0] ""
-"Устанавливаю пакет в %s\n"
-"(потому что %s не определено)"
+"пёя│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ п©п╟п╨п╣я┌ п╡ %s\n"
+"(п©п╬я┌п╬п╪я┐ я┤я┌п╬ %s п╫п╣ п╬п©я─п╣п╢п╣п╩п╣п╫п╬)"
 msgstr[1] ""
-"Устанавливаю пакеты в %s\n"
-"(потому что %s не определено)"
+"пёя│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ п©п╟п╨п╣я┌я▀ п╡ %s\n"
+"(п©п╬я┌п╬п╪я┐ я┤я┌п╬ %s п╫п╣ п╬п©я─п╣п╢п╣п╩п╣п╫п╬)"
 msgstr[2] ""
-"Устанавливаю пакеты в %s\n"
-"(потому что %s не определено)"
+"пёя│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ п©п╟п╨п╣я┌я▀ п╡ %s\n"
+"(п©п╬я┌п╬п╪я┐ я┤я┌п╬ %s п╫п╣ п╬п©я─п╣п╢п╣п╩п╣п╫п╬)"
 
 msgid "'lib' element %s is not a writable directory"
 msgid_plural "'lib' elements %s are not writable directories"
-msgstr[0] "'lib' элемент '%s' -- папка не для записи"
-msgstr[1] "'lib' элементы '%s' -- папки не для записи"
-msgstr[2] "'lib' элементы '%s' -- папки не для записи"
+msgstr[0] "'lib' я█п╩п╣п╪п╣п╫я┌ '%s' -- п©п╟п©п╨п╟ п╫п╣ п╢п╩я▐ п╥п╟п©п╦я│п╦"
+msgstr[1] "'lib' я█п╩п╣п╪п╣п╫я┌я▀ '%s' -- п©п╟п©п╨п╦ п╫п╣ п╢п╩я▐ п╥п╟п©п╦я│п╦"
+msgstr[2] "'lib' я█п╩п╣п╪п╣п╫я┌я▀ '%s' -- п©п╟п©п╨п╦ п╫п╣ п╢п╩я▐ п╥п╟п©п╦я│п╦"
 
 msgid "There is a binary version available but the source version is later"
 msgid_plural "There are binary versions available but the source versions are later"
-msgstr[0] "В наличии есть бинарная версия, но исходники новее"
-msgstr[1] "В наличии есть бинарные версии, но исходники новее"
-msgstr[2] "В наличии есть бинарные версии, но исходники новее"
+msgstr[0] "п▓ п╫п╟п╩п╦я┤п╦п╦ п╣я│я┌я▄ п╠п╦п╫п╟я─п╫п╟я▐ п╡п╣я─я│п╦я▐, п╫п╬ п╦я│я┘п╬п╢п╫п╦п╨п╦ п╫п╬п╡п╣п╣"
+msgstr[1] "п▓ п╫п╟п╩п╦я┤п╦п╦ п╣я│я┌я▄ п╠п╦п╫п╟я─п╫я▀п╣ п╡п╣я─я│п╦п╦, п╫п╬ п╦я│я┘п╬п╢п╫п╦п╨п╦ п╫п╬п╡п╣п╣"
+msgstr[2] "п▓ п╫п╟п╩п╦я┤п╦п╦ п╣я│я┌я▄ п╠п╦п╫п╟я─п╫я▀п╣ п╡п╣я─я│п╦п╦, п╫п╬ п╦я│я┘п╬п╢п╫п╦п╨п╦ п╫п╬п╡п╣п╣"
 
 msgid "Do you want to install from sources the package which needs compilation?"
 msgid_plural "Do you want to install from sources the packages which need compilation?"
-msgstr[0] "Вы хотите установить из исходников пакет, который нуждается в компиляции?"
-msgstr[1] "Вы хотите установить из исходников пакеты, которые нуждаются в компиляции?"
-msgstr[2] "Вы хотите установить из исходников пакеты, которые нуждаются в компиляции?"
+msgstr[0] "п▓я▀ я┘п╬я┌п╦я┌п╣ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ п╦п╥ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡ п©п╟п╨п╣я┌, п╨п╬я┌п╬я─я▀п╧ п╫я┐п╤п╢п╟п╣я┌я│я▐ п╡ п╨п╬п╪п©п╦п╩я▐я├п╦п╦?"
+msgstr[1] "п▓я▀ я┘п╬я┌п╦я┌п╣ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ п╦п╥ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡ п©п╟п╨п╣я┌я▀, п╨п╬я┌п╬я─я▀п╣ п╫я┐п╤п╢п╟я▌я┌я│я▐ п╡ п╨п╬п╪п©п╦п╩я▐я├п╦п╦?"
+msgstr[2] "п▓я▀ я┘п╬я┌п╦я┌п╣ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ п╦п╥ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡ п©п╟п╨п╣я┌я▀, п╨п╬я┌п╬я─я▀п╣ п╫я┐п╤п╢п╟я▌я┌я│я▐ п╡ п╨п╬п╪п©п╦п╩я▐я├п╦п╦?"
 
 msgid "Package which is only available in source form, and may need compilation of C/C++/Fortran"
 msgid_plural "Packages which are only available in source form, and may need compilation of C/C++/Fortran"
-msgstr[0] "Пакет доступен только в форме исходников, возможно, потребуется компиляция кода C/C++/Fortran"
-msgstr[1] "Пакеты доступны только в форме исходников, возможно, потребуется компиляция кода C/C++/Fortran"
-msgstr[2] "Пакеты доступны только в форме исходников, возможно, потребуется компиляция кода C/C++/Fortran"
+msgstr[0] "п÷п╟п╨п╣я┌ п╢п╬я│я┌я┐п©п╣п╫ я┌п╬п╩я▄п╨п╬ п╡ я└п╬я─п╪п╣ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡, п╡п╬п╥п╪п╬п╤п╫п╬, п©п╬я┌я─п╣п╠я┐п╣я┌я│я▐ п╨п╬п╪п©п╦п╩я▐я├п╦я▐ п╨п╬п╢п╟ C/C++/Fortran"
+msgstr[1] "п÷п╟п╨п╣я┌я▀ п╢п╬я│я┌я┐п©п╫я▀ я┌п╬п╩я▄п╨п╬ п╡ я└п╬я─п╪п╣ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡, п╡п╬п╥п╪п╬п╤п╫п╬, п©п╬я┌я─п╣п╠я┐п╣я┌я│я▐ п╨п╬п╪п©п╦п╩я▐я├п╦я▐ п╨п╬п╢п╟ C/C++/Fortran"
+msgstr[2] "п÷п╟п╨п╣я┌я▀ п╢п╬я│я┌я┐п©п╫я▀ я┌п╬п╩я▄п╨п╬ п╡ я└п╬я─п╪п╣ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡, п╡п╬п╥п╪п╬п╤п╫п╬, п©п╬я┌я─п╣п╠я┐п╣я┌я│я▐ п╨п╬п╪п©п╦п╩я▐я├п╦я▐ п╨п╬п╢п╟ C/C++/Fortran"
 
 msgid "installing the source package %s"
 msgid_plural "installing the source packages %s"
-msgstr[0] "устанавливаю пакет %s из исходников"
-msgstr[1] "устанавливаю пакеты %s из исходников"
-msgstr[2] "устанавливаю пакеты %s из исходников"
+msgstr[0] "я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ п©п╟п╨п╣я┌ %s п╦п╥ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡"
+msgstr[1] "я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ п©п╟п╨п╣я┌я▀ %s п╦п╥ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡"
+msgstr[2] "я┐я│я┌п╟п╫п╟п╡п╩п╦п╡п╟я▌ п©п╟п╨п╣я┌я▀ %s п╦п╥ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡"
 
 msgid "package %s is available as a source package but not as a binary"
 msgid_plural "packages %s are available as source packages but not as binaries"
-msgstr[0] "пакет %s доступен как исходник, но не бинарный файл"
-msgstr[1] "пакеты %s доступны как исходники, но не бинарные файлы"
-msgstr[2] "пакеты %s доступны как исходники, но не бинарные файлы"
+msgstr[0] "п©п╟п╨п╣я┌ %s п╢п╬я│я┌я┐п©п╣п╫ п╨п╟п╨ п╦я│я┘п╬п╢п╫п╦п╨, п╫п╬ п╫п╣ п╠п╦п╫п╟я─п╫я▀п╧ я└п╟п╧п╩"
+msgstr[1] "п©п╟п╨п╣я┌я▀ %s п╢п╬я│я┌я┐п©п╫я▀ п╨п╟п╨ п╦я│я┘п╬п╢п╫п╦п╨п╦, п╫п╬ п╫п╣ п╠п╦п╫п╟я─п╫я▀п╣ я└п╟п╧п╩я▀"
+msgstr[2] "п©п╟п╨п╣я┌я▀ %s п╢п╬я│я┌я┐п©п╫я▀ п╨п╟п╨ п╦я│я┘п╬п╢п╫п╦п╨п╦, п╫п╬ п╫п╣ п╠п╦п╫п╟я─п╫я▀п╣ я└п╟п╧п╩я▀"
 
 msgid "There is a binary version available (and will be installed) but the source version is later"
 msgid_plural "There are binary versions available (and will be installed) but the source versions are later"
-msgstr[0] "В наличии есть бинарная версия (и она будет установлена), но исходники новее"
-msgstr[1] "В наличии есть бинарные версии (и они будут установлены), но исходники новее"
-msgstr[2] "В наличии есть бинарные версии (и они будут установлены), но исходники новее"
+msgstr[0] "п▓ п╫п╟п╩п╦я┤п╦п╦ п╣я│я┌я▄ п╠п╦п╫п╟я─п╫п╟я▐ п╡п╣я─я│п╦я▐ (п╦ п╬п╫п╟ п╠я┐п╢п╣я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫п╟), п╫п╬ п╦я│я┘п╬п╢п╫п╦п╨п╦ п╫п╬п╡п╣п╣"
+msgstr[1] "п▓ п╫п╟п╩п╦я┤п╦п╦ п╣я│я┌я▄ п╠п╦п╫п╟я─п╫я▀п╣ п╡п╣я─я│п╦п╦ (п╦ п╬п╫п╦ п╠я┐п╢я┐я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫я▀), п╫п╬ п╦я│я┘п╬п╢п╫п╦п╨п╦ п╫п╬п╡п╣п╣"
+msgstr[2] "п▓ п╫п╟п╩п╦я┤п╦п╦ п╣я│я┌я▄ п╠п╦п╫п╟я─п╫я▀п╣ п╡п╣я─я│п╦п╦ (п╦ п╬п╫п╦ п╠я┐п╢я┐я┌ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫я▀), п╫п╬ п╦я│я┘п╬п╢п╫п╦п╨п╦ п╫п╬п╡п╣п╣"
 
 msgid "last record incomplete, %d line discarded"
 msgid_plural "last record incomplete, %d lines discarded"
-msgstr[0] "последняя запись неполная, %d строка не обработана"
-msgstr[1] "последняя запись неполная, %d строки не обработаны"
-msgstr[2] "последняя запись неполная, %d строк не обработаны"
+msgstr[0] "п©п╬я│п╩п╣п╢п╫я▐я▐ п╥п╟п©п╦я│я▄ п╫п╣п©п╬п╩п╫п╟я▐, %d я│я┌я─п╬п╨п╟ п╫п╣ п╬п╠я─п╟п╠п╬я┌п╟п╫п╟"
+msgstr[1] "п©п╬я│п╩п╣п╢п╫я▐я▐ п╥п╟п©п╦я│я▄ п╫п╣п©п╬п╩п╫п╟я▐, %d я│я┌я─п╬п╨п╦ п╫п╣ п╬п╠я─п╟п╠п╬я┌п╟п╫я▀"
+msgstr[2] "п©п╬я│п╩п╣п╢п╫я▐я▐ п╥п╟п©п╦я│я▄ п╫п╣п©п╬п╩п╫п╟я▐, %d я│я┌я─п╬п╨ п╫п╣ п╬п╠я─п╟п╠п╬я┌п╟п╫я▀"
 
 msgid "invalid roman numeral: %s"
 msgid_plural "invalid roman numerals: %s"
-msgstr[0] "неправильное римское число: %s"
-msgstr[1] "неправильные римские числа: %s"
-msgstr[2] "неправильные римские числа: %s"
+msgstr[0] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я─п╦п╪я│п╨п╬п╣ я┤п╦я│п╩п╬: %s"
+msgstr[1] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ я─п╦п╪я│п╨п╦п╣ я┤п╦я│п╩п╟: %s"
+msgstr[2] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ я─п╦п╪я│п╨п╦п╣ я┤п╦я│п╩п╟: %s"
 
 #~ msgid "'tar' returned non-zero exit code %d"
-#~ msgstr "'tar' вернул ненулевой код выхода %d"
+#~ msgstr "'tar' п╡п╣я─п╫я┐п╩ п╫п╣п╫я┐п╩п╣п╡п╬п╧ п╨п╬п╢ п╡я▀я┘п╬п╢п╟ %d"
 
 #~ msgid "type == \"both\" can only be used on Windows or a CRAN build for macOS"
-#~ msgstr "type == \"both\" можно использовать только на Windows или CRAN-сборке для macOS"
+#~ msgstr "type == \"both\" п╪п╬п╤п╫п╬ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ я┌п╬п╩я▄п╨п╬ п╫п╟ Windows п╦п╩п╦ CRAN-я│п╠п╬я─п╨п╣ п╢п╩я▐ macOS"
 
 #~ msgid "no R objects specified or available"
-#~ msgstr "R-объекты не указаны или недоступны"
+#~ msgstr "R-п╬п╠я┼п╣п╨я┌я▀ п╫п╣ я┐п╨п╟п╥п╟п╫я▀ п╦п╩п╦ п╫п╣п╢п╬я│я┌я┐п©п╫я▀"
 
 #~ msgid "cannot install macOS binary packages on this platform"
-#~ msgstr "не могу установить бинарные пакеты  macOS на этой платформе"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ я┐я│я┌п╟п╫п╬п╡п╦я┌я▄ п╠п╦п╫п╟я─п╫я▀п╣ п©п╟п╨п╣я┌я▀  macOS п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣"
 
 #~ msgid "path is empty"
-#~ msgstr "путь пуст"
+#~ msgstr "п©я┐я┌я▄ п©я┐я│я┌"
 
 #~ msgid "'memory.size()' is Windows-specific"
-#~ msgstr "'memory.size()' -- Windows-специфичный"
+#~ msgstr "'memory.size()' -- Windows-я│п©п╣я├п╦я└п╦я┤п╫я▀п╧"
 
 #~ msgid "'memory.limit()' is Windows-specific"
-#~ msgstr "'memory.limit()' -- Windows-специфичный"
+#~ msgstr "'memory.limit()' -- Windows-я│п©п╣я├п╦я└п╦я┤п╫я▀п╧"
 
 #~ msgid "It is recommended to use %s/%s instead of %s/%s/%s."
-#~ msgstr "Рекомендуется использовать %s/%s вместо %s/%s/%s."
+#~ msgstr "п═п╣п╨п╬п╪п╣п╫п╢я┐п╣я┌я│я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ %s/%s п╡п╪п╣я│я┌п╬ %s/%s/%s."
 
 #~ msgid "argument %s must be a character string"
-#~ msgstr "аргумент %s должен быть текстовой строкой"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ %s п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 #~ msgid "invalid 'type'; must be a character string"
-#~ msgstr "неправильный 'type'; должен быть текстовой строкой"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'type'; п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 #~ msgid "file 'filelist' is missing for directory %s"
-#~ msgstr "файл 'filelist' в папке %s не найден"
+#~ msgstr "я└п╟п╧п╩ 'filelist' п╡ п©п╟п©п╨п╣ %s п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 #~ msgid "Argument '%s' is deprecated; rather set '%s' instead."
-#~ msgstr "аргумент '%s' устарел; вместо него используйте %s."
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ '%s' я┐я│я┌п╟я─п╣п╩; п╡п╪п╣я│я┌п╬ п╫п╣пЁп╬ п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ %s."
 
 #~ msgid "no date field in DESCRIPTION file of package %s"
-#~ msgstr "в файле DESCRIPTION пакета %s нет поля date"
+#~ msgstr "п╡ я└п╟п╧п╩п╣ DESCRIPTION п©п╟п╨п╣я┌п╟ %s п╫п╣я┌ п©п╬п╩я▐ date"
 
 #~ msgid "datasets have been moved from package 'base' to package 'datasets'"
-#~ msgstr "файлы данных перемещены из пакета 'base' в пакет 'datasets'"
+#~ msgstr "я└п╟п╧п╩я▀ п╢п╟п╫п╫я▀я┘ п©п╣я─п╣п╪п╣я┴п╣п╫я▀ п╦п╥ п©п╟п╨п╣я┌п╟ 'base' п╡ п©п╟п╨п╣я┌ 'datasets'"
 
 #~ msgid "datasets have been moved from package 'stats' to package 'datasets'"
-#~ msgstr "файлы данных перемещены из пакета 'stats' в пакет 'datasets'"
+#~ msgstr "я└п╟п╧п╩я▀ п╢п╟п╫п╫я▀я┘ п©п╣я─п╣п╪п╣я┴п╣п╫я▀ п╦п╥ п©п╟п╨п╣я┌п╟ 'stats' п╡ п©п╟п╨п╣я┌ 'datasets'"
 
 #~ msgid "'browser' must be a non-empty character string"
-#~ msgstr "'browser' должен быть непустой текстовой строкой"
+#~ msgstr "'browser' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌п╬п╧ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 #~ msgid "argument 'zip' must be a non-empty character string"
-#~ msgstr "аргумент 'zip' должен быть непустой текстовой строкой"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'zip' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌п╬п╧ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 #~ msgid "bad argument"
-#~ msgstr "неправильный аргумент"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌"
 
 #~ msgid "package %s not found"
-#~ msgstr "пакет %s не найден"
+#~ msgstr "п©п╟п╨п╣я┌ %s п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 #~ msgid "could not find package %s"
-#~ msgstr "не могу найти пакет %s"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╫п╟п╧я┌п╦ п©п╟п╨п╣я┌ %s"
 
 #~ msgid "cannot choose a BioC mirror non-interactively"
-#~ msgstr "не могу выбрать зеркало BioC неинтерактивно"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╡я▀п╠я─п╟я┌я▄ п╥п╣я─п╨п╟п╩п╬ BioC п╫п╣п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬"
 
 #~ msgid "Do you want to attempt to install these from sources?"
-#~ msgstr "Вы хотите попытаться инсталлировать их из исходников?"
+#~ msgstr "п▓я▀ я┘п╬я┌п╦я┌п╣ п©п╬п©я▀я┌п╟я┌я▄я│я▐ п╦п╫я│я┌п╟п╩п╩п╦я─п╬п╡п╟я┌я▄ п╦я┘ п╦п╥ п╦я│я┘п╬п╢п╫п╦п╨п╬п╡?"
 
 #~ msgid "no download method found"
-#~ msgstr "не найдено метода скачивания"
+#~ msgstr "п╫п╣ п╫п╟п╧п╢п╣п╫п╬ п╪п╣я┌п╬п╢п╟ я│п╨п╟я┤п╦п╡п╟п╫п╦я▐"
 
 #~ msgid "type == \"both\" cannot be used if 'available' or 'contriburl' is specified"
-#~ msgstr "type == \"both\" нельзя использовать если задан 'available' или 'contriburl'"
+#~ msgstr "type == \"both\" п╫п╣п╩я▄п╥я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п╣я│п╩п╦ п╥п╟п╢п╟п╫ 'available' п╦п╩п╦ 'contriburl'"
 
 #~ msgid ""
 #~ "If nothing happens, you should open\n"
 #~ "'%s' yourself"
 #~ msgstr ""
-#~ "Если ничего не произойдет, надо открыть\n"
-#~ "'%s' самостоятельно"
+#~ "п∙я│п╩п╦ п╫п╦я┤п╣пЁп╬ п╫п╣ п©я─п╬п╦п╥п╬п╧п╢п╣я┌, п╫п╟п╢п╬ п╬я┌п╨я─я▀я┌я▄\n"
+#~ "'%s' я│п╟п╪п╬я│я┌п╬я▐я┌п╣п╩я▄п╫п╬"
 
 #~ msgid "test '%s' is not available"
-#~ msgstr "тест '%s' недоступен"
+#~ msgstr "я┌п╣я│я┌ '%s' п╫п╣п╢п╬я│я┌я┐п©п╣п╫"
 
 #~ msgid "Created PDF document %s"
-#~ msgstr "Созданный документ PDF %s"
+#~ msgstr "п║п╬п╥п╢п╟п╫п╫я▀п╧ п╢п╬п╨я┐п╪п╣п╫я┌ PDF %s"
 
 #~ msgid "broken installation, no CITATION file in the base package."
-#~ msgstr "нерабочая установка, в пакете base нет файла CITATION."
+#~ msgstr "п╫п╣я─п╟п╠п╬я┤п╟я▐ я┐я│я┌п╟п╫п╬п╡п╨п╟, п╡ п©п╟п╨п╣я┌п╣ base п╫п╣я┌ я└п╟п╧п╩п╟ CITATION."
 
 #~ msgid "file path is too long"
-#~ msgstr "путь к файлу слишком длинный"
+#~ msgstr "п©я┐я┌я▄ п╨ я└п╟п╧п╩я┐ я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫я▀п╧"
 
 #~ msgid "linked path is too long"
-#~ msgstr "путь ссылки слишком длинный"
+#~ msgstr "п©я┐я┌я▄ я│я│я▀п╩п╨п╦ я│п╩п╦я┬п╨п╬п╪ п╢п╩п╦п╫п╫я▀п╧"
 
 #~ msgid "at least one field has to be specified"
-#~ msgstr "по крайней мере одно поле надо определить"
+#~ msgstr "п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ п╬п╢п╫п╬ п©п╬п╩п╣ п╫п╟п╢п╬ п╬п©я─п╣п╢п╣п╩п╦я┌я▄"
 
 #~ msgid "classes of 'name' will be discarded"
-#~ msgstr "класс(ы) у \"name' будут пропущены"
+#~ msgstr "п╨п╩п╟я│я│(я▀) я┐ \"name' п╠я┐п╢я┐я┌ п©я─п╬п©я┐я┴п╣п╫я▀"
 
 #~ msgid "m < 0"
 #~ msgstr "m < 0"
@@ -1627,331 +1627,331 @@ msgstr[2] "неправильные римские числа: %s"
 #~ msgstr "n < m"
 
 #~ msgid "modes argument ignored"
-#~ msgstr "аргумент 'modes' пропущен"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'modes' п©я─п╬п©я┐я┴п╣п╫"
 
 #~ msgid "too many list items (at most up to number 3899)"
-#~ msgstr "слишком много элементов в списке (самое большее 3899)"
+#~ msgstr "я│п╩п╦я┬п╨п╬п╪ п╪п╫п╬пЁп╬ я█п╩п╣п╪п╣п╫я┌п╬п╡ п╡ я│п©п╦я│п╨п╣ (я│п╟п╪п╬п╣ п╠п╬п╩я▄я┬п╣п╣ 3899)"
 
 #~ msgid "Packages {readRDS() sequentially}:"
-#~ msgstr "Пакеты {readRDS() последовательно}:"
+#~ msgstr "п÷п╟п╨п╣я┌я▀ {readRDS() п©п╬я│п╩п╣п╢п╬п╡п╟я┌п╣п╩я▄п╫п╬}:"
 
 #~ msgid "."
 #~ msgstr "."
 
 #~ msgid "reencoding ..."
-#~ msgstr "перекодировка..."
+#~ msgstr "п©п╣я─п╣п╨п╬п╢п╦я─п╬п╡п╨п╟..."
 
 #~ msgid "saving the database ..."
-#~ msgstr "Сохраняю базу данных..."
+#~ msgstr "п║п╬я┘я─п╟п╫я▐я▌ п╠п╟п╥я┐ п╢п╟п╫п╫я▀я┘..."
 
 #~ msgid "... database rebuilt"
-#~ msgstr "... база данных перестроена"
+#~ msgstr "... п╠п╟п╥п╟ п╢п╟п╫п╫я▀я┘ п©п╣я─п╣я│я┌я─п╬п╣п╫п╟"
 
 #~ msgid "Making packages.html  ..."
-#~ msgstr "Делаю packages.html ..."
+#~ msgstr "п■п╣п╩п╟я▌ packages.html ..."
 
 #~ msgid "length mismatch: bug in code!"
-#~ msgstr "несовпадение длин: ошибка в коде!"
+#~ msgstr "п╫п╣я│п╬п╡п©п╟п╢п╣п╫п╦п╣ п╢п╩п╦п╫: п╬я┬п╦п╠п╨п╟ п╡ п╨п╬п╢п╣!"
 
 #~ msgid "??"
 #~ msgstr "??"
 
 #~ msgid "call"
-#~ msgstr "вызов"
+#~ msgstr "п╡я▀п╥п╬п╡"
 
 #~ msgid "Rebuilding the help.search() database"
-#~ msgstr "Перестройка базы данных help.search() "
+#~ msgstr "п÷п╣я─п╣я│я┌я─п╬п╧п╨п╟ п╠п╟п╥я▀ п╢п╟п╫п╫я▀я┘ help.search() "
 
 #~ msgid "..."
 #~ msgstr "..."
 
 #~ msgid "no hsearch.rds meta data for package"
-#~ msgstr "нет метаданных hsearch.rds к пакету"
+#~ msgstr "п╫п╣я┌ п╪п╣я┌п╟п╢п╟п╫п╫я▀я┘ hsearch.rds п╨ п©п╟п╨п╣я┌я┐"
 
 #~ msgid "package"
-#~ msgstr "пакет"
+#~ msgstr "п©п╟п╨п╣я┌"
 
 #~ msgid "not found"
-#~ msgstr "не найден"
+#~ msgstr "п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 #~ msgid "HTTPUserAgent"
 #~ msgstr "HTTPUserAgent"
 
 #~ msgid "Processing file"
-#~ msgstr "Обрабатываю файл"
+#~ msgstr "п·п╠я─п╟п╠п╟я┌я▀п╡п╟я▌ я└п╟п╧п╩"
 
 #~ msgid ""
 #~ "for modifying\n"
 #~ "Try removing"
 #~ msgstr ""
-#~ "для модификации\n"
-#~ "Попробуйте удалить"
+#~ "п╢п╩я▐ п╪п╬п╢п╦я└п╦п╨п╟я├п╦п╦\n"
+#~ "п÷п╬п©я─п╬п╠я┐п╧я┌п╣ я┐п╢п╟п╩п╦я┌я▄"
 
 #~ msgid "cannot remove prior installation of package"
-#~ msgstr "не могу удалить прежнюю установку пакета"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ я┐п╢п╟п╩п╦я┌я▄ п©я─п╣п╤п╫я▌я▌ я┐я│я┌п╟п╫п╬п╡п╨я┐ п©п╟п╨п╣я┌п╟"
 
 #~ msgid "A bibentry of bibtype %s has to correctly specify the field(s): %s"
-#~ msgstr "Библиографическая запись типа %s имеет неправильно определенные пол(я): %s"
+#~ msgstr "п▒п╦п╠п╩п╦п╬пЁя─п╟я└п╦я┤п╣я│п╨п╟я▐ п╥п╟п©п╦я│я▄ я┌п╦п©п╟ %s п╦п╪п╣п╣я┌ п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬ п╬п©я─п╣п╢п╣п╩п╣п╫п╫я▀п╣ п©п╬п╩(я▐): %s"
 
 #~ msgid "'pb' is not from class \"winProgressBar\""
-#~ msgstr "'pb' не из класса \"winProgressBar\""
+#~ msgstr "'pb' п╫п╣ п╦п╥ п╨п╩п╟я│я│п╟ \"winProgressBar\""
 
 #~ msgid "cannot turn off locale-specific chars via LC_CTYPE"
-#~ msgstr "не могу выключить специфичные для локали символы через LC_CTYPE"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╡я▀п╨п╩я▌я┤п╦я┌я▄ я│п©п╣я├п╦я└п╦я┤п╫я▀п╣ п╢п╩я▐ п╩п╬п╨п╟п╩п╦ я│п╦п╪п╡п╬п╩я▀ я┤п╣я─п╣п╥ LC_CTYPE"
 
 #~ msgid "Creating directories ..."
-#~ msgstr "Создаю папки..."
+#~ msgstr "п║п╬п╥п╢п╟я▌ п©п╟п©п╨п╦..."
 
 #~ msgid "Creating DESCRIPTION ..."
-#~ msgstr "Создаю DESCRIPTION..."
+#~ msgstr "п║п╬п╥п╢п╟я▌ DESCRIPTION..."
 
 #~ msgid "From R 2.14.0 on, every package gets a NAMESPACE."
-#~ msgstr "Начиная с R 2.14.0, каждый пакет получает NAMESPACE."
+#~ msgstr "п²п╟я┤п╦п╫п╟я▐ я│ R 2.14.0, п╨п╟п╤п╢я▀п╧ п©п╟п╨п╣я┌ п©п╬п╩я┐я┤п╟п╣я┌ NAMESPACE."
 
 #~ msgid "Creating NAMESPACE ..."
-#~ msgstr "Создаю NAMESPACE..."
+#~ msgstr "п║п╬п╥п╢п╟я▌ NAMESPACE..."
 
 #~ msgid "Creating Read-and-delete-me ..."
-#~ msgstr "Создаю Read-and-delete-me..."
+#~ msgstr "п║п╬п╥п╢п╟я▌ Read-and-delete-me..."
 
 #~ msgid "Saving functions and data ..."
-#~ msgstr "Сохраняю функции и данные..."
+#~ msgstr "п║п╬я┘я─п╟п╫я▐я▌ я└я┐п╫п╨я├п╦п╦ п╦ п╢п╟п╫п╫я▀п╣..."
 
 #~ msgid "Copying code files ..."
-#~ msgstr "Копирую файлы с кодом..."
+#~ msgstr "п п╬п©п╦я─я┐я▌ я└п╟п╧п╩я▀ я│ п╨п╬п╢п╬п╪..."
 
 #~ msgid "Invalid file name(s) for R code in"
-#~ msgstr "Неправильное имя файла(ов) для кода R в"
+#~ msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ я└п╟п╧п╩п╟(п╬п╡) п╢п╩я▐ п╨п╬п╢п╟ R п╡"
 
 #~ msgid ":"
 #~ msgstr ":"
 
 #~ msgid "are now renamed to 'z<name>.R'"
-#~ msgstr "теперь переименован в 'z<name>.R'"
+#~ msgstr "я┌п╣п©п╣я─я▄ п©п╣я─п╣п╦п╪п╣п╫п╬п╡п╟п╫ п╡ 'z<name>.R'"
 
 #~ msgid "Making help files ..."
-#~ msgstr "Делаю файлы помощи..."
+#~ msgstr "п■п╣п╩п╟я▌ я└п╟п╧п╩я▀ п©п╬п╪п╬я┴п╦..."
 
 #~ msgid "Done."
-#~ msgstr "Готово."
+#~ msgstr "п⌠п╬я┌п╬п╡п╬."
 
 #~ msgid "Further steps are described in '%s'."
-#~ msgstr "Дальнейшее указано в '%s'."
+#~ msgstr "п■п╟п╩я▄п╫п╣п╧я┬п╣п╣ я┐п╨п╟п╥п╟п╫п╬ п╡ '%s'."
 
 #~ msgid "Postscript offline help is deprecated"
-#~ msgstr "Локальная помощь Postscript устарела"
+#~ msgstr "п⌡п╬п╨п╟п╩я▄п╫п╟я▐ п©п╬п╪п╬я┴я▄ Postscript я┐я│я┌п╟я─п╣п╩п╟"
 
 #~ msgid "running %s failed"
-#~ msgstr "запуск %s не удался"
+#~ msgstr "п╥п╟п©я┐я│п╨ %s п╫п╣ я┐п╢п╟п╩я│я▐"
 
 #~ msgid "%s produced no output file: sent to printer?"
-#~ msgstr "%s не дал выходного файла: послан на принтер?"
+#~ msgstr "%s п╫п╣ п╢п╟п╩ п╡я▀я┘п╬п╢п╫п╬пЁп╬ я└п╟п╧п╩п╟: п©п╬я│п╩п╟п╫ п╫п╟ п©я─п╦п╫я┌п╣я─?"
 
 #~ msgid "Use either 'given' or 'first'/'middle' but not both."
-#~ msgstr "Используйте либо 'given' или 'first'/'middle', но не оба сразу."
+#~ msgstr "п≤я│п©п╬п╩я▄п╥я┐п╧я┌п╣ п╩п╦п╠п╬ 'given' п╦п╩п╦ 'first'/'middle', п╫п╬ п╫п╣ п╬п╠п╟ я│я─п╟п╥я┐."
 
 #~ msgid "It is recommended to use 'given' instead of 'middle'."
-#~ msgstr "рекомендуется использовать 'given' вместо 'middle'."
+#~ msgstr "я─п╣п╨п╬п╪п╣п╫п╢я┐п╣я┌я│я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ 'given' п╡п╪п╣я│я┌п╬ 'middle'."
 
 #~ msgid "It is recommended to use 'family' instead of 'last'."
-#~ msgstr "Рекомендуется использовать 'family' вместо 'last'."
+#~ msgstr "п═п╣п╨п╬п╪п╣п╫п╢я┐п╣я┌я│я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ 'family' п╡п╪п╣я│я┌п╬ 'last'."
 
 #~ msgid "It is recommended to use given/family instead of first/middle/last."
-#~ msgstr "Рекомендуется использовать given/family вместо first/middle/last."
+#~ msgstr "п═п╣п╨п╬п╪п╣п╫п╢я┐п╣я┌я│я▐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ given/family п╡п╪п╣я│я┌п╬ first/middle/last."
 
 #~ msgid "A bibentry of bibtype '"
-#~ msgstr "Библиографическая запись типа bibtype '"
+#~ msgstr "п▒п╦п╠п╩п╦п╬пЁя─п╟я└п╦я┤п╣я│п╨п╟я▐ п╥п╟п©п╦я│я▄ я┌п╦п©п╟ bibtype '"
 
 #~ msgid "method is just applicable to 'bibentry' objects"
-#~ msgstr "метод подходит только для объектов 'bibentry'"
+#~ msgstr "п╪п╣я┌п╬п╢ п©п╬п╢я┘п╬п╢п╦я┌ я┌п╬п╩я▄п╨п╬ п╢п╩я▐ п╬п╠я┼п╣п╨я┌п╬п╡ 'bibentry'"
 
 #~ msgid "Enhanced authors specification provides no authors."
-#~ msgstr "Улучшенный перечень авторов не содержит ни одного автора."
+#~ msgstr "пёп╩я┐я┤я┬п╣п╫п╫я▀п╧ п©п╣я─п╣я┤п╣п╫я▄ п╟п╡я┌п╬я─п╬п╡ п╫п╣ я│п╬п╢п╣я─п╤п╦я┌ п╫п╦ п╬п╢п╫п╬пЁп╬ п╟п╡я┌п╬я─п╟."
 
 #~ msgid "'namespace' must be a single logical"
-#~ msgstr "'namepace' должно быть простым логическим значением"
+#~ msgstr "'namepace' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п©я─п╬я│я┌я▀п╪ п╩п╬пЁп╦я┤п╣я│п╨п╦п╪ п╥п╫п╟я┤п╣п╫п╦п╣п╪"
 
 #~ msgid "Package '"
-#~ msgstr "Пакет '"
+#~ msgstr "п÷п╟п╨п╣я┌ '"
 
 #~ msgid "You can now run LaTeX on '%s'"
-#~ msgstr "Теперь можно запустить LaTeX на '%s'"
+#~ msgstr "п╒п╣п©п╣я─я▄ п╪п╬п╤п╫п╬ п╥п╟п©я┐я│я┌п╦я┌я▄ LaTeX п╫п╟ '%s'"
 
 #~ msgid "updating HTML package descriptions"
-#~ msgstr "обновляю HTML-описания пакетов"
+#~ msgstr "п╬п╠п╫п╬п╡п╩я▐я▌ HTML-п╬п©п╦я│п╟п╫п╦я▐ п©п╟п╨п╣я┌п╬п╡"
 
 #~ msgid "Could not find aspell or ispell executable."
-#~ msgstr "Не могу найти исполняемого файла aspell или ispell."
+#~ msgstr "п²п╣ п╪п╬пЁя┐ п╫п╟п╧я┌п╦ п╦я│п©п╬п╩п╫я▐п╣п╪п╬пЁп╬ я└п╟п╧п╩п╟ aspell п╦п╩п╦ ispell."
 
 #~ msgid "argument 'lib' is missing: using %s"
-#~ msgstr "аргумент 'lib' пропущен: использую %s"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'lib' п©я─п╬п©я┐я┴п╣п╫: п╦я│п©п╬п╩я▄п╥я┐я▌ %s"
 
 #~ msgid "argument 'lib' is missing: using '%s'"
-#~ msgstr "аргумент 'lib' пропущен: использую %s"
+#~ msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'lib' п©я─п╬п©я┐я┴п╣п╫: п╦я│п©п╬п╩я▄п╥я┐я▌ %s"
 
 #~ msgid "untar: using cmd ="
-#~ msgstr "untar: использую cmd ="
+#~ msgstr "untar: п╦я│п©п╬п╩я▄п╥я┐я▌ cmd ="
 
 #~ msgid "Enter zero or more numbers separated by space"
-#~ msgstr "Введите ни одного или больше чисел, разделенных пробелом"
+#~ msgstr "п▓п╡п╣п╢п╦я┌п╣ п╫п╦ п╬п╢п╫п╬пЁп╬ п╦п╩п╦ п╠п╬п╩я▄я┬п╣ я┤п╦я│п╣п╩, я─п╟п╥п╢п╣п╩п╣п╫п╫я▀я┘ п©я─п╬п╠п╣п╩п╬п╪"
 
 #~ msgid "more than one help file found: using package '%s'"
-#~ msgstr "найдено более одного файла помощи: использую пакет '%s'"
+#~ msgstr "п╫п╟п╧п╢п╣п╫п╬ п╠п╬п╩п╣п╣ п╬п╢п╫п╬пЁп╬ я└п╟п╧п╩п╟ п©п╬п╪п╬я┴п╦: п╦я│п©п╬п╩я▄п╥я┐я▌ п©п╟п╨п╣я┌ '%s'"
 
 #~ msgid "offline = TRUE is deprecated: use help_type =\"postscript\""
-#~ msgstr "offline = TRUE не приветствуется: используйте help_type =\"postscript\""
+#~ msgstr "offline = TRUE п╫п╣ п©я─п╦п╡п╣я┌я│я┌п╡я┐п╣я┌я│я▐: п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ help_type =\"postscript\""
 
 #~ msgid "chmhelp = TRUE is no longer supported: use help_type =\"text\""
-#~ msgstr "chmhelp = TRUE больше не поддерживается: используйте help_type =\"text\""
+#~ msgstr "chmhelp = TRUE п╠п╬п╩я▄я┬п╣ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐: п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ help_type =\"text\""
 
 #~ msgid "htmhelp = TRUE is deprecated: use help_type =\"html\""
-#~ msgstr "htmhelp = TRUE не приветствуется: используйте help_type =\"html\""
+#~ msgstr "htmhelp = TRUE п╫п╣ п©я─п╦п╡п╣я┌я│я┌п╡я┐п╣я┌я│я▐: п╦я│п©п╬п╩я▄п╥я┐п╧я┌п╣ help_type =\"html\""
 
 #~ msgid ""
 #~ "No text help for '%s' is available:\n"
 #~ "corresponding file is missing"
 #~ msgstr ""
-#~ "Недоступна текстовая помощь по '%s':\n"
-#~ "нет соответствующего файла"
+#~ "п²п╣п╢п╬я│я┌я┐п©п╫п╟ я┌п╣п╨я│я┌п╬п╡п╟я▐ п©п╬п╪п╬я┴я▄ п©п╬ '%s':\n"
+#~ "п╫п╣я┌ я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐я▌я┴п╣пЁп╬ я└п╟п╧п╩п╟"
 
 #~ msgid ""
 #~ "No offline help for '%s' is available:\n"
 #~ "corresponding file is missing"
 #~ msgstr ""
-#~ "Нет оффлайн-помощи по '%s':\n"
-#~ "соответствующий файл недоступен"
+#~ "п²п╣я┌ п╬я└я└п╩п╟п╧п╫-п©п╬п╪п╬я┴п╦ п©п╬ '%s':\n"
+#~ "я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐я▌я┴п╦п╧ я└п╟п╧п╩ п╫п╣п╢п╬я│я┌я┐п©п╣п╫"
 
 #~ msgid "Using non-linked HTML file: hyperlinks may be incorrect"
-#~ msgstr "Использую нелинкованный HTML-файл: гиперссылки могут быть неправильными"
+#~ msgstr "п≤я│п©п╬п╩я▄п╥я┐я▌ п╫п╣п╩п╦п╫п╨п╬п╡п╟п╫п╫я▀п╧ HTML-я└п╟п╧п╩: пЁп╦п©п╣я─я│я│я▀п╩п╨п╦ п╪п╬пЁя┐я┌ п╠я▀я┌я▄ п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╪п╦"
 
 #~ msgid "options(\"browser\") not set"
-#~ msgstr "options(\"browser\") не установлены"
+#~ msgstr "options(\"browser\") п╫п╣ я┐я│я┌п╟п╫п╬п╡п╩п╣п╫я▀"
 
 #~ msgid "malformed bundle DESCRIPTION file, no Contains field"
-#~ msgstr "у связки пакетов -- неправильный файл DESCRIPTION, без поля 'Contains'"
+#~ msgstr "я┐ я│п╡я▐п╥п╨п╦ п©п╟п╨п╣я┌п╬п╡ -- п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я└п╟п╧п╩ DESCRIPTION, п╠п╣п╥ п©п╬п╩я▐ 'Contains'"
 
 #~ msgid "bundle '%s' successfully unpacked and MD5 sums checked"
-#~ msgstr "связка пакетов '%s' успешно распакована, MD5-суммы проверены"
+#~ msgstr "я│п╡я▐п╥п╨п╟ п©п╟п╨п╣я┌п╬п╡ '%s' я┐я│п©п╣я┬п╫п╬ я─п╟я│п©п╟п╨п╬п╡п╟п╫п╟, MD5-я│я┐п╪п╪я▀ п©я─п╬п╡п╣я─п╣п╫я▀"
 
 #~ msgid ""
 #~ "No HTML help for '%s' is available:\n"
 #~ "corresponding file is missing"
 #~ msgstr ""
-#~ "Для '%s' HTML-справка недоступна:\n"
-#~ "отсутствует соответствующий файл"
+#~ "п■п╩я▐ '%s' HTML-я│п©я─п╟п╡п╨п╟ п╫п╣п╢п╬я│я┌я┐п©п╫п╟:\n"
+#~ "п╬я┌я│я┐я┌я│я┌п╡я┐п╣я┌ я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐я▌я┴п╦п╧ я└п╟п╧п╩"
 
 #~ msgid "Compiled HTML is not installed"
-#~ msgstr "Скомпилированные HTML не инсталлированы"
+#~ msgstr "п║п╨п╬п╪п©п╦п╩п╦я─п╬п╡п╟п╫п╫я▀п╣ HTML п╫п╣ п╦п╫я│я┌п╟п╩п╩п╦я─п╬п╡п╟п╫я▀"
 
 #~ msgid "CHM file could not be displayed"
-#~ msgstr "CHM-файл нельзя отобразить"
+#~ msgstr "CHM-я└п╟п╧п╩ п╫п╣п╩я▄п╥я▐ п╬я┌п╬п╠я─п╟п╥п╦я┌я▄"
 
 #~ msgid ""
 #~ "No CHM help for '%s' in package '%s' is available:\n"
 #~ "the CHM file for the package is missing"
 #~ msgstr ""
-#~ "CHM-помощь по '%s' из пакета '%s' недоступна:\n"
-#~ "CHM-файл пакета не найден"
+#~ "CHM-п©п╬п╪п╬я┴я▄ п©п╬ '%s' п╦п╥ п©п╟п╨п╣я┌п╟ '%s' п╫п╣п╢п╬я│я┌я┐п©п╫п╟:\n"
+#~ "CHM-я└п╟п╧п╩ п©п╟п╨п╣я┌п╟ п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 #~ msgid "problems running R CMD Rdconv"
-#~ msgstr "проблемы с запуском R CMD Rdconv"
+#~ msgstr "п©я─п╬п╠п╩п╣п╪я▀ я│ п╥п╟п©я┐я│п╨п╬п╪ R CMD Rdconv"
 
 #~ msgid "'latexcmd' is empty"
-#~ msgstr "опция 'latexcmd' пуста"
+#~ msgstr "п╬п©я├п╦я▐ 'latexcmd' п©я┐я│я┌п╟"
 
 #~ msgid "Changing the default browser (as specified by the 'browser' option) to the given browser so that it gets used for all future help requests."
-#~ msgstr "Изменяю броузер по умолчанию (который указан в опции 'browser') на заданный броузер, что отразится на всех следующих запросах помощи."
+#~ msgstr "п≤п╥п╪п╣п╫я▐я▌ п╠я─п╬я┐п╥п╣я─ п©п╬ я┐п╪п╬п╩я┤п╟п╫п╦я▌ (п╨п╬я┌п╬я─я▀п╧ я┐п╨п╟п╥п╟п╫ п╡ п╬п©я├п╦п╦ 'browser') п╫п╟ п╥п╟п╢п╟п╫п╫я▀п╧ п╠я─п╬я┐п╥п╣я─, я┤я┌п╬ п╬я┌я─п╟п╥п╦я┌я│я▐ п╫п╟ п╡я│п╣я┘ я│п╩п╣п╢я┐я▌я┴п╦я┘ п╥п╟п©я─п╬я│п╟я┘ п©п╬п╪п╬я┴п╦."
 
 #~ msgid "Making links in per-session dir ..."
-#~ msgstr "Делаю ссылки в папке сессии..."
+#~ msgstr "п■п╣п╩п╟я▌ я│я│я▀п╩п╨п╦ п╡ п©п╟п©п╨п╣ я│п╣я│я│п╦п╦..."
 
 #~ msgid "cannot create HTML search index"
-#~ msgstr "не могу создать HTML-индекс для поиска"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ HTML-п╦п╫п╢п╣п╨я│ п╢п╩я▐ п©п╬п╦я│п╨п╟"
 
 #~ msgid "unable to find the HTML help"
-#~ msgstr "не могу найти HTML-помощь"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╫п╟п╧я┌п╦ HTML-п©п╬п╪п╬я┴я▄"
 
 #~ msgid "updating HTML package listing"
-#~ msgstr "обновляю HTML-список пакетов"
+#~ msgstr "п╬п╠п╫п╬п╡п╩я▐я▌ HTML-я│п©п╦я│п╬п╨ п©п╟п╨п╣я┌п╬п╡"
 
 #~ msgid "fixing URLs in non-standard libraries"
-#~ msgstr "исправляю URL'ы в нестандартных библиотеках"
+#~ msgstr "п╦я│п©я─п╟п╡п╩я▐я▌ URL'я▀ п╡ п╫п╣я│я┌п╟п╫п╢п╟я─я┌п╫я▀я┘ п╠п╦п╠п╩п╦п╬я┌п╣п╨п╟я┘"
 
 #~ msgid "cannot update '%s'"
-#~ msgstr "не могу обновить '%s'"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╬п╠п╫п╬п╡п╦я┌я▄ '%s'"
 
 #~ msgid "Found invalid multi-byte character data."
-#~ msgstr "Найдены неправильные многобайтные текстовые данные."
+#~ msgstr "п²п╟п╧п╢п╣п╫я▀ п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╪п╫п╬пЁп╬п╠п╟п╧я┌п╫я▀п╣ я┌п╣п╨я│я┌п╬п╡я▀п╣ п╢п╟п╫п╫я▀п╣."
 
 #~ msgid "Cannot re-encode because 'iconv' is not available."
-#~ msgstr "Не могу перекодировать, потому что 'iconv' недоступен."
+#~ msgstr "п²п╣ п╪п╬пЁя┐ п©п╣я─п╣п╨п╬п╢п╦я─п╬п╡п╟я┌я▄, п©п╬я┌п╬п╪я┐ я┤я┌п╬ 'iconv' п╫п╣п╢п╬я│я┌я┐п©п╣п╫."
 
 #~ msgid "Try running R in a single-byte locale."
-#~ msgstr "Попробуйте запустить R на однобайтной локали."
+#~ msgstr "п÷п╬п©я─п╬п╠я┐п╧я┌п╣ п╥п╟п©я┐я│я┌п╦я┌я▄ R п╫п╟ п╬п╢п╫п╬п╠п╟п╧я┌п╫п╬п╧ п╩п╬п╨п╟п╩п╦."
 
 #~ msgid "bundle '%s' is incompletely installed"
-#~ msgstr "связка пакетов '%s' установлена не полностью"
+#~ msgstr "я│п╡я▐п╥п╨п╟ п©п╟п╨п╣я┌п╬п╡ '%s' я┐я│я┌п╟п╫п╬п╡п╩п╣п╫п╟ п╫п╣ п©п╬п╩п╫п╬я│я┌я▄я▌"
 
 #~ msgid "bundle '%s' has extra contents %s"
-#~ msgstr "связка пакетов '%s' имеет дополнительное содержание %s"
+#~ msgstr "я│п╡я▐п╥п╨п╟ п©п╟п╨п╣я┌п╬п╡ '%s' п╦п╪п╣п╣я┌ п╢п╬п©п╬п╩п╫п╦я┌п╣п╩я▄п╫п╬п╣ я│п╬п╢п╣я─п╤п╟п╫п╦п╣ %s"
 
 #~ msgid "this function is intended to work with the Aqua GUI"
-#~ msgstr "эта функция предназначена для работы с Aqua GUI"
+#~ msgstr "я█я┌п╟ я└я┐п╫п╨я├п╦я▐ п©я─п╣п╢п╫п╟п╥п╫п╟я┤п╣п╫п╟ п╢п╩я▐ я─п╟п╠п╬я┌я▀ я│ Aqua GUI"
 
 #~ msgid "Maintainer:"
-#~ msgstr "Поддержка:"
+#~ msgstr "п÷п╬п╢п╢п╣я─п╤п╨п╟:"
 
 #~ msgid "Index:"
-#~ msgstr "Индекс:"
+#~ msgstr "п≤п╫п╢п╣п╨я│:"
 
 #~ msgid "Further information is available in the following vignettes:"
-#~ msgstr "Остальная информация доступна в следующих миниатюрах:"
+#~ msgstr "п·я│я┌п╟п╩я▄п╫п╟я▐ п╦п╫я└п╬я─п╪п╟я├п╦я▐ п╢п╬я│я┌я┐п©п╫п╟ п╡ я│п╩п╣п╢я┐я▌я┴п╦я┘ п╪п╦п╫п╦п╟я┌я▌я─п╟я┘:"
 
 #~ msgid "package title"
-#~ msgstr "заголовок пакета"
+#~ msgstr "п╥п╟пЁп╬п╩п╬п╡п╬п╨ п©п╟п╨п╣я┌п╟"
 
 #~ msgid "A concise (1-5 lines) description of the package"
-#~ msgstr "Краткое содержание (1-5 строк) описания пакета"
+#~ msgstr "п я─п╟я┌п╨п╬п╣ я│п╬п╢п╣я─п╤п╟п╫п╦п╣ (1-5 я│я┌я─п╬п╨) п╬п©п╦я│п╟п╫п╦я▐ п©п╟п╨п╣я┌п╟"
 
 #~ msgid "An overview of how to use the package, including the most important functions"
-#~ msgstr "Обзор того, как использовать пакет, включая наиболее важные функции"
+#~ msgstr "п·п╠п╥п╬я─ я┌п╬пЁп╬, п╨п╟п╨ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ п©п╟п╨п╣я┌, п╡п╨п╩я▌я┤п╟я▐ п╫п╟п╦п╠п╬п╩п╣п╣ п╡п╟п╤п╫я▀п╣ я└я┐п╫п╨я├п╦п╦"
 
 #~ msgid "The author and/or maintainer of the package"
-#~ msgstr "Автор и/или поддерживающий пакет"
+#~ msgstr "п░п╡я┌п╬я─ п╦/п╦п╩п╦ п©п╬п╢п╢п╣я─п╤п╦п╡п╟я▌я┴п╦п╧ п©п╟п╨п╣я┌"
 
 #~ msgid "Literature or other references for background information"
-#~ msgstr "Литература или другие ссылки на дополнительную информацию"
+#~ msgstr "п⌡п╦я┌п╣я─п╟я┌я┐я─п╟ п╦п╩п╦ п╢я─я┐пЁп╦п╣ я│я│я▀п╩п╨п╦ п╫п╟ п╢п╬п©п╬п╩п╫п╦я┌п╣п╩я▄п╫я┐я▌ п╦п╫я└п╬я─п╪п╟я├п╦я▌"
 
 #~ msgid "Optional links to other man pages, e.g."
-#~ msgstr "Необязательные ссылки на другие страницы руководства, например"
+#~ msgstr "п²п╣п╬п╠я▐п╥п╟я┌п╣п╩я▄п╫я▀п╣ я│я│я▀п╩п╨п╦ п╫п╟ п╢я─я┐пЁп╦п╣ я│я┌я─п╟п╫п╦я├я▀ я─я┐п╨п╬п╡п╬п╢я│я┌п╡п╟, п╫п╟п©я─п╦п╪п╣я─"
 
 #~ msgid "simple examples of the most important functions"
-#~ msgstr "простые примеры для наиболее важных функций"
+#~ msgstr "п©я─п╬я│я┌я▀п╣ п©я─п╦п╪п╣я─я▀ п╢п╩я▐ п╫п╟п╦п╠п╬п╩п╣п╣ п╡п╟п╤п╫я▀я┘ я└я┐п╫п╨я├п╦п╧"
 
 #~ msgid "Optionally other standard keywords, one per line, from file KEYWORDS in the R documentation directory"
-#~ msgstr "Необязательно: другие стандартные ключевые слова, по одному на строку, из файла KEYWORDS в папке с документацией по R"
+#~ msgstr "п²п╣п╬п╠я▐п╥п╟я┌п╣п╩я▄п╫п╬: п╢я─я┐пЁп╦п╣ я│я┌п╟п╫п╢п╟я─я┌п╫я▀п╣ п╨п╩я▌я┤п╣п╡я▀п╣ я│п╩п╬п╡п╟, п©п╬ п╬п╢п╫п╬п╪я┐ п╫п╟ я│я┌я─п╬п╨я┐, п╦п╥ я└п╟п╧п╩п╟ KEYWORDS п╡ п©п╟п©п╨п╣ я│ п╢п╬п╨я┐п╪п╣п╫я┌п╟я├п╦п╣п╧ п©п╬ R"
 
 #~ msgid "cannot update HTML search index"
-#~ msgstr "не могу обновить HTML-индекс поиска"
+#~ msgstr "п╫п╣ п╪п╬пЁя┐ п╬п╠п╫п╬п╡п╦я┌я▄ HTML-п╦п╫п╢п╣п╨я│ п©п╬п╦я│п╨п╟"
 
 #~ msgid "'format' must be \"normal\" or \"short\". Using \"normal\""
-#~ msgstr "'format' должен быть \"normal\" или \"short\". Использую \"normal\""
+#~ msgstr "'format' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ \"normal\" п╦п╩п╦ \"short\". п≤я│п©п╬п╩я▄п╥я┐я▌ \"normal\""
 
 #~ msgid "wrong 'sortby' specified. Using sortby=\"score\""
-#~ msgstr "Указан неправильный 'sortby'. Использую sortby=\"score\""
+#~ msgstr "пёп╨п╟п╥п╟п╫ п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'sortby'. п≤я│п©п╬п╩я▄п╥я┐я▌ sortby=\"score\""
 
 #~ msgid ""
 #~ "wrong restriction specified.\n"
 #~ "Using '%s'"
 #~ msgstr ""
-#~ "Указано неправильное ограничение.\n"
-#~ "Использую '%s'"
+#~ "пёп╨п╟п╥п╟п╫п╬ п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╬пЁя─п╟п╫п╦я┤п╣п╫п╦п╣.\n"
+#~ "п≤я│п©п╬п╩я▄п╥я┐я▌ '%s'"
 
 #~ msgid "Unable to create temporary directory '%s'"
-#~ msgstr "Не могу создать временную папку '%s'"
+#~ msgstr "п²п╣ п╪п╬пЁя┐ я│п╬п╥п╢п╟я┌я▄ п╡я─п╣п╪п╣п╫п╫я┐я▌ п©п╟п©п╨я┐ '%s'"
 
 #~ msgid "dependency '%s' is not available"
 #~ msgid_plural "dependencies '%s' are not available"
-#~ msgstr[0] "зависимость '%s' недоступна"
-#~ msgstr[1] "зависимости '%s' недоступны"
-#~ msgstr[2] "зависимости '%s' недоступны"
+#~ msgstr[0] "п╥п╟п╡п╦я│п╦п╪п╬я│я┌я▄ '%s' п╫п╣п╢п╬я│я┌я┐п©п╫п╟"
+#~ msgstr[1] "п╥п╟п╡п╦я│п╦п╪п╬я│я┌п╦ '%s' п╫п╣п╢п╬я│я┌я┐п©п╫я▀"
+#~ msgstr[2] "п╥п╟п╡п╦я│п╦п╪п╬я│я┌п╦ '%s' п╫п╣п╢п╬я│я┌я┐п©п╫я▀"

@@ -1,5 +1,5 @@
 # Russian translations for R
-# Русский перевод для R
+# п═я┐я│я│п╨п╦п╧ п©п╣я─п╣п╡п╬п╢ п╢п╩я▐ R
 #
 # Copyright (C) 2008 The R Foundation
 # This file is distributed under the same license as the R package.
@@ -15,184 +15,184 @@ msgstr ""
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=KOI8-R\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Generator: Poedit 3.2.2\n"
 
 msgid "invalid 'filename'"
-msgstr "неправильное 'filename'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ 'filename'"
 
 msgid "svg: Cairo-based devices are not available for this platform"
-msgstr "svg: устройства, основанные на Cairo, недоступны на этой платформе"
+msgstr "svg: я┐я│я┌я─п╬п╧я│я┌п╡п╟, п╬я│п╫п╬п╡п╟п╫п╫я▀п╣ п╫п╟ Cairo, п╫п╣п╢п╬я│я┌я┐п©п╫я▀ п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣"
 
 msgid "cairo_pdf: Cairo-based devices are not available for this platform"
-msgstr "cairo_pdf: устройства, основанные на Cairo, недоступны на этой платформе"
+msgstr "cairo_pdf: я┐я│я┌я─п╬п╧я│я┌п╡п╟, п╬я│п╫п╬п╡п╟п╫п╫я▀п╣ п╫п╟ Cairo, п╫п╣п╢п╬я│я┌я┐п©п╫я▀ п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣"
 
 msgid "cairo_ps: Cairo-based devices are not available for this platform"
-msgstr "cairo_ps: устройства, основанные на Cairo, недоступны на этой платформе"
+msgstr "cairo_ps: я┐я│я┌я─п╬п╧я│я┌п╡п╟, п╬я│п╫п╬п╡п╟п╫п╫я▀п╣ п╫п╟ Cairo, п╫п╣п╢п╬я│я┌я┐п©п╫я▀ п╫п╟ я█я┌п╬п╧ п©п╩п╟я┌я└п╬я─п╪п╣"
 
 msgid "'coef' must not be negative"
-msgstr "'coef'  не должен быть отрицательным"
+msgstr "'coef'  п╫п╣ п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬я┌я─п╦я├п╟я┌п╣п╩я▄п╫я▀п╪"
 
 msgid "no 'z' matrix specified"
-msgstr "не указана 'z'-матрица"
+msgstr "п╫п╣ я┐п╨п╟п╥п╟п╫п╟ 'z'-п╪п╟я┌я─п╦я├п╟"
 
 msgid "increasing 'x' and 'y' values expected"
-msgstr "ожидается увеличение значений 'x' и 'y'"
+msgstr "п╬п╤п╦п╢п╟п╣я┌я│я▐ я┐п╡п╣п╩п╦я┤п╣п╫п╦п╣ п╥п╫п╟я┤п╣п╫п╦п╧ 'x' п╦ 'y'"
 
 msgid "no proper 'z' matrix specified"
-msgstr "не указана подходящая 'z'-матрица"
+msgstr "п╫п╣ я┐п╨п╟п╥п╟п╫п╟ п©п╬п╢я┘п╬п╢я▐я┴п╟я▐ 'z'-п╪п╟я┌я─п╦я├п╟"
 
 msgid "dimensions of 'x', 'y' and 'z' do not match"
-msgstr "измерения 'x', 'y' and 'z' не соответствуют друг другу"
+msgstr "п╦п╥п╪п╣я─п╣п╫п╦я▐ 'x', 'y' and 'z' п╫п╣ я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐я▌я┌ п╢я─я┐пЁ п╢я─я┐пЁя┐"
 
 msgid "finite coordinates are needed"
-msgstr "нужны конечные координаты"
+msgstr "п╫я┐п╤п╫я▀ п╨п╬п╫п╣я┤п╫я▀п╣ п╨п╬п╬я─п╢п╦п╫п╟я┌я▀"
 
 msgid "'bias' must be positive"
-msgstr "'bias' должен быть положительным"
+msgstr "'bias' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫я▀п╪"
 
 msgid "'alpha' must be false if 'space' is specified"
-msgstr "'alpha' должно быть false если указано 'space'"
+msgstr "'alpha' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ false п╣я│п╩п╦ я┐п╨п╟п╥п╟п╫п╬ 'space'"
 
 msgid "at least 3 columns needed"
-msgstr "нужны по крайней мере 3 колонки"
+msgstr "п╫я┐п╤п╫я▀ п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ 3 п╨п╬п╩п╬п╫п╨п╦"
 
 msgid "rgb matrix must be numeric"
-msgstr "rgb-матрица должна быть числовой"
+msgstr "rgb-п╪п╟я┌я─п╦я├п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡п╬п╧"
 
 msgid "rgb matrix must have 3 rows"
-msgstr "у rgb-матрицы должно быть 3 строки"
+msgstr "я┐ rgb-п╪п╟я┌я─п╦я├я▀ п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ 3 я│я┌я─п╬п╨п╦"
 
 msgid "rgb values must be in [0, maxColorValue]"
-msgstr "rgb-значения должны быть в пределах [0, maxColorValue]"
+msgstr "rgb-п╥п╫п╟я┤п╣п╫п╦я▐ п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╡ п©я─п╣п╢п╣п╩п╟я┘ [0, maxColorValue]"
 
 msgid "'start' and 'end' must be distinct and in [0, 1]."
-msgstr "'start' и 'end' должны быть различными и в пределах [0, 1]."
+msgstr "'start' п╦ 'end' п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ я─п╟п╥п╩п╦я┤п╫я▀п╪п╦ п╦ п╡ п©я─п╣п╢п╣п╩п╟я┘ [0, 1]."
 
 msgid "'palette' does not match any given palette"
-msgstr "'palette' не соответствует ни одной из имеющихся палитр"
+msgstr "'palette' п╫п╣ я│п╬п╬я┌п╡п╣я┌я│я┌п╡я┐п╣я┌ п╫п╦ п╬п╢п╫п╬п╧ п╦п╥ п╦п╪п╣я▌я┴п╦я┘я│я▐ п©п╟п╩п╦я┌я─"
 
 msgid "'palette' is ambiguous"
-msgstr "непонятная 'palette'"
+msgstr "п╫п╣п©п╬п╫я▐я┌п╫п╟я▐ 'palette'"
 
 msgid "'n' set to %s, the maximum available for %s palette"
-msgstr "'n' равна %s, это максимум, доступный для палитры %s"
+msgstr "'n' я─п╟п╡п╫п╟ %s, я█я┌п╬ п╪п╟п╨я│п╦п╪я┐п╪, п╢п╬я│я┌я┐п©п╫я▀п╧ п╢п╩я▐ п©п╟п╩п╦я┌я─я▀ %s"
 
 msgid "'gamma' must be a scalar or 'sRGB'"
-msgstr "'gamma' должна быть скаляром или 'sRGB'"
+msgstr "'gamma' п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я│п╨п╟п╩я▐я─п╬п╪ п╦п╩п╦ 'sRGB'"
 
 msgid "Color space converter: %s"
-msgstr "Конвертер цветового пространства: %s"
+msgstr "п п╬п╫п╡п╣я─я┌п╣я─ я├п╡п╣я┌п╬п╡п╬пЁп╬ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╟: %s"
 
 msgid "Reference white: %s"
-msgstr "Стандартный белый: %s"
+msgstr "п║я┌п╟п╫п╢п╟я─я┌п╫я▀п╧ п╠п╣п╩я▀п╧: %s"
 
 msgid "display gamma = %s"
-msgstr "отразить гамму = %s"
+msgstr "п╬я┌я─п╟п╥п╦я┌я▄ пЁп╟п╪п╪я┐ = %s"
 
 msgid "'from' must be a \"colorConverter\" object or a string"
-msgstr "'from' должен быть объектом \"colorConverter\" или строкой"
+msgstr "'from' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╠я┼п╣п╨я┌п╬п╪ \"colorConverter\" п╦п╩п╦ я│я┌я─п╬п╨п╬п╧"
 
 msgid "'to' must be a \"colorConverter\" object or a string"
-msgstr "'to' должен быть объектом \"colorConverter\" или строкой"
+msgstr "'to' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п╠я┼п╣п╨я┌п╬п╪ \"colorConverter\" п╦п╩п╦ я│я┌я─п╬п╨п╬п╧"
 
 msgid "'from.ref.white' disagrees with definition of %s"
-msgstr "'from.ref.white' не согласуется с определением %s"
+msgstr "'from.ref.white' п╫п╣ я│п╬пЁп╩п╟я│я┐п╣я┌я│я▐ я│ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╣п╪ %s"
 
 msgid "'to.ref.white' disagrees with definition of %s"
-msgstr "'to.ref.white' не согласуется с определением %s"
+msgstr "'to.ref.white' п╫п╣ я│п╬пЁп╩п╟я│я┐п╣я┌я│я▐ я│ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╣п╪ %s"
 
 msgid "color spaces use different reference whites"
-msgstr "цветовые пространства используют разные стандарты белого"
+msgstr "я├п╡п╣я┌п╬п╡я▀п╣ п©я─п╬я│я┌я─п╟п╫я│я┌п╡п╟ п╦я│п©п╬п╩я▄п╥я┐я▌я┌ я─п╟п╥п╫я▀п╣ я│я┌п╟п╫п╢п╟я─я┌я▀ п╠п╣п╩п╬пЁп╬"
 
 msgid "'name' must be a character vector"
-msgstr "'name' должен быть непустой текстовой строкой"
+msgstr "'name' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌п╬п╧ я┌п╣п╨я│я┌п╬п╡п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 msgid "cannot shut down device 1 (the null device)"
-msgstr "не могу отключить устройство 1 (null-устройство)"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╬я┌п╨п╩я▌я┤п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ 1 (null-я┐я│я┌я─п╬п╧я│я┌п╡п╬)"
 
 msgid "cannot supply 'which' and 'device' at the same time"
-msgstr "не могу использовать 'which' и 'устройство' одновременно"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╦я│п©п╬п╩я▄п╥п╬п╡п╟я┌я▄ 'which' п╦ 'я┐я│я┌я─п╬п╧я│я┌п╡п╬' п╬п╢п╫п╬п╡я─п╣п╪п╣п╫п╫п╬"
 
 msgid "cannot copy from the null device"
-msgstr "не могу копировать с null-устройства"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╨п╬п©п╦я─п╬п╡п╟я┌я▄ я│ null-я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 msgid "cannot copy to the null device"
-msgstr "не могу копировать на null-устройство"
+msgstr "п╫п╣ п╪п╬пЁя┐ п╨п╬п©п╦я─п╬п╡п╟я┌я▄ п╫п╟ null-я┐я│я┌я─п╬п╧я│я┌п╡п╬"
 
 msgid "cannot copy device to itself"
-msgstr "не могу скопировать устройство в само себя"
+msgstr "п╫п╣ п╪п╬пЁя┐ я│п╨п╬п©п╦я─п╬п╡п╟я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╬ п╡ я│п╟п╪п╬ я│п╣п╠я▐"
 
 msgid "'device' should be a function"
-msgstr "'устройство' должно быть функцией"
+msgstr "'я┐я│я┌я─п╬п╧я│я┌п╡п╬' п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ я└я┐п╫п╨я├п╦п╣п╧"
 
 msgid "no device to print from"
-msgstr "нет устройства, с которого печатать"
+msgstr "п╫п╣я┌ я┐я│я┌я─п╬п╧я│я┌п╡п╟, я│ п╨п╬я┌п╬я─п╬пЁп╬ п©п╣я┤п╟я┌п╟я┌я▄"
 
 msgid "can only print from a screen device"
-msgstr "могу печатать только с экранного устройства"
+msgstr "п╪п╬пЁя┐ п©п╣я┤п╟я┌п╟я┌я▄ я┌п╬п╩я▄п╨п╬ я│ я█п╨я─п╟п╫п╫п╬пЁп╬ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 msgid "need to specify one of 'width' and 'height'"
-msgstr "надо указать либо 'width', либо 'height'"
+msgstr "п╫п╟п╢п╬ я┐п╨п╟п╥п╟я┌я▄ п╩п╦п╠п╬ 'width', п╩п╦п╠п╬ 'height'"
 
 msgid "dev.control() called without an open graphics device"
-msgstr "dev.control() вызван без открытия графического устройства"
+msgstr "dev.control() п╡я▀п╥п╡п╟п╫ п╠п╣п╥ п╬я┌п╨я─я▀я┌п╦я▐ пЁя─п╟я└п╦я┤п╣я│п╨п╬пЁп╬ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 msgid "argument is missing with no default"
-msgstr "аргумент пропущен, умолчания нет"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ п©я─п╬п©я┐я┴п╣п╫, я┐п╪п╬п╩я┤п╟п╫п╦я▐ п╫п╣я┌"
 
 msgid "dev.displaylist() called without an open graphics device"
-msgstr "dev.displaylist() вызван без открытия графического устройства"
+msgstr "dev.displaylist() п╡я▀п╥п╡п╟п╫ п╠п╣п╥ п╬я┌п╨я─я▀я┌п╦я▐ пЁя─п╟я└п╦я┤п╣я│п╨п╬пЁп╬ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 msgid "invalid setting for 'getOption(\"device\")'"
-msgstr "неправильный установки для 'getOption(\"device\")'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┐я│я┌п╟п╫п╬п╡п╨п╦ п╢п╩я▐ 'getOption(\"device\")'"
 
 msgid "device '%s' not found"
-msgstr "устройство '%s' не найдено"
+msgstr "я┐я│я┌я─п╬п╧я│я┌п╡п╬ '%s' п╫п╣ п╫п╟п╧п╢п╣п╫п╬"
 
 msgid "no suitable unused file name for pdf()"
-msgstr "для pdf() не нашлось подходящего неиспользованного имени файла"
+msgstr "п╢п╩я▐ pdf() п╫п╣ п╫п╟я┬п╩п╬я│я▄ п©п╬п╢я┘п╬п╢я▐я┴п╣пЁп╬ п╫п╣п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╫п╬пЁп╬ п╦п╪п╣п╫п╦ я└п╟п╧п╩п╟"
 
 msgid "dev.new(): using pdf(file=\"%s\")"
-msgstr "dev.new(): использую pdf(file=\"%s\")"
+msgstr "dev.new(): п╦я│п©п╬п╩я▄п╥я┐я▌ pdf(file=\"%s\")"
 
 msgid "no suitable unused file name for postscript()"
-msgstr "для postscript() не нашлось подходящего неиспользованного имени файла"
+msgstr "п╢п╩я▐ postscript() п╫п╣ п╫п╟я┬п╩п╬я│я▄ п©п╬п╢я┘п╬п╢я▐я┴п╣пЁп╬ п╫п╣п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╫п╬пЁп╬ п╦п╪п╣п╫п╦ я└п╟п╧п╩п╟"
 
 msgid "dev.new(): using postscript(file=\"%s\")"
-msgstr "dev.new(): использую postscript(file=\"%s\")"
+msgstr "dev.new(): п╦я│п©п╬п╩я▄п╥я┐я▌ postscript(file=\"%s\")"
 
 msgid "Invalid capabilities - alert the device maintainer"
-msgstr "Некорректные capabilities - пожалуйста, сообщите сопровождающему устройства"
+msgstr "п²п╣п╨п╬я─я─п╣п╨я┌п╫я▀п╣ capabilities - п©п╬п╤п╟п╩я┐п╧я│я┌п╟, я│п╬п╬п╠я┴п╦я┌п╣ я│п╬п©я─п╬п╡п╬п╤п╢п╟я▌я┴п╣п╪я┐ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 msgid "Invalid span weight"
-msgstr "Неправильный вес шрифта"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╡п╣я│ я┬я─п╦я└я┌п╟"
 
 msgid "length of arguments must match (and be greater than 0)"
-msgstr "длины аргументов должны совпадать (и быть больше 0)"
+msgstr "п╢п╩п╦п╫я▀ п╟я─пЁя┐п╪п╣п╫я┌п╬п╡ п╢п╬п╩п╤п╫я▀ я│п╬п╡п©п╟п╢п╟я┌я▄ (п╦ п╠я▀я┌я▄ п╠п╬п╩я▄я┬п╣ 0)"
 
 msgid "Invalid glyph width(s)"
-msgstr "Некорректные ширины глифов"
+msgstr "п²п╣п╨п╬я─я─п╣п╨я┌п╫я▀п╣ я┬п╦я─п╦п╫я▀ пЁп╩п╦я└п╬п╡"
 
 msgid "Invalid glyph width"
-msgstr "Некорректная ширина глифа"
+msgstr "п²п╣п╨п╬я─я─п╣п╨я┌п╫п╟я▐ я┬п╦я─п╦п╫п╟ пЁп╩п╦я└п╟"
 
 msgid "Unknown width; using left anchor"
-msgstr "Неизвестная ширина; использую левую границу"
+msgstr "п²п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ я┬п╦я─п╦п╫п╟; п╦я│п©п╬п╩я▄п╥я┐я▌ п╩п╣п╡я┐я▌ пЁя─п╟п╫п╦я├я┐"
 
 msgid "Invalid glyph height(s)"
-msgstr "Некорректная(ые) высота(ы) глифа(ов)"
+msgstr "п²п╣п╨п╬я─я─п╣п╨я┌п╫п╟я▐(я▀п╣) п╡я▀я│п╬я┌п╟(я▀) пЁп╩п╦я└п╟(п╬п╡)"
 
 msgid "Invalid glyph height"
-msgstr "Некорректная высота глифа"
+msgstr "п²п╣п╨п╬я─я─п╣п╨я┌п╫п╟я▐ п╡я▀я│п╬я┌п╟ пЁп╩п╦я└п╟"
 
 msgid "Unknown height; using bottom anchor"
-msgstr "Неизвестная высота; использую нижнюю границу"
+msgstr "п²п╣п╦п╥п╡п╣я│я┌п╫п╟я▐ п╡я▀я│п╬я┌п╟; п╦я│п©п╬п╩я▄п╥я┐я▌ п╫п╦п╤п╫я▌я▌ пЁя─п╟п╫п╦я├я┐"
 
 msgid "Invalid glyph anchor"
-msgstr "Некорректный якорь глифа"
+msgstr "п²п╣п╨п╬я─я─п╣п╨я┌п╫я▀п╧ я▐п╨п╬я─я▄ пЁп╩п╦я└п╟"
 
 msgid "Registered axis names must be lower case"
 msgstr ""
@@ -202,404 +202,404 @@ msgstr ""
 
 #, fuzzy
 msgid "Axis value(s) out of range"
-msgstr "индекс вне пределов"
+msgstr "п╦п╫п╢п╣п╨я│ п╡п╫п╣ п©я─п╣п╢п╣п╩п╬п╡"
 
 #, fuzzy
 msgid "No axes specified"
-msgstr "не указана 'z'-матрица"
+msgstr "п╫п╣ я┐п╨п╟п╥п╟п╫п╟ 'z'-п╪п╟я┌я─п╦я├п╟"
 
 msgid "Axis names must be 4 ASCII letters long"
 msgstr ""
 
 #, fuzzy
 msgid "Axis values must be numeric"
-msgstr "rgb-матрица должна быть числовой"
+msgstr "rgb-п╪п╟я┌я─п╦я├п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡п╬п╧"
 
 msgid "Font file longer than 500 will be truncated"
-msgstr "Путь к файлу шрифта длиннее 500 байт будет усечён"
+msgstr "п÷я┐я┌я▄ п╨ я└п╟п╧п╩я┐ я┬я─п╦я└я┌п╟ п╢п╩п╦п╫п╫п╣п╣ 500 п╠п╟п╧я┌ п╠я┐п╢п╣я┌ я┐я│п╣я┤я▒п╫"
 
 msgid "Font family longer than 200 will be truncated"
-msgstr "Название шрифта длиннее 200 байт будет усечено"
+msgstr "п²п╟п╥п╡п╟п╫п╦п╣ я┬я─п╦я└я┌п╟ п╢п╩п╦п╫п╫п╣п╣ 200 п╠п╟п╧я┌ п╠я┐п╢п╣я┌ я┐я│п╣я┤п╣п╫п╬"
 
 msgid "PostScript font name longer than 200 will be truncated"
-msgstr "PostScript-название шрифта длиннее 200 байт будет усечено"
+msgstr "PostScript-п╫п╟п╥п╡п╟п╫п╦п╣ я┬я─п╦я└я┌п╟ п╢п╩п╦п╫п╫п╣п╣ 200 п╠п╟п╧я┌ п╠я┐п╢п╣я┌ я┐я│п╣я┤п╣п╫п╬"
 
 msgid "Font information is inconsistent"
-msgstr "Неконсистентная информация о шрифте"
+msgstr "п²п╣п╨п╬п╫я│п╦я│я┌п╣п╫я┌п╫п╟я▐ п╦п╫я└п╬я─п╪п╟я├п╦я▐ п╬ я┬я─п╦я└я┌п╣"
 
 msgid "List must include at least one font"
-msgstr "В списке должен быть хотя бы один шрифт"
+msgstr "п▓ я│п©п╦я│п╨п╣ п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┘п╬я┌я▐ п╠я▀ п╬п╢п╦п╫ я┬я─п╦я└я┌"
 
 msgid "Invalid glyph font"
-msgstr "Неправильный объект шрифта"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╬п╠я┼п╣п╨я┌ я┬я─п╦я└я┌п╟"
 
 msgid "Invalid font list"
-msgstr "Неправильный список шрифтов"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я│п©п╦я│п╬п╨ я┬я─п╦я└я┌п╬п╡"
 
 msgid "Unknown font"
-msgstr "Неизвестный шрифт"
+msgstr "п²п╣п╦п╥п╡п╣я│я┌п╫я▀п╧ я┬я─п╦я└я┌"
 
 msgid "There must be anchors named \"left\" and \"bottom\""
-msgstr "Должны быть якори с именами \"left\" и \"bottom\""
+msgstr "п■п╬п╩п╤п╫я▀ п╠я▀я┌я▄ я▐п╨п╬я─п╦ я│ п╦п╪п╣п╫п╟п╪п╦ \"left\" п╦ \"bottom\""
 
 msgid "Invalid glyph info"
-msgstr "Некорректная информация о глифе"
+msgstr "п²п╣п╨п╬я─я─п╣п╨я┌п╫п╟я▐ п╦п╫я└п╬я─п╪п╟я├п╦я▐ п╬ пЁп╩п╦я└п╣"
 
 msgid "'%s' was removed in R 4.5.0."
 msgstr ""
 
 msgid "Invalid compositing operator"
-msgstr "Неправильный оператор композиции"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╬п©п╣я─п╟я┌п╬я─ п╨п╬п╪п©п╬п╥п╦я├п╦п╦"
 
 msgid "wrong 'type'; should never happen, please report!"
-msgstr "неправильный 'type'; так быть не должно, сообщите об ошибке!"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'type'; я┌п╟п╨ п╠я▀я┌я▄ п╫п╣ п╢п╬п╩п╤п╫п╬, я│п╬п╬п╠я┴п╦я┌п╣ п╬п╠ п╬я┬п╦п╠п╨п╣!"
 
 msgid "Invalid mask type"
-msgstr "Неправильный тип маски"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© п╪п╟я│п╨п╦"
 
 msgid "Invalid fill rule"
-msgstr "Неправильное правило заполнения"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п©я─п╟п╡п╦п╩п╬ п╥п╟п©п╬п╩п╫п╣п╫п╦я▐"
 
 msgid "Invalid pattern type"
-msgstr "Неправильный тип паттерна"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© п©п╟я┌я┌п╣я─п╫п╟"
 
 msgid "Invalid 'extend' value"
-msgstr "Неправильное значение 'extend'"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'extend'"
 
 msgid "'%s' is deprecated."
-msgstr "'%s' больше не рекомендуется к использованию."
+msgstr "'%s' п╠п╬п╩я▄я┬п╣ п╫п╣ я─п╣п╨п╬п╪п╣п╫п╢я┐п╣я┌я│я▐ п╨ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╦я▌."
 
 msgid "invalid arguments in '%s' (need named args)"
-msgstr "неправильные аргументы в '%s' (нужны именованные аргументы)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╡ '%s' (п╫я┐п╤п╫я▀ п╦п╪п╣п╫п╬п╡п╟п╫п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀)"
 
 msgid "'name.opt' must be character, name of an existing list"
-msgstr "'name.opt' должен быть символом, именем существующего списка"
+msgstr "'name.opt' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я│п╦п╪п╡п╬п╩п╬п╪, п╦п╪п╣п╫п╣п╪ я│я┐я┴п╣я│я┌п╡я┐я▌я┴п╣пЁп╬ я│п©п╦я│п╨п╟"
 
 msgid "cannot reset non-existent '%s'"
-msgstr "не могу перегрузить несуществующий '%s'"
+msgstr "п╫п╣ п╪п╬пЁя┐ п©п╣я─п╣пЁя─я┐п╥п╦я┌я▄ п╫п╣я│я┐я┴п╣я│я┌п╡я┐я▌я┴п╦п╧ '%s'"
 
 msgid "invalid options in '%s'"
-msgstr "неправильные опции в '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╬п©я├п╦п╦ п╡ '%s'"
 
 msgid "NOT changing %s"
-msgstr "НЕ изменяется %s"
+msgstr "п²п∙ п╦п╥п╪п╣п╫я▐п╣я┌я│я▐ %s"
 
 msgid "argument 'append' is for back-compatibility and will be ignored"
-msgstr "аргумент 'append' предназначен для обратной совместимости и будет пропущен"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'append' п©я─п╣п╢п╫п╟п╥п╫п╟я┤п╣п╫ п╢п╩я▐ п╬п╠я─п╟я┌п╫п╬п╧ я│п╬п╡п╪п╣я│я┌п╦п╪п╬я│я┌п╦ п╦ п╠я┐п╢п╣я┌ п©я─п╬п©я┐я┴п╣п╫"
 
 msgid "unknown family '%s'"
-msgstr "неизвестное семейство '%s'"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫п╬п╣ я│п╣п╪п╣п╧я│я┌п╡п╬ '%s'"
 
 msgid "invalid 'family' argument"
-msgstr "неправильный аргумент 'family'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'family'"
 
 msgid "'title' argument \"%s\" contains invalid characters"
-msgstr "аргумент 'title' \"%s\" содержит неправильные символы"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ 'title' \"%s\" я│п╬п╢п╣я─п╤п╦я┌ п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ я│п╦п╪п╡п╬п╩я▀"
 
 msgid "invalid 'file' argument '%s'"
-msgstr "неправильный аргумент 'file' '%s'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ 'file' '%s'"
 
 msgid "invalid PDF version"
-msgstr "неправильная версия PDF"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╡п╣я─я│п╦я▐ PDF"
 
 msgid "Invalid font type"
-msgstr "Неправильный тип шрифта"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┌п╦п© я┬я─п╦я└я┌п╟"
 
 msgid "invalid family name in font specification"
-msgstr "неправильное имя семейства в определении шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ я│п╣п╪п╣п╧я│я┌п╡п╟ п╡ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╦ я┬я─п╦я└я┌п╟"
 
 msgid "invalid metric information in font specification"
-msgstr "неправильная метрическая информация в определении шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╪п╣я┌я─п╦я┤п╣я│п╨п╟я▐ п╦п╫я└п╬я─п╪п╟я├п╦я▐ п╡ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╦ я┬я─п╦я└я┌п╟"
 
 msgid "invalid encoding in font specification"
-msgstr "неправильная кодировка в определении шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╨п╬п╢п╦я─п╬п╡п╨п╟ п╡ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╦ я┬я─п╦я└я┌п╟"
 
 msgid "Not a CID font"
-msgstr "Не CID-шрифт"
+msgstr "п²п╣ CID-я┬я─п╦я└я┌"
 
 msgid "invalid CMap name in font specification"
-msgstr "неправильное имя CMap в определении шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ CMap п╡ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╦ я┬я─п╦я└я┌п╟"
 
 msgid "invalid 'cmapEncoding' in font specification"
-msgstr "неправильная 'cmapEncoding' в определении шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ 'cmapEncoding' п╡ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╦ я┬я─п╦я└я┌п╟"
 
 msgid "invalid PDF resource in font specification"
-msgstr "неправильный PDF-ресурс в определении шрифта"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ PDF-я─п╣я│я┐я─я│ п╡ п╬п©я─п╣п╢п╣п╩п╣п╫п╦п╦ я┬я─п╦я└я┌п╟"
 
 msgid "Invalid font database name"
-msgstr "Неправильное имя базы данных шрифтов"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ п╠п╟п╥я▀ п╢п╟п╫п╫я▀я┘ я┬я─п╦я└я┌п╬п╡"
 
 msgid "font %s already in use"
-msgstr "шрифт %s уже используется"
+msgstr "я┬я─п╦я└я┌ %s я┐п╤п╣ п╦я│п©п╬п╩я▄п╥я┐п╣я┌я│я▐"
 
 msgid "invalid arguments in '%s' (must be font names)"
-msgstr "неправильные аргументы в '%s' (должны быть имена шрифтов)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╡ '%s' (п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╦п╪п╣п╫п╟ я┬я─п╦я└я┌п╬п╡)"
 
 msgid "unknown font"
-msgstr "неизвестный шрифт"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫я▀п╧ я┬я─п╦я└я┌"
 
 msgid "font encoding mismatch '%s'/'%s'"
-msgstr "несоответствие кодировки шрифта '%s'/'%s'"
+msgstr "п╫п╣я│п╬п╬я┌п╡п╣я┌я│я┌п╡п╦п╣ п╨п╬п╢п╦я─п╬п╡п╨п╦ я┬я─п╦я└я┌п╟ '%s'/'%s'"
 
 msgid "'%s' must be a non-empty character string"
-msgstr "'%s' должен быть непустой символьной строкой"
+msgstr "'%s' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌п╬п╧ я│п╦п╪п╡п╬п╩я▄п╫п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 #, fuzzy
 msgid "Ghostscript was not found"
-msgstr "GhostScript не найден"
+msgstr "GhostScript п╫п╣ п╫п╟п╧п╢п╣п╫"
 
 msgid "invalid output format"
-msgstr "неправильный формат вывода"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я└п╬я─п╪п╟я┌ п╡я▀п╡п╬п╢п╟"
 
 msgid "status %d in running command '%s'"
-msgstr "статус %d выполняющейся команды '%s'"
+msgstr "я│я┌п╟я┌я┐я│ %d п╡я▀п©п╬п╩п╫я▐я▌я┴п╣п╧я│я▐ п╨п╬п╪п╟п╫п╢я▀ '%s'"
 
 msgid "Invalid 'glyphInfo'"
-msgstr "Неправильный 'glyphInfo'"
+msgstr "п²п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'glyphInfo'"
 
 msgid "failed to add more ticks; 'min.n' too large?"
-msgstr "не удалось добавить больше делений; слишком большое 'min.n'?"
+msgstr "п╫п╣ я┐п╢п╟п╩п╬я│я▄ п╢п╬п╠п╟п╡п╦я┌я▄ п╠п╬п╩я▄я┬п╣ п╢п╣п╩п╣п╫п╦п╧; я│п╩п╦я┬п╨п╬п╪ п╠п╬п╩я▄я┬п╬п╣ 'min.n'?"
 
 msgid "a raster matrix must be character, or numeric, or logical"
-msgstr "растровая матрица должна быть символом, числом или логическим выражением"
+msgstr "я─п╟я│я┌я─п╬п╡п╟я▐ п╪п╟я┌я─п╦я├п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я│п╦п╪п╡п╬п╩п╬п╪, я┤п╦я│п╩п╬п╪ п╦п╩п╦ п╩п╬пЁп╦я┤п╣я│п╨п╦п╪ п╡я▀я─п╟п╤п╣п╫п╦п╣п╪"
 
 msgid "a raster array must be numeric"
-msgstr "растровая многомерная матрица должна быть числовой"
+msgstr "я─п╟я│я┌я─п╬п╡п╟я▐ п╪п╫п╬пЁп╬п╪п╣я─п╫п╟я▐ п╪п╟я┌я─п╦я├п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡п╬п╧"
 
 msgid "a raster array must have exactly 3 dimensions"
-msgstr "растровая многомерная матрица должна быть в точности трехмерной"
+msgstr "я─п╟я│я┌я─п╬п╡п╟я▐ п╪п╫п╬пЁп╬п╪п╣я─п╫п╟я▐ п╪п╟я┌я─п╦я├п╟ п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ п╡ я┌п╬я┤п╫п╬я│я┌п╦ я┌я─п╣я┘п╪п╣я─п╫п╬п╧"
 
 msgid "a raster array must have exactly 3 or 4 planes"
-msgstr "растровая многомерная матрица должна иметь в точности 3 или 4 плоскости"
+msgstr "я─п╟я│я┌я─п╬п╡п╟я▐ п╪п╫п╬пЁп╬п╪п╣я─п╫п╟я▐ п╪п╟я┌я─п╦я├п╟ п╢п╬п╩п╤п╫п╟ п╦п╪п╣я┌я▄ п╡ я┌п╬я┤п╫п╬я│я┌п╦ 3 п╦п╩п╦ 4 п©п╩п╬я│п╨п╬я│я┌п╦"
 
 msgid "'drop' is always implicitly FALSE in '[.raster'"
-msgstr "'drop' всегда неявно выставлен в FALSE в '[.raster'"
+msgstr "'drop' п╡я│п╣пЁп╢п╟ п╫п╣я▐п╡п╫п╬ п╡я▀я│я┌п╟п╡п╩п╣п╫ п╡ FALSE п╡ '[.raster'"
 
 msgid "invalid raster subsetting"
-msgstr "неправильное извлечение элемента растра"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╥п╡п╩п╣я┤п╣п╫п╦п╣ я█п╩п╣п╪п╣п╫я┌п╟ я─п╟я│я┌я─п╟"
 
 msgid "invalid raster subassignment"
-msgstr "неправильная замена жлемента растра"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╥п╟п╪п╣п╫п╟ п╤п╩п╣п╪п╣п╫я┌п╟ я─п╟я│я┌я─п╟"
 
 msgid "operator not meaningful for raster objects"
-msgstr "оператор не имеет смысла для объектов растра"
+msgstr "п╬п©п╣я─п╟я┌п╬я─ п╫п╣ п╦п╪п╣п╣я┌ я│п╪я▀я│п╩п╟ п╢п╩я▐ п╬п╠я┼п╣п╨я┌п╬п╡ я─п╟я│я┌я─п╟"
 
 msgid "no current device to record from"
-msgstr "нет устройства, которое надо записывать"
+msgstr "п╫п╣я┌ я┐я│я┌я─п╬п╧я│я┌п╡п╟, п╨п╬я┌п╬я─п╬п╣ п╫п╟п╢п╬ п╥п╟п©п╦я│я▀п╡п╟я┌я▄"
 
 msgid "argument is not of class %s"
-msgstr "аргумент не принадлежит к классу %s"
+msgstr "п╟я─пЁя┐п╪п╣п╫я┌ п╫п╣ п©я─п╦п╫п╟п╢п╩п╣п╤п╦я┌ п╨ п╨п╩п╟я│я│я┐ %s"
 
 msgid "invalid \"recordedplot\":"
-msgstr "неправильный \"recordedplot\":"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ \"recordedplot\":"
 
 msgid "snapshot recorded in different R version (pre 3.3.0)"
-msgstr "снимок из другой версии R (до 3.3.0)"
+msgstr "я│п╫п╦п╪п╬п╨ п╦п╥ п╢я─я┐пЁп╬п╧ п╡п╣я─я│п╦п╦ R (п╢п╬ 3.3.0)"
 
 msgid "snapshot recorded in different R version (%s)"
-msgstr "снимок из другой версии R (%s)"
+msgstr "я│п╫п╦п╪п╬п╨ п╦п╥ п╢я─я┐пЁп╬п╧ п╡п╣я─я│п╦п╦ R (%s)"
 
 msgid "snapshot contains invalid graphics call"
-msgstr "снимок содержит неправильный графический вызов"
+msgstr "я│п╫п╦п╪п╬п╨ я│п╬п╢п╣я─п╤п╦я┌ п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ пЁя─п╟я└п╦я┤п╣я│п╨п╦п╧ п╡я▀п╥п╬п╡"
 
 msgid "'nbin' must be numeric of length 1 or 2"
-msgstr "'nbin' должен быть числовым вектором длиной 1 или 2"
+msgstr "'nbin' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡я▀п╪ п╡п╣п╨я┌п╬я─п╬п╪ п╢п╩п╦п╫п╬п╧ 1 п╦п╩п╦ 2"
 
 msgid "'bandwidth' must be numeric"
-msgstr "'bandwidth' должна быть числовой"
+msgstr "'bandwidth' п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ я┤п╦я│п╩п╬п╡п╬п╧"
 
 msgid "'bandwidth' must be positive"
-msgstr "'bandwidth' должна быть положительной"
+msgstr "'bandwidth' п╢п╬п╩п╤п╫п╟ п╠я▀я┌я▄ п©п╬п╩п╬п╤п╦я┌п╣п╩я▄п╫п╬п╧"
 
 msgid "Must have the ('Recommended') package \"KernSmooth\" installed"
-msgstr "Надо обязательно поставить (из 'Recommended') пакет \"KernSmooth\""
+msgstr "п²п╟п╢п╬ п╬п╠я▐п╥п╟я┌п╣п╩я▄п╫п╬ п©п╬я│я┌п╟п╡п╦я┌я▄ (п╦п╥ 'Recommended') п©п╟п╨п╣я┌ \"KernSmooth\""
 
 msgid "'r' must be a \"range\", hence of length 2"
-msgstr "'r' должен быть \"range\", то есть длины 2"
+msgstr "'r' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ \"range\", я┌п╬ п╣я│я┌я▄ п╢п╩п╦п╫я▀ 2"
 
 msgid "points cut off after point[%d]"
-msgstr "спроецированные точки усечены после точки %d"
+msgstr "я│п©я─п╬п╣я├п╦я─п╬п╡п╟п╫п╫я▀п╣ я┌п╬я┤п╨п╦ я┐я│п╣я┤п╣п╫я▀ п©п╬я│п╩п╣ я┌п╬я┤п╨п╦ %d"
 
 msgid "invalid first argument"
-msgstr "неправильный первый аргумент"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╣я─п╡я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌"
 
 msgid "'x' is a list, but does not have components 'x' and 'y'"
-msgstr "'x' является списком, но не содержит компонент 'x' и 'y'"
+msgstr "'x' я▐п╡п╩я▐п╣я┌я│я▐ я│п©п╦я│п╨п╬п╪, п╫п╬ п╫п╣ я│п╬п╢п╣я─п╤п╦я┌ п╨п╬п╪п©п╬п╫п╣п╫я┌ 'x' п╦ 'y'"
 
 msgid "'x' and 'y' lengths differ"
-msgstr "длины 'x' и 'y' различаются"
+msgstr "п╢п╩п╦п╫я▀ 'x' п╦ 'y' я─п╟п╥п╩п╦я┤п╟я▌я┌я│я▐"
 
 msgid "invalid first argument [bad language object]"
-msgstr "неправильный первый аргумент [неправильный объект языка]"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п©п╣я─п╡я▀п╧ п╟я─пЁя┐п╪п╣п╫я┌ [п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ п╬п╠я┼п╣п╨я┌ я▐п╥я▀п╨п╟]"
 
 msgid "at least 2 columns needed"
-msgstr "нужны по крайней мере 2 колонки"
+msgstr "п╫я┐п╤п╫я▀ п©п╬ п╨я─п╟п╧п╫п╣п╧ п╪п╣я─п╣ 2 п╨п╬п╩п╬п╫п╨п╦"
 
 msgid "'x' is a list, but does not have components 'x', 'y'  and 'z'"
-msgstr "'x' является списком, но не содержит компонент 'x', 'y' и 'z'"
+msgstr "'x' я▐п╡п╩я▐п╣я┌я│я▐ я│п©п╦я│п╨п╬п╪, п╫п╬ п╫п╣ я│п╬п╢п╣я─п╤п╦я┌ п╨п╬п╪п©п╬п╫п╣п╫я┌ 'x', 'y' п╦ 'z'"
 
 msgid "'x', 'y' and 'z' lengths differ"
-msgstr "длины 'x', 'y' и 'z' различаются"
+msgstr "п╢п╩п╦п╫я▀ 'x', 'y' п╦ 'z' я─п╟п╥п╩п╦я┤п╟я▌я┌я│я▐"
 
 msgid "'file' is missing with no default"
-msgstr "пропущен 'file', умолчания нет"
+msgstr "п©я─п╬п©я┐я┴п╣п╫ 'file', я┐п╪п╬п╩я┤п╟п╫п╦я▐ п╫п╣я┌"
 
 msgid "'file' must be a non-empty character string"
-msgstr "'file' должен быть непустой символьной строкой"
+msgstr "'file' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌п╬п╧ я│п╦п╪п╡п╬п╩я▄п╫п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 msgid "unrecognized format of gs -help"
-msgstr "неподдерживаемый формат gs -help"
+msgstr "п╫п╣п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣п╪я▀п╧ я└п╬я─п╪п╟я┌ gs -help"
 
 msgid "device '%s' is not available"
-msgstr "устройство '%s' недоступно"
+msgstr "я┐я│я┌я─п╬п╧я│я┌п╡п╬ '%s' п╫п╣п╢п╬я│я┌я┐п©п╫п╬"
 
 msgid ""
 "Available devices are:\n"
 "%s"
 msgstr ""
-"Доступные устройства:\n"
+"п■п╬я│я┌я┐п©п╫я▀п╣ я┐я│я┌я─п╬п╧я│я┌п╡п╟:\n"
 "%s"
 
 msgid "invalid width"
-msgstr "неправильная ширина"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ я┬п╦я─п╦п╫п╟"
 
 msgid "invalid height"
-msgstr "неправильная высота"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╟я▐ п╡я▀я│п╬я┌п╟"
 
 msgid "'res' must be specified unless 'units = \"px\"'"
-msgstr "'res' должен быть определен до тех пор пока 'units = \"px\"'"
+msgstr "'res' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╬п©я─п╣п╢п╣п╩п╣п╫ п╢п╬ я┌п╣я┘ п©п╬я─ п©п╬п╨п╟ 'units = \"px\"'"
 
 msgid "'filename' must be a non-empty character string"
-msgstr "'filename' должен быть непустой символьной строкой"
+msgstr "'filename' п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╫п╣п©я┐я│я┌п╬п╧ я│п╦п╪п╡п╬п╩я▄п╫п╬п╧ я│я┌я─п╬п╨п╬п╧"
 
 msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
-msgstr "type = \"quartz\" недоступно. пробую \"Xlib\""
+msgstr "type = \"quartz\" п╫п╣п╢п╬я│я┌я┐п©п╫п╬. п©я─п╬п╠я┐я▌ \"Xlib\""
 
 msgid "type = \"cairo\" is unavailable. trying \"Xlib\""
-msgstr "type = \"cairo\" недоступно. пробую \"Xlib\""
+msgstr "type = \"cairo\" п╫п╣п╢п╬я│я┌я┐п©п╫п╬. п©я─п╬п╠я┐я▌ \"Xlib\""
 
 msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
-msgstr "type = \"cairo-png\" недоступно. пробую \"Xlib\""
+msgstr "type = \"cairo-png\" п╫п╣п╢п╬я│я┌я┐п©п╫п╬. п©я─п╬п╠я┐я▌ \"Xlib\""
 
 msgid "compression is not supported for type = \"quartz\""
-msgstr "сжатие не поддерживается для type = \"quartz\""
+msgstr "я│п╤п╟я┌п╦п╣ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐ п╢п╩я▐ type = \"quartz\""
 
 msgid "invalid 'title'"
-msgstr "неправильный 'title'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'title'"
 
 msgid "invalid 'file'"
-msgstr "неправильный 'file'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ 'file'"
 
 msgid "invalid Quartz font:  must be 4 strings"
-msgstr "неправильный шрифт Quartz:  должно быть 4 строки"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┬я─п╦я└я┌ Quartz:  п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ 4 я│я┌я─п╬п╨п╦"
 
 msgid "invalid arguments in 'quartzFonts' (must be font names)"
-msgstr "неправильные аргументы в 'quartzFonts' (должны быть имена шрифтов)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╡ 'quartzFonts' (п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╦п╪п╣п╫п╟ я┬я─п╦я└я┌п╬п╡)"
 
 msgid "invalid arguments in 'quartzFonts' (need named args)"
-msgstr "неправильные аргументы в эquartzFontsэ (нужны именованные аргументы)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╡ я█quartzFontsя█ (п╫я┐п╤п╫я▀ п╦п╪п╣п╫п╬п╡п╟п╫п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀)"
 
 msgid "cairo-based types are not supported on this build - using \"Xlib\""
-msgstr "типы, основанные на cairo, в этой сборке не поддерживаются -- использую \"Xlib\""
+msgstr "я┌п╦п©я▀, п╬я│п╫п╬п╡п╟п╫п╫я▀п╣ п╫п╟ cairo, п╡ я█я┌п╬п╧ я│п╠п╬я─п╨п╣ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟я▌я┌я│я▐ -- п╦я│п©п╬п╩я▄п╥я┐я▌ \"Xlib\""
 
 msgid "unknown family for X11(type = \"XLib\")"
-msgstr "неизвестное семейство X11(type = \"XLib\")"
+msgstr "п╫п╣п╦п╥п╡п╣я│я┌п╫п╬п╣ я│п╣п╪п╣п╧я│я┌п╡п╬ X11(type = \"XLib\")"
 
 msgid "invalid X11 font specification:"
-msgstr "неправильное указание шрифта X11:"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ я┐п╨п╟п╥п╟п╫п╦п╣ я┬я─п╦я└я┌п╟ X11:"
 
 msgid "invalid arguments in 'X11Fonts' (must be font names)"
-msgstr "неправильные аргументы в 'X11Fonts' (должны быть имена шрифтов)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╡ 'X11Fonts' (п╢п╬п╩п╤п╫я▀ п╠я▀я┌я▄ п╦п╪п╣п╫п╟ я┬я─п╦я└я┌п╬п╡)"
 
 msgid "invalid arguments in 'X11Fonts' (need named args)"
-msgstr "неправильные аргументы в 'X11Fonts' (нужны именованные аргументы)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╡ 'X11Fonts' (п╫я┐п╤п╫я▀ п╦п╪п╣п╫п╬п╡п╟п╫п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀)"
 
 msgid "no such device"
-msgstr "нет такого устройства"
+msgstr "п╫п╣я┌ я┌п╟п╨п╬пЁп╬ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 msgid "can only copy from 'X11(type=\"*cairo\")' devices"
-msgstr "могу копировать лишь с 'X11(type=\"*cairo\")'-устройств"
+msgstr "п╪п╬пЁя┐ п╨п╬п©п╦я─п╬п╡п╟я┌я▄ п╩п╦я┬я▄ я│ 'X11(type=\"*cairo\")'-я┐я│я┌я─п╬п╧я│я┌п╡"
 
 msgid "invalid value for 'rescale'"
-msgstr "неправильное значение 'rescale'"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'rescale'"
 
 msgid "Calls like '%s' are unsafe and should be replaced by '%s'"
-msgstr "Вызовы типа '%s' небезопасны, их нужно заменить на '%s'"
+msgstr "п▓я▀п╥п╬п╡я▀ я┌п╦п©п╟ '%s' п╫п╣п╠п╣п╥п╬п©п╟я│п╫я▀, п╦я┘ п╫я┐п╤п╫п╬ п╥п╟п╪п╣п╫п╦я┌я▄ п╫п╟ '%s'"
 
 msgid "can only bring windows devices to the front"
-msgstr "могу лишь переместить устройства windows на первый план"
+msgstr "п╪п╬пЁя┐ п╩п╦я┬я▄ п©п╣я─п╣п╪п╣я│я┌п╦я┌я▄ я┐я│я┌я─п╬п╧я│я┌п╡п╟ windows п╫п╟ п©п╣я─п╡я▀п╧ п©п╩п╟п╫"
 
 msgid "'type' not applicable to the R console"
-msgstr "'type' неприменим к консоли R"
+msgstr "'type' п╫п╣п©я─п╦п╪п╣п╫п╦п╪ п╨ п╨п╬п╫я│п╬п╩п╦ R"
 
 msgid "can only manipulate windows devices"
-msgstr "могу работать только с 'windows'-устройствами"
+msgstr "п╪п╬пЁя┐ я─п╟п╠п╬я┌п╟я┌я▄ я┌п╬п╩я▄п╨п╬ я│ 'windows'-я┐я│я┌я─п╬п╧я│я┌п╡п╟п╪п╦"
 
 msgid "can only copy from 'windows' devices"
-msgstr "могу копировать лишь с 'windows'-устройств"
+msgstr "п╪п╬пЁя┐ п╨п╬п©п╦я─п╬п╡п╟я┌я▄ п╩п╦я┬я▄ я│ 'windows'-я┐я│я┌я─п╬п╧я│я┌п╡"
 
 msgid "subscript out of range"
-msgstr "индекс вне пределов"
+msgstr "п╦п╫п╢п╣п╨я│ п╡п╫п╣ п©я─п╣п╢п╣п╩п╬п╡"
 
 msgid "invalid Windows font:  must be a single font family name"
-msgstr "неправильный шрифт Windows:  должно быть простое имя семейства"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╧ я┬я─п╦я└я┌ Windows:  п╢п╬п╩п╤п╫п╬ п╠я▀я┌я▄ п©я─п╬я│я┌п╬п╣ п╦п╪я▐ я│п╣п╪п╣п╧я│я┌п╡п╟"
 
 msgid "invalid arguments in 'windowsFonts' (must be font names)"
-msgstr "неправильные аргументы в 'windowsFonts' (должен быть имена шрифтов)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╡ 'windowsFonts' (п╢п╬п╩п╤п╣п╫ п╠я▀я┌я▄ п╦п╪п╣п╫п╟ я┬я─п╦я└я┌п╬п╡)"
 
 msgid "invalid arguments in 'windowsFonts' (need named args)"
-msgstr "неправильные аргументы в 'windowsFonts' (нужны именованные аргументы)"
+msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀ п╡ 'windowsFonts' (п╫я┐п╤п╫я▀ п╦п╪п╣п╫п╬п╡п╟п╫п╫я▀п╣ п╟я─пЁя┐п╪п╣п╫я┌я▀)"
 
 msgid "invalid argument name %s in '%s'"
 msgid_plural "invalid argument names %s in '%s'"
-msgstr[0] "неправильное имя аргумента %s в '%s'"
-msgstr[1] "неправильные имена аргументов %s в '%s'"
-msgstr[2] "неправильные имена аргументов %s в '%s'"
+msgstr[0] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╦п╪я▐ п╟я─пЁя┐п╪п╣п╫я┌п╟ %s п╡ '%s'"
+msgstr[1] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╦п╪п╣п╫п╟ п╟я─пЁя┐п╪п╣п╫я┌п╬п╡ %s п╡ '%s'"
+msgstr[2] "п╫п╣п©я─п╟п╡п╦п╩я▄п╫я▀п╣ п╦п╪п╣п╫п╟ п╟я─пЁя┐п╪п╣п╫я┌п╬п╡ %s п╡ '%s'"
 
 msgid "differs between new and previous"
 msgid_plural "differ between new and previous"
-msgstr[0] "отличие между старым и новым"
-msgstr[1] "отличия между старыми и новыми"
-msgstr[2] "отличий между старыми и новыми"
+msgstr[0] "п╬я┌п╩п╦я┤п╦п╣ п╪п╣п╤п╢я┐ я│я┌п╟я─я▀п╪ п╦ п╫п╬п╡я▀п╪"
+msgstr[1] "п╬я┌п╩п╦я┤п╦я▐ п╪п╣п╤п╢я┐ я│я┌п╟я─я▀п╪п╦ п╦ п╫п╬п╡я▀п╪п╦"
+msgstr[2] "п╬я┌п╩п╦я┤п╦п╧ п╪п╣п╤п╢я┐ я│я┌п╟я─я▀п╪п╦ п╦ п╫п╬п╡я▀п╪п╦"
 
 msgid "%d %s value <= 0 omitted from logarithmic plot"
 msgid_plural "%d %s values <= 0 omitted from logarithmic plot"
-msgstr[0] "%d значение %s <= 0 пропущено на логарифмическом графике"
-msgstr[1] "%d значения %s <= 0 пропущено на логарифмическом графике"
-msgstr[2] "%d значений %s <= 0 пропущено на логарифмическом графике"
+msgstr[0] "%d п╥п╫п╟я┤п╣п╫п╦п╣ %s <= 0 п©я─п╬п©я┐я┴п╣п╫п╬ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
+msgstr[1] "%d п╥п╫п╟я┤п╣п╫п╦я▐ %s <= 0 п©я─п╬п©я┐я┴п╣п╫п╬ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
+msgstr[2] "%d п╥п╫п╟я┤п╣п╫п╦п╧ %s <= 0 п©я─п╬п©я┐я┴п╣п╫п╬ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
 
 #~ msgid "%d y value <= 0 omitted from logarithmic plot"
 #~ msgid_plural "%d y values <= 0 omitted from logarithmic plot"
-#~ msgstr[0] "%d значение y <= 0 пропущено на логарифмическом графике"
-#~ msgstr[1] "%d значения y <= 0 пропущены на логарифмическом графике"
-#~ msgstr[2] "%d значения y <= 0 пропущены на логарифмическом графике"
+#~ msgstr[0] "%d п╥п╫п╟я┤п╣п╫п╦п╣ y <= 0 п©я─п╬п©я┐я┴п╣п╫п╬ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
+#~ msgstr[1] "%d п╥п╫п╟я┤п╣п╫п╦я▐ y <= 0 п©я─п╬п©я┐я┴п╣п╫я▀ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
+#~ msgstr[2] "%d п╥п╫п╟я┤п╣п╫п╦я▐ y <= 0 п©я─п╬п©я┐я┴п╣п╫я▀ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
 
 #~ msgid "%d z value <= 0 omitted from logarithmic plot"
 #~ msgid_plural "%d z values <= 0 omitted from logarithmic plot"
-#~ msgstr[0] "%d значение z <= 0 пропущено на логарифмическом графике"
-#~ msgstr[1] "%d значения z <= 0 пропущены на логарифмическом графике"
-#~ msgstr[2] "%d значения z <= 0 пропущены на логарифмическом графике"
+#~ msgstr[0] "%d п╥п╫п╟я┤п╣п╫п╦п╣ z <= 0 п©я─п╬п©я┐я┴п╣п╫п╬ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
+#~ msgstr[1] "%d п╥п╫п╟я┤п╣п╫п╦я▐ z <= 0 п©я─п╬п©я┐я┴п╣п╫я▀ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
+#~ msgstr[2] "%d п╥п╫п╟я┤п╣п╫п╦я▐ z <= 0 п©я─п╬п©я┐я┴п╣п╫я▀ п╫п╟ п╩п╬пЁп╟я─п╦я└п╪п╦я┤п╣я│п╨п╬п╪ пЁя─п╟я└п╦п╨п╣"
 
 #~ msgid "range too small for 'min.n'"
-#~ msgstr "размах слишком мал для 'min.n'"
+#~ msgstr "я─п╟п╥п╪п╟я┘ я│п╩п╦я┬п╨п╬п╪ п╪п╟п╩ п╢п╩я▐ 'min.n'"
 
 #~ msgid "sorry, 'gs' cannot be found"
-#~ msgstr "извините, не могу найти 'gs'"
+#~ msgstr "п╦п╥п╡п╦п╫п╦я┌п╣, п╫п╣ п╪п╬пЁя┐ п╫п╟п╧я┌п╦ 'gs'"
 
 #~ msgid "loading snapshot from pre-3.0.0 R version"
-#~ msgstr "загрузка снимка из версии R до 3.0.0"
+#~ msgstr "п╥п╟пЁя─я┐п╥п╨п╟ я│п╫п╦п╪п╨п╟ п╦п╥ п╡п╣я─я│п╦п╦ R п╢п╬ 3.0.0"
 
 #~ msgid "can only print from screen device"
-#~ msgstr "могу печатать только с экранного устройства"
+#~ msgstr "п╪п╬пЁя┐ п©п╣я┤п╟я┌п╟я┌я▄ я┌п╬п╩я▄п╨п╬ я│ я█п╨я─п╟п╫п╫п╬пЁп╬ я┐я│я┌я─п╬п╧я│я┌п╡п╟"
 
 #~ msgid "'maxRasters' is no longer needed, and will be ignored"
-#~ msgstr "'maxRasters' больше не нужны и будут пропущены"
+#~ msgstr "'maxRasters' п╠п╬п╩я▄я┬п╣ п╫п╣ п╫я┐п╤п╫я▀ п╦ п╠я┐п╢я┐я┌ п©я─п╬п©я┐я┴п╣п╫я▀"
 
 #~ msgid "The 'gamma' argument is deprecated and has no effect"
-#~ msgstr "Аргумент 'gamma' устарел и не возымеем никакого эффекта"
+#~ msgstr "п░я─пЁя┐п╪п╣п╫я┌ 'gamma' я┐я│я┌п╟я─п╣п╩ п╦ п╫п╣ п╡п╬п╥я▀п╪п╣п╣п╪ п╫п╦п╨п╟п╨п╬пЁп╬ я█я└я└п╣п╨я┌п╟"
 
 #~ msgid "invalid value for 'antialias'"
-#~ msgstr "неправильное значение 'antialias'"
+#~ msgstr "п╫п╣п©я─п╟п╡п╦п╩я▄п╫п╬п╣ п╥п╫п╟я┤п╣п╫п╦п╣ 'antialias'"
 
 #~ msgid "quartz() device interactivity reduced without an event loop manager"
-#~ msgstr "устройство quartz() интерактивно сокращено без использования обработчика циклов"
+#~ msgstr "я┐я│я┌я─п╬п╧я│я┌п╡п╬ quartz() п╦п╫я┌п╣я─п╟п╨я┌п╦п╡п╫п╬ я│п╬п╨я─п╟я┴п╣п╫п╬ п╠п╣п╥ п╦я│п©п╬п╩я▄п╥п╬п╡п╟п╫п╦я▐ п╬п╠я─п╟п╠п╬я┌я┤п╦п╨п╟ я├п╦п╨п╩п╬п╡"
