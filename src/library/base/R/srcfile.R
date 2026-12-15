@@ -106,6 +106,13 @@ close.srcfile <- function(con, ...) {
 # srcfilecopy saves a copy of lines from a file
 
 srcfilecopy <- function(filename, lines, timestamp = Sys.time(), isFile = FALSE) {
+    ## Reproducible builds: prefer SOURCE_DATE_EPOCH over the default
+    ## wall-clock time and over build-time file mtimes.  The timestamps
+    ## are serialized into the lazy-load databases of installed packages.
+    sde <- Sys.getenv("SOURCE_DATE_EPOCH")
+    if (nzchar(sde))
+        timestamp <- as.POSIXct(as.numeric(sde), origin = "1970-01-01", tz = "UTC")
+
     stopifnot(is.character(filename), length(filename) == 1L)
 
     e <- new.env(parent=emptyenv())
