@@ -576,7 +576,7 @@ install.packages <-
 	flush.console()
         ## end of "both"
     } else if (getOption("install.packages.check.source", "yes") %in% "yes"
-               && (grepl("^[[:lower::]]+[.]binary", type))) {
+               && (grepl("^[[:lower:]]+[.]binary", type))) {
         if (missing(contriburl) && is.null(available) && !is.null(repos)) {
             contriburl2 <- contrib.url(repos, "source")
 	    # The line above may have changed the repos option, so..
