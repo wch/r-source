@@ -742,6 +742,67 @@ local({
 ## e.g. deparse(NULL) changed and rbind(1, NULL) overflowed, in R <= 4.6.2
 
 
+## TRE: approximate matching parameters on a bounded repetition
+x <- c("aaaa", "aaa", "aa", "aaaaa", "aaaaaa", "aXaa", "aXXa")
+stopifnot(exprs = {
+    identical(regmatches("xabaXcx", regexpr("(ab){2~1}c", "xabaXcx")), "abaXc")
+    identical(grepl("(ab){2~1}c", c("ababc", "abXbc", "aXXbc", "abc")),
+              c(TRUE, TRUE, FALSE, FALSE))
+    ## the parameters apply to the expansion as a whole
+    identical(grepl("^(aa){2~1}$", x), grepl("^a{4~1}$", x))
+    grepl("a{2~1}{2~1}", "aaaa")
+    identical(grepl("^a{2+14}{2+4}$", c("aaaa", "aaa")), c(TRUE, FALSE))
+})
+## failed an assertion while compiling in R-devel, and could crash R <= 4.6.2
+
+
+## TRE: more approximate bounds than the matcher keeps costs for
+stopifnot(grepl("a{~1}b{~1}c{~1}", "xbc"))
+for (p in c("a{~1}b{~1}c{~1}d{~1}", "{~}?{~}?{~}?{~}?{~}?D")) {
+    r <- tryCid(suppressWarnings(grepl(p, "abcd")))
+    stopifnot(inherits(r, "error"),
+              grepl(p, conditionMessage(r), fixed = TRUE),
+              !grepl("tre-match-approx.c", conditionMessage(r), fixed = TRUE))
+}
+## failed an assertion while matching in R <= 4.6.2; upstream TRE wrote past
+## its cost table
+
+
+## TRE: one state reaching many by deletion fills the approximate matcher's
+## delete-handling deque
+p <- paste0("x(", paste(rep("a", 300), collapse = "|"), ")b")
+stopifnot(identical(agrepl(p, c("ab", "zab", "zzz"), max.distance = 2, fixed = FALSE),
+                    c(TRUE, TRUE, FALSE)))
+## failed an assertion in R <= 4.6.2
+
+
+## TRE: back references in a multibyte locale -- PR#19383
+local({
+    old <- Sys.getlocale("LC_CTYPE")
+    on.exit(Sys.setlocale("LC_CTYPE", old))
+    for (lc in c("en_US.UTF-8", "C.UTF-8", "UTF-8"))
+        if (nzchar(suppressWarnings(Sys.setlocale("LC_CTYPE", lc)))) break
+    if (l10n_info()[["UTF-8"]]) {
+        td <- tempfile("reg-fuzz-")
+        dir.create(td)
+        file.create(file.path(td, c("ab", "abb")))
+        x <- c("a", "xaaaaay")
+        stopifnot(exprs = {
+            !agrepl("(.)\\1{3,}", "a", max.distance = 0, fixed = FALSE)
+            identical(agrepl("(.)\\1", c("ab", "abb"), max.distance = 0, fixed = FALSE),
+                      c(FALSE, TRUE))
+            identical(regmatches(x, aregexec("(.)\\1{3,}", x, max.distance = 0)),
+                      list(character(), c("aaaaa", "a")))
+            identical(list.files(td, pattern = "(.)\\1"), "abb")
+            identical(list.files(td, pattern = "(.)\\1+"), "abb")
+        })
+        unlink(td, recursive = TRUE)
+    }
+})
+## ASCII input is matched as multibyte there: the first agrepl() and the last
+## list.files() never returned, and "(.)\\1" matched "ab", in R <= 4.6.2
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

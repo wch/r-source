@@ -22,7 +22,7 @@
 
 #include <limits.h>
 #include <ctype.h>
-#include <stddef.h>
+#include <stdint.h>
 
 /* R change: the R copy uses a flat directory layout, so "tre.h" rather
    than "tre/tre.h". */
@@ -43,6 +43,7 @@ extern void Rf_error(const char *str, ...);
 #undef assert
 #define assert(e) R_assert(e)
 
+#define TRE_MAX_NAME	63
 #define TRE_MAX_RE	(1<<16)
 #define TRE_MAX_STRING	INT_MAX
 #define TRE_MAX_STACK	(1<<20)
@@ -52,6 +53,7 @@ extern void Rf_error(const char *str, ...);
    pattern of TRE_MAX_RE letters (two literals per letter). */
 #define TRE_MAX_POS	(1<<18)
 #define TRE_MAX_TRANS	(1<<24)
+#define TRE_MAX_DEPTH	3
 
 #ifdef TRE_DEBUG
 #include <stdio.h>
@@ -179,14 +181,16 @@ typedef short tre_cint_t;
 
 #endif /* !TRE_WCHAR */
 
-/* Do not use the system iswctype()/wctype() on Windows: the CRT has no
-   "blank" character class (wctype("blank") returns 0, so [[:blank:]]
-   fails with REG_ECTYPE), and iswprint(L'\t') incorrectly returns true.
-   TRE's own implementations in tre-parse.c handle both. */
-#if !defined(_WIN32) && \
-  defined(TRE_WCHAR) && defined(HAVE_ISWCTYPE) && defined(HAVE_WCTYPE)
+/* Do not use the system iswctype() / wctype() on Windows, where they get
+   the "blank" character class wrong.  With MSVC, iswctype() does not put
+   a tab in it, so [[:blank:]] matches a space only.  mingw-w64's wctype()
+   does not know the class at all, so [[:blank:]] fails with REG_ECTYPE.
+   TRE's own class table in tre-parse.c handles both. */
+#if !defined(WIN32)
+#if defined(TRE_WCHAR) && defined(HAVE_ISWCTYPE) && defined(HAVE_WCTYPE)
 #define TRE_USE_SYSTEM_WCTYPE 1
 #endif
+#endif /* !WIN32 */
 
 #ifdef TRE_USE_SYSTEM_WCTYPE
 /* Use system provided iswctype() and wctype(). */
@@ -202,23 +206,18 @@ tre_ctype_t tre_ctype(const char *name);
 
 typedef enum { STR_WIDE, STR_BYTE, STR_MBS, STR_USER } tre_str_type_t;
 
-/* A union with the strictest alignment of the objects TRE places in
-   its memory blocks.  Aligning to `long' is not enough on LLP64
-   platforms such as 64-bit Windows, where `long' is narrower than
-   pointers and doubles. */
+/* The alignment unit for memory TRE carves up with ALIGN(): as wide
+   as the widest type stored there. */
 typedef union {
   void *ptr;
-  void (*fn)(void);
-  long long ll;
-  double d;
-} tre_aligned_t;
+  long l;
+} tre_align_t;
 
 /* Returns number of bytes to add to (char *)ptr to make it
-   properly aligned for the type.  The cast must be to `size_t', not
-   `long', which would truncate the pointer on LLP64 platforms. */
+   properly aligned for the type. */
 #define ALIGN(ptr, type) \
-  ((((size_t)ptr) % sizeof(type)) \
-   ? (sizeof(type) - (((size_t)ptr) % sizeof(type))) \
+  ((((uintptr_t)ptr) % sizeof(type)) \
+   ? (sizeof(type) - (((uintptr_t)ptr) % sizeof(type))) \
    : 0)
 
 #undef MAX

@@ -100,13 +100,6 @@ typedef enum {
   ADDTAGS_SET_SUBMATCH_END
 } tre_addtags_symbol_t;
 
-
-typedef struct {
-  int tag;
-  int next_tag;
-} tre_tag_states_t;
-
-
 /* Go through `regset' and set submatch data for submatches that are
    using this tag. */
 static void
@@ -150,7 +143,6 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
   int *parents;	    /* Stack of submatches the current submatch is
 		       contained in. */
   int minimal_tag = -1; /* Tag that marks the beginning of a minimal match. */
-  tre_tag_states_t *saved_states;
 
   tre_tag_direction_t direction = TRE_TAG_MINIMIZE;
   if (!first_pass)
@@ -173,22 +165,12 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
     }
   parents[0] = -1;
 
-  saved_states = xmalloc(sizeof(*saved_states) * (tnfa->num_submatches + 1));
-  if (saved_states == NULL)
-    {
-      xfree(regset);
-      xfree(parents);
-      return REG_ESPACE;
-    }
-  else
-    {
-      unsigned int i;
-      for (i = 0; i <= tnfa->num_submatches; i++)
-	saved_states[i].tag = -1;
-    }
-
   STACK_PUSH(stack, voidptr, node);
+  if (status != REG_OK)
+    goto error_exit;
   STACK_PUSH(stack, int, ADDTAGS_RECURSE);
+  if (status != REG_OK)
+    goto error_exit;
 
   while (status == REG_OK && tre_stack_num_items(stack) > bottom)
     {
@@ -236,7 +218,7 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
 		      if (p == NULL)
 			{
 			  status = REG_ESPACE;
-			  break;
+			  goto error_exit;
 			}
 		      assert(tnfa->submatch_data[id].parents == NULL);
 		      tnfa->submatch_data[id].parents = p;
@@ -270,6 +252,8 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
 			if (!first_pass)
 			  {
 			    status = tre_add_tag_left(mem, node, tag);
+			    if (status != REG_OK)
+			      goto error_exit;
 			    tnfa->tag_directions[tag] = direction;
 			    if (minimal_tag >= 0)
 			      {
@@ -367,6 +351,8 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
 		      {
 			int i;
 			status = tre_add_tag_left(mem, node, tag);
+			if (status != REG_OK)
+			  goto error_exit;
 			if (iter->minimal)
 			  tnfa->tag_directions[tag] = TRE_TAG_MAXIMIZE;
 			else
@@ -442,6 +428,8 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
 		      {
 			int i;
 			status = tre_add_tag_left(mem, node, tag);
+			if (status != REG_OK)
+			  goto error_exit;
 			tnfa->tag_directions[tag] = direction;
 			if (minimal_tag >= 0)
 			  {
@@ -582,8 +570,12 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
 		if (!first_pass)
 		  {
 		    status = tre_add_tag_right(mem, left, tag_left);
+		    if (status != REG_OK)
+		      goto error_exit;
 		    tnfa->tag_directions[tag_left] = TRE_TAG_MAXIMIZE;
 		    status = tre_add_tag_right(mem, right, tag_right);
+		    if (status != REG_OK)
+		      goto error_exit;
 		    tnfa->tag_directions[tag_right] = TRE_TAG_MAXIMIZE;
 		  }
 		DPRINT(("  num_tags += 2\n"));
@@ -599,6 +591,9 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
 
 	} /* end switch(symbol) */
     } /* end while(tre_stack_num_items(stack) > bottom) */
+
+  if (status != REG_OK)
+    goto error_exit;
 
   if (!first_pass)
     tre_purge_regset(regset, tnfa, tag);
@@ -618,14 +613,14 @@ tre_add_tags(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *tree,
   DPRINT(("tre_add_tags: %s complete.  Number of tags %d.\n",
 	  first_pass? "First pass" : "Second pass", num_tags));
 
-  /* The walk stops early when an allocation fails. */
-  assert(status != REG_OK || tree->num_tags == num_tags);
+  assert(tree->num_tags == num_tags);
   tnfa->end_tag = num_tags;
   tnfa->num_tags = num_tags;
   tnfa->num_minimals = num_minimals;
+
+ error_exit:
   xfree(orig_regset);
   xfree(parents);
-  xfree(saved_states);
   return status;
 }
 
@@ -649,21 +644,18 @@ tre_copy_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 	     int flags, int *pos_add, tre_tag_direction_t *tag_directions,
 	     tre_ast_node_t **copy, int *max_pos)
 {
-  reg_errcode_t status = REG_OK;
   size_t bottom = tre_stack_num_items(stack);
   int num_copied = 0;
   int first_tag = 1;
   tre_ast_node_t **result = copy;
   tre_copyast_symbol_t symbol;
 
-  STACK_PUSH(stack, voidptr, ast);
-  STACK_PUSH(stack, int, COPY_RECURSE);
+  STACK_PUSHR(stack, voidptr, ast);
+  STACK_PUSHR(stack, int, COPY_RECURSE);
 
-  while (status == REG_OK && tre_stack_num_items(stack) > bottom)
+  while (tre_stack_num_items(stack) > bottom)
     {
       tre_ast_node_t *node;
-      if (status != REG_OK)
-	break;
 
       symbol = (tre_copyast_symbol_t)tre_stack_pop_int(stack);
       switch (symbol)
@@ -703,10 +695,8 @@ tre_copy_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 		    first_tag = 0;
 		  }
 		*result = tre_ast_new_literal(mem, (int)min, (int)max);
-		if (*result == NULL) {
-		  status = REG_ESPACE;
-		  break;
-		}
+		if (*result == NULL)
+		  return REG_ESPACE;
 		if (!IS_SPECIAL(lit)) {
 		  ((tre_literal_t *)(*result)->obj)->u.class = lit->u.class;
 		  ((tre_literal_t *)(*result)->obj)->neg_classes = lit->neg_classes;
@@ -716,6 +706,8 @@ tre_copy_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 
 		if (pos > *max_pos)
 		  *max_pos = pos;
+		if (*max_pos >= TRE_MAX_POS)
+		  return REG_ESPACE;
 		break;
 	      }
 	    case UNION:
@@ -724,18 +716,15 @@ tre_copy_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 		tre_union_t *tmp;
 		*result = tre_ast_new_union(mem, uni->left, uni->right);
 		if (*result == NULL)
-		  {
-		    status = REG_ESPACE;
-		    break;
-		  }
+		    return REG_ESPACE;
 		tmp = (*result)->obj;
 		result = &tmp->left;
-		STACK_PUSHX(stack, voidptr, uni->right);
-		STACK_PUSHX(stack, int, COPY_RECURSE);
-		STACK_PUSHX(stack, voidptr, &tmp->right);
-		STACK_PUSHX(stack, int, COPY_SET_RESULT_PTR);
-		STACK_PUSHX(stack, voidptr, uni->left);
-		STACK_PUSHX(stack, int, COPY_RECURSE);
+		STACK_PUSHR(stack, voidptr, uni->right);
+		STACK_PUSHR(stack, int, COPY_RECURSE);
+		STACK_PUSHR(stack, voidptr, &tmp->right);
+		STACK_PUSHR(stack, int, COPY_SET_RESULT_PTR);
+		STACK_PUSHR(stack, voidptr, uni->left);
+		STACK_PUSHR(stack, int, COPY_RECURSE);
 		break;
 	      }
 	    case CATENATION:
@@ -744,35 +733,29 @@ tre_copy_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 		tre_catenation_t *tmp;
 		*result = tre_ast_new_catenation(mem, cat->left, cat->right);
 		if (*result == NULL)
-		  {
-		    status = REG_ESPACE;
-		    break;
-		  }
+		  return REG_ESPACE;
 		tmp = (*result)->obj;
 		tmp->left = NULL;
 		tmp->right = NULL;
 		result = &tmp->left;
 
-		STACK_PUSHX(stack, voidptr, cat->right);
-		STACK_PUSHX(stack, int, COPY_RECURSE);
-		STACK_PUSHX(stack, voidptr, &tmp->right);
-		STACK_PUSHX(stack, int, COPY_SET_RESULT_PTR);
-		STACK_PUSHX(stack, voidptr, cat->left);
-		STACK_PUSHX(stack, int, COPY_RECURSE);
+		STACK_PUSHR(stack, voidptr, cat->right);
+		STACK_PUSHR(stack, int, COPY_RECURSE);
+		STACK_PUSHR(stack, voidptr, &tmp->right);
+		STACK_PUSHR(stack, int, COPY_SET_RESULT_PTR);
+		STACK_PUSHR(stack, voidptr, cat->left);
+		STACK_PUSHR(stack, int, COPY_RECURSE);
 		break;
 	      }
 	    case ITERATION:
 	      {
 		tre_iteration_t *iter = node->obj;
-		STACK_PUSHX(stack, voidptr, iter->arg);
-		STACK_PUSHX(stack, int, COPY_RECURSE);
+		STACK_PUSHR(stack, voidptr, iter->arg);
+		STACK_PUSHR(stack, int, COPY_RECURSE);
 		*result = tre_ast_new_iter(mem, iter->arg, iter->min,
 					   iter->max, iter->minimal);
 		if (*result == NULL)
-		  {
-		    status = REG_ESPACE;
-		    break;
-		  }
+		  return REG_ESPACE;
 		iter = (*result)->obj;
 		result = &iter->arg;
 		break;
@@ -785,7 +768,7 @@ tre_copy_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 	}
     }
   *pos_add += num_copied;
-  return status;
+  return REG_OK;
 }
 
 typedef enum {
@@ -794,17 +777,12 @@ typedef enum {
 } tre_expand_ast_symbol_t;
 
 /* Expands each iteration node that has a finite nonzero minimum or maximum
-   iteration count to a catenated sequence of copies of the node.
-
-   Nested bounds multiply, so the expansion can be far larger than the
-   pattern: ((a{255}){255}){255} has 16 million positions.  Enforce
-   TRE_MAX_POS as the copies are made, rather than leaving it to
-   tre_compute_npfl() after all of them have been allocated. */
+   iteration count to a catenated sequence of copies of the node. */
 static reg_errcode_t
 tre_expand_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 	       tre_tag_direction_t *tag_directions, int *max_depth)
 {
-  reg_errcode_t status = REG_OK;
+  reg_errcode_t status;
   size_t bottom = tre_stack_num_items(stack);
   int pos_add = 0;
   int pos_add_total = 0;
@@ -821,13 +799,10 @@ tre_expand_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 
   STACK_PUSHR(stack, voidptr, ast);
   STACK_PUSHR(stack, int, EXPAND_RECURSE);
-  while (status == REG_OK && tre_stack_num_items(stack) > bottom)
+  while (tre_stack_num_items(stack) > bottom)
     {
       tre_ast_node_t *node;
       tre_expand_ast_symbol_t symbol;
-
-      if (status != REG_OK)
-	break;
 
       DPRINT(("pos_add %d\n", pos_add));
 
@@ -846,35 +821,37 @@ tre_expand_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 		    lit->position += pos_add;
 		    if (lit->position > max_pos)
 		      max_pos = lit->position;
+		    if (max_pos > TRE_MAX_POS)
+		      return REG_ESPACE;
 		  }
 		break;
 	      }
 	    case UNION:
 	      {
 		tre_union_t *uni = node->obj;
-		STACK_PUSHX(stack, voidptr, uni->right);
-		STACK_PUSHX(stack, int, EXPAND_RECURSE);
-		STACK_PUSHX(stack, voidptr, uni->left);
-		STACK_PUSHX(stack, int, EXPAND_RECURSE);
+		STACK_PUSHR(stack, voidptr, uni->right);
+		STACK_PUSHR(stack, int, EXPAND_RECURSE);
+		STACK_PUSHR(stack, voidptr, uni->left);
+		STACK_PUSHR(stack, int, EXPAND_RECURSE);
 		break;
 	      }
 	    case CATENATION:
 	      {
 		tre_catenation_t *cat = node->obj;
-		STACK_PUSHX(stack, voidptr, cat->right);
-		STACK_PUSHX(stack, int, EXPAND_RECURSE);
-		STACK_PUSHX(stack, voidptr, cat->left);
-		STACK_PUSHX(stack, int, EXPAND_RECURSE);
+		STACK_PUSHR(stack, voidptr, cat->right);
+		STACK_PUSHR(stack, int, EXPAND_RECURSE);
+		STACK_PUSHR(stack, voidptr, cat->left);
+		STACK_PUSHR(stack, int, EXPAND_RECURSE);
 		break;
 	      }
 	    case ITERATION:
 	      {
 		tre_iteration_t *iter = node->obj;
-		STACK_PUSHX(stack, int, pos_add);
-		STACK_PUSHX(stack, voidptr, node);
-		STACK_PUSHX(stack, int, EXPAND_AFTER_ITER);
-		STACK_PUSHX(stack, voidptr, iter->arg);
-		STACK_PUSHX(stack, int, EXPAND_RECURSE);
+		STACK_PUSHR(stack, int, pos_add);
+		STACK_PUSHR(stack, voidptr, node);
+		STACK_PUSHR(stack, int, EXPAND_AFTER_ITER);
+		STACK_PUSHR(stack, voidptr, iter->arg);
+		STACK_PUSHR(stack, int, EXPAND_RECURSE);
 		/* If we are going to expand this node at EXPAND_AFTER_ITER
 		   then don't increase the `pos' fields of the nodes now, it
 		   will get done when expanding. */
@@ -916,8 +893,6 @@ tre_expand_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 					  &max_pos);
 		    if (status != REG_OK)
 		      return status;
-		    if (max_pos >= TRE_MAX_POS)
-		      return REG_ESPACE;
 		    if (seq1 != NULL)
 		      seq1 = tre_ast_new_catenation(mem, seq1, copy);
 		    else
@@ -934,8 +909,6 @@ tre_expand_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 					  &pos_add, NULL, &seq2, &max_pos);
 		    if (status != REG_OK)
 		      return status;
-		    if (max_pos >= TRE_MAX_POS)
-		      return REG_ESPACE;
 		    seq2 = tre_ast_new_iter(mem, seq2, 0, -1, 0);
 		    if (seq2 == NULL)
 		      return REG_ESPACE;
@@ -950,8 +923,6 @@ tre_expand_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 					      &pos_add, NULL, &copy, &max_pos);
 			if (status != REG_OK)
 			  return status;
-			if (max_pos >= TRE_MAX_POS)
-			  return REG_ESPACE;
 			if (seq2 != NULL)
 			  seq2 = tre_ast_new_catenation(mem, copy, seq2);
 			else
@@ -1007,7 +978,7 @@ tre_expand_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
 		old_params[TRE_PARAM_DEPTH] = params_depth;
 		/* XXX - this is the only place where ast_new_node is
 		   needed -- should be moved inside AST module. */
-		node_copy = tre_ast_new_node(mem, ITERATION,
+		node_copy = tre_ast_new_node(mem, node->type,
 					     sizeof(tre_iteration_t));
 		if (!node_copy)
 		  return REG_ESPACE;
@@ -1039,7 +1010,7 @@ tre_expand_ast(tre_mem_t mem, tre_stack_t *stack, tre_ast_node_t *ast,
   tre_ast_print(ast);
 #endif
 
-  return status;
+  return REG_OK;
 }
 
 static tre_pos_and_tags_t *
@@ -1137,6 +1108,8 @@ tre_set_union(tre_mem_t mem, tre_pos_and_tags_t *set1, tre_pos_and_tags_t *set2,
 	      for (i = 0; i < TRE_PARAM_LAST; i++)
 		if (params[i] != TRE_PARAM_UNSET)
 		  new_set[s1].params[i] = params[i];
+		else
+		  new_set[s1].params[i] = set1[s1].params[i];
 	    }
 	}
     }
@@ -1179,6 +1152,8 @@ tre_set_union(tre_mem_t mem, tre_pos_and_tags_t *set1, tre_pos_and_tags_t *set2,
 	      for (i = 0; i < TRE_PARAM_LAST; i++)
 		if (params[i] != TRE_PARAM_UNSET)
 		  new_set[s1 + s2].params[i] = params[i];
+		else
+		  new_set[s1 + s2].params[i] = set2[s2].params[i];
 	    }
 	}
     }
@@ -1987,6 +1962,11 @@ tre_compile(regex_t *preg, const tre_char_t *regex, size_t n, int cflags)
 			   &tnfa->params_depth);
   if (errcode != REG_OK)
     ERROR_EXIT(errcode);
+  /* Each approximate bound in the pattern has its own parameter depth,
+     and the approximate matcher has room for the costs of TRE_MAX_DEPTH
+     of them. */
+  if (tnfa->params_depth > TRE_MAX_DEPTH)
+    ERROR_EXIT(REG_ESPACE);
 
   /* Add a dummy node for the final state.
      XXX - For certain patterns this dummy node can be optimized away,

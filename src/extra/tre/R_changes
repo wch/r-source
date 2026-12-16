@@ -1,26 +1,32 @@
 This directory contains a copy of TRE (https://github.com/laurikari/tre),
-taken from git commit 512d52fcefc757e955837a363c2fc19a1a8c47a6 of the
+taken from git commit aea7c48afc6d649825ccbb0127d81bb6b3625210 of the
 integration branch at https://github.com/r-devel/tre/tree/r-integration.
-That branch is upstream master (2026-05-23, post-0.9.0) plus the following
-pull requests pending upstream.  The first five restore behaviors R's
+That branch is upstream master (2026-12-10, post-0.9.0) plus the following
+pull requests pending upstream.  The first two restore behaviors R's
 previous bundled copy (based on TRE 0.8.0) had patched in locally:
 
   #144  Convert tre_ast_to_tnfa() to iteration over a tre_stack
   #145  Grow the delete-handling deque in tre_tnfa_run_approx() dynamically
-  #146  Make REG_LITERAL match the empty pattern
-  #148  Fix pointer truncation and under-alignment in ALIGN() on LLP64
-  #149  Do not use the system wctype() on Windows
+        (the 0.8.0 copy grew it only while it was first filled, so agrep()
+        could still fail with "assertion 'deque_end != deque_start'
+        failed")
 
 and the others fix bugs present in both copies:
 
-  #131  Fix parser out-of-bounds reads
-  #167  Fix two parser out-of-bounds reads that #131 misses ("[[:alpha:"
-        and the cost equation of approximate bounds); with #131, this
-        supersedes the PR#18995 patch
-  #142  Protect against combinatorial explosion (TRE_MAX_POS, TRE_MAX_TRANS)
-  #168  Enforce TRE_MAX_POS while bounded repetitions are expanded, so
-        that nested bounds such as ((a{255}){255}){255} are rejected
-        before their copies are allocated
+  #172  Reject patterns with more approximate bounds than the matcher
+        keeps costs for (three), instead of writing past them; in R both
+        copies raised an "assertion 'value <= 3' failed" error for these
+  #174  Leave tre_add_tags() through its cleanup when a step fails, so
+        that a failed allocation is reported instead of failing the tag
+        count assertion (PR#19355)
+
+The other pull requests that earlier versions of this file listed are now
+in upstream master, as merged or as a different fix for the same bug:
+#131, #142, #148 and #149 were merged; the empty REG_LITERAL pattern
+(#146) is handled by #131; the parser reads past "[[:alpha:" and past a
+truncated cost equation (#167) are fixed by #177 and #131, which together
+supersede the PR#18995 patch; and #142 now enforces TRE_MAX_POS while
+bounded repetitions are expanded (#168).
 
 Pull request #163 (empty paths through nullable subexpressions, which
 fixes "(^|\b)a" from PR#17992) is left out until it is settled upstream:
@@ -33,7 +39,8 @@ tre-filter.[ch] (referenced by nothing) and include/tre/regex.h (R
 includes tre/tre.h directly) were omitted.  xmalloc.c is retained but,
 as before, only compiled for debugging.
 
-R-specific changes, all confined to three files:
+R-specific changes, confined to three files apart from the casts noted
+after them:
 
 tre-internal.h:
  - includes "tre.h" rather than "tre/tre.h" (flat layout);
@@ -72,14 +79,23 @@ tre-config.h:
    macros come from R's config.h.  TRE_USE_ALLOCA is deliberately not
    defined: the matchers allocate buffers proportional to the automaton
    size, which for large patterns can exceed the stack.  TRE_VERSION
-   carries the upstream commit ("0.9.0-512d52f"), since these sources are
+   carries the upstream commit ("0.9.0-aea7c48"), since these sources are
    post-0.9.0 plus the pull requests above; update it whenever the copy
    is refreshed.
+
+In addition, r91050 added casts to silence compiler warnings about
+implicit conversions, in tre-compile.c, tre-match-approx.c,
+tre-match-backtrack.c, tre-match-parallel.c, tre-match-utils.h and
+tre-parse.c.  They are not upstream, so carry them over when the copy is
+refreshed.
 
 Patterns whose expansion exceeds TRE_MAX_POS positions or TRE_MAX_TRANS
 transitions now fail to compile with REG_ESPACE ("Out of memory").  The
 0.8.0 copy had no such limits: nested bounds multiply, and it would
 allocate many gigabytes for short patterns such as the one above.
+Patterns with more than three approximate bounds, such as
+"a{~1}b{~1}c{~1}d{~1}", also fail with REG_ESPACE; both copies used to
+fail them with an "assertion 'value <= 3' failed" error.
 
 Behavior changes in bound expressions.  These are part of the TRE 0.9.0
 release, not of the pull requests above, so a build using

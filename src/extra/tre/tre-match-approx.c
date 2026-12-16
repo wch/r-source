@@ -48,14 +48,15 @@ char *alloca ();
 #include "tre-match-utils.h"
 #include "xmalloc.h"
 
-#define TRE_M_COST	0
-#define TRE_M_NUM_INS	1
-#define TRE_M_NUM_DEL	2
-#define TRE_M_NUM_SUBST 3
-#define TRE_M_NUM_ERR	4
-#define TRE_M_LAST	5
-
-#define TRE_M_MAX_DEPTH 3
+/* Indices into a row of the `costs' array. */
+enum {
+  TRE_M_COST	  = 0,
+  TRE_M_NUM_INS	  = 1,
+  TRE_M_NUM_DEL	  = 2,
+  TRE_M_NUM_SUBST = 3,
+  TRE_M_NUM_ERR	  = 4,
+  TRE_M_LAST	  = 5
+};
 
 typedef struct {
   /* State in the TNFA transition table. */
@@ -70,7 +71,7 @@ typedef struct {
      the `costs' array. */
   int depth;
   /* Costs and counter values for different parameter nesting depths. */
-  int costs[TRE_M_MAX_DEPTH + 1][TRE_M_LAST];
+  int costs[TRE_MAX_DEPTH + 1][TRE_M_LAST];
 } tre_tnfa_approx_reach_t;
 
 
@@ -129,7 +130,7 @@ tre_set_params(tre_tnfa_approx_reach_t *reach,
   /* If depth is increased reset costs and counters to zero for the
      new levels. */
   value = pa[TRE_PARAM_DEPTH];
-  assert(value <= TRE_M_MAX_DEPTH);
+  assert(value <= TRE_MAX_DEPTH);
   if (value > reach->depth)
     {
       int i, j;
@@ -194,6 +195,60 @@ tre_set_params(tre_tnfa_approx_reach_t *reach,
     reach->params.max_err = default_params.max_err;
   else if (value != TRE_PARAM_UNSET)
     reach->params.max_err = value;
+}
+
+/* Makes room for one more entry at `*deque_end' in the delete-handling
+   deque, whose pending entries run from `*deque_start' to `*deque_end'
+   in `*ringbuffer'.  The deque never wraps around: the entries before
+   `*deque_start' have been consumed, so if they are at least as many as
+   the pending ones, the pending ones are moved to the front; otherwise
+   the buffer grows, moving from `static_ringbuffer' to the heap the first
+   time.  Returns REG_ESPACE, having freed any heap buffer, if out of
+   memory. */
+static reg_errcode_t
+tre_deque_reserve(tre_tnfa_approx_reach_t ***ringbuffer,
+		  tre_tnfa_approx_reach_t **static_ringbuffer, int *rb_size,
+		  tre_tnfa_approx_reach_t ***deque_start,
+		  tre_tnfa_approx_reach_t ***deque_end)
+{
+  tre_tnfa_approx_reach_t **larger_buf;
+  size_t consumed = *deque_start - *ringbuffer;
+  size_t pending = *deque_end - *deque_start;
+
+  if (*deque_end < *ringbuffer + *rb_size)
+    return REG_OK;
+
+  if (consumed >= pending)
+    {
+      memmove(*ringbuffer, *deque_start, sizeof(**ringbuffer) * pending);
+      *deque_start = *ringbuffer;
+      *deque_end = *ringbuffer + pending;
+      return REG_OK;
+    }
+
+  if (*ringbuffer == static_ringbuffer)
+    {
+      larger_buf = xmalloc(sizeof(*larger_buf) * (*rb_size + 512));
+      if (larger_buf != NULL)
+	memcpy(larger_buf, static_ringbuffer, sizeof(*larger_buf) * *rb_size);
+    }
+  else
+    {
+      larger_buf = xrealloc(*ringbuffer,
+			    sizeof(*larger_buf) * (*rb_size + 512));
+    }
+  if (larger_buf == NULL)
+    {
+      if (*ringbuffer != static_ringbuffer)
+	xfree(*ringbuffer);
+      return REG_ESPACE;
+    }
+
+  *ringbuffer = larger_buf;
+  *rb_size += 512;
+  *deque_start = larger_buf + consumed;
+  *deque_end = larger_buf + consumed + pending;
+  return REG_OK;
 }
 
 reg_errcode_t
@@ -280,7 +335,7 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
     int total_bytes = reach_bytes * 2 + (tnfa->num_states * 2 + 1 ) * tag_bytes;
     /* Add some extra to make sure we can align the pointers.  The multiplier
        used here must be equal to the number of ALIGN calls below. */
-    total_bytes += (sizeof(long) - 1) * 3;
+    total_bytes += (sizeof(tre_align_t) - 1) * 3;
 
     /* Allocate the memory. */
 #ifdef TRE_USE_ALLOCA
@@ -295,17 +350,17 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
     /* Allocate `tmp_tags' from `buf'. */
     tmp_tags = (void *)buf;
     buf_cursor = buf + tag_bytes;
-    buf_cursor += ALIGN(buf_cursor, tre_aligned_t);
+    buf_cursor += ALIGN(buf_cursor, tre_align_t);
 
     /* Allocate `reach' from `buf'. */
     reach = (void *)buf_cursor;
     buf_cursor += reach_bytes;
-    buf_cursor += ALIGN(buf_cursor, tre_aligned_t);
+    buf_cursor += ALIGN(buf_cursor, tre_align_t);
 
     /* Allocate `reach_next' from `buf'. */
     reach_next = (void *)buf_cursor;
     buf_cursor += reach_bytes;
-    buf_cursor += ALIGN(buf_cursor, tre_aligned_t);
+    buf_cursor += ALIGN(buf_cursor, tre_align_t);
 
     /* Allocate tag arrays for `reach' and `reach_next' from `buf'. */
     for (i = 0; i < tnfa->num_states; i++)
@@ -488,33 +543,14 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 	      continue;
 	    *deque_end = &reach_next[id];
 	    deque_end++;
-	    /* Grow the buffer (moving to the heap) if full. */
-	    if (deque_end >= (ringbuffer + rb_size))
+	    if (tre_deque_reserve(&ringbuffer, static_ringbuffer, &rb_size,
+				  &deque_start, &deque_end) != REG_OK)
 	      {
-		tre_tnfa_approx_reach_t **larger_buf;
-		size_t os = deque_start - ringbuffer;
-		size_t oe = deque_end - ringbuffer;
-		rb_size += 512;
-		if (ringbuffer == static_ringbuffer)
-		  larger_buf = xmalloc(sizeof(*ringbuffer) * rb_size);
-		else
-		  larger_buf = xrealloc(ringbuffer, sizeof(*ringbuffer) * rb_size);
-		if (larger_buf == NULL)
-		  {
-		    if (ringbuffer != static_ringbuffer)
-		      xfree(ringbuffer);
 #ifndef TRE_USE_ALLOCA
-		    if (buf)
-		      xfree(buf);
+		if (buf)
+		  xfree(buf);
 #endif /* !TRE_USE_ALLOCA */
-		    return REG_ESPACE;
-		  }
-		if (ringbuffer == static_ringbuffer)
-		  /* Moving from stack to heap: copy existing contents. */
-		  memcpy(larger_buf, ringbuffer, sizeof(static_ringbuffer));
-		ringbuffer = larger_buf;
-		deque_start = ringbuffer + os;
-		deque_end = ringbuffer + oe;
+		return REG_ESPACE;
 	      }
 	  }
 
@@ -547,8 +583,6 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 		/* Too many errors or cost too large. */
 		DPRINT(("  delete: from %03d: cost too large\n", id));
 		deque_start++;
-		if (deque_start >= (ringbuffer + rb_size))
-		  deque_start = ringbuffer;
 		continue;
 	      }
 
@@ -645,13 +679,17 @@ tre_tnfa_run_approx(const tre_tnfa_t *tnfa, const void *string, ssize_t len,
 		/* Add to the end of the deque. */
 		*deque_end = &reach_next[dest_id];
 		deque_end++;
-		if (deque_end >= (ringbuffer + rb_size))
-		  deque_end = ringbuffer;
-		assert(deque_end != deque_start);
+		if (tre_deque_reserve(&ringbuffer, static_ringbuffer, &rb_size,
+				      &deque_start, &deque_end) != REG_OK)
+		  {
+#ifndef TRE_USE_ALLOCA
+		    if (buf)
+		      xfree(buf);
+#endif /* !TRE_USE_ALLOCA */
+		    return REG_ESPACE;
+		  }
 	      }
 	    deque_start++;
-	    if (deque_start >= (ringbuffer + rb_size))
-	      deque_start = ringbuffer;
 	  }
 
 	if (ringbuffer != static_ringbuffer)
