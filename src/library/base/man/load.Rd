@@ -20,8 +20,9 @@ load(file, envir = parent.frame(), verbose = FALSE)
   \item{verbose}{should item names be printed during loading?}
 }
 \details{
-  \code{load} can load \R objects saved in the current or any earlier
-  format.  It can read a compressed file (see \code{\link{save}})
+  \code{load} can load \R objects saved in the formats used since \R
+  1.4.0 (versions 2 and 3).  It can read a compressed file (see
+  \code{\link{save}})
   directly from a file or from a suitable connection (including a call
   to \code{\link{url}}).
 
@@ -37,11 +38,11 @@ load(file, envir = parent.frame(), verbose = FALSE)
   connection a warning will be given, but any input not in the current
   format will result in a error.
 
-  Loading from an earlier version will give a warning about the
+  Loading from an earlier version gives an error about the
   \sQuote{magic number}: magic numbers \code{1971:1977} are from \R <
   0.99.0, and \code{RD[ABX]1} from \R 0.99.0 to \R 1.3.1.  These are all
-  obsolete, and you are strongly recommended to re-save such files in a
-  current format.
+  defunct: such files need to be loaded and re-saved in a current format
+  using a version of \R from 1.4.0 to 4.6.x.
 
   The \code{verbose} argument is mainly intended for debugging.  If it
   is \code{TRUE}, then as objects from the file are loaded, their

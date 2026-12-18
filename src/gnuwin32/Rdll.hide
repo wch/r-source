@@ -264,10 +264,6 @@
  R_WarnLength
  R_Warnings
  R_WholeSrcrefSymbol
- R_XDRDecodeDouble
- R_XDRDecodeInteger
- R_XDREncodeDouble
- R_XDREncodeInteger
  R_allocObject
  R_args_enable_refcnt
  R_binary
@@ -1007,7 +1003,6 @@
  do_list2env
  do_listdirs
  do_listfiles
- do_load
  do_loadFromConn2
  do_loadRconsole
  do_loadfile
@@ -1150,7 +1145,6 @@
  do_rowsum
  do_sample
  do_sample2
- do_save
  do_saveToConn
  do_savefile
  do_savehistory
@@ -1764,25 +1758,6 @@
  xcopyRealWithRecycle
  xcopyStringWithRecycle
  xcopyVectorWithRecycle
- xdr_bool
- xdr_bytes
- xdr_char
- xdr_enum
- xdr_free
- xdr_int
- xdr_long
- xdr_netobj
- xdr_opaque
- xdr_short
- xdr_string
- xdr_u_char
- xdr_u_int
- xdr_u_long
- xdr_u_short
- xdr_union
- xdr_void
- xdr_wrapstring
- xdrstdio_create
  xfillComplexMatrixWithRecycle
  xfillIntegerMatrixWithRecycle
  xfillLogicalMatrixWithRecycle

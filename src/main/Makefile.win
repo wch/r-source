@@ -64,8 +64,6 @@ deparse-CFLAGS = -Wno-format
 edit-CPPFLAGS = -I../gnuwin32
 memory-CPPFLAGS = $(malloc-DEFS)
 printutils-CPPFLAGS = -I../gnuwin32
-saveload-CPPFLAGS = -I../extra/xdr
-serialize-CPPFLAGS = -I../extra/xdr
 sysutils-CPPFLAGS = -I../gnuwin32
 
 dounzip-CPPFLAGS = -I$(EXT_LIBS)/include

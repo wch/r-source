@@ -3416,20 +3416,6 @@ not yet in a @I{TRE} release, listed in @file{src/extra/tre/R_changes},
 some of them for patterns that make @I{TRE} 0.9.0 read or write out of
 bounds.
 
-An implementation of @acronym{XDR} is required, and the @R{} sources
-contain one which is likely to suffice (although a system version may
-have higher performance).  @acronym{XDR} is part of @acronym{RPC} and
-historically has been part of @file{libc} on a Unix-alike.  (In
-principle @command{man xdr_string} should tell you which library is
-needed, but it often does not: on some OSes it is provided by
-@code{libnsl}.)  However some builds@footnote{Including that used by
-Fedora 28 and later} of @code{glibc} omit or hide it with the intention
-that the @acronym{TI-RPC} library be used, in which case @code{libtirpc}
-(and its development version) should be installed, and its
-headers@footnote{@R{} uses @file{rpc/xdr.h} but that includes
-@file{netconfig.h} from the top @file{tirpc} directory.} need to be on
-the C include path or under @file{/usr/include/tirpc}.
-
 The @R{} sources contain an older copy of @code{libintl} from GNU
 @code{gettext} which is used if this is not part of @code{libc} (as it is
 when using @code{glibc}) nor found as an external library.  The internal
@@ -3474,7 +3460,7 @@ this may provide a useful checklist for other systems:
 @example
 bzip2 cairo fontconfig freetype fribidi gcc gcc-gfortran gcc-c++ glib2
 glibc harfbuzz lapack libX11 libXext libXt libcurl libdeflate libicu
-libjpeg libpng libtiff libtirpc libxcrypt libzstd ncurses pango
+libjpeg libpng libtiff libxcrypt libzstd ncurses pango
 pkgconf-pkg-config pcre2 readline tcl tk xz zlib
 @end example
 @noindent

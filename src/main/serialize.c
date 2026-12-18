@@ -110,8 +110,8 @@
    CHARSXPs are now handled in a way that preserves both embedded null
    characters and NA_STRING values.
 
-   The XDR save format now only uses the in-memory xdr facility for
-   converting integers and doubles to a portable format.
+   The XDR save format only uses the XDR encoding of integers and
+   doubles, which is done here rather than by an XDR library.
 
    The output format packs the type flag and other flags into a single
    integer.  This produces more compact output for code; it has little
@@ -236,6 +236,61 @@ static int Rsnprintf(char *buf, size_t size, const char *format, ...)
  * Basic Output Routines
  */
 
+/* XDR integers are big-endian two's complement and XDR doubles are
+   big-endian IEEE 754, so they can be encoded and decoded with plain
+   byte arithmetic and no XDR library is needed.  Working byte by byte
+   is endianness-neutral, and compilers reduce it to a byte swap. */
+
+static R_INLINE void EncodeXDRInteger(int i, unsigned char *p)
+{
+    unsigned int u;
+
+    memcpy(&u, &i, sizeof(int));
+    p[0] = (unsigned char) (u >> 24);
+    p[1] = (unsigned char) (u >> 16);
+    p[2] = (unsigned char) (u >> 8);
+    p[3] = (unsigned char) u;
+}
+
+static R_INLINE void EncodeXDRDouble(double d, unsigned char *p)
+{
+    uint64_t u;
+
+    memcpy(&u, &d, sizeof(double));
+    p[0] = (unsigned char) (u >> 56);
+    p[1] = (unsigned char) (u >> 48);
+    p[2] = (unsigned char) (u >> 40);
+    p[3] = (unsigned char) (u >> 32);
+    p[4] = (unsigned char) (u >> 24);
+    p[5] = (unsigned char) (u >> 16);
+    p[6] = (unsigned char) (u >> 8);
+    p[7] = (unsigned char) u;
+}
+
+static R_INLINE void
+EncodeXDRIntegerVec(const int *x, R_xlen_t n, unsigned char *p)
+{
+    for (R_xlen_t i = 0; i < n; i++)
+	EncodeXDRInteger(x[i], p + i * sizeof(int));
+}
+
+static R_INLINE void
+EncodeXDRDoubleVec(const double *x, R_xlen_t n, unsigned char *p)
+{
+    for (R_xlen_t i = 0; i < n; i++)
+	EncodeXDRDouble(x[i], p + i * sizeof(double));
+}
+
+/* a complex value is written as its real, then its imaginary part */
+static R_INLINE void
+EncodeXDRComplexVec(const Rcomplex *x, R_xlen_t n, unsigned char *p)
+{
+    for (R_xlen_t i = 0; i < n; i++) {
+	EncodeXDRDouble(x[i].r, p + i * sizeof(Rcomplex));
+	EncodeXDRDouble(x[i].i, p + i * sizeof(Rcomplex) + sizeof(double));
+    }
+}
+
 static void OutInteger(R_outpstream_t stream, int i)
 {
     char buf[128];
@@ -252,7 +307,7 @@ static void OutInteger(R_outpstream_t stream, int i)
 	stream->OutBytes(stream, &i, sizeof(int));
 	break;
     case R_pstream_xdr_format:
-	R_XDREncodeInteger(i, buf);
+	EncodeXDRInteger(i, (unsigned char *) buf);
 	stream->OutBytes(stream, buf, R_XDR_INTEGER_SIZE);
 	break;
     default:
@@ -299,7 +354,7 @@ static void OutReal(R_outpstream_t stream, double d)
 	stream->OutBytes(stream, &d, sizeof(double));
 	break;
     case R_pstream_xdr_format:
-	R_XDREncodeDouble(d, buf);
+	EncodeXDRDouble(d, (unsigned char *) buf);
 	stream->OutBytes(stream, buf, R_XDR_DOUBLE_SIZE);
 	break;
     default:
@@ -375,6 +430,67 @@ static void OutString(R_outpstream_t stream, const char *s, int length)
  * Basic Input Routines
  */
 
+/* Counterparts of EncodeXDRInteger() and EncodeXDRDouble() above. */
+
+static R_INLINE int DecodeXDRInteger(const unsigned char *p)
+{
+    unsigned int u = ((unsigned int) p[0] << 24) |
+	((unsigned int) p[1] << 16) |
+	((unsigned int) p[2] << 8) |
+	(unsigned int) p[3];
+    int i;
+
+    memcpy(&i, &u, sizeof(int));
+    return i;
+}
+
+static R_INLINE double DecodeXDRDouble(const unsigned char *p)
+{
+    uint64_t u = ((uint64_t) p[0] << 56) |
+	((uint64_t) p[1] << 48) |
+	((uint64_t) p[2] << 40) |
+	((uint64_t) p[3] << 32) |
+	((uint64_t) p[4] << 24) |
+	((uint64_t) p[5] << 16) |
+	((uint64_t) p[6] << 8) |
+	(uint64_t) p[7];
+    double d;
+
+    memcpy(&d, &u, sizeof(double));
+    return d;
+}
+
+/* Vectors are decoded in place: the raw XDR bytes are read straight
+   into the destination and converted there. */
+
+static R_INLINE void DecodeXDRIntegerVec(int *x, R_xlen_t n)
+{
+    for (R_xlen_t i = 0; i < n; i++) {
+	unsigned char b[sizeof(int)];
+	memcpy(b, x + i, sizeof(int));
+	x[i] = DecodeXDRInteger(b);
+    }
+}
+
+static R_INLINE void DecodeXDRDoubleVec(double *x, R_xlen_t n)
+{
+    for (R_xlen_t i = 0; i < n; i++) {
+	unsigned char b[sizeof(double)];
+	memcpy(b, x + i, sizeof(double));
+	x[i] = DecodeXDRDouble(b);
+    }
+}
+
+static R_INLINE void DecodeXDRComplexVec(Rcomplex *x, R_xlen_t n)
+{
+    for (R_xlen_t i = 0; i < n; i++) {
+	unsigned char b[sizeof(Rcomplex)];
+	memcpy(b, x + i, sizeof(Rcomplex));
+	x[i].r = DecodeXDRDouble(b);
+	x[i].i = DecodeXDRDouble(b + sizeof(double));
+    }
+}
+
 static void InWord(R_inpstream_t stream, char * buf, int size)
 {
     int c, i;
@@ -413,7 +529,7 @@ static int InInteger(R_inpstream_t stream)
 	return i;
     case R_pstream_xdr_format:
 	stream->InBytes(stream, buf, R_XDR_INTEGER_SIZE);
-	return R_XDRDecodeInteger(buf);
+	return DecodeXDRInteger((unsigned char *) buf);
     default:
 	return NA_INTEGER;
     }
@@ -456,7 +572,7 @@ static double InReal(R_inpstream_t stream)
 	return d;
     case R_pstream_xdr_format:
 	stream->InBytes(stream, buf, R_XDR_DOUBLE_SIZE);
-	return R_XDRDecodeDouble(buf);
+	return DecodeXDRDouble((unsigned char *) buf);
     default:
 	return NA_REAL;
     }
@@ -907,9 +1023,6 @@ static void OutStringVec(R_outpstream_t stream, SEXP s, SEXP ref_table)
     }
 }
 
-#include <rpc/types.h>
-#include <rpc/xdr.h>
-
 #define CHUNK_SIZE 8096
 
 #define min2(a, b) ((a) < (b)) ? (a) : (b)
@@ -922,17 +1035,14 @@ OutIntegerVec(R_outpstream_t stream, SEXP s, R_xlen_t length)
     switch (stream->type) {
     case R_pstream_xdr_format:
     {
-	static char buf[CHUNK_SIZE * sizeof(int)];
+	static unsigned char buf[CHUNK_SIZE * sizeof(int)];
 	R_xlen_t done, this;
-	XDR xdrs;
 	for (done = 0; done < length; done += this) {
 	    IF_IC_R_CheckUserInterrupt();
 	    this = min2(CHUNK_SIZE, length - done);
-	    xdrmem_create(&xdrs, buf, (int)(this * sizeof(int)), XDR_ENCODE);
-	    for(int cnt = 0; cnt < this; cnt++)
-		if(!xdr_int(&xdrs, INTEGER(s) + done + cnt))
-		    error(_("XDR write failed"));
-	    xdr_destroy(&xdrs);
+	    /* OutBytes() can run other code, so the data pointer is
+	       not kept across chunks */
+	    EncodeXDRIntegerVec(INTEGER(s) + done, this, buf);
 	    stream->OutBytes(stream, buf, (int)(sizeof(int) * this));
 	}
 	break;
@@ -964,17 +1074,13 @@ OutRealVec(R_outpstream_t stream, SEXP s, R_xlen_t length)
     switch (stream->type) {
     case R_pstream_xdr_format:
     {
-	static char buf[CHUNK_SIZE * sizeof(double)];
+	static unsigned char buf[CHUNK_SIZE * sizeof(double)];
 	R_xlen_t done, this;
-	XDR xdrs;
 	for (done = 0; done < length; done += this) {
 	    IF_IC_R_CheckUserInterrupt();
 	    this = min2(CHUNK_SIZE, length - done);
-	    xdrmem_create(&xdrs, buf, (int)(this * sizeof(double)), XDR_ENCODE);
-	    for(int cnt = 0; cnt < this; cnt++)
-		if(!xdr_double(&xdrs, REAL(s) + done + cnt))
-		    error(_("XDR write failed"));
-	    xdr_destroy(&xdrs);
+	    /* as for integers, the data pointer is not kept */
+	    EncodeXDRDoubleVec(REAL(s) + done, this, buf);
 	    stream->OutBytes(stream, buf, (int)(sizeof(double) * this));
 	}
 	break;
@@ -1005,21 +1111,14 @@ OutComplexVec(R_outpstream_t stream, SEXP s, R_xlen_t length)
     switch (stream->type) {
     case R_pstream_xdr_format:
     {
-	static char buf[CHUNK_SIZE * sizeof(Rcomplex)];
+	static unsigned char buf[CHUNK_SIZE * sizeof(Rcomplex)];
+	const Rcomplex *x = COMPLEX(s);
 	R_xlen_t done, this;
-	XDR xdrs;
-	Rcomplex *c = COMPLEX(s);
 	for (done = 0; done < length; done += this) {
 	    IF_IC_R_CheckUserInterrupt();
 	    this = min2(CHUNK_SIZE, length - done);
-	    xdrmem_create(&xdrs, buf, (int)(this * sizeof(Rcomplex)), XDR_ENCODE);
-	    for(int cnt = 0; cnt < this; cnt++) {
-		if(!xdr_double(&xdrs, &(c[done+cnt].r)) ||
-		   !xdr_double(&xdrs, &(c[done+cnt].i)))
-		    error(_("XDR write failed"));
-	    }
+	    EncodeXDRComplexVec(x + done, this, buf);
 	    stream->OutBytes(stream, buf, (int)(sizeof(Rcomplex) * this));
-	    xdr_destroy(&xdrs);
 	}
 	break;
     }
@@ -1528,24 +1627,18 @@ static SEXP InStringVec(R_inpstream_t stream, SEXP ref_table)
     return s;
 }
 
-/* use static buffer to reuse storage */
 static R_INLINE void
 InIntegerVec(R_inpstream_t stream, SEXP obj, R_xlen_t length)
 {
     switch (stream->type) {
     case R_pstream_xdr_format:
     {
-	static char buf[CHUNK_SIZE * sizeof(int)];
+	int *x = INTEGER(obj);
 	R_xlen_t done, this;
-	XDR xdrs;
 	for (done = 0; done < length; done += this) {
 	    this = min2(CHUNK_SIZE, length - done);
-	    stream->InBytes(stream, buf, (int)(sizeof(int) * this));
-	    xdrmem_create(&xdrs, buf, (int)(this * sizeof(int)), XDR_DECODE);
-	    for(int cnt = 0; cnt < this; cnt++)
-		if(!xdr_int(&xdrs, INTEGER(obj) + done + cnt))
-		    error(_("XDR read failed"));
-	    xdr_destroy(&xdrs);
+	    stream->InBytes(stream, x + done, (int)(sizeof(int) * this));
+	    DecodeXDRIntegerVec(x + done, this);
 	}
 	break;
     }
@@ -1571,17 +1664,12 @@ InRealVec(R_inpstream_t stream, SEXP obj, R_xlen_t length)
     switch (stream->type) {
     case R_pstream_xdr_format:
     {
-	static char buf[CHUNK_SIZE * sizeof(double)];
+	double *x = REAL(obj);
 	R_xlen_t done, this;
-	XDR xdrs;
 	for (done = 0; done < length; done += this) {
 	    this = min2(CHUNK_SIZE, length - done);
-	    stream->InBytes(stream, buf, (int)(sizeof(double) * this));
-	    xdrmem_create(&xdrs, buf, (int)(this * sizeof(double)), XDR_DECODE);
-	    for(R_xlen_t cnt = 0; cnt < this; cnt++)
-		if(!xdr_double(&xdrs, REAL(obj) + done + cnt))
-		    error(_("XDR read failed"));
-	    xdr_destroy(&xdrs);
+	    stream->InBytes(stream, x + done, (int)(sizeof(double) * this));
+	    DecodeXDRDoubleVec(x + done, this);
 	}
 	break;
     }
@@ -1607,20 +1695,12 @@ InComplexVec(R_inpstream_t stream, SEXP obj, R_xlen_t length)
     switch (stream->type) {
     case R_pstream_xdr_format:
     {
-	static char buf[CHUNK_SIZE * sizeof(Rcomplex)];
+	Rcomplex *x = COMPLEX(obj);
 	R_xlen_t done, this;
-	XDR xdrs;
-	Rcomplex *output = COMPLEX(obj);
 	for (done = 0; done < length; done += this) {
 	    this = min2(CHUNK_SIZE, length - done);
-	    stream->InBytes(stream, buf, (int)(sizeof(Rcomplex) * this));
-	    xdrmem_create(&xdrs, buf, (int)(this * sizeof(Rcomplex)), XDR_DECODE);
-	    for(R_xlen_t cnt = 0; cnt < this; cnt++) {
-		if(!xdr_double(&xdrs, &(output[done+cnt].r)) ||
-		   !xdr_double(&xdrs, &(output[done+cnt].i)))
-		    error(_("XDR read failed"));
-	    }
-	    xdr_destroy(&xdrs);
+	    stream->InBytes(stream, x + done, (int)(sizeof(Rcomplex) * this));
+	    DecodeXDRComplexVec(x + done, this);
 	}
 	break;
     }

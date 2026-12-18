@@ -13,15 +13,14 @@ include $(top_builddir)/Makeconf
 distdir = $(top_builddir)/$(PACKAGE)-$(VERSION)/$(subdir)
 DISTFILES = Makefile.in
 
-SUBDIRS = blas tre tzone xdr @USE_NLS_TRUE@ intl
+SUBDIRS = blas tre tzone @USE_NLS_TRUE@ intl
 SUBDIRS_WITH_NO_BUILD = graphapp trio win_iconv @USE_NLS_FALSE@ intl
 
 RBLAS =@BLAS_SHLIB_TRUE@ make.blas
-LIBXDR =@BUILD_XDR_TRUE@ make.xdr
 LIBINTL =@BUILD_LIBINTL_TRUE@ make.intl
 LIBTRE =@BUILD_TRE_TRUE@ make.tre
 LIBTZONE =@BUILD_TZONE_TRUE@make.tzone
-EXTRAS = $(RBLAS) $(LIBXDR) $(LIBINTL) $(LIBTRE) $(LIBTZONE)
+EXTRAS = $(RBLAS) $(LIBINTL) $(LIBTRE) $(LIBTZONE)
 
 all: Makefile R
 
@@ -36,9 +35,6 @@ make.blas: Makefile
 
 make.tre: Makefile
 	@(cd tre; $(MAKE))
-
-make.xdr: Makefile
-	@(cd xdr; $(MAKE))
 
 make.intl: Makefile
 	@(cd intl; $(MAKE))

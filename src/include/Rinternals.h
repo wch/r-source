@@ -708,11 +708,6 @@ void Rf_warningcall_immediate(SEXP, const char *, ...) R_PRINTF_FORMAT(2, 3);
 #define R_XDR_DOUBLE_SIZE 8
 #define R_XDR_INTEGER_SIZE 4
 
-//void R_XDREncodeDouble(double d, void *buf);
-//double R_XDRDecodeDouble(void *buf);
-//void R_XDREncodeInteger(int i, void *buf);
-//int R_XDRDecodeInteger(void *buf);
-
 typedef void *R_pstream_data_t;
 
 typedef enum {

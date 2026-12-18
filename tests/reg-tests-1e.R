@@ -4813,6 +4813,69 @@ for (nm in names(ex)) {
 } ##                  ~~~  ======= where all cases have negative slopes with "monoH.FC"
 
 
+## save(version = 1) and load() of the formats used before R 1.4.0 are defunct
+tf <- tempfile(fileext = ".rda")
+x <- 1
+isDefunct <- function(expr) {
+    e <- tryCatch(expr, error = identity)
+    inherits(e, "error") &&
+        grepl("prior to 2 is defunct", conditionMessage(e), fixed = TRUE)
+}
+stopifnot(isDefunct(save(x, file = tf, version = 1)),
+          isDefunct(do.call(save, list("x", file = tf, version = 1))),
+          !file.exists(tf))
+for(magic in c("RDA1\n", "RDB1\n", "RDX1\n", "1971\n", "1977\n")) {
+    writeBin(c(charToRaw(magic), raw(8)), tf)
+    e <- tryCatch(compiler::loadcmp(tf), error = identity)
+    stopifnot(grepl("prior to 2 is defunct",
+                    tryCatch(load(tf), warning = conditionMessage), fixed = TRUE),
+              inherits(tryCatch(suppressWarnings(load(tf)), error = identity),
+                       "error"),
+              inherits(e, "error"),
+              grepl("before R 1.4.0", conditionMessage(e), fixed = TRUE))
+}
+isCorrupt <- function(bytes) {
+    writeBin(bytes, tf)
+    e <- tryCatch(suppressWarnings(load(tf)), error = identity)
+    inherits(e, "error") &&
+        grepl("bad restore file magic number", conditionMessage(e), fixed = TRUE)
+}
+stopifnot(isCorrupt(charToRaw("not a save file")),
+          isCorrupt(charToRaw("RDX2")), # truncated after the format name
+          grepl("has magic number 'RDX2'",
+                tryCatch(load(tf), warning = conditionMessage), fixed = TRUE))
+## an existing file survives a rejected version 1 save
+writeLines("keep", tf)
+src <- tempfile(fileext = ".R")
+writeLines("f <- function(x) x + 1", src)
+for(safe in c(TRUE, FALSE))
+    stopifnot(isDefunct(save.image(tf, version = 1, safe = safe)))
+stopifnot(inherits(tryCatch(compiler::cmpfile(src, tf, version = 1),
+                            error = identity), "error"),
+          identical(readLines(tf), "keep"))
+save(x, file = tf, version = 2)
+rm(x); load(tf); unlink(c(tf, src))
+stopifnot(identical(x, 1))
+## the version 1 saves and loads gave a deprecation warning and worked in R <= 4.6.x
+
+
+## the "XDR" format: big-endian values, complex ones as (Re, Im) pairs
+n <- 8097L # one more than the chunk size of the vector writers
+for(x in list(c(NA, -n:n * 65537L),
+              c(NA, NaN, -Inf, -0, n:1 / 7),
+              complex(real = c(-0, 1:n), imaginary = c(5e-324, -(1:n) / 3)))) {
+    p <- if(is.complex(x))
+             writeBin(as.vector(rbind(Re(x), Im(x))), raw(), endian = "big")
+         else writeBin(x, raw(), endian = "big")
+    for(version in 2:3) {
+        s <- serialize(x, NULL, xdr = TRUE, version = version)
+        stopifnot(identical(tail(s, length(p)), p),
+                  identical(unserialize(s), x))
+    }
+}
+## the bytes written with an XDR library in R <= 4.6.x
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

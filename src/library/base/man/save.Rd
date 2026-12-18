@@ -35,8 +35,7 @@ save.image(file = ".RData", version = NULL, ascii = FALSE,
     saved.}
   \item{file}{a (writable binary-mode) \link{connection} or the name of the
     file where the data will be saved (when \link{tilde expansion}
-    is done).  Must be a file name for \code{save.image} or
-    \code{version = 1}.}
+    is done).  Must be a file name for \code{save.image}.}
   \item{ascii}{if \code{TRUE}, an ASCII representation of the data is
     written.  The default value of \code{ascii} is \code{FALSE} which
     leads to a binary file being written.  If \code{NA} and
@@ -45,14 +44,13 @@ save.image(file = ".RData", version = NULL, ascii = FALSE,
   \item{version}{the workspace format version to use.  \code{NULL}
     specifies the current default format (3).  Version 1 was the default
     from \R 0.99.0 to \R 1.3.1 and version 2 from \R 1.4.0 to 3.5.0.
-    Version 3 is supported from \R 3.5.0.}
+    Version 3 is supported from \R 3.5.0.  Version 1 is defunct.}
   \item{envir}{environment to search for objects to be saved.}
   \item{compress}{logical or character string specifying whether saving
     to a named file is to use compression.  \code{TRUE} corresponds to
     \command{gzip} compression, and character strings \code{"gzip"},
     \code{"bzip2"}, \code{"xz"} or \code{"zstd"} specify the type of
-    compression.  Ignored when \code{file} is a connection and
-    for workspace format version 1.}
+    compression.  Ignored when \code{file} is a connection.}
   \item{compression_level}{integer: the level of compression to be
     used.  Defaults to \code{6} for \command{gzip} compression and to
     \code{9} for \command{bzip2} or \command{xz} compression.  See the
@@ -61,7 +59,7 @@ save.image(file = ".RData", version = NULL, ascii = FALSE,
     forced before saving?}
   \item{precheck}{logical: should the existence of the objects be
     checked before starting to save (and in particular before opening
-    the file/connection)?  Does not apply to version 1 saves.}
+    the file/connection)?}
   \item{safe}{logical.  If \code{TRUE}, a temporary file is used for
     creating the saved workspace.  The temporary file is renamed to
     \code{file} if the save succeeds.  This preserves an existing
