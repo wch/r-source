@@ -1,5 +1,5 @@
 #  File src/library/methods/R/trace.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
 #  Copyright (C) 1995-2016, 2022-2026 The R Core Team
 #
@@ -441,14 +441,7 @@
 
 
 .InitTraceFunctions <- function(envir)  {
-    ## Reproducible builds: stamp the class prototype with the value of
-    ## SOURCE_DATE_EPOCH when set (as done for reproducible builds), falling
-    ## back to the wall-clock Sys.time() otherwise (upstream behaviour).
-    .dateCreated <- local({
-        t <- Sys.getenv("SOURCE_DATE_EPOCH")
-        if (nzchar(t)) as.POSIXct(as.numeric(t), origin = "1970-01-01", tz = "UTC")
-        else Sys.time()
-    })
+    .dateCreated <- t_or_Sys.time() # Reproducible builds use SOURCE_DATE_EPOCH when set
     setClass("traceable", representation(original = "PossibleMethod", source = "environment"), contains = "VIRTUAL",
              where = envir); clList <- "traceable"
     ## create the traceable classes

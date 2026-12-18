@@ -1,5 +1,5 @@
 % File src/library/tools/man/Rd2HTML.Rd
-% Part of the R package, https://www.R-project.org
+% Part of R, https://www.R-project.org
 % Copyright 2008-2026 R Core Team
 % Distributed under GPL 2 or later
 
@@ -162,12 +162,9 @@ Rd2ex(Rd, out = "", defines = .Platform$OS.type,
 
   For example, this man page was:
   \enumerate{
-    \item built on
-    \Sexpr[stage=build]{format(as.POSIXct(if (nzchar(t <- Sys.getenv("SOURCE_DATE_EPOCH"))) as.numeric(t) else Sys.time(), origin = "1970-01-01", tz = "UTC"), "\%Y-\%m-\%d at \%H:\%M:\%S")},
-    \item installed on
-    \Sexpr[stage=install]{format(as.POSIXct(if (nzchar(t <- Sys.getenv("SOURCE_DATE_EPOCH"))) as.numeric(t) else Sys.time(), origin = "1970-01-01", tz = "UTC"), "\%Y-\%m-\%d at \%H:\%M:\%S")}, and
-    \item rendered on
-    \Sexpr[stage=render]{format(as.POSIXct(if (nzchar(t <- Sys.getenv("SOURCE_DATE_EPOCH"))) as.numeric(t) else Sys.time(), origin = "1970-01-01", tz = "UTC"), "\%Y-\%m-\%d at \%H:\%M:\%S")}.
+    \item built on     \Sexpr[stage=build]{format(t_or_Sys.time(), "\%Y-\%m-\%d at \%H:\%M:\%S")},
+    \item installed on \Sexpr[stage=install]{format(t_or_Sys.time(), "\%Y-\%m-\%d at \%H:\%M:\%S")},
+    \item rendered on  \Sexpr[stage=render]{format(t_or_Sys.time(), "\%Y-\%m-\%d at \%H:\%M:\%S")}.
   }
 }
 
@@ -181,8 +178,8 @@ Rd2ex(Rd, out = "", defines = .Platform$OS.type,
   \code{"info"} gives supplementary information such as the contents of
   the \code{name} and \code{title} fields. This is currently
   experimental, and the details are subject to change.
-  
-  For \code{Rd2HTML} and \code{Rd2latex} with \code{concordance = TRUE}, a 
+
+  For \code{Rd2HTML} and \code{Rd2latex} with \code{concordance = TRUE}, a
   \code{"concordance"} attribute is added, containing an
   \code{\link{Rconcordance}} object.
 }
@@ -194,6 +191,8 @@ Rd2ex(Rd, out = "", defines = .Platform$OS.type,
   \code{\link{parse_Rd}}, \code{\link{checkRd}},
   \code{\link{findHTMLlinks}}, \code{\link{Rd2txt_options}},
   \code{\link{matchConcordance}}.
+  \code{\link{pkg2HTML}(pkg)} calls \code{Rd2HTMl()} for all help pages of an
+  installed \R package.
 }
 \examples{\donttest{% timestamp, browseURL()
 ## Simulate rendering of this (installed) page in HTML and text format

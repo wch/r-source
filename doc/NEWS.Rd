@@ -179,6 +179,11 @@
       (logical flags), which have the same effect as calling
       \code{R_useDynamicSymbols()} and \code{R_forceSymbols()} in the
       package's initialization routine.
+
+      \item New \code{t_or_Sys.time(t)} utility with \code{t} defaulting
+      to the \env{SOURCE_DATE_EPOCH} environment variable allows to provide
+      \dQuote{reproducible builds} of \R, thanks to \I{Dirk Eddelbuettel}'s
+      \PR{19417} and 5 previous \acronym{PR}s.
     }
   }
 
