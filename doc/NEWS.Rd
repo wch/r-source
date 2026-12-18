@@ -187,6 +187,11 @@
 
       \item \code{license()} or \code{licence()} now \emph{return} the
       licence text.
+
+      \item \pkg{methods} package internals \code{.updateMethodsInTable()}
+      and \code{.resetInheritedMedthods()} became more efficient, speeding
+      up \code{loadNamespace(<pkg>)} for S4 using packages, thanks to
+      \I{Michael Chirico}'s \PR{19237} and \PR{19239}.
     }
   }
 
