@@ -741,9 +741,6 @@ CURL_CONFIG
 BUILD_TRE_FALSE
 BUILD_TRE_TRUE
 PCRE2_CONFIG
-TIRPC_CPPFLAGS
-BUILD_XDR_FALSE
-BUILD_XDR_TRUE
 use_tcltk
 TK_CONFIG
 TCL_CONFIG
@@ -27632,7 +27629,7 @@ _ACEOF
 # flags.
 r_save_CFLAGS=$CFLAGS
 CFLAGS="$CFLAGS $r_verb"
-(eval echo $as_me:27635: \"$ac_link\") >&5
+(eval echo $as_me:27632: \"$ac_link\") >&5
 r_c_v_output=`eval $ac_link 5>&1 2>&1 | grep -v 'Driving:'`
 echo "$r_c_v_output" >&5
 CFLAGS=$r_save_CFLAGS
@@ -27710,7 +27707,7 @@ _ACEOF
 # flags.
 r_save_CFLAGS=$CFLAGS
 CFLAGS="$CFLAGS $r_cv_prog_c_v"
-(eval echo $as_me:27713: \"$ac_link\") >&5
+(eval echo $as_me:27710: \"$ac_link\") >&5
 r_c_v_output=`eval $ac_link 5>&1 2>&1 | grep -v 'Driving:'`
 echo "$r_c_v_output" >&5
 CFLAGS=$r_save_CFLAGS
@@ -52325,247 +52322,6 @@ fi
 printf "%s\n" "$r_cv_bsd_networking" >&6; }
 
 
-## XDR headers and library routines.
-ac_fn_c_check_header_compile "$LINENO" "rpc/types.h" "ac_cv_header_rpc_types_h" "$ac_includes_default"
-if test "x$ac_cv_header_rpc_types_h" = xyes
-then :
-
-fi
-
-if test "${ac_cv_header_rpc_types_h}" = yes ; then
-  ac_fn_c_check_header_compile "$LINENO" "rpc/xdr.h" "ac_cv_header_rpc_xdr_h" "#include <rpc/types.h>
-"
-if test "x$ac_cv_header_rpc_xdr_h" = xyes
-then :
-
-fi
-
-fi
-if test "${ac_cv_header_rpc_types_h}" = yes && \
-   test "${ac_cv_header_rpc_xdr_h}" = yes ; then
-  r_xdr=yes
-else
-  r_xdr=no
-fi
-TIRPC_CPPFLAGS=
-if test "${r_xdr}" = no ; then
-  ## No RPC headers, so try for TI-RPC headers: need /usr/include/tirpc
-  ## on include path to find /usr/include/tirpc/netconfig.h
-  save_CPPFLAGS=${CPPFLAGS}
-  CPPFLAGS="${CPPFLAGS} -I/usr/include/tirpc"
-  ac_fn_c_check_header_compile "$LINENO" "tirpc/rpc/types.h" "ac_cv_header_tirpc_rpc_types_h" "$ac_includes_default"
-if test "x$ac_cv_header_tirpc_rpc_types_h" = xyes
-then :
-
-fi
-
-  if test "${ac_cv_header_tirpc_rpc_types_h}" = yes ; then
-    ac_fn_c_check_header_compile "$LINENO" "tirpc/rpc/xdr.h" "ac_cv_header_tirpc_rpc_xdr_h" "#include <tirpc/rpc/types.h>
-"
-if test "x$ac_cv_header_tirpc_rpc_xdr_h" = xyes
-then :
-
-fi
-
-  fi
-  if test "${ac_cv_header_tirpc_rpc_types_h}" = yes && \
-       test "${ac_cv_header_tirpc_rpc_xdr_h}" = yes &&
-       test "${ac_cv_search_xdr_string}" != no ; then
-    TIRPC_CPPFLAGS=-I/usr/include/tirpc
-    r_xdr=yes
-  fi
-  CPPFLAGS="${save_CPPFLAGS}"
-fi
-if test "${r_xdr}" = yes ; then
-  ## -lnsl is needed on Solaris
-  ## 2018: Sun RPC is being unbundled from glibc, at least in Fedora 28
-  ## (https://fedoraproject.org/wiki/Changes/SunRPCRemoval)
-  ## Use libtirpc instead, which has been a possible source since ca 2007
-  r_save_CPPFLAGS="${CPPFLAGS}"
-  CPPFLAGS="${CPPFLAGS} ${TIRPC_CPPFLAGS}"
-  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for XDR library" >&5
-printf %s "checking for XDR library... " >&6; }
-if test ${r_cv_search_xdr+y}
-then :
-  printf %s "(cached) " >&6
-else case e in #(
-  e) r_func_search_save_LIBS=$LIBS
-cat > conftest.c <<EOF
-#include <rpc/xdr.h>
-#include <stdlib.h>
-#include "confdefs.h"
-
-int main(void) {
-  XDR xdrs;
-  int srci = 1234;
-  int dsti = 0;
-  char buf[4];
-
-  xdrmem_create(&xdrs, buf, sizeof(buf), XDR_ENCODE);
-  xdr_int(&xdrs, &srci);
-  xdr_destroy(&xdrs);
-
-  xdrmem_create(&xdrs, buf, sizeof(buf), XDR_DECODE);
-  xdr_int(&xdrs, &dsti);
-  xdr_destroy(&xdrs);
-
-  if (srci == dsti) exit(0); /* SUCCESS, real XDR found */
-  exit(1);
-}
-EOF
-for r_lib in '' nsl tirpc
-do
-  if test -z "$r_lib"; then
-    r_res="none required"
-  else
-    r_res=-l$r_lib
-    LIBS="-l$r_lib  $r_func_search_save_LIBS"
-  fi
-  if test "$cross_compiling" = yes
-then :
-  { { printf "%s\n" "$as_me:${as_lineno-$LINENO}: error: in '$ac_pwd':" >&5
-printf "%s\n" "$as_me: error: in '$ac_pwd':" >&2;}
-as_fn_error $? "cannot run test program while cross compiling
-See 'config.log' for more details" "$LINENO" 5; }
-else case e in #(
-  e) if ac_fn_c_try_run "$LINENO"
-then :
-  r_cv_search_xdr=$r_res
-fi
-rm -f core *.core core.conftest.* gmon.out bb.out conftest$ac_exeext \
-  conftest.$ac_objext conftest.beam ;;
-esac
-fi
-
-  if test ${r_cv_search_xdr+y}
-then :
-  break
-fi
-done
-if test ${r_cv_search_xdr+y}
-then :
-
-else case e in #(
-  e) r_cv_search_xdr=no ;;
-esac
-fi
-rm conftest.$ac_ext
-LIBS=$r_func_search_save_LIBS ;;
-esac
-fi
-{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: $r_cv_search_xdr" >&5
-printf "%s\n" "$r_cv_search_xdr" >&6; }
-r_res=$r_cv_search_xdr
-if test "$r_res" != no
-then :
-  test "$r_res" = "none required" || LIBS="$r_res $LIBS"
-
-else case e in #(
-  e) r_xdr=no ;;
-esac
-fi
-
-  CPPFLAGS="${r_save_CPPFLAGS}"
-fi
-{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for XDR support" >&5
-printf %s "checking for XDR support... " >&6; }
-{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: ${r_xdr}" >&5
-printf "%s\n" "${r_xdr}" >&6; }
- if test "x${r_xdr}" = xno; then
-  BUILD_XDR_TRUE=
-  BUILD_XDR_FALSE='#'
-else
-  BUILD_XDR_TRUE='#'
-  BUILD_XDR_FALSE=
-fi
-
-
-if test "${r_xdr}" = no ; then
-  ## check internal xdr can be used
-  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking whether internal XDR can be used" >&5
-printf %s "checking whether internal XDR can be used... " >&6; }
-if test ${r_cv_internal_xdr_usable+y}
-then :
-  printf %s "(cached) " >&6
-else case e in #(
-  e) if test "${cross_compiling}" = yes; then
-  r_cv_internal_xdr_usable=yes
-else
-  cat >conftestx.c <<EOF
-#include <stdint.h>
-#include <stdlib.h>
-#include <rpc/types.h>
-#include <rpc/xdr.h>
-
-void xdrmem_create(register XDR *xdrs, caddr_t addr, u_int size,
-                   enum xdr_op op) {
-  (void)xdrs; (void)addr; (void)size; (void)op;
-  exit(0); /* SUCCESS, internal implementation can be called */
-}
-EOF
-  cat >conftest.c <<EOF
-#include <stdint.h>
-#include <stdlib.h>
-#include <rpc/types.h>
-#include <rpc/xdr.h>
-
-extern void xdrmem_create(register XDR *xdrs, caddr_t addr, u_int size,
-                   enum xdr_op op);
-
-int main(void) {
-  XDR xdrs;
-  char buf[4];
-
-  xdrmem_create(&xdrs, buf, sizeof(buf), XDR_ENCODE);
-  exit(1); /* FAILURE, internal implementation is not called */
-}
-EOF
-  r_save_CPPFLAGS="${CPPFLAGS}"
-  CPPFLAGS="${CPPFLAGS} -I${srcdir}/src/extra/xdr"
-  r_cv_internal_xdr_usable=no
-  if ${CC} ${CPPFLAGS} ${CFLAGS} -c conftestx.c \
-       1>&5 2>&5 && \
-     ${CC} ${CPPFLAGS} ${CFLAGS} -c conftest.c
-       1>&5 2>&5 && \
-     ${AR} ${ARFLAGS} conftestx.${libext} conftestx.${ac_objext} \
-       1>&5 2>&5 && \
-     ${RANLIB} conftestx.${libext} \
-       1>&5 2>&5 && \
-     ${CC} ${CPPFLAGS} ${CFLAGS} ${LDFLAGS} ${MAIN_LDFLAGS} \
-       -o conftest${ac_exeext} conftest.${ac_objext} conftestx.${libext} \
-       1>&5 2>&5 ; then
-
-     ./conftest${ac_exeext} 2>&5
-     if test ${?} = 0; then
-       r_cv_internal_xdr_usable=yes
-     fi
-  fi
-  rm -f conftestxi.c conftestx.c
-  CPPFLAGS="${r_save_CPPFLAGS}"
-fi # not cross-compiling
- ;;
-esac
-fi
-{ printf "%s\n" "$as_me:${as_lineno-$LINENO}: result: $r_cv_internal_xdr_usable" >&5
-printf "%s\n" "$r_cv_internal_xdr_usable" >&6; }
-if test "${r_cv_internal_xdr_usable}" = no ; then
-  case "${host_os}" in
-    linux*)
-      as_fn_error $? "Internal XDR cannot be used. Maybe install a development version of TI-RPC?" "$LINENO" 5
-      ;;
-    *)
-      ## unlikely
-      as_fn_error $? "Internal XDR cannot be used." "$LINENO" 5
-      ;;
-  esac
-elif test "${cross_compiling}" = yes; then
-  { printf "%s\n" "$as_me:${as_lineno-$LINENO}: WARNING: Assuming internal XDR works (cross-compiling)." >&5
-printf "%s\n" "$as_me: WARNING: Assuming internal XDR works (cross-compiling)." >&2;}
-fi
-
-fi
-
-
 ## zlib headers and libraries.
 { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking for inflateInit2_ in -lz" >&5
 printf %s "checking for inflateInit2_ in -lz... " >&6; }
@@ -60900,7 +60656,7 @@ printf "%s\n" "#define FC_VER \"${FC_VER}\"" >>confdefs.h
 
 ac_config_headers="$ac_config_headers src/include/config.h"
 
-ac_config_files="$ac_config_files Makeconf Makefile doc/Makefile doc/html/Makefile doc/manual/Makefile etc/Makefile etc/Makeconf etc/Renviron etc/javaconf etc/ldpaths m4/Makefile po/Makefile share/Makefile src/Makefile src/appl/Makefile src/extra/Makefile src/extra/blas/Makefile src/extra/intl/Makefile src/extra/tre/Makefile src/extra/tzone/Makefile src/extra/xdr/Makefile src/include/Makefile src/include/Rmath.h0 src/include/R_ext/Makefile src/library/Recommended/Makefile src/library/Makefile src/library/base/DESCRIPTION src/library/base/Makefile src/library/compiler/DESCRIPTION src/library/compiler/Makefile src/library/datasets/DESCRIPTION src/library/datasets/Makefile src/library/graphics/DESCRIPTION src/library/graphics/Makefile src/library/graphics/src/Makefile src/library/grDevices/DESCRIPTION src/library/grDevices/Makefile src/library/grDevices/src/Makefile src/library/grDevices/src/cairo/Makefile src/library/grid/DESCRIPTION src/library/grid/Makefile src/library/grid/src/Makefile src/library/methods/DESCRIPTION src/library/methods/Makefile src/library/methods/src/Makefile src/library/parallel/DESCRIPTION src/library/parallel/Makefile src/library/parallel/src/Makefile src/library/profile/Makefile src/library/stats/DESCRIPTION src/library/stats/Makefile src/library/stats/src/Makefile src/library/stats4/DESCRIPTION src/library/stats4/Makefile src/library/splines/DESCRIPTION src/library/splines/Makefile src/library/splines/src/Makefile src/library/tcltk/DESCRIPTION src/library/tcltk/Makefile src/library/tcltk/src/Makefile src/library/tools/DESCRIPTION src/library/tools/Makefile src/library/tools/src/Makefile src/library/translations/DESCRIPTION src/library/translations/Makefile src/library/utils/DESCRIPTION src/library/utils/Makefile src/library/utils/src/Makefile src/main/Makefile src/modules/Makefile src/modules/X11/Makefile src/modules/internet/Makefile src/modules/lapack/Makefile src/nmath/Makefile src/nmath/standalone/Makefile src/scripts/Makefile src/scripts/R.sh src/scripts/Rcmd src/scripts/javareconf src/scripts/mkinstalldirs src/scripts/pager src/scripts/rtags src/unix/Makefile tests/Makefile tests/Embedding/Makefile tests/Examples/Makefile tools/Makefile"
+ac_config_files="$ac_config_files Makeconf Makefile doc/Makefile doc/html/Makefile doc/manual/Makefile etc/Makefile etc/Makeconf etc/Renviron etc/javaconf etc/ldpaths m4/Makefile po/Makefile share/Makefile src/Makefile src/appl/Makefile src/extra/Makefile src/extra/blas/Makefile src/extra/intl/Makefile src/extra/tre/Makefile src/extra/tzone/Makefile src/include/Makefile src/include/Rmath.h0 src/include/R_ext/Makefile src/library/Recommended/Makefile src/library/Makefile src/library/base/DESCRIPTION src/library/base/Makefile src/library/compiler/DESCRIPTION src/library/compiler/Makefile src/library/datasets/DESCRIPTION src/library/datasets/Makefile src/library/graphics/DESCRIPTION src/library/graphics/Makefile src/library/graphics/src/Makefile src/library/grDevices/DESCRIPTION src/library/grDevices/Makefile src/library/grDevices/src/Makefile src/library/grDevices/src/cairo/Makefile src/library/grid/DESCRIPTION src/library/grid/Makefile src/library/grid/src/Makefile src/library/methods/DESCRIPTION src/library/methods/Makefile src/library/methods/src/Makefile src/library/parallel/DESCRIPTION src/library/parallel/Makefile src/library/parallel/src/Makefile src/library/profile/Makefile src/library/stats/DESCRIPTION src/library/stats/Makefile src/library/stats/src/Makefile src/library/stats4/DESCRIPTION src/library/stats4/Makefile src/library/splines/DESCRIPTION src/library/splines/Makefile src/library/splines/src/Makefile src/library/tcltk/DESCRIPTION src/library/tcltk/Makefile src/library/tcltk/src/Makefile src/library/tools/DESCRIPTION src/library/tools/Makefile src/library/tools/src/Makefile src/library/translations/DESCRIPTION src/library/translations/Makefile src/library/utils/DESCRIPTION src/library/utils/Makefile src/library/utils/src/Makefile src/main/Makefile src/modules/Makefile src/modules/X11/Makefile src/modules/internet/Makefile src/modules/lapack/Makefile src/nmath/Makefile src/nmath/standalone/Makefile src/scripts/Makefile src/scripts/R.sh src/scripts/Rcmd src/scripts/javareconf src/scripts/mkinstalldirs src/scripts/pager src/scripts/rtags src/unix/Makefile tests/Makefile tests/Embedding/Makefile tests/Examples/Makefile tools/Makefile"
 
 
 ac_config_commands="$ac_config_commands stamp-h"
@@ -61111,10 +60867,6 @@ Usually this means the macro was only invoked conditionally." "$LINENO" 5
 fi
 if test -z "${BUILD_AQUA_TRUE}" && test -z "${BUILD_AQUA_FALSE}"; then
   as_fn_error $? "conditional \"BUILD_AQUA\" was never defined.
-Usually this means the macro was only invoked conditionally." "$LINENO" 5
-fi
-if test -z "${BUILD_XDR_TRUE}" && test -z "${BUILD_XDR_FALSE}"; then
-  as_fn_error $? "conditional \"BUILD_XDR\" was never defined.
 Usually this means the macro was only invoked conditionally." "$LINENO" 5
 fi
 if test -z "${BUILD_TRE_TRUE}" && test -z "${BUILD_TRE_FALSE}"; then
@@ -62230,7 +61982,6 @@ do
     "src/extra/intl/Makefile") CONFIG_FILES="$CONFIG_FILES src/extra/intl/Makefile" ;;
     "src/extra/tre/Makefile") CONFIG_FILES="$CONFIG_FILES src/extra/tre/Makefile" ;;
     "src/extra/tzone/Makefile") CONFIG_FILES="$CONFIG_FILES src/extra/tzone/Makefile" ;;
-    "src/extra/xdr/Makefile") CONFIG_FILES="$CONFIG_FILES src/extra/xdr/Makefile" ;;
     "src/include/Makefile") CONFIG_FILES="$CONFIG_FILES src/include/Makefile" ;;
     "src/include/Rmath.h0") CONFIG_FILES="$CONFIG_FILES src/include/Rmath.h0" ;;
     "src/include/R_ext/Makefile") CONFIG_FILES="$CONFIG_FILES src/include/R_ext/Makefile" ;;
