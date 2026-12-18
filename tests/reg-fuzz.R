@@ -803,6 +803,17 @@ local({
 ## list.files() never returned, and "(.)\\1" matched "ab", in R <= 4.6.2
 
 
+## getParseData() of long strings on a line with tabs
+local({
+    str <- paste0('"', strrep("a\tbb\t", 250), '"') # over the ~1000 bytes kept
+    e <- parse(text = paste(rep(str, 11L), collapse = ";\t"), keep.source = TRUE)
+    print(system.time(d <- getParseData(e))) # 0.8 s in r91107
+    stopifnot(identical(d$text[d$token == "STR_CONST"], rep(str, 11L)))
+})
+## took time quadratic in the length of the line for every such string, in
+## R-devel since r90660
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

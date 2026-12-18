@@ -127,9 +127,10 @@ getSrcfile <- function(x) {
 substr_with_tabs <- function(x, start, stop, tabsize = 8) {
     widths <- rep_len(1, nchar(x))
     tabs <- which(strsplit(x,"")[[1]] == "\t")
+    extra <- 0
     for (i in tabs) {
-	cols <- cumsum(widths)
-	widths[i] <- tabsize - (cols[i] - 1) %% tabsize
+	widths[i] <- tabsize - (i - 1 + extra) %% tabsize
+	extra <- extra + widths[i] - 1
     }
     cols <- cumsum(widths)
     start <- which(cols >= start)
