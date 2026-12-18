@@ -184,6 +184,9 @@
       to the \env{SOURCE_DATE_EPOCH} environment variable allows to provide
       \dQuote{reproducible builds} of \R, thanks to \I{Dirk Eddelbuettel}'s
       \PR{19417} and 5 previous \acronym{PR}s.
+
+      \item \code{license()} or \code{licence()} now \emph{return} the
+      licence text.
     }
   }
 

@@ -1,6 +1,6 @@
 % File src/library/base/man/license.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2013 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{license}
@@ -8,11 +8,16 @@
 \alias{license}
 \alias{licence}
 \description{
-  The license terms under which \R is distributed.
+  The license terms under which \R is distributed, printed and as an \R
+  \code{character} vector.
 }
 \usage{
-license()
-licence()
+license(print = TRUE) # or equivalently
+licence(print = TRUE)
+}
+\arguments{
+  \item{print}{a logical indicating if the licence text should be printed
+    to the console.}
 }
 \details{
   \R is distributed under the terms of the GNU GENERAL PUBLIC LICENSE,
@@ -26,5 +31,14 @@ licence()
   copy of this license is in file \file{\var{\link{R_SHARE_DIR}}/licenses/LGPL-2.1}
   and can be viewed by \code{RShowDoc("LGPL-2.1")}.  Version 3 of the
   license can be displayed by \code{RShowDoc("LGPL-3")}.
+}
+\value{
+  a \code{\link{character}} vector of text lines, by default printed to the
+  console by \code{\link{writeLines}}.
+}
+\examples{
+str(L1 <- licence(print=FALSE))
+stopifnot( identical(L1, license()) )
+sum(L1 == "") # => 5 empty lines
 }
 \keyword{misc}
