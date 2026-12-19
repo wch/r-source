@@ -362,6 +362,30 @@ static void del_object(object obj)
 }
 
 /*
+ * Like del(obj), but perform the destruction immediately if the
+ * reference count was exactly 1. Required to avoid running out of font
+ * handles without calling doevent() at unsafe times.
+ */
+void delobjnow(object obj)
+{
+    if (!obj)
+	return;
+    switch (obj->kind)
+    {
+    case Image8:
+    case Image32:
+	delimage((image)obj);
+	break;
+    default:
+	if (obj->refcount == 1)
+	    del_object(obj);
+	else
+	    decrease_refcount(obj);
+	break;
+    }
+}
+
+/*
  *  Quick destruction function when terminating application.
  *  Make Windows happy by releasing memory which it otherwise
  *  would not automatically release (silly Windows).

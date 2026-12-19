@@ -694,7 +694,7 @@ static void SetFont(pGEcontext gc, double rot, gadesc *xd)
     if (size < SMALLEST) size = SMALLEST;
     if (size != xd->fontsize || face != xd->fontface ||
 	 rot != xd->fontangle || strcmp(gc->fontfamily, xd->fontfamily)) {
-	if(xd->font) del(xd->font);
+	font oldfont = xd->font;
 	/* do not call doevent(); here, as it could cause destruction
 	   of the device specific information and a crash below */
 	/*
@@ -719,6 +719,7 @@ static void SetFont(pGEcontext gc, double rot, gadesc *xd)
 				size, rot, usePoints, quality);
 	}
 	if (xd->font) {
+	    delnow(oldfont);
 	    strcpy(xd->fontfamily, gc->fontfamily);
 	    xd->fontface = face;
 	    xd->fontsize = size;
@@ -729,8 +730,11 @@ static void SetFont(pGEcontext gc, double rot, gadesc *xd)
 	    xd->font = gnewfont2(xd->gawin,
 				"Arial", fontstyle[face - 1],
 				size, rot, usePoints, quality);
-	    if (!xd->font)
+	    if (!xd->font) {
+		xd->font = oldfont;
 		error("unable to set or substitute a suitable font");
+	    }
+	    delnow(oldfont);
 	    xd->fontface = face;
 	    xd->fontsize = size;
 	    xd->fontangle = rot;

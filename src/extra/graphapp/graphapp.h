@@ -1036,12 +1036,14 @@ rect	objrect(objptr obj);
 int	objwidth(objptr obj);
 int	objheight(objptr obj);
 void	delobj(objptr obj);
+void	delobjnow(objptr obj);
 
 #define	getdepth(obj)	objdepth((objptr)(obj))
 #define	getrect(obj)	objrect((objptr)(obj))
 #define	getwidth(obj)	objwidth((objptr)(obj))
 #define	getheight(obj)	objheight((objptr)(obj))
 #define	del(obj)	delobj((objptr)(obj))
+#define	delnow(obj)	(delobjnow((objptr)(obj)), (obj)=0)
 
 /*
  *  Setting window and control callback functions.
