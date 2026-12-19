@@ -105,19 +105,18 @@ str(res) # is fast!
 ## Named raw [1:2147483648] 00 00 00 00 ...
 ## - attr(*, "names")= chr [1:2147483648] "a.b" "a.b" "a.b" "a.b" ...
 gc() # back to ~ 18.4 GB
-rm(res)
-})
+}, local=TRUE)
 gc(reset = TRUE) # for the next step
 
 ## Large string's encodeString() -- PR#15885
-if(availableGB > 4) system.time(local(withAutoprint({
+if(availableGB > 4) system.time(withAutoprint({
     txt <- strrep("test me:", 53687091); object.size(txt) # 429'496'824 bytes
     nc <- nchar(txt) ## NB this is larger than maximal integer:
     nc*5L+8L # NA + Warning   'NAs produced by integer overflow'
     en <- encodeString(txt)
     ## encodeString() seg.faulted in R <= 3.4.1
     stopifnot(identical(txt,en)) # encoding did not change simple ASCII
-})))
+}, local=TRUE))
 ## 52 sec elapsed [nb-mm4, 8 GB]; then 66.7 [ada-20; much more GB]
 
 
@@ -126,8 +125,7 @@ if(availableGB > 6) system.time(withAutoprint({
     r <- pretty(c(-1,1)*1e300, n = 449423288, min.n = 1)
     head(r) ; length(r) # was only 21 in  R < 3.5.0
     stopifnot(all.equal(length(r), 400000001, tol = 0.1))
-})) ## 4.8--5.5 sec.
-rm(r)
+}, local=TRUE)) ## 4.8--5.5 sec.
 gc()
 
 n <- 4e4 # << for quick testing, comment next line
@@ -174,8 +172,7 @@ if(availableGB > 165) withAutoprint({
 	length(r) == n
         iis == seq_len(9998)
     })
-    rm(isMl, iis, r)
-})
+}, local=TRUE)
 gc() # 159 GB max used
 
 if(availableGB > 211) withAutoprint({ ## continuing from above
@@ -209,9 +206,8 @@ if(availableGB > 211) withAutoprint({ ## continuing from above
 	all.equal(ss$y   , sin(pi*xi), tol= 1e-15)
 	all.equal(ssf(xi), ss$y,       tol= 1e-15)
     })
-    rm(x, y, xo, ss, ssf) # remove long vector objects
     gc(reset=TRUE)
-})
+}, local=TRUE)
 
 ## sum(<Integer|Logical>) -- should no longer overflow: ----------------------------------------
 ## 1) sum(<long logical>) == counting
@@ -261,7 +257,7 @@ if(availableGB > 16) withAutoprint({
         str(i2.31)
         system.time(stopifnot(i2.31[(i+1):length(i2.31)] == 0)) # 16.7 user | 28.0 elapsed
     })
-})
+}, local=TRUE)
 
 
 ## match(<long character>, *)  PR#17552
@@ -273,8 +269,7 @@ if(availableGB > 44) withAutoprint({ ## seen 40 G ('RES')
     system.time(m <- match(x, "a"))# 18.2 user | 51.6 elapsed
     head(m, 30)
     system.time(stopifnot(m[26] == 1L, is.na(m[-26])))
-    rm(x, m)
-})
+}, local=TRUE)
 
 
 ## readBin() and writeBin() for long rawConnection s, PR#17665
@@ -290,7 +285,7 @@ if(availableGB > 14) withAutoprint({ ## seen 11.6 G
         cat(".")
     }; cat("\n")
     ## Error in readBin(raw_con, "raw", n = 1e+06) : too large a block specified
-})
+}, local=TRUE)
 
 ## writeBin() for long vectors
 if(availableGB > 20) withAutoprint({ ## seen 20.9 G
@@ -309,8 +304,8 @@ if(availableGB > 20) withAutoprint({ ## seen 20.9 G
     close(zz); zz <- file(zzfil, "rb")
     system.time(r <- readBin(zz, double(), n = length(x) + 999)) # 32 sec
     system.time(stopifnot(identical(x, r))) # 24 sec
-    close(zz); rm(r, zz)
-})
+    close(zz)
+}, local=TRUE)
 
 
 ## predict(loess(.), se=TRUE) for "large" sample size -- PR#17121
@@ -428,6 +423,23 @@ if(availableGB > 40) withAutoprint({ ## needs 34.4 G
 })
 ## segfaulted in R <= 4.6.2
 
+
+## findInterval() with length(vec) > 2^30: no int overflow in C index arithmetic -- PR#19424
+if(availableGB > 14) withAutoprint({ ## needs 12 G
+    n <- 1.5e9 # > 2^30, so (ilo + ihi) and (ilo + istep) overflowed
+    vec <- as.double(seq_len(n))
+    x <- c(0.5, 1, 1.5, n-1, n-.5,   n, n+1, 1e3+.5, 2^30+ .5)
+    system.time(
+        i <- findInterval(x, vec))
+       io <- findInterval(x, vec, left.open = TRUE)
+      iri <- findInterval(x, vec, rightmost.closed = TRUE, all.inside = TRUE)
+    stopifnot(exprs = {  ##  x <- c(0.5, 1, 1.5, n-1, n-.5,   n, n+1, 1e3+.5, 2^30+.5)
+        identical(i,   as.integer(c(0  , 1, 1  , n-1, n-1 ,   n,   n, 1e3   , 2^30)))
+        identical(io,  as.integer(c(0  , 0, 1  , n-2, n-1 , n-1,   n, 1e3   , 2^30)))
+        identical(iri, as.integer(c(1  , 1, 1  , n-1, n-1 , n-1, n-1, 1e3   , 2^30)))
+    })
+}, local = TRUE)
+## segfaulted in R <= 4.6.x
 
 
 gc() # NB the "max used"

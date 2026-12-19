@@ -808,6 +808,12 @@
       \item \code{asS4(NULL)} no longer invalidates the \R session, as the
       S4 bit should not be set on such never-duplicated objects, fixing
       \PR{19418} thanks to \I{Kevin Ushey}'s patch and report.
+
+      \item \code{findInterval(x, vec)} now also works when
+      \code{length(vec)} and the location found exceed \eqn{2^{30}}{2^30},
+      thanks to \I{Eric Brown}'s \PR{19424}.
+      In addition, \code{checkNA = FALSE} now also has the desired effect.
+      ----------------------- FIXME ----------------
     }
   }
 }
