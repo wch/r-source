@@ -1,6 +1,6 @@
 % File src/library/base/man/srcfile.Rd
-% Part of the R package, https://www.R-project.org
-% Copyright 1995-2024 R Core Team
+% Part of R, https://www.R-project.org
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{srcfile}
@@ -35,7 +35,7 @@
 }
 \usage{
 srcfile(filename, encoding = getOption("encoding"), Enc = "unknown")
-srcfilecopy(filename, lines, timestamp = Sys.time(), isFile = FALSE)
+srcfilecopy(filename, lines, timestamp = t_or_Sys.time(), isFile = FALSE)
 srcfilealias(filename, srcfile)
 getSrcLines(srcfile, first, last)
 srcref(srcfile, lloc)
@@ -55,8 +55,8 @@ srcref(srcfile, lloc)
     \code{encoding} argument of \code{\link{parse}}.}
   \item{lines}{ A character vector of source lines.  Other \R objects
     will be coerced to character. }
-  \item{timestamp}{ The timestamp to use on a copy of a file. }
-  \item{isFile}{ Is this \code{srcfilecopy} known to come from a file system file? }
+  \item{timestamp}{time(stamp) to use on a copy of the file; defaults to \code{\link{t_or_Sys.time}()}.}
+  \item{isFile}{logical indicating that this \code{srcfilecopy} is known to come from a file system file.}
   \item{srcfile}{ A \code{srcfile} object. }
   \item{first, last, line}{ Line numbers. }
   \item{lloc}{ A vector of four, six or eight values giving a source location; see
