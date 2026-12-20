@@ -1,6 +1,6 @@
 /*
  *  R : A Computer Language for Statistical Data Analysis
- *  Copyright (C) 1997--2025  The R Core Team
+ *  Copyright (C) 1997--2026  The R Core Team
  *  Copyright (C) 2002--2020  The R Foundation
  *  Copyright (C) 1995, 1996  Robert Gentleman and Ross Ihaka
  *
@@ -1046,15 +1046,6 @@ attribute_hidden SEXP do_unlist(SEXP call, SEXP op, SEXP args, SEXP env)
 /* This is a special .Internal */
 attribute_hidden SEXP do_bind(SEXP call, SEXP op, SEXP args, SEXP env)
 {
-    // missing(deparse.level) :
-    bool missingDL = (isSymbol(CAR(args)) && R_missing(CAR(args), env));
-    /* since R 2.2.0: first argument "deparse.level" */
-    int deparse_level = asInteger(eval(CAR(args), env));
-    bool tryS4 = deparse_level >= 0;
-    /* NB: negative deparse_level should otherwise be equivalent to deparse_level == 0,
-     * --  as cbind(), rbind() below only check for '== 1' and '== 2'
-     * {FIXME: methods should do same} */
-
     /* Lazy evaluation and method dispatch based on argument types are
      * fundamentally incompatible notions.  The results here are
      * ghastly.
@@ -1084,54 +1075,22 @@ attribute_hidden SEXP do_bind(SEXP call, SEXP op, SEXP args, SEXP env)
      *	  drop through to the default code.
      */
 
-    PROTECT(args = promiseArgs(args, env));
-
-    const char *generic = ((PRIMVAL(op) == 1) ? "cbind" : "rbind");
-    SEXP method = R_NilValue, a;
-    bool anyS4 = false;
-    char buf[512];
-
-    for (a = CDR(args); a != R_NilValue && method == R_NilValue; a = CDR(a)) {
-	SEXP obj = PROTECT(eval(CAR(a), env));
-	if (tryS4 && !anyS4 && isS4(obj)) anyS4 = true;
-	if (isObject(obj)) {
-	    SEXP classlist = PROTECT(R_data_class2(obj));
-	    for (int i = 0; i < length(classlist); i++) {
-		const char *s = translateChar(STRING_ELT(classlist, i));
-		if(strlen(generic) + strlen(s) + 2 > 512)
-		    error(_("class name too long in '%s'"), generic);
-		snprintf(buf, 512, "%s.%s", generic, s);
-		SEXP classmethod = R_LookupMethod(install(buf), env, env,
-						  R_BaseNamespace);
-		if (classmethod != R_UnboundValue) {
-		    method = classmethod;
-		    break;
-		}
-	    }
-	    UNPROTECT(1);
-	}
-	UNPROTECT(1);
-    }
-
-    tryS4 = anyS4 && (method == R_NilValue);
-    if (tryS4) {
-	/* use methods:::cbind / rbind */
-	method = findFun(install(generic), R_MethodsNamespace);
-    }
-    if (method != R_NilValue) { // found an S3 or S4 method
-	PROTECT(method);
-	if (missingDL)
-	    args = CDR(args); /* discard 'deparse.level' */
-	else
-	    SET_TAG(args, install("deparse.level")); /* tag 'deparse.level' */
-	SEXP ans = applyClosure(call, method, args, env, R_NilValue, TRUE);
-	UNPROTECT(2);
+    SEXP ans;
+    if (DispatchAnyOrEvalBind(call, op, PRIMNAME(op), args, env, &ans))
 	return ans;
-    } else
-	args = CDR(args); /* discard 'deparse.level' */
+    PROTECT(ans);
+    ans = do_bind_dflt(call, op, ans, env);
+    UNPROTECT(1);
+    return ans;
+}
 
-    /* Dispatch based on class membership has failed. */
-    /* The default code for rbind/cbind.default follows */
+attribute_hidden SEXP do_bind_dflt(SEXP call, SEXP op, SEXP args, SEXP env)
+{
+    /* Here, 'args' must be a pairlist of evaluated promises.
+       We need promises due to the use of 'substitute' in [cr]bind. */
+    int deparse_level = asInteger(PRVALUE(CAR(args)));
+    args = CDR(args);
+
     /* First, extract the evaluated arguments. */
     SEXP rho = env;
     struct BindData data;
@@ -1143,7 +1102,6 @@ attribute_hidden SEXP do_bind(SEXP call, SEXP op, SEXP args, SEXP env)
 
     /* zero-extent matrices shouldn't give NULL, but cbind(NULL) should: */
     if (!data.ans_flags && !data.ans_length) {
-	UNPROTECT(1);
 	return R_NilValue;
     }
 
@@ -1175,11 +1133,11 @@ attribute_hidden SEXP do_bind(SEXP call, SEXP op, SEXP args, SEXP env)
 	      type2char(mode)); /* mode can only be EXPRSXP here */
     }
 
+    SEXP a;
     if (PRIMVAL(op) == 1)
 	a = cbind(call, args, mode, rho, deparse_level);
     else
 	a = rbind(call, args, mode, rho, deparse_level);
-    UNPROTECT(1);
     return a;
 }
 

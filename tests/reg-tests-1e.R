@@ -4883,6 +4883,33 @@ for(x in list(c(NA, -n:n * 65537L),
 ## the bytes written with an XDR library in R <= 4.6.x
 
 
+## NextMethod() in S3 method for [cr]bind signalled an error (PR#18779)
+.cce <- NULL; trace(cbind, quote(.cce <<- environment()))
+.rce <- NULL; trace(rbind, quote(.rce <<- environment()))
+cbind.a <- rbind.a <- function (...) NextMethod()
+cbind.b <- rbind.b <- function (..., deparse.level = 1)
+    list(NextMethod(, , deparse.level = deparse.level + 1, deparse.level),
+         .Generic, .Method, .Class, .GenericCallEnv, .GenericDefEnv)
+x <- structure(1, class = c("a", "b"))
+cb <- cbind(z = 0, x, 1 + x) # was Error .... : object not specified
+rb <- rbind(z = 0, x, 1 + x, deparse.level = 1) # ditto
+nm <- c("z", "x", "1 + x", "deparse.le...") # FIXME? "vel" would fit => off-by-one error?
+stopifnot(identical(cb,
+                    list(matrix(c(0, 1, 2, 1), nrow = 1L,
+                                dimnames = list(NULL, nm)),
+                         "cbind", "cbind.b",
+                         `attr<-`("b", "previous", c("a", "b")),
+                         .cce, .BaseNamespaceEnv)),
+          identical(rb,
+                    list(t(cb[[1L]]), "rbind", "rbind.b", cb[[4L]],
+                         .rce, .BaseNamespaceEnv)))
+rm(cbind.a, rbind.a, cbind.b, rbind.b)
+untrace(cbind)
+untrace(rbind)
+## in R < 4.7
+
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

@@ -4115,6 +4115,130 @@ int DispatchAnyOrEval(SEXP call, SEXP op, const char *generic, SEXP args,
     return DispatchOrEval(call, op, generic, args, rho, ans, dropmissing, argsevald);
 }
 
+/* This function differs from 'DispatchAnyOrEval' not only in that the
+   dispatch rules differ but also in that *ans is set to a pairlist of
+   evaluated *promises* when dispatch fails.  It is intended for usage
+   only by 'do_bind' [bind.c].  See the comments there. */
+attribute_hidden
+int DispatchAnyOrEvalBind(SEXP call, SEXP op /* for now unused */,
+                          const char *genericName,
+                          SEXP args, SEXP rho, SEXP *ans)
+{
+    SEXP pargs = PROTECT(promiseArgs(args, rho));
+    /* Since R 2.2.0: first argument 'deparse.level' */
+    static SEXP deparseLevelSymbol = NULL;
+    if (!deparseLevelSymbol)
+	deparseLevelSymbol = install("deparse.level");
+    /* Were we called from .Internal(NextMethod())? */
+    if (TYPEOF(CAR(call)) == SYMSXP) {
+	const char *s = CHAR(PRINTNAME(CAR(call)));
+	size_t nc = strlen(genericName); /* currently always 5 */
+	if (strncmp(s, genericName, nc) == 0 &&
+	    strcmp(s + nc, ".default") == 0) {
+	    /* "OrEval": dispatch failed (in 'do_nextmethod') */
+	    /* Evaluate the promises and fix up the pairlist so that
+	       'deparse.level' appears in the first position.  We use
+	       the fact that 'deparse.level' is matched exactly. */
+	    SEXP deparseLevel = NULL;
+	    for (SEXP t = pargs, tt = NULL; t != R_NilValue; t = CDR(t)) {
+		if (TAG(t) == deparseLevelSymbol) {
+		    deparseLevel = CAR(t);
+		    if (tt)
+			SETCDR(tt, CDR(t));
+		    else
+			pargs = CDR(t);
+		} else {
+		    eval(CAR(t), rho);
+		    tt = t;
+		}
+	    }
+	    if (deparseLevel)
+		eval(deparseLevel, rho);
+	    else {
+		SEXP u = PROTECT(ScalarReal(1.0));
+		deparseLevel = R_mkEVPROMISE_NR(u, u);
+		UNPROTECT(1);
+	    }
+	    pargs = CONS(deparseLevel, pargs);
+	    SET_TAG(pargs, deparseLevelSymbol);
+	    UNPROTECT(1);
+	    *ans = pargs;
+	    return 0;
+	}
+    }
+    /* No, we were called from .Internal([cr]bind()).  Try dispatch. */
+    bool deparseLevelMissing =
+	/* The first condition below distinguishes between
+	   base::[cr]bind and S4 methods for methods::[cr]bind2;
+	   see, e.g., showMethods(cbind2, includeDefs = TRUE). */
+	CAR(args) == deparseLevelSymbol &&
+	R_missing(deparseLevelSymbol, rho) == TRUE;
+    SEXP class = R_NilValue, method = R_UnboundValue,
+	methodSymbol = R_NilValue;
+    int dl = asInteger(eval(CAR(pargs), rho)), j = 0, n;
+    bool tryS4 = dl >= 0, anyS4 = false;
+    for (SEXP t = CDR(pargs); t != R_NilValue; t = CDR(t)) {
+	SEXP object = eval(CAR(t), rho);
+	if (isObject(object)) {
+	    PROTECT(object);
+	    if (isS4(object))
+		anyS4 = true;
+	    PROTECT(class = R_data_class2(object));
+	    for (j = 0, n = LENGTH(class); j < n; ++j) {
+		const void *vmax = vmaxget();
+		const char *className = translateChar(STRING_ELT(class, j));
+		methodSymbol = installS3Signature(genericName, className);
+		vmaxset(vmax);
+		method = R_LookupMethod(methodSymbol, rho, rho, R_BaseNamespace);
+		if (method != R_UnboundValue)
+		    break;
+	    }
+	    UNPROTECT(2);
+	    if (method != R_UnboundValue)
+		break;
+	}
+    }
+    tryS4 = tryS4 && anyS4 && method == R_UnboundValue;
+    if (tryS4)
+	/* use methods:::cbind, methods:::rbind */
+	method = findFun(install(genericName), R_MethodsNamespace);
+    if (method == R_UnboundValue) {
+	/* "OrEval": dispatch failed */
+	UNPROTECT(1);
+	*ans = pargs;
+	return 0;
+    }
+    PROTECT(class);
+    PROTECT(method);
+    if (deparseLevelMissing) {
+	PROTECT(call = LCONS(CAR(call), CDDR(call)));
+	pargs = CDR(pargs);
+    } else {
+	PROTECT(call = LCONS(CAR(call), LCONS(CADR(call), CDDR(call))));
+	SET_TAG(CDR(call), deparseLevelSymbol);
+	SET_TAG(pargs, deparseLevelSymbol);
+    }
+    if (tryS4)
+	*ans = applyClosure(call, method, pargs, rho, R_NilValue, TRUE);
+    else {
+	SEXP dotGeneric = PROTECT(mkString(genericName)),
+	    dotClass = PROTECT((j > 0) ? stringSuffix(class, j) : class),
+	    dotMethod = PROTECT(ScalarString(PRINTNAME(methodSymbol)));
+	if (j > 0)
+	    setAttrib(dotClass, R_PreviousSymbol, class);
+	SEXP suppliedvars = PROTECT(createS3Vars(dotGeneric,
+	                                         R_BlankScalarString,
+	                                         dotClass,
+	                                         dotMethod,
+	                                         rho,
+	                                         R_BaseNamespace));
+	SETCAR(call, methodSymbol);
+	*ans = applyClosure(call, method, pargs, rho, suppliedvars, TRUE);
+	UNPROTECT(4);
+    }
+    UNPROTECT(4);
+    return 1;
+}
 
 /* DispatchOrEval is used in internal functions which dispatch to
  * object methods (e.g. "[" or "[[").  The code either builds promises

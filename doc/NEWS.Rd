@@ -720,6 +720,11 @@
       \code{FALSE} (unsupported) rather than \code{NA} (unknown).
       Thanks to \I{Trevor Davis} for the report and patch (\PR{19296}).
 
+      \item Calling \code{NextMethod} in an S3 method for \code{cbind}
+      or \code{rbind} signalled an error hence failed to dispatch any
+      next method including the internal default method (\PR{18799}).
+      Thanks to \I{Aidan Lakshman} for investigating during the 2026
+      \I{R Project Sprint}.
     }
   }
 }

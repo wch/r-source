@@ -1880,6 +1880,7 @@ SEXP R_lsInternal(SEXP, Rboolean); // envir.c
 # define DispatchGroup		Rf_DispatchGroup
 # define DispatchOrEval		Rf_DispatchOrEval
 # define DispatchAnyOrEval      Rf_DispatchAnyOrEval
+# define DispatchAnyOrEvalBind	Rf_DispatchAnyOrEvalBind
 # define dynamicfindVar		Rf_dynamicfindVar
 # define EncodeChar             Rf_EncodeChar
 # define EncodeRaw              Rf_EncodeRaw
@@ -2156,6 +2157,7 @@ SEXP deparse1line_ex(SEXP, bool, int);
 SEXP deparse1s(SEXP call);
 R_xlen_t dim2total(SEXP, bool *err);
 int DispatchAnyOrEval(SEXP, SEXP, const char *, SEXP, SEXP, SEXP*, int, int);
+int DispatchAnyOrEvalBind(SEXP, SEXP, const char *, SEXP, SEXP, SEXP *);
 int DispatchOrEval(SEXP, SEXP, const char *, SEXP, SEXP, SEXP*, int, int);
 int DispatchGroup(const char *, SEXP,SEXP,SEXP,SEXP,SEXP*);
 R_xlen_t dispatch_xlength(SEXP, SEXP, SEXP);

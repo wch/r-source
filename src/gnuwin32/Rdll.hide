@@ -405,6 +405,7 @@
  Rf_ComplexFromString
  Rf_CustomPrintValue
  Rf_DispatchAnyOrEval
+ Rf_DispatchAnyOrEvalBind
  Rf_DispatchGroup
  Rf_DispatchOrEval
  Rf_EncodeEnvironment
@@ -803,6 +804,7 @@
  do_begin
  do_bincode
  do_bind
+ do_bind_dflt
  do_bindtextdomain
  do_bitwise
  do_bndIsActive
