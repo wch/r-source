@@ -91,9 +91,9 @@
  GROWABLE_BIT_SET
  HASHASH
  IF_PROMSXP_SET_PRVALUE
+ IF_PROMSXP_SET_PRVALUE
  INCREMENT_REFCNT
  INIT_BNDCELL
- IF_PROMSXP_SET_PRVALUE
  IS_ACTIVE_BINDING
  IS_ASSIGNMENT_CALL
  IS_BYTES
@@ -778,13 +778,13 @@
  do_arrangeWindows
  do_array
  do_asCharacterFactor
- do_asplit
  do_asPOSIXct
  do_asPOSIXlt
  do_as_environment
  do_asatomic
  do_ascall
  do_asfunction
+ do_asplit
  do_assign
  do_asvector
  do_attach
