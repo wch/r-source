@@ -47,7 +47,6 @@ function (x)
 function(keys)
 {
     keys <- keys[nzchar(keys)]
-    bad <- character()
     ind <- grepl("::", keys, fixed = TRUE)
     brp <- if(!all(ind)) {
                ## Bibentries for base R and current package maybe.
@@ -59,10 +58,6 @@ function(keys)
     if(!any(ind)) {
         ## Special-case for efficiency.
         bib <- brp
-        pos <- match(keys, .bibentry_get_key(bib),
-                     nomatch = 0L)
-        bad <- keys[pos == 0L]
-        y <- bib[pos]
     } else {
         n <- length(keys)
         pkgs <- character(n)
@@ -85,11 +80,11 @@ function(keys)
             bib$key <- as.list(kj[pos > 0L])
             y[[j]] <- bib
         }
-        y <- do.call(c, y)
-        pos <- match(keys, .bibentry_get_key(y), nomatch = 0L)
-        bad <- keys[pos == 0L]
-        y <- y[pos]
+        bib <- do.call(c, y)
     }
+    pos <- match(keys, .bibentry_get_key(bib), nomatch = 0L)
+    bad <- keys[pos == 0L]
+    y <- bib[pos]
     if(length(bad)) {
         msg <- paste(c("Could not find bibentries for the following keys:",
                        .strwrap22(sQuote(bad))),
