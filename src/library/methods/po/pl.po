@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
 "Language-Team: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
@@ -49,6 +49,10 @@ msgstr "nie znaleziono definicji ogólnej funkcji dla '%s'"
 #, c-format
 msgid "no generic function definition found for '%s' in the supplied environment"
 msgstr "nie znaleziono definicji ogólnej funkcji dla '%s' w dostarczonym środowisku"
+
+#, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "nie udało się uzyskać ogólnej funkcji dla typu prymitywnego \"%s\""
 
 #, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
@@ -118,10 +122,6 @@ msgstr "%s musi być pojedynczym ciągiem znaków (otrzymano obiekt klasy \"%s\"
 
 msgid "class should be either a character-string name or a class definition"
 msgstr "klasa powinna być albo nazwą tekstową albo definicją klasy"
-
-#, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "nie udało się uzyskać ogólnej funkcji dla typu prymitywnego \"%s\""
 
 #, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

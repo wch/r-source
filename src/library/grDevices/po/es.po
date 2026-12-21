@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-10-20 14:35+0000\n"
 "Last-Translator: Jan Strappa <jansf@disroot.org>\n"
 "Language-Team: none\n"
@@ -648,11 +648,15 @@ msgstr "width' o 'height' no válidos"
 msgid "argument must have positive length"
 msgstr "el argumento debe tener una longitud positiva"
 
-msgid "invalid argument"
-msgstr "argumento no válido"
-
 msgid "NA argument is invalid"
 msgstr "argumento NA no es válido"
+
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "argumento '%s' no válido"
+
+msgid "invalid argument"
+msgstr "argumento no válido"
 
 msgid "Killing locked device"
 msgstr "Cerrando forzosamente un dispositivo bloqueado"
@@ -675,10 +679,6 @@ msgstr "QuartzBitmap_Output: no se puede abrir el archivo '%s'"
 
 msgid "not a supported scheme, no image data written"
 msgstr "no es un esquema soportado, no se escribieron datos de imagen"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "argumento '%s' no válido"
 
 msgid "unimplemented cairo-based device"
 msgstr "dispositivo basado en Cairo no implementado"

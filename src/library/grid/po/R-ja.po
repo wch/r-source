@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.3.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: RjpWiki Message Translation Team <mokada@md.tsukuba.ac.jp>\n"
@@ -429,6 +429,9 @@ msgstr "'x', 'y', 'id.lengths' は全て同じ長さを指定しなければな�
 
 msgid "x and y must be units"
 msgstr "x と y は単位 (units) でなければなりません"
+
+msgid "'shape' has length zero"
+msgstr ""
 
 msgid "must have exactly 4 control points"
 msgstr "丁度 4 つの制御点が必要です"

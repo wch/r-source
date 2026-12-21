@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2023-08-31 11:06+0000\n"
 "Last-Translator: Geraldine Gomez Millan <geralidine.gomez@javeriana.edu.co>\n"
 "Language-Team: none\n"
@@ -210,6 +210,9 @@ msgstr "El archivo de fuentes mayor a 500 se truncará"
 
 msgid "Font family longer than 200 will be truncated"
 msgstr "La familia de fuentes mayor a 200 se truncará"
+
+msgid "NULL PSname; using NA"
+msgstr ""
 
 msgid "PostScript font name longer than 200 will be truncated"
 msgstr "El nombre de fuente PostScript de más de 200 se truncará"
@@ -462,14 +465,9 @@ msgstr "'res' debe especificarse a menos que 'units = \"px\"'"
 msgid "'filename' must be a non-empty character string"
 msgstr "'filename' debe ser una cadena de caracteres no vacía"
 
-msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
-msgstr "type = \"quartz\" no está disponible. Probando \"Xlib\""
-
-msgid "type = \"cairo\" is unavailable. trying \"Xlib\""
+#, fuzzy
+msgid "%s is unavailable; trying %s"
 msgstr "type = \"Cairo\" no está disponible. Probando \"Xlib\""
-
-msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
-msgstr "type = \"cairo-png\" no está disponible. Probando \"Xlib\""
 
 msgid "compression is not supported for type = \"quartz\""
 msgstr "la compresión no es compatible con type = \"Quartz\""
@@ -554,3 +552,9 @@ msgid "%d %s value <= 0 omitted from logarithmic plot"
 msgid_plural "%d %s values <= 0 omitted from logarithmic plot"
 msgstr[0] "%d valor %s <= 0 omitido en el gráfico logarítmico"
 msgstr[1] "%d valores %s <= 0 omitidos en el gráfico logarítmico"
+
+#~ msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
+#~ msgstr "type = \"quartz\" no está disponible. Probando \"Xlib\""
+
+#~ msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
+#~ msgstr "type = \"cairo-png\" no está disponible. Probando \"Xlib\""

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: RjpWiki Message Translation Team <mokada@md.tsukuba.ac.jp>\n"
@@ -243,6 +243,9 @@ msgstr "'FUN' は関数か NULL でなければなりません"
 
 msgid "cannot handle S4 methods yet"
 msgstr "S4 メソッドはまだ扱うことができません"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 #, fuzzy
 msgid "'package' must be a character vector or NULL"
@@ -763,11 +766,9 @@ msgstr "リポジトリーの設定は対話的にしかできません"
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr "'package' は文字列か NULL でなければなりません"
 
-msgid "No matching repositories found for"
-msgstr ""
-
-msgid ","
-msgstr ","
+#, fuzzy
+msgid "no matching repositories found for %s"
+msgstr "%s に対するヘルプファイルが見つかりません"
 
 msgid "--- Please select repositories for use in this session ---"
 msgstr "--- このセッションで使うリポジトリーを選んでください ---"
@@ -1111,18 +1112,6 @@ msgstr "'compress' は論理値か文字でなければなりません"
 msgid "No %s command found"
 msgstr "オブジェクト '%s' が見付かりません"
 
-msgid "gzip"
-msgstr ""
-
-msgid "bzip2"
-msgstr ""
-
-msgid "xz"
-msgstr ""
-
-msgid "zstd"
-msgstr ""
-
 msgid "failed to create directory %s"
 msgstr "ディレクトリ %s を作ることが出来ません"
 
@@ -1143,6 +1132,12 @@ msgid "path contains '..'"
 msgstr "%s へのパスは空白を含みます"
 
 msgid "cannot extract through symlink"
+msgstr ""
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
@@ -1453,6 +1448,9 @@ msgstr[0] "最後の記録が不完全で、%d 行が捨て去られました"
 msgid "invalid roman numeral: %s"
 msgid_plural "invalid roman numerals: %s"
 msgstr[0] "不正なローマ数字です: %s"
+
+#~ msgid ","
+#~ msgstr ","
 
 #~ msgid "'tar' returned non-zero exit code %d"
 #~ msgstr "'tar' がゼロでない終了コード %d を返しました"

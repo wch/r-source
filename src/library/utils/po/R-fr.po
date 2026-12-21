@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.0.4\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
-"PO-Revision-Date: 2024-03-19 12:53+0000\n"
-"Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
+"PO-Revision-Date: 2026-12-10 15:13+0000\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <R-core@r-project.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.16.4\n"
+"X-Generator: Weblate 2026.7\n"
 
 msgid ""
 "RShowDoc() should be used with a character string argument specifying\n"
@@ -32,35 +32,34 @@ msgid "document not found"
 msgstr "document introuvable"
 
 msgid "some options in argument 'restrict' were not recognized and hence ignored"
-msgstr "Certaines options de l’argument 'restrict' n’ont pas été reconnues et donc ignorées"
+msgstr "certaines options de l’argument 'restrict' n’ont pas été reconnues et sont donc ignorées"
 
-#, fuzzy
 msgid "argument 'format' is deprecated and has no effect on search results"
-msgstr "argument 'format' est obsolète et n’a aucun effet sur les résultats de recherche"
+msgstr "l'argument 'format' est obsolète et n’a pas d'effet sur les résultats de la recherche"
 
 msgid "A search query has been submitted to %s"
 msgstr "Une requête de recherche a été soumise à %s"
 
 msgid "The results page should open in your browser shortly"
-msgstr "La page de résultats devrait s'ouvrir dans votre navigateur"
+msgstr "La page de résultats devrait s'ouvrir dans votre navigateur sous peu"
 
 msgid "reference to unknown chunk %s"
 msgstr "référence à un tronçon inconnu %s"
 
 msgid "no Sweave file with name %s found"
-msgstr "un fichier Sweave de nom %s est introuvable"
+msgstr "le fichier Sweave nommé %s est introuvable"
 
 msgid "more than one syntax specification found, using the first one"
-msgstr "plusieurs spécifications de syntaxe possibles ; la première est utilisée"
+msgstr "plusieurs spécifications de syntaxe existent ; la première est utilisée"
 
 msgid "object %s does not have class \"SweaveSyntax\""
-msgstr "l'objet %s n'est pas de la classe \"SweaveSyntax\""
+msgstr "l'objet %s n'est pas de classe \"SweaveSyntax\""
 
 msgid "recursive Sweave input %s in stack"
 msgstr "entrée Sweave récursive %s dans la pile"
 
 msgid "target syntax not of class %s"
-msgstr "la syntaxe de la cible n'est pas de la classe %s"
+msgstr "la syntaxe de la cible n'est pas de classe %s"
 
 msgid "target syntax contains no translation table"
 msgstr "la syntaxe de la cible ne contient pas de table de traduction"
@@ -69,51 +68,47 @@ msgid ""
 "parse error or empty option in\n"
 "%s"
 msgstr ""
-"erreur d'interprétation ou option vide dans\n"
+"erreur d'analyse ou option vide dans\n"
 "%s"
 
 msgid "Warning: unknown option '--clean='%s"
-msgstr "Avis : option inconnue '--clean='%s"
+msgstr "Avertissement : option inconnue '--clean='%s"
 
 msgid "Warning: unknown option %s"
-msgstr "Avis : option inconnue %s"
+msgstr "Avertissement : option inconnue %s"
 
 msgid "Compacting PDF document"
-msgstr "Document PDF compacté"
+msgstr "Compactage du document PDF"
 
 msgid "path to %s contains spaces,"
 msgstr "le chemin vers %s contient des espaces,"
 
 msgid "this may cause problems when running LaTeX"
-msgstr "cela peut provoquer des problèmes dans l'utilisation de LaTeX"
+msgstr "cela peut provoquer des problèmes si LaTeX est utilisé"
 
 msgid "the output file '%s' has disappeared"
 msgstr "le fichier en sortie '%s' a disparu"
 
 msgid "invalid value for %s : %s"
-msgstr "valeur incorrecte pour %s : %s"
+msgstr "valeur incorrecte pour %s : %s"
 
-#, fuzzy
 msgid "value of option 'results' should be lowercase"
 msgstr "la valeur de l'option 'results' doit être en minuscules"
 
-#, fuzzy
 msgid "value of option 'strip.white' should be lowercase"
 msgstr "la valeur de l'option 'strip.white' doit être en minuscules"
 
 msgid "using default value %s"
-msgstr ""
+msgstr "la valeur par défaut %s est utilisée"
 
-#, fuzzy
 msgid "this function cannot be used from an interactive session"
-msgstr "winDialog() ne peut être utilisé en mode non interactif"
+msgstr "cette fonction ne peut pas être utilisée dans une session interactif"
 
-#, fuzzy
 msgid "unrecognized Sweave call"
-msgstr "Indicateur de données non reconnu"
+msgstr "appel Sweave non reconnu"
 
 msgid "elements of 'what' after the first will be ignored"
-msgstr "les éléments suivants de 'what' seront ignorés"
+msgstr "les éléments de 'what' après le premier seront ignorés"
 
 msgid "Yes"
 msgstr "Oui"
@@ -140,7 +135,7 @@ msgid ""
 "The following dictionaries were not found:\n"
 "%s"
 msgstr ""
-"Les dictionnaires suivants sont introuvables :\n"
+"Les dictionnaires suivants sont introuvables :\n"
 "%s"
 
 msgid "Processing file %s"
@@ -150,7 +145,7 @@ msgid ""
 "Running aspell failed with diagnostics:\n"
 "%s"
 msgstr ""
-"L'exécution de aspell a échoué avec le diagnostic :\n"
+"L'exécution de aspell a échoué avec le diagnostic :\n"
 "%s"
 
 msgid "No suitable spell check program found."
@@ -159,9 +154,8 @@ msgstr "Aucun programme de vérification orthographique utilisable n'est trouvé
 msgid "Performing query %s"
 msgstr "Exécution de la requête %s"
 
-#, fuzzy
 msgid "Unsupported object"
-msgstr "type d'entrée non supporté"
+msgstr "Objet non pris en charge"
 
 msgid ""
 "Use <code> %s </code> \n"
@@ -171,58 +165,58 @@ msgstr ""
 " pour lister les vignettes dans tous les packages <strong>disponibles</strong>."
 
 msgid "No vignettes found by %s"
-msgstr "Aucune vignette n'est trouvée par %s"
+msgstr "Aucune vignette trouvée par %s"
 
 msgid "Package %s: DESCRIPTION file not found"
-msgstr "Package %s : fichier DESCRIPTION non trouvé"
+msgstr "Package %s : fichier DESCRIPTION non trouvé"
 
 msgid "'file' must be NULL, a character string or a connection"
-msgstr "'file' doit être NULL, une chaîne de caractères ou une connexion"
+msgstr "'file' doit être NULL, ou une chaîne de caractères ou une connexion"
 
 msgid "'full.names' must be TRUE for multiple paths."
 msgstr "'full.names' doit être TRUE pour des chemins multiples."
 
 msgid "Timestamp file no longer exists."
-msgstr "Le fichier timestamp n'existe plus."
+msgstr "Le fichier d'horodatage n'existe plus."
 
 msgid "Not all arguments are of the same length, the following need to be recycled: %s"
 msgstr "Tous les arguments n'ont pas même longueur, le suivant doit être recyclé : %s"
 
 msgid "Use either %s or %s/%s but not both."
-msgstr "Utilisez soit %s, soit %s/%s, mais pas les deux en même temps."
+msgstr "Utilisez soit %s, soit %s/%s, mais pas les deux simultanément."
 
 msgid "It is recommended to use %s instead of %s."
 msgstr "Il est recommandé d'utiliser %s à la place de %s."
 
 msgid "Use either %s or %s but not both."
-msgstr "Utilisez soit %s, soit %s, mais pas les deux en même temps."
+msgstr "Utilisez soit %s, soit %s, mais pas les deux simultanément."
 
 msgid "Arguments of person() should be character or NULL"
 msgstr "Les arguments de person() doivent être des caractères ou NULL"
 
 msgid "subscript out of bounds"
-msgstr "indices hors range"
+msgstr "indice hors limites"
 
 msgid "must have some non-empty fields"
-msgstr "doit contenir des champs non vides"
+msgstr "doit contenir quelques champs non vides"
 
 msgid "method is only applicable to %s objects"
-msgstr "la méthode n'est applicable qu'à des objets %s"
+msgstr "la méthode n'est applicable qu'aux objets %s"
 
 msgid "all arguments must be of class %s"
-msgstr "tous les arguments doivent être de la classe %s"
+msgstr "tous les arguments doivent être de classe %s"
 
 msgid "all fields have to be named"
 msgstr "tous les champs doivent être nommés"
 
 msgid "%s has to be one of %s"
-msgstr "%s doit être l'un de %s"
+msgstr "%s doit être une valeur de %s"
 
 msgid "%s should be one of %s"
 msgstr "%s doit être l'un de %s"
 
 msgid "To cite package %s in publications use:"
-msgstr "Pour citer le package %s dans une publication, utilisez :"
+msgstr "Pour citer le package %s dans une publication, utilisez :"
 
 msgid "A BibTeX entry for LaTeX users is"
 msgstr "Une entrée BibTeX pour les utilisateurs LaTeX est"
@@ -231,7 +225,7 @@ msgid ""
 "Dropping invalid entry %d:\n"
 "%s"
 msgstr ""
-"L'entrée incorrecte %d est éliminée :\n"
+"L'entrée incorrecte %d est éliminée :\n"
 "%s"
 
 msgid "package %s has no %s file: only auto-generation is possible"
@@ -241,19 +235,22 @@ msgid "could not determine year for %s from package DESCRIPTION file"
 msgstr "impossible de déterminer l'année de %s du fichier DESCRIPTION du package"
 
 msgid "ATTENTION: This citation information has been auto-generated from the package DESCRIPTION file and may need manual editing, see %s."
-msgstr "ATTENTION : Cette information de citation a été générée automatiquement depuis le fichier DESCRIPTION du package et nécessite peut-être une édition manuelle, voir %s."
+msgstr "ATTENTION : Cette information de citation a été générée automatiquement depuis le fichier DESCRIPTION du package et nécessite peut-être une édition manuelle, voir %s."
 
 msgid "'FUN' must be a function or NULL"
 msgstr "'FUN' doit être une fonction ou NULL"
 
 msgid "cannot handle S4 methods yet"
-msgstr "incapable de traiter les méthodes S4 actuellement"
+msgstr "impossible de traiter les méthodes S4 actuellement"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 msgid "'package' must be a character vector or NULL"
 msgstr "'package' doit être un vecteur de caractères ou NULL"
 
 msgid "data index for package %s is invalid and will be ignored"
-msgstr "l'index de données pour le package %s est incorrect et sera ignoré"
+msgstr "l'index des données pour le package %s est incorrect et sera ignoré"
 
 msgid "data set %s not found"
 msgstr "jeu de données %s introuvable"
@@ -265,10 +262,10 @@ msgid "only 'html = TRUE' is supported on this platform"
 msgstr "seulement 'html = TRUE' est supporté sur cette plateforme"
 
 msgid "kind '%s' not yet implemented"
-msgstr "le type '%s' n'est pas encore implémenté"
+msgstr "type '%s' non encore implémenté"
 
 msgid "wrong number of table row entries"
-msgstr "nombre d'entrées lignes du tableau incorrect"
+msgstr "nombre incorrect d'entrées lignes du tableau"
 
 msgid "wrong argument to 'dataentry'"
 msgstr "argument de 'dataentry' incorrect"
@@ -289,35 +286,34 @@ msgid "did not assign() anything"
 msgstr "rien n'a été assign()é"
 
 msgid "Cannot debug primitive functions unless they are implicit generics (requires loading the methods package)"
-msgstr "Impossible de débogguer des fonctions primitives à moins qu’elles ne soient implicitement des fonctions génériques (chargement du package methods nécessaire)"
+msgstr "Impossible de déboguer les fonctions primitives à moins qu’elles ne soient implicitement des fonctions génériques (chargement du package methods nécessaire)"
 
 msgid "error in trying to evaluate the expression for argument %s (%s)"
 msgstr "erreur lors de la tentative d'évaluation d'expression pour l'argument %s (%s)"
 
 msgid "Browsing in the environment with call:"
-msgstr "Navigation dans l'environnement avec l'appel :"
+msgstr "Navigation dans l'environnement avec l'appel :"
 
 msgid "'dump' is not an object of class %s"
-msgstr "'dump' n'est pas un objet de la classe %s"
+msgstr "'dump' n'est pas un objet de classe %s"
 
 msgid "Message:"
-msgstr "Message :"
+msgstr "Message :"
 
 msgid "'dump' is empty"
 msgstr "'dump' est vide"
 
 msgid "Available environments had calls:"
-msgstr "Les environnements disponibles avaient les appels suivants :"
+msgstr "Les environnements disponibles avaient les appels suivants :"
 
 msgid "Enter an environment number, or 0 to exit"
 msgstr "Entrer un numéro d'environnement, ou 0 pour sortir"
 
 msgid "recover called non-interactively; frames dumped, use debugger() to view"
-msgstr "appel de recover non-interactif ; frames enregistrés, utiliser debugger() pour les visualiser"
+msgstr "appel non-interactif de recover ; frames enregistrés, utiliser debugger() pour les visualiser"
 
-#, fuzzy
 msgid "Enter a frame number, or 0 to exit"
-msgstr "Entrer un numéro d'environnement, ou 0 pour sortir"
+msgstr "Entrer un numéro de frame, ou 0 pour sortir"
 
 msgid "No suitable frames for recover()"
 msgstr "Aucun frame ne convient pour recover()"
@@ -329,7 +325,7 @@ msgid ""
 "Demo for topic %s' found more than once,\n"
 "using the one found in %s"
 msgstr ""
-"La démo pour le thème %s a été trouvée plusieurs fois,\n"
+"La démo pour le thème '%s' a été trouvée plusieurs fois,\n"
 "celle trouvée dans %s est utilisée"
 
 msgid "invalid 'data' argument"
@@ -342,43 +338,43 @@ msgid "invalid 'x' argument"
 msgstr "argument 'x' incorrect"
 
 msgid "can only handle vector and factor elements"
-msgstr "seuls les vecteurs et les facteurs peuvent être traîtés"
+msgstr "seuls les éléments vecteurs et facteurs peuvent être traîtés"
 
 msgid "invalid factor levels in '%s'"
-msgstr "niveau de facteur incorrect dans '%s'"
+msgstr "niveaux de facteur incorrects dans '%s'"
 
 msgid "added factor levels in '%s'"
 msgstr "niveaux de facteur ajoutés dans '%s'"
 
 msgid "edited row names contain duplicates and will be ignored"
-msgstr "les noms de lignes modifiés contiennent des doublons et ils seront ignorés"
+msgstr "les noms de lignes modifiés contiennent des doublons et seront ignorés"
 
 msgid "invalid input matrix"
 msgstr "matrice d'entrée incorrecte"
 
 msgid "class of 'name' will be discarded"
-msgstr "la classe de 'name' sera écartée"
+msgstr "la classe de 'name' sera supprimée"
 
 msgid "cannot edit NULL row names"
 msgstr "impossible d'éditer des noms de lignes NULL"
 
 msgid "no help found for %s"
-msgstr "fichier d'aide introuvable pour %s"
+msgstr "fichier d'aide non trouvé pour %s"
 
 msgid "%s has a help file but no examples"
-msgstr "%s a un fichier d'aide associé, mais pas d'exemples"
+msgstr "%s a un fichier d'aide mais pas d'exemples"
 
 msgid "Line number missing"
 msgstr "Numéro de ligne manquant"
 
 msgid "'fix' requires a name"
-msgstr "'fix' necessite un nom"
+msgstr "'fix' nécessite un nom"
 
 msgid "too many list items (at most up to %d)"
-msgstr "trop d'entrées de listes (%d maximum)"
+msgstr "trop d'éléments de liste (%d maximum)"
 
 msgid "no vector columns were selected"
-msgstr "pas de vecteurs colonnes sélectionnés"
+msgstr "pas de vecteur colonne sélectionné"
 
 msgid "non-vector columns will be ignored"
 msgstr "les colonnes non vectorielles seront ignorées"
@@ -405,10 +401,10 @@ msgid "invalid 'n' - must be numeric, possibly NA."
 msgstr "'n' invalide - doit être numérique, éventuellement NA."
 
 msgid "invalid 'n' - must have length one when dim(x) is NULL, got %d"
-msgstr "'n' incorrect - doit être de longueur unitaire lorsque dim(x) est NULL, j’ai %d"
+msgstr "'n' incorrect - doit être de longueur unitaire lorsque dim(x) est NULL, nous avons %d"
 
 msgid "invalid 'n' - length(n) must be <= length(dim(x)), got %d > %d"
-msgstr "’n’ incorrect - length(n) doit être <= length(dim(x)), j’ai %d > %d"
+msgstr "’n’ incorrect - length(n) doit être <= length(dim(x)), nous avons %d > %d"
 
 msgid "no method found for %s(., n=%s) and class %s"
 msgstr "aucune méthode définie pour %s(., n=%s) et pour la classe %s"
@@ -440,13 +436,13 @@ msgid "'topic' should be a name, length-one character vector or reserved word"
 msgstr "'topic' doit être un nom, une chaîne de caractères de longueur unitaire, ou un mot réservé"
 
 msgid "No documentation for %s in specified packages and libraries:"
-msgstr "Aucune documentation pour %s n'a été trouvée dans les packages et les bibliothèques :"
+msgstr "Aucune documentation pour %s n'a été trouvée dans les packages et les bibliothèques spécifiés :"
 
 msgid "you could try %s"
 msgstr "vous pourriez essayer %s"
 
 msgid "Help for topic %s is not in any loaded package but can be found in the following packages:"
-msgstr "L'aide sur le thème %s n'est dans aucun des packages chargés mais peut être trouvée dans les packages suivants :"
+msgstr "L'aide sur le thème %s n'est dans aucun des packages chargés mais peut être trouvée dans les packages suivants :"
 
 msgid "Package"
 msgstr "Package"
@@ -455,7 +451,7 @@ msgid "Library"
 msgstr "Bibliothèque"
 
 msgid "Help on topic %s was found in the following packages:"
-msgstr "L'aide sur le thème %s a été trouvée dans les packages suivants :"
+msgstr "L'aide sur le thème %s a été trouvée dans les packages suivants :"
 
 msgid "Choose one"
 msgstr "Choisissez un item"
@@ -467,13 +463,13 @@ msgid "HTML help is unavailable"
 msgstr "Aide HTML non disponible"
 
 msgid "R Help on %s"
-msgstr "R Help sur %s"
+msgstr "Aide R sur %s"
 
 msgid "invalid %s argument"
-msgstr "argument '%s' incorrect"
+msgstr "argument %s incorrect"
 
 msgid "package %s exists but was not installed under R >= 2.10.0 so help cannot be accessed"
-msgstr "le package %s existe, mais il n'a pas été installé sous R >= 2.10.0 et donc l'aide n'est pas accessible"
+msgstr "le package %s existe, mais il n'a pas été installé sous R >= 2.10.0 , l'aide n'est donc pas accessible"
 
 msgid "creation of %s failed"
 msgstr "la création de %s a échoué"
@@ -503,16 +499,16 @@ msgid "incorrect type specification"
 msgstr "spécification de type incorrecte"
 
 msgid "no information in the database for package %s: need 'rebuild = TRUE'?"
-msgstr "pas d'information dans la base de données pour le package %s : faut-il 'rebuild = TRUE' ?"
+msgstr "pas d'information dans la base de données pour le package %s : faut-il 'rebuild = TRUE' ?"
 
 msgid "incorrect 'agrep' specification"
 msgstr "spécification 'agrep' incorrecte"
 
 msgid "package %s has empty hsearch data - strangely"
-msgstr "le package %s a des données hsearch vides - étrangement"
+msgstr "le package %s a des données hsearch vides - c'est bizarre"
 
 msgid "removing all entries with invalid multi-byte character data"
-msgstr "suppression de toutes les entrées ayant des données de type caractère multi-octets incorrectes"
+msgstr "suppression de toutes les entrées ayant des données incorrectes de type caractère multi-octets"
 
 msgid "invalid browser name, check options(\"browser\")."
 msgstr "nom de navigateur incorrect, vérifiez options(\"browser\")."
@@ -528,7 +524,7 @@ msgstr ""
 "%s vous-même"
 
 msgid "If the browser launched by '%s' is already running, it is *not* restarted, and you must switch to its window."
-msgstr "Si '%s' est déjà lancé, il ne sera pas relancé, et vous devez passer à sa fenêtre."
+msgstr "Si le navigateur démarré par '%s' est déjà ouvert, il ne sera *pas* relancé et vous devez passer à sa fenêtre."
 
 msgid "Otherwise, be patient ..."
 msgstr "Sinon, soyez patient..."
@@ -552,41 +548,38 @@ msgid "DESCRIPTION file of package '%s' is missing or broken"
 msgstr "Le fichier DESCRIPTION du package '%s' est manquant ou incorrect"
 
 msgid "Invalid \"Built\":"
-msgstr "\"Built\" incorrect :"
+msgstr "\"Built\" incorrect :"
 
 msgid "Built: value is not a string"
-msgstr ""
+msgstr "Construction : la valeur n'est pas une chaîne de caractères"
 
 msgid "unable to create temporary directory %s"
 msgstr "impossible de créer le répertoire temporaire %s"
 
-#, fuzzy
 msgid "file %s is not a binary package"
-msgstr "le fichier %s n'est pas un package binaire macOS"
+msgstr "le fichier %s n'est pas un package binaire"
 
 msgid "binary package %s is not compatible with this build of R"
-msgstr ""
+msgstr "le package binaire %s n'est pas compatible avec cette version de R"
 
-#, fuzzy
 msgid "package %s successfully unpacked and %s sums checked"
-msgstr "le package %s a été décompressé et les sommes MD5 ont été vérifiées avec succès"
+msgstr "package %s correctement décompressé et sommes %s vérifiées"
 
-#, fuzzy
 msgid "package %s signature verified (%s %s)"
-msgstr "le package %s n'est pas disponible %s"
+msgstr "la signature du package %s a été vérifiée (%s %s)"
 
 msgid "Valid signature is required, but package %s could not be successfully verified."
-msgstr ""
+msgstr "Une signature correcte est nécessaire et la vérification du package %s pourrait échouer."
 
 msgid ""
 "ERROR: failed to lock directory %s for modifying\n"
 "Try removing %s"
 msgstr ""
-"ERREUR : impossible de verrouiller le répertoire %s pour modification\n"
+"ERREUR : impossible de verrouiller le répertoire %s pour modification\n"
 "Essayez d'effacer %s"
 
 msgid "ERROR: failed to create lock directory %s"
-msgstr "ERREUR : impossible de créer le répertoire verrouillé %s"
+msgstr "ERREUR : impossible de créer le répertoire verrouillé %s"
 
 msgid "restored %s"
 msgstr "%s restauré"
@@ -605,22 +598,22 @@ msgstr ""
 "\t%s"
 
 msgid "cannot update HTML package index"
-msgstr "impossible de mettre à jour l'index HTML des packages"
+msgstr "impossible de mettre à jour l'index du package HTML"
 
 msgid "done"
-msgstr "terminé"
+msgstr "fait"
 
 msgid "Source must be a seekable connection"
 msgstr "La source doit être une connexion où seek() est autorisé"
 
 msgid "menu() cannot be used non-interactively"
-msgstr "menu() ne peut être utilisé en mode non interactif"
+msgstr "menu() ne peut pas être utilisé en mode non interactif"
 
 msgid "Enter an item from the menu, or 0 to exit"
-msgstr "Entrer un des items du menu, ou 0 pour sortir"
+msgstr "Entrer un élément du menu, ou 0 pour sortir"
 
 msgid "%d errors caught in %s.  The error messages and their frequencies are"
-msgstr "%d erreurs repérées dans %s. Les messages d’erreurs et leurs fréquences sont"
+msgstr "%d erreurs survenues dans %s. Les messages d’erreurs et leurs fréquences sont"
 
 msgid "invalid query"
 msgstr "requête incorrecte"
@@ -632,7 +625,7 @@ msgid "Unit \"%s\" is not part of standard \"%s\""
 msgstr "L’unité \"%s\" ne fait pas partie du standard \"%s\""
 
 msgid "'%s' is a formal generic function; S3 methods will not likely be found"
-msgstr "'%s' est une fonction générique formelle ; probablement pas de méthode S3"
+msgstr "'%s' est une fonction générique formelle ; les méthodes S3 ne seront probablement pas trouvées"
 
 msgid "some methods may be unavailable outside of their namespace"
 msgstr "certaines méthodes peuvent être indisponibles en dehors de leur espace de noms"
@@ -644,19 +637,19 @@ msgid "generic function '%s' dispatches methods for generic '%s'"
 msgstr "la fonction générique '%s' distribue les méthodes génériques '%s'"
 
 msgid "function '%s' appears not to be S3 generic; found functions that look like S3 methods"
-msgstr "la fonction '%s' semble ne pas être générique S3 ; des fonctions ressemblant à des méthodes S3 sont trouvées"
+msgstr "la fonction '%s' semble ne pas être générique S3 ; des fonctions ressemblant à des méthodes S3 sont trouvées"
 
 msgid "'class' is of length > 1; only the first element will be used"
-msgstr "'class' est de longueur > 1 ; seul le premier élément sera utilisé"
+msgstr "'class' est de longueur > 1 ; seul le premier élément sera utilisé"
 
 msgid "must supply 'generic.function' or 'class'"
 msgstr "il faut fournir 'generic.function' ou 'class'"
 
 msgid "no function '%s' could be found"
-msgstr "fonction '%s' introuvable"
+msgstr "fonction '%s' non trouvée"
 
 msgid "S3 method '%s' not found"
-msgstr "Méthode S3 '%s' introuvable"
+msgstr "Méthode S3 '%s' non trouvée"
 
 msgid "environment specified is not a package"
 msgstr "l'environnement spécifié n'est pas un package"
@@ -674,82 +667,82 @@ msgid "only numeric indices can be used"
 msgstr "seuls les indices numériques peuvent être utilisés"
 
 msgid "Malformed package name."
-msgstr "Nom de package incorrect."
+msgstr "Format incorrect du nom de package."
 
 msgid "cannot create directory '%s'"
 msgstr "impossible de créer le répertoire '%s'"
 
 msgid "'code_files' must be a character vector"
-msgstr "'code_files' devrait être un vecteur de type caractère"
+msgstr "'code_files' doit être un vecteur de caractères"
 
 msgid "'list' must be a character vector naming R objects"
-msgstr "'list' devrait être un vecteur de type caractère nommant des objets R"
+msgstr "'list' doit être un vecteur de caractères nommant des objets R"
 
 msgid "directory '%s' already exists"
 msgstr "le répertoire '%s' existe déjà"
 
 msgid "generic functions and other S4 objects (e.g., '%s') cannot be dumped; use the 'code_files' argument"
-msgstr "les fonctions génériques et autres objets S4 (e.g., '%s') ne peuvent être retranscrits à l'aide de dump ; utilisez l'argument 'code_files'"
+msgstr "les fonctions génériques et autres objets S4 (e.g., '%s') ne peuvent être retranscrits à l'aide de dump ; utilisez l'argument 'code_files'"
 
 msgid "'download.file()' error code '%d'"
 msgstr "'download.file()', code d’erreur '%d'"
 
 msgid "unable to access index for repository %s"
-msgstr "impossible d'accéder à l'index de l'entrepôt %s"
+msgstr "impossible d'accéder à l'index du dépôt %s"
 
 msgid "invalid 'filters' argument."
 msgstr "argument 'filters' incorrect."
 
 msgid "specifying 'contriburl' or 'available' requires a single type, not type = \"both\""
-msgstr "'contriburl' ou 'available' requière un type unique, pas type = \"both\""
+msgstr "utiliser 'contriburl' ou 'available' nécessite un type unique, mais pas type = \"both\""
 
 msgid "package '%s' in library '%s' will not be updated"
-msgstr "le package '%s' dans la bibliothèque '%s' ne sera pas mis à jour"
+msgstr "le package '%s' de la bibliothèque '%s' ne sera pas mis à jour"
 
 msgid "invalid 'oldPkgs'; must be a character vector or a result from old.packages()"
-msgstr "'oldPkgs' incorrect ; il faut des chaines de caractères ou des données renvoyées par old.packages()"
+msgstr "'oldPkgs' incorrect ; doit être un vecteur de caractères ou des données renvoyées par old.packages()"
 
 msgid "ill-formed 'instPkgs' matrix"
 msgstr "matrice 'instPkgs' incorrecte"
 
 msgid "no installed packages for (invalid?) 'lib.loc=%s'"
-msgstr "aucun package installé pour 'lib.loc=%s' (incorrect ?)"
+msgstr "aucun package installé pour 'lib.loc=%s' (incorrect ?)"
 
 msgid "no new packages are available"
-msgstr "aucuns nouveaux packages ne sont disponibles"
+msgstr "aucun nouveau package disponible"
 
 msgid "metadata of %s is corrupt"
-msgstr "les métadonnées de %s sont incorrectes"
+msgstr "métadonnées de %s incorrectes"
 
 msgid "'priority' must be character or NULL"
 msgstr "'priority' doit être de type caractère ou NULL"
 
 msgid "Updating HTML index of packages in '.Library'"
-msgstr "Mise à jour de la liste HTML des packages dans '.Library'"
+msgstr "Mise à jour de l'index HTML des packages dans '.Library'"
 
 msgid "'destdir' is not a directory"
 msgstr "'destdir' n'est pas un répertoire"
 
 msgid "no package %s at the repositories"
-msgstr "pas de package %s dans les entrepôts"
+msgstr "pas de package %s dans les dépôts"
 
 msgid "package %s does not exist on the local repository"
-msgstr "pas de package %s dans l'entrepôt local"
+msgstr "pas de package %s dans le dépôt local"
 
 msgid "download of package %s failed"
 msgstr "le téléchargement du package %s a échoué"
 
 msgid "--- Please select a CRAN mirror for use in this session ---"
-msgstr "--- SVP sélectionnez un miroir CRAN pour cette session ---"
+msgstr "--- Veuillez sélectionner un miroir CRAN pour cette session ---"
 
 msgid "trying to use CRAN without setting a mirror"
-msgstr "essai d'utilisation de CRAN sans fixer un miroir"
+msgstr "tentative d'utilisation de CRAN sans définir de miroir"
 
 msgid "invalid 'type'"
 msgstr "'type' incorrect"
 
 msgid "failed to download mirrors file (%s); using local file '%s'"
-msgstr "impossible de télécharger le fichier contenant la liste des serveurs miroirs (%s) ; Utilisation du fichier local '%s'"
+msgstr "impossible de télécharger le fichier contenant la liste des serveurs miroirs (%s) ; utilisation du fichier local '%s'"
 
 msgid "cannot choose a"
 msgstr "impossible de choisir un"
@@ -758,19 +751,17 @@ msgid "mirror non-interactively"
 msgstr "site miroir en mode non interactif"
 
 msgid "cannot set repositories non-interactively"
-msgstr "impossible de fixer les entrepôts en mode non interactif"
+msgstr "impossible de définir les dépôts en mode non interactif"
 
 msgid "invalid options(\"pkgType\"); must be a character string"
-msgstr "options(\"pkgType\") incorrecte ; Doit être une chaîne de caractères"
+msgstr "options(\"pkgType\") incorrect ; doit être une chaîne de caractères"
 
-msgid "No matching repositories found for"
+#, fuzzy
+msgid "no matching repositories found for %s"
 msgstr "Aucun référentiel correspondant n’a été trouvé pour"
 
-msgid ","
-msgstr ","
-
 msgid "--- Please select repositories for use in this session ---"
-msgstr "--- SVP sélectionnez les entrepôts à utiliser pour cette session ---"
+msgstr "--- Veuillez sélectionnez les dépôts à utiliser pour cette session ---"
 
 msgid "%s must be supplied"
 msgstr "%s doit être fourni"
@@ -786,7 +777,7 @@ msgid ""
 "skipping dependencies"
 msgstr ""
 "Je ne sais pas dans quel élément de 'lib' installer les dépendances\n"
-"dépendances ignorées"
+"elles sont ignorées"
 
 msgid "type 'binary' is not supported on this platform"
 msgstr "le type 'binary' n’est pas supporté sur cette plateforme"
@@ -798,7 +789,7 @@ msgid "'lib = \"%s\"' is not writable"
 msgstr "'lib = \"%s\"' ne peut être ouvert en écriture"
 
 msgid "Would you like to use a personal library instead?"
-msgstr "Voulez-vous plutôt utiliser une bibliothèque personnelle ?"
+msgstr "Voulez-vous plutôt utiliser une bibliothèque personnelle ?"
 
 msgid "unable to install packages"
 msgstr "impossible d'installer les packages"
@@ -810,26 +801,25 @@ msgid ""
 msgstr ""
 "Voulez-vous créer une bibliothèque personnelle\n"
 "%s\n"
-"pour y installer les packages ?"
+"pour y installer les packages ?"
 
 msgid "unable to create %s"
 msgstr "impossible de créer %s"
 
 msgid "inferring 'repos = NULL' from 'pkgs'"
-msgstr "supposition de 'repos = NULL' à partir de 'pkgs'"
+msgstr "supposition que 'repos = NULL' à partir de 'pkgs'"
 
 msgid "type == \"both\" can only be used in R builds that have well-defined binary type (e.g., CRAN binary releases)"
-msgstr ""
+msgstr "type == \"both\" ne peut être utilisé dans les constructions de R qui ont un type binaire bien défini (comme les version binaires de CRAN)"
 
 msgid "type == \"both\" cannot be used with 'repos = NULL'"
-msgstr "type == \"both\" ne peut être utilisé avec 'repos = NULL'"
+msgstr "type == \"both\" ne peut pas être utilisé avec 'repos = NULL'"
 
 msgid "source repository is unavailable to check versions"
 msgstr "le dépôt source est indisponible pour vérifier les versions"
 
-#, fuzzy
 msgid "cannot install binary packages from other operating systems on Windows"
-msgstr "impossible d'installer les packages MacOS binaire sous Windows"
+msgstr "impossible d'installer sous Windows des packages binaires prévus pour d'autres systèmes d'exploitation"
 
 msgid "cannot install Windows binary packages on this platform"
 msgstr "impossible d'installer les packages Windows binaires sur cette plateforme"
@@ -842,16 +832,16 @@ msgstr ""
 "Si elle vient d'un RPM, vous avez peut-être besoin du RPM R-devel"
 
 msgid "system (cmd0): %s"
-msgstr "system (cmd0) : %s"
+msgstr "system (cmd0) : %s"
 
 msgid "installation of package %s had non-zero exit status"
-msgstr "l'installation du package %s a eu un statut de sortie non nul"
+msgstr "l'installation du package %s s'est terminée avec un code retour différent de 0"
 
 msgid "foundpkgs: %s"
-msgstr "foundpkgs : %s"
+msgstr "foundpkgs : %s"
 
 msgid "files: %s"
-msgstr "fichiers : %s"
+msgstr "fichier  : %s"
 
 msgid "Windows default 'timeout' command is not usable for parallel installs"
 msgstr "La commande 'timeout' par défaut de Windows n’est pas utilisable pour les installations parallèles"
@@ -880,7 +870,7 @@ msgstr ""
 "\t%s"
 
 msgid "The namespace for package \"%s\" is locked; no changes in the global variables list may be made."
-msgstr "L'espace de nom pour le package \"%s\" est verrouillé ; aucun changement dans la liste des variables globales ne peut être réalisé."
+msgstr "L'espace de noms pour le package \"%s\" est verrouillé ; aucun changement dans la liste des variables globales ne peut être réalisé."
 
 msgid "'env' must be an environment"
 msgstr "'env' doit être un environnement"
@@ -889,13 +879,13 @@ msgid "no object named '%s' to show"
 msgstr "aucun objet de nom '%s' à afficher"
 
 msgid "'file' must be \"\" or an open connection object"
-msgstr "'file' doit être \"\" ou un objet connexion"
+msgstr "'file' doit être \"\" ou un objet de connexion ouverte"
 
 msgid "'char' must have a non-zero width"
 msgstr "'char' doit avoir une largeur non nulle"
 
 msgid "must have 'max' > 'min'"
-msgstr "doit avoir 'max' > 'min'"
+msgstr "il faut 'max' > 'min'"
 
 msgid "'pb' is not from class %s"
 msgstr "'pb' n'est pas un objet de classe %s"
@@ -916,7 +906,7 @@ msgid "no documentation of type %s and topic %s (or error in processing help)"
 msgstr "pas de documentation de type %s et de thème %s (ou erreur de traitement de l'aide)"
 
 msgid "the object of class %s in the function call %s could not be used as a documentation topic"
-msgstr "l'objet de la classe %s dans l'appel de fonction %s n'a pas pu être utilisé comme thème de documentation"
+msgstr "l'objet de classe %s dans l'appel de fonction %s n'a pas pu être utilisé comme thème de documentation"
 
 msgid "no methods for %s and no documentation for it as a function"
 msgstr "aucune méthode pour %s et aucune documentation à son sujet en tant que fonction"
@@ -934,25 +924,25 @@ msgid "file had no lines"
 msgstr "le fichier est vide"
 
 msgid "row and column counts not found"
-msgstr "nombres de lignes et de colonnes non trouvés"
+msgstr "nombre de lignes et de colonnes non trouvé"
 
 msgid "More rows than specified in header; maybe use 'transpose=TRUE'"
-msgstr "Plus de lignes que spécifié dans l'entête ; utilisez peut-être 'transpose=TRUE'"
+msgstr "Plus de lignes que spécifié dans l'entête ; utilisez peut-être 'transpose=TRUE'"
 
 msgid "Unrecognized special data value"
-msgstr "Valeur spéciale de données non reconnue"
+msgstr "Valeur non reconnue des données spéciales"
 
 msgid "More columns than specified in header; maybe use 'transpose=TRUE'"
-msgstr "Plus de colonnes que spécifié dans l'entête ; utilisez peut-être 'transpose=TRUE'"
+msgstr "Plus de colonnes que spécifié dans l'entête ; utilisez peut-être 'transpose=TRUE'"
 
 msgid "Unrecognized value indicator"
 msgstr "Indicateur de données non reconnu"
 
 msgid "no lines available in input"
-msgstr "pas de lignes disponibles dans l'entrée"
+msgstr "pas de ligne disponible dans l'entrée"
 
 msgid "header and 'col.names' are of different lengths"
-msgstr "l'entête et 'col.names' sont de longueurs différentes"
+msgstr "l'entête et 'col.names' ont des longueurs différentes"
 
 msgid "more columns than column names"
 msgstr "plus de colonnes que de noms de colonnes"
@@ -961,31 +951,31 @@ msgid "more column names than columns"
 msgstr "plus de noms de colonnes que de colonnes disponibles"
 
 msgid "rows are empty: giving up"
-msgstr "les lignes sont vides : abandon"
+msgstr "les lignes sont vides : abandon"
 
 msgid "not all columns named in 'colClasses' exist"
-msgstr "certains des noms de colonnes dans 'colClasses' sont introuvables"
+msgstr "certains des noms de colonnes dans 'colClasses' sont absents"
 
 msgid "invalid numeric 'as.is' expression"
 msgstr "expression numérique 'as.is' incorrecte"
 
 msgid "not all columns named in 'as.is' exist"
-msgstr "certaines des colonnes nommées dans 'as.is' sont introuvables"
+msgstr "certaines colonnes nommées dans 'as.is' n'existent pas"
 
 msgid "'as.is' has the wrong length %d  != cols = %d"
-msgstr "'as.is' de longueur incorrecte %d != cols = %d"
+msgstr "longueur incorrecte de 'as.is' %d != cols = %d"
 
 msgid "invalid 'row.names' specification"
-msgstr "spécification de 'row.names' incorrecte"
+msgstr "spécification incorrecte de 'row.names'"
 
 msgid "invalid 'row.names' length"
 msgstr "longueur de 'row.names' incorrecte"
 
 msgid "duplicate 'row.names' are not allowed"
-msgstr "la duplication de 'row.names' est interdite"
+msgstr "les doublons dans 'row.names' ne sont pas autorisés"
 
 msgid "missing values in 'row.names' are not allowed"
-msgstr "valeurs manquantes dans 'row.names' non autorisées"
+msgstr "les valeurs manquantes dans 'row.names' ne sont pas autorisées"
 
 msgid "missing lengths for some fields"
 msgstr "longueur manquante pour certains champs"
@@ -997,22 +987,22 @@ msgid "transfer failure"
 msgstr "erreur de transfert"
 
 msgid "%s option must be a length one character vector or NULL"
-msgstr "option %s doit être une chaîne de caractères de longueur unitaire ou NULL"
+msgstr "l'option %s doit être un vecteur de caractères de longueur 1 ou NULL"
 
 msgid "'file' must be a character string or connection"
 msgstr "'file' doit être une chaîne de caractères ou une connexion"
 
 msgid "'as.is' should be specified by the caller; using TRUE"
-msgstr "'as.is' doit être spécifié par l’appelant ; utilisation de TRUE"
+msgstr "'as.is' doit être spécifié par l’appelant ; utilisation de TRUE"
 
 msgid "empty beginning of file"
-msgstr "début de fichier vide"
+msgstr "le début du fichier est vide"
 
 msgid "first five rows are empty: giving up"
-msgstr "les premières cinq lignes sont vides : abandon"
+msgstr "les cinq premières lignes sont vides : abandon"
 
 msgid "relist() requires recursively unlisted objects."
-msgstr "relist() demande des objets délistés de manière récursive."
+msgstr "relist() demande récursivement des objets délistés."
 
 msgid "The 'flesh' argument does not contain a skeleton attribute."
 msgstr "L'argument 'flesh' ne contient pas d'attribut 'skeleton'."
@@ -1033,10 +1023,10 @@ msgid "invalid 'socket' argument"
 msgstr "argument 'socket' incorrect"
 
 msgid "'port' must be integer of length 1"
-msgstr "'port' doit être de type entier et de longueur 1"
+msgstr "'port' doit être un entier de longueur 1"
 
 msgid "'host' must be character of length 1"
-msgstr "'host' doit être de type charactère et de longueur 1"
+msgstr "'host' doit être de type caractère et de longueur 1"
 
 msgid "can only receive calls on local machine"
 msgstr "la réception des appels ne peut se faire que sur la machine locale"
@@ -1045,7 +1035,7 @@ msgid "socket not established"
 msgstr "socket non connecté"
 
 msgid "argument is not a function or language object:"
-msgstr "l’argument n’est pas une fonction ou un objet de langage :"
+msgstr "l’argument n’est pas une fonction ou un objet de langage :"
 
 msgid "str.data.frame() called with non-data.frame -- coercing to one."
 msgstr "str.data.frame() appelé avec un non data.frame -- forçage du type."
@@ -1054,7 +1044,7 @@ msgid "invalid options(\"str\") -- using defaults instead"
 msgstr "options(\"str\") incorrecte -- utilisation de la valeur par défaut"
 
 msgid "invalid components in options(\"str\"): %s"
-msgstr "composants erronés dans options(\"str\") : %s"
+msgstr "composants incorrects dans options(\"str\") : %s"
 
 msgid "'str.default': 'le' is NA, so taken as 0"
 msgstr "'str.default' : 'le' est NA, donc il est considéré comme 0"
@@ -1063,22 +1053,22 @@ msgid "'nchar.max = %d' is too small"
 msgstr "'nchar.max = %d' est trop petit"
 
 msgid "Not a validObject():"
-msgstr "Pas un validObject() :"
+msgstr "Pas un validObject() :"
 
 msgid "'object' does not have valid levels()"
-msgstr "'object' n'a pas d'attribut levels() correct"
+msgstr "'object' n'a pas d'attribut levels() corrects"
 
 msgid "'digits' and 'digits.d' are both specified and the latter is not used"
-msgstr "'digits' et 'digits.d' sont tous deux spécifiés et le second est ignoré"
+msgstr "'digits' et 'digits.d' sont spécifiés simultanément, le second est ignoré"
 
 msgid "The number of captures in 'pattern' != 'length(proto)'"
-msgstr "Le nombre de captures dans 'pattern' != 'length(proto)'"
+msgstr "Le nombre de captures dans 'pattern' != 'length(proto)'"
 
 msgid "The number of tokens != 'length(proto)'"
-msgstr "Le nombre de tokens != 'length(proto)'"
+msgstr "Le nombre de tokens != 'length(proto)'"
 
 msgid "The number of tokens is not consistent across 'x'"
-msgstr "Le nombre de tokens est incohérent avec 'x’"
+msgstr "Le nombre de tokens n'est pas cohérent avec 'x’"
 
 msgid "cannot coerce %s to TRUE or FALSE"
 msgstr "impossible de convertir %s en TRUE ou FALSE"
@@ -1090,10 +1080,10 @@ msgid "profile does not contain memory information"
 msgstr "'profile' ne contient pas d'information sur la mémoire"
 
 msgid "profile does not contain line information"
-msgstr "'profile' ne contient pas d'information"
+msgstr "'profile' ne contient pas d'information sur la ligne"
 
 msgid "no events were recorded"
-msgstr "aucun événement à enregistrer"
+msgstr "aucun événement enregistré"
 
 msgid "argument 'compressed' is ignored for the internal method"
 msgstr "l’argument 'compressed' est ignoré par la méthode interne"
@@ -1102,22 +1092,10 @@ msgid "invalid 'tarfile' argument"
 msgstr "argument 'tarfile' incorrect"
 
 msgid "'compressed' must be logical or character"
-msgstr "'compressed' devrait être un vecteur de type caractère ou booléen (logical)"
+msgstr "'compressed' doit être de type caractère ou booléen"
 
 msgid "No %s command found"
 msgstr "Commande %s introuvable"
-
-msgid "gzip"
-msgstr "gzip"
-
-msgid "bzip2"
-msgstr "bzip2"
-
-msgid "xz"
-msgstr "xz"
-
-msgid "zstd"
-msgstr "zstd"
 
 msgid "failed to create directory %s"
 msgstr "impossible de créer le répertoire %s"
@@ -1125,9 +1103,8 @@ msgstr "impossible de créer le répertoire %s"
 msgid "invalid octal digit"
 msgstr "nombre octal incorrect"
 
-#, fuzzy
 msgid "removing leading '/' from '%s'"
-msgstr "retrait du '/' au début"
+msgstr "retrait du '/' initial de '%s'"
 
 msgid "removing drive '%s'"
 msgstr "retrait du disque '%s'"
@@ -1139,6 +1116,12 @@ msgid "path contains '..'"
 msgstr "le chemin contient '..'"
 
 msgid "cannot extract through symlink"
+msgstr "extraction impossible via symlink"
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
@@ -1148,37 +1131,37 @@ msgid "incomplete block on file"
 msgstr "bloc incomplet dans le fichier"
 
 msgid "incomplete block: rather use gzfile(.) created connection?"
-msgstr "bloc incomplet : utilisez plutôt une connexion créée à l’aide de gzfile(.) ?"
+msgstr "bloc incomplet : utiliser plutôt une connexion créée à l’aide de gzfile(.) ?"
 
 msgid "invalid name field in tarball"
 msgstr "nom de champ incorrect dans l'archive tarball"
 
 msgid "checksum error for entry '%s'"
-msgstr "erreur checksum pour l'entrée '%s'"
+msgstr "erreur de checksum pour l'entrée '%s'"
 
 msgid "failed to copy %s to %s"
 msgstr "la copie de %s vers %s a échoué"
 
 msgid "cannot restore symbolic link from %s to %s as a file copy, because the source doesn't exist; try extracting again?"
-msgstr ""
+msgstr "impossible de restituer le lien symbolique de %s vers %s pour copier le fichier car la source n'existe pas ; recommencer l'extraction ?"
 
 msgid "unsupported entry type"
 msgstr "type d'entrée non supporté"
 
 msgid "file '%s' not found"
-msgstr "fichier '%s' introuvable"
+msgstr "fichier '%s' non trouvé"
 
 msgid "file '%s' did not have execute permissions: corrected"
-msgstr "le fichier '%s' n'a pas de droit d'exécution : le problème est corrigé"
+msgstr "le fichier '%s' n'a pas les droits d'exécution : le problème est corrigé"
 
 msgid "file size is limited to 8GB"
-msgstr "la taille du fichier est limitée à 8GB"
+msgstr "la taille du fichier est limitée à 8Go"
 
 msgid "invalid uid value replaced by that for user 'nobody'"
-msgstr "valeur uid incorrecte remplacée par celle pour l'utilisateur 'nobody'"
+msgstr "valeur uid incorrecte et remplacée par celle de l'utilisateur 'nobody'"
 
 msgid "invalid gid value replaced by that for user 'nobody'"
-msgstr "valeur gid incorrecte remplacée par celle pour l'utilisateur 'nobody'"
+msgstr "valeur gid incorrecte et remplacée par celle de l'utilisateur 'nobody'"
 
 msgid ""
 "vignette %s found more than once,\n"
@@ -1203,10 +1186,10 @@ msgid "'title' must be NULL or a length-1 character vector"
 msgstr "'title' doit être NULL ou un vecteur de type caractère de longueur 1"
 
 msgid "Enter one or more numbers separated by spaces and then ENTER, or 0 to cancel"
-msgstr "Entrez un ou plusieurs nombres séparés par des espaces et ensuite ENTER, ou 0 pour annuler"
+msgstr "Entrez un ou plusieurs nombres séparés par des espaces et faire ENTER, ou 0 pour annuler"
 
 msgid "Invalid input, please try again"
-msgstr "Entrée incorrecte, essayez a nouveau SVP"
+msgstr "Entrée incorrecte, veuillez réessayer"
 
 msgid "'quote' must be 'TRUE', 'FALSE' or numeric"
 msgstr "'quote' doit être 'TRUE', 'FALSE' ou une valeur numérique"
@@ -1224,57 +1207,55 @@ msgid "invalid 'col.names' specification"
 msgstr "spécification de 'col.names' incorrecte"
 
 msgid "appending column names to file"
-msgstr "ajout du nom des colonnes dans le fichier"
+msgstr "ajout des noms de colonnes dans le fichier"
 
 msgid "attempt to set '%s' ignored"
-msgstr "une tentative de modification de '%s' a échoué"
+msgstr "échec dans une tentative de modification de '%s'"
 
 msgid "'files' must be a character vector specifying one or more filepaths"
-msgstr "'files' devrait être un vecteur de type caractère fournissant un ou plusieurs chemins de fichiers"
+msgstr "'files' doit être un vecteur de caractères fournissant un ou plusieurs chemins de fichiers"
 
 msgid "cannot find program to open 'mailto:' URIs: reverting to 'method=\"none\"'"
-msgstr "impossible de trouver le programme à ouvrir dans les URIs 'mailto:' : retour vers 'method = \"none\""
+msgstr "impossible de trouver le programme pour ouvrir les URI 'mailto:' : retour à 'method = \"none\""
 
 msgid "Using the browser to open a mailto: URI"
-msgstr "Utilisation du browser Web pour ouvrir une URI mailto"
+msgstr "Utilisation du navigateur pour ouvrir une URI 'mailto:'"
 
 msgid "must specify 'address'"
-msgstr "il faut fournir 'address'"
+msgstr "vous devez spécifier 'address'"
 
 msgid "'subject' is missing"
-msgstr "'subject' est manquant"
+msgstr "il manque 'subject'"
 
 msgid "'ccaddress' must be of length 1"
 msgstr "'ccaddress' doit être de longueur 1"
 
 msgid "'url' must be a length-one character vector"
-msgstr "'url' doit être une chaîne de caractères unique"
+msgstr "'url' doit être un vecteur de caractères de longueur 1"
 
 msgid "'headers' must have names and must not be NA"
-msgstr "'headers' doit être nommé et ne peut pas être NA"
+msgstr "'headers' doivent être nommés et ne peuvent pas être NA"
 
 msgid "'destfile' must be a length-one character vector"
-msgstr "'destfile' doit être une chaîne de caractères de longueur 1"
+msgstr "'destfile' doit être un vecteur de caractères de longueur 1"
 
 msgid "'wget' call had nonzero exit status"
-msgstr "l’appel de 'wget' a un statut de sortie non nul"
+msgstr "l’appel de 'wget' s'est terminé avec un code retour différent de 0"
 
 msgid "'curl' call had nonzero exit status"
-msgstr "l’appel de 'curl' a un statut de sortie non nul"
+msgstr "l’appel de 'curl' s'est terminé avec un code retour différent de 0"
 
 msgid "invalid method:"
-msgstr "méthode incorrecte :"
+msgstr "méthode incorrecte :"
 
 msgid "download had nonzero exit status"
-msgstr "le téléchargement a a eu un statut de sortie non nul"
+msgstr "le téléchargement s'est terminé avec un code retour différent de 0"
 
-#, fuzzy
 msgid "'memory.size()' is no longer supported"
-msgstr "'memory.size()' est spécifique à Windows"
+msgstr "'memory.size()' n'est plus pris en charge"
 
-#, fuzzy
 msgid "'memory.limit()' is no longer supported"
-msgstr "'memory.limit()' est spécifique à Windows"
+msgstr "'memory.limit()' n'est plus pris en charge"
 
 msgid "method 'mailx' is Unix-only"
 msgstr "la méthode 'mailx' n'est valable que sous Unix"
@@ -1283,13 +1264,13 @@ msgid "zip file %s not found"
 msgstr "fichier zip %s introuvable"
 
 msgid "cannot extract package from %s"
-msgstr ""
+msgstr "impossible d'extraire le package à partir de %s"
 
 msgid "failed to create %s"
-msgstr "la création de %s a échoué"
+msgstr "échec dans la création de %s"
 
 msgid "there is no 'libs' directory in package %s"
-msgstr "aucun répertoire 'libs' n'est trouvé dans le package %s"
+msgstr "aucun répertoire 'libs' n'est présent dans le package %s"
 
 msgid "unable to move temporary installation %s to %s, copying instead"
 msgstr "impossible de déplacer l'installation temporaire %s vers %s, une copie est réalisée à la place"
@@ -1298,29 +1279,28 @@ msgid "unable to copy temporary installation %s to %s"
 msgstr "impossible de copier l'installation temporaire %s vers %s"
 
 msgid "Only '*.zip' and '*.tar.gz' files can be installed."
-msgstr "Seulement les fichiers '*.zip' et '*.tar.gz' peuvent être installés."
+msgstr "Seuls les fichiers '*.zip' et '*.tar.gz' peuvent être installés."
 
 msgid "winDialog() cannot be used non-interactively"
-msgstr "winDialog() ne peut être utilisé en mode non interactif"
+msgstr "winDialog() ne peut pas être utilisé en mode non interactif"
 
 msgid "winDialogString() cannot be used non-interactively"
-msgstr "winDialogString() ne peut être utilisé en mode non interactif"
+msgstr "winDialogString() ne peut pas être utilisé en mode non interactif"
 
 msgid "%d Sweave file for basename %s found"
 msgid_plural "%d Sweave files for basename %s found"
 msgstr[0] "%d fichier Sweave trouvé pour le nom de base %s"
 msgstr[1] "%d fichiers Sweave trouvés pour le nom de base %s"
 
-#, fuzzy
 msgid "Output file:  "
 msgid_plural "Output files:  "
-msgstr[0] "Fichier en sortie :"
-msgstr[1] "Fichier en sortie :"
+msgstr[0] "Fichier en sortie :  "
+msgstr[1] "Fichiers en sortie :  "
 
 msgid "Output/used file:  "
 msgid_plural "Output/used files:  "
-msgstr[0] "Fichier en sortie :  "
-msgstr[1] "Fichiers en sortie :  "
+msgstr[0] "Fichier en sortie / utilisé :  "
+msgstr[1] "Fichiers en sortie / utilisés :  "
 
 msgid "%d occurrence in %s"
 msgid_plural "%d occurrences in %s"
@@ -1329,23 +1309,23 @@ msgstr[1] "%d occurrences dans %s"
 
 msgid "Invalid role specification: %s."
 msgid_plural "Invalid role specifications: %s."
-msgstr[0] "Spécification de rôle incorrecte : %s."
-msgstr[1] "Spécifications de rôle incorrectes : %s."
+msgstr[0] "Spécification de rôle incorrecte : %s."
+msgstr[1] "Spécifications de rôle incorrectes : %s."
 
 msgid "Invalid ORCID iD: %s."
 msgid_plural "Invalid ORCID iDs: %s."
 msgstr[0] "iD ORCID incorrect : %s."
-msgstr[1] "iDs ORCID incorrects : %s."
+msgstr[1] "iDs ORCID incorrects : %s."
 
 msgid "Invalid ROR ID: %s."
 msgid_plural "Invalid ROR IDs: %s."
-msgstr[0] "ID ROR non valide : %s."
-msgstr[1] "IDs ROR non valides : %s."
+msgstr[0] "ID ROR incorrect : %s."
+msgstr[1] "IDs ROR incorrects : %s."
 
 msgid "A bibentry of bibtype %s has to specify the field: %s"
 msgid_plural "A bibentry of bibtype %s has to specify the fields: %s"
-msgstr[0] "Une entrée bibentry de bibtype %s doit spécifier le champ : %s"
-msgstr[1] "Une entrée bibentry de bibtype %s doit spécifier les champs : %s"
+msgstr[0] "Une entrée bibentry de bibtype %s doit spécifier le champ : %s"
+msgstr[1] "Une entrée bibentry de bibtype %s doit spécifier les champs : %s"
 
 msgid "class discarded from column %s"
 msgid_plural "classes discarded from columns %s"
@@ -1359,8 +1339,8 @@ msgstr[1] "%d objets correspondent."
 
 msgid "%d error caught in %s: %s"
 msgid_plural "%d times caught the same error in %s: %s"
-msgstr[0] "%d erreur repérée dans %s : %s"
-msgstr[1] "erreur repérée %d fois dans %s : %s"
+msgstr[0] "%d erreur repérée dans %s : %s"
+msgstr[1] "erreur repérée %d fois dans %s : %s"
 
 msgid "object '%s' not found"
 msgid_plural "objects '%s' not found"
@@ -1379,16 +1359,16 @@ msgid_plural ""
 "Removing packages from %s\n"
 "(as %s is unspecified)"
 msgstr[0] ""
-"Elimination du package de %s\n"
+"Retrait du package de %s\n"
 "(car %s n'est pas spécifié)"
 msgstr[1] ""
-"Elimination des packages de %s\n"
+"Retrait des packages de %s\n"
 "(car %s n'est pas spécifié)"
 
 msgid "package %s is a base package, and should not be updated"
 msgid_plural "packages %s are base packages, and should not be updated"
-msgstr[0] "le package %s est un package de base et ne devrait pas être mis à jour"
-msgstr[1] "les packages %s sont des packages de base et ne devraient pas être mis à jour"
+msgstr[0] "le package %s est un package de base et ne doit pas être mis à jour"
+msgstr[1] "les packages %s sont des packages de base et ne doivent pas être mis à jour"
 
 msgid ""
 "A version of this package for your version of R might be available elsewhere,\n"
@@ -1398,10 +1378,10 @@ msgid_plural ""
 "see the ideas at\n"
 msgstr[0] ""
 "Une version de ce package pour votre version de R est peut-être disponible ailleurs,\n"
-"Voyez des idées à\n"
+"Voyez les idées à\n"
 msgstr[1] ""
 "Des versions de ces packages pour votre version de R sont peut-être disponibles ailleurs,\n"
-"Voyez des idées à\n"
+"Voyez les idées à\n"
 
 msgid "package %s is not available %s"
 msgid_plural "packages %s are not available %s"
@@ -1415,8 +1395,8 @@ msgstr[1] "les dépendances '%s' ne sont pas disponibles"
 
 msgid "also installing the dependency %s"
 msgid_plural "also installing the dependencies %s"
-msgstr[0] "installation de la dépendance %s"
-msgstr[1] "installation des dépendances %s"
+msgstr[0] "installation aussi de la dépendance %s"
+msgstr[1] "installation aussi des dépendances %s"
 
 msgid "package %s is in use and will not be installed"
 msgid_plural "packages %s are in use and will not be installed"
@@ -1438,23 +1418,23 @@ msgstr[1] ""
 
 msgid "'lib' element %s is not a writable directory"
 msgid_plural "'lib' elements %s are not writable directories"
-msgstr[0] "l'élément %s de 'lib' n'est pas un répertoire ouvrable en écriture"
-msgstr[1] "les éléments %s de 'lib' ne sont pas des répertoires ouvrables en écriture"
+msgstr[0] "l'élément %s de 'lib' n'est pas un répertoire accessible en écriture"
+msgstr[1] "les éléments %s de 'lib' ne sont pas des répertoires accessibles en écriture"
 
 msgid "There is a binary version available but the source version is later"
 msgid_plural "There are binary versions available but the source versions are later"
-msgstr[0] "Une version binaire est disponible mais la version du source est plus récente"
-msgstr[1] "Des versions binaires sont disponibles mais les versions des sources sont plus récentes"
+msgstr[0] "Une version binaire existe mais la version du source est plus récente"
+msgstr[1] "Des versions binaires existent mais les versions des sources sont plus récentes"
 
 msgid "Do you want to install from sources the package which needs compilation?"
 msgid_plural "Do you want to install from sources the packages which need compilation?"
-msgstr[0] "Voulez-vous installer depuis les sources le package qui nécessite une compilation ?"
-msgstr[1] "Voulez-vous installer depuis les sources les packages qui nécessitent une compilation ?"
+msgstr[0] "Voulez-vous installer depuis les sources, le package qui nécessite une compilation ?"
+msgstr[1] "Voulez-vous installer depuis les sources, les packages qui nécessitent une compilation ?"
 
 msgid "Package which is only available in source form, and may need compilation of C/C++/Fortran"
 msgid_plural "Packages which are only available in source form, and may need compilation of C/C++/Fortran"
-msgstr[0] "Package disponible seulement sous forme de sources, et pouvant nécessiter une compilation de C/C++/Fortran"
-msgstr[1] "Packages disponibles seulement sous forme de sources, et peuvant nécessiter la compilation de C/C++/Fortran"
+msgstr[0] "Package disponible seulement sous forme de sources, et pouvant nécessiter une compilation C/C++/Fortran"
+msgstr[1] "Packages disponibles seulement sous forme de sources, et pouvant nécessiter une compilation C/C++/Fortran"
 
 msgid "installing the source package %s"
 msgid_plural "installing the source packages %s"
@@ -1463,8 +1443,8 @@ msgstr[1] "installation des packages sources %s"
 
 msgid "package %s is available as a source package but not as a binary"
 msgid_plural "packages %s are available as source packages but not as binaries"
-msgstr[0] "le package %s est disponible comme source mais non comme binaire"
-msgstr[1] "les packages %s sont disponibles comme sources mais non comme binaires"
+msgstr[0] "le package %s est disponible comme source mais pas comme binaire"
+msgstr[1] "les packages %s sont disponibles comme sources mais pas comme binaires"
 
 msgid "There is a binary version available (and will be installed) but the source version is later"
 msgid_plural "There are binary versions available (and will be installed) but the source versions are later"
@@ -1473,13 +1453,28 @@ msgstr[1] "Des versions binaires sont disponibles (et seront installées) mais l
 
 msgid "last record incomplete, %d line discarded"
 msgid_plural "last record incomplete, %d lines discarded"
-msgstr[0] "dernier enregistrement incomplet, %d ligne ignorée"
-msgstr[1] "dernier enregistrement incomplet, %d lignes ignorées"
+msgstr[0] "le dernier enregistrement est incomplet, %d ligne ignorée"
+msgstr[1] "le dernier enregistrement est incomplet, %d lignes ignorées"
 
 msgid "invalid roman numeral: %s"
 msgid_plural "invalid roman numerals: %s"
-msgstr[0] "nombre roman incorrect : %s"
-msgstr[1] "nombres romans incorrects : %s"
+msgstr[0] "chiffre romain incorrect : %s"
+msgstr[1] "chiffres romains incorrects : %s"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "gzip"
+#~ msgstr "gzip"
+
+#~ msgid "bzip2"
+#~ msgstr "bzip2"
+
+#~ msgid "xz"
+#~ msgstr "xz"
+
+#~ msgid "zstd"
+#~ msgstr "zstd"
 
 #~ msgid "'tar' returned non-zero exit code %d"
 #~ msgstr "'tar' a renvoyé un code de sortie non nul %d"

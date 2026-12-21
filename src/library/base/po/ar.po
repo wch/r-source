@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-09-01 18:31+0000\n"
 "Last-Translator: Abdulrahman Alswaji <alswajiab@gmail.com>\n"
 "Language-Team: none\n"
@@ -323,6 +323,10 @@ msgstr "RNG_Init: نوع RNG غير المنفذة %d"
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr "'. Random.seed ليس متجه صحيحا ولكنه من النوع \"%s\" ، لذلك تم تجاهله"
 
+#, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr "'. Random.seed' له طول خاطئ"
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr "'. Random.seed[1]' ليس عددا صحيحا صالحا، لذا تم تجاهله"
 
@@ -337,6 +341,10 @@ msgstr "'. Random.seed [1] = 5 'ولكن لا يوجد مولد يوفره ال�
 #, fuzzy, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr "'. Random.seed[1]' ليس نوعا صالحا من RNG لذا يتم تجاهله"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr "'. Random.seed [1] = 5 'ولكن لا يوجد مولد يوفره المستخدم ، لذلك تم تجاهله"
 
 msgid "'.Random.seed' has wrong length"
 msgstr "'. Random.seed' له طول خاطئ"
@@ -410,6 +418,10 @@ msgid "Invalid symbol list."
 msgstr "قائمة الرموز غير صالحة."
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr "الرمز عند %d لا يحتوي على معلومات التسجيل."
 
@@ -451,6 +463,14 @@ msgstr "تعذّر تخصيص مساحة لـ 'name'"
 
 msgid "could not allocate space for 'DllInfo'"
 msgstr "تعذّر تخصيص مساحة لـ 'DllInfo'"
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
 
 msgid "path too long"
 msgstr "مسار طويل جدا"
@@ -949,10 +969,6 @@ msgid "argument not a list"
 msgstr "وسيط ليس قائمة"
 
 #, c-format
-msgid "class name too long in '%s'"
-msgstr "صنف اسم طويل جدًا في '%s'"
-
-#, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr "لا يمكن إنشاء مصفوفة من نوع '%s'"
 
@@ -1155,12 +1171,24 @@ msgstr "UTF-8 سلسلة 'new' غير صالح"
 msgid "invalid multibyte string 'new'"
 msgstr "multibyte سلسلة 'new' غير صالح"
 
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "كتبت عدداً قليلاً جداً من الأحرف"
+
 msgid "'old' is longer than 'new'"
 msgstr "'old' هو longer than 'new'"
 
 #, c-format
 msgid "invalid input multibyte string %lld"
 msgstr "إدخال multibyte سلسلة %lld غير صالح"
+
+#, fuzzy
+msgid "translated string is not representable in the current locale"
+msgstr "سلاسل ليس representable في native ترميز سوف ليس be translated"
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "variable أسماء هي limited إلى %d بايت"
 
 msgid "strtrim() requires a character vector"
 msgstr "strtrim() يتطلب متجه نصي"
@@ -1539,6 +1567,10 @@ msgstr "فشل تخصيص من خام اتصال"
 msgid "'%s' is not a %s"
 msgstr "\"%s\" ليس %s"
 
+#, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "داخلي اتصال ليس %s"
+
 #, c-format
 msgid "internal connection is not a %s"
 msgstr "داخلي اتصال ليس %s"
@@ -1870,6 +1902,10 @@ msgstr "مشكلة مع setting timezone"
 msgid "cannot set timezones on this system"
 msgstr "لا يمكن تعيين timezones على this system"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr "صالح \"POSIXlt\" كائن هو قائمة من على الأقل 9 elements"
 
@@ -2091,6 +2127,14 @@ msgid "skipped \"../\" path component(s) in '%s'"
 msgstr "skipped \"../\" مسار مكوّن(s) في '%s'"
 
 #, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "لا يمكن إنشاء dir '%s', reason '%s'"
+
+#, c-format
 msgid " not overwriting file '%s"
 msgstr " ليس overwriting ملف '%s"
 
@@ -2308,6 +2352,9 @@ msgstr "Fill متجاهل (device هو appending مسار)"
 
 msgid "FillStroke ignored (device is appending path)"
 msgstr "FillStroke متجاهل (device هو appending مسار)"
+
+msgid "NULL glyphFont PSname"
+msgstr ""
 
 msgid "Index out of bounds"
 msgstr "فهرس out من bounds"
@@ -3146,11 +3193,19 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "تعبير نظامي, reason '%s' غير صالح"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
 "\tfor element %d"
 msgstr "PCRE خطأ '%s' لـ element %d"
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "فشل تخصيص من ملف اتصال"
 
 #, c-format
 msgid ""
@@ -3163,11 +3218,19 @@ msgstr "PCRE pattern compilation خطأ '%s' at '%s'\n"
 msgid "invalid regular expression '%s'"
 msgstr "تعبير نظامي '%s' غير صالح"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "فشل تخصيص من خام اتصال"
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
 "\t'%s'"
 msgstr "PCRE JIT compilation خطأ '%s'"
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "فشل تخصيص من fifo اسم"
 
 #, c-format
 msgid ""
@@ -3194,6 +3257,10 @@ msgstr "'split' سلسلة %lld هو غير صالح"
 #, c-format
 msgid "input string %lld is invalid"
 msgstr "سلسلة الإدخال %lld هو غير صالح"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 msgid "regular expression is invalid"
 msgstr "تعبير نظامي هو غير صالح"
@@ -3564,6 +3631,10 @@ msgstr "محاولة إلى use zero-طول variable اسم"
 msgid "variable names are limited to %d bytes"
 msgstr "variable أسماء هي limited إلى %d بايت"
 
+#, c-format
+msgid "class name too long in '%s'"
+msgstr "صنف اسم طويل جدًا في '%s'"
+
 msgid "invalid .Internal() argument"
 msgstr ".داخلي() وسيط غير صالح"
 
@@ -3683,12 +3754,12 @@ msgstr "كائن returned as generic دالة \"%s\" لا appear إلى be one"
 msgid "invalid primitive operation given for dispatch"
 msgstr "primitive operation given لـ dispatch غير صالح"
 
-msgid "dispatch error"
-msgstr "dispatch خطأ"
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr "primitive دالة \"%s\" has been set لـ methods but no generic دالة المقدّمة"
+
+msgid "dispatch error"
+msgstr "dispatch خطأ"
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr "C مستوى MAKE_صنف macro مسمّى مع NULL سلسلة pointer"
@@ -3822,6 +3893,10 @@ msgstr "قيمة %d غير صالحة للوسيطة '%s'"
 
 msgid "'decimal.mark' must be a string of one character"
 msgstr "يجب أن يكون 'decimal.mark' سلسلة من one نصي"
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
 
 msgid "Impossible mode ( x )"
 msgstr "Impossible نمط ( x )"
@@ -4240,114 +4315,12 @@ msgstr "comparison مع مركب قيم غير صالح"
 msgid "'a' and 'b' must have the same type"
 msgstr "'a' و 'b' must have same نوع"
 
-msgid "read error"
-msgstr "قراءة خطأ"
-
-msgid "a I read error occurred"
-msgstr "I قراءة خطأ occurred"
-
-msgid "a R read error occurred"
-msgstr "R قراءة خطأ occurred"
-
-msgid "a C read error occurred"
-msgstr "C قراءة خطأ occurred"
-
-msgid "a S read error occurred"
-msgstr "S قراءة خطأ occurred"
-
-msgid "a read error occurred"
-msgstr "قراءة خطأ occurred"
-
-msgid "unresolved node during restore"
-msgstr "unresolved node during restore"
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "restore compatibility خطأ - no إصدار %d compatibility"
-
-msgid "bad SEXP type in data file"
-msgstr "bad SEXP نوع في بيانات ملف"
-
-msgid "mismatch on types"
-msgstr "mismatch على أنواع"
-
-#, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "unrecognized داخلي دالة اسم \"%s\""
-
-msgid "cannot save file position while restoring data"
-msgstr "لا يمكن حفظ ملف position while restoring بيانات"
-
-msgid "cannot restore file position while restoring data"
-msgstr "لا يمكن restore ملف position while restoring بيانات"
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr "base نطاق أسماء ليس preserved في إصدار 1 workspaces"
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "لا يمكن حفظ نطاق أسماء في إصدار 1 workspaces"
-
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "لا يمكن حفظ بيئة مع locked/active bindings في إصدار 1 workspaces"
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "لا يمكن حفظ weak references في إصدار 1 workspaces"
-
-msgid "NewWriteVec called with non-vector type"
-msgstr "NewWriteVec مسمّى مع non-متجه نوع"
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "لا يمكن حفظ بايت code كائنات في إصدار 1 workspaces"
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "NewWriteItem: نوع غير معروف %i"
-
-msgid "NewReadVec called with non-vector type"
-msgstr "NewReadVec مسمّى مع non-متجه نوع"
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "لا يمكن قراءة بايت code كائنات من إصدار 1 workspaces"
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem: نوع غير معروف %i"
-
-msgid "out of memory reading ascii string"
-msgstr "out من ذاكرة reading ascii سلسلة"
-
-msgid "a binary read error occurred"
-msgstr "binary قراءة خطأ occurred"
-
-msgid "out of memory reading binary string"
-msgstr "out من ذاكرة reading binary سلسلة"
-
-msgid "a binary string read error occurred"
-msgstr "binary سلسلة قراءة خطأ occurred"
-
-msgid "an xdr integer data write error occurred"
-msgstr "xdr عدد صحيح بيانات كتابة خطأ occurred"
-
-msgid "an xdr integer data read error occurred"
-msgstr "xdr عدد صحيح بيانات قراءة خطأ occurred"
-
-msgid "an xdr string data write error occurred"
-msgstr "xdr سلسلة بيانات كتابة خطأ occurred"
-
-msgid "an xdr real data write error occurred"
-msgstr "xdr real بيانات كتابة خطأ occurred"
-
-msgid "an xdr real data read error occurred"
-msgstr "xdr real بيانات قراءة خطأ occurred"
-
-msgid "an xdr complex data write error occurred"
-msgstr "xdr مركب بيانات كتابة خطأ occurred"
-
-msgid "an xdr complex data read error occurred"
-msgstr "xdr مركب بيانات قراءة خطأ occurred"
-
 msgid "write failed"
 msgstr "فشل كتابة"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "restore ملف قد يكون فارغ -- no بيانات تم تحميله"
 
 msgid "restore file may be empty -- no data loaded"
 msgstr "restore ملف قد يكون فارغ -- no بيانات تم تحميله"
@@ -4370,8 +4343,9 @@ msgstr "يجب أن يكون 'file' غير فارغ سلسلة"
 msgid "'ascii' must be logical"
 msgstr "يجب أن يكون 'ascii' منطقي"
 
-msgid "first argument must be a character vector"
-msgstr "يجب أن يكون الأول وسيط متجه نصي"
+#, c-format
+msgid "version %d not supported"
+msgstr "إصدار %d غير مدعوم"
 
 msgid "not a valid named list"
 msgstr "ليس صالح named قائمة"
@@ -4383,18 +4357,12 @@ msgstr "'%s' looks like pre-2.4.0 S4 كائن: please recreate it"
 msgid "loaded data is not in pair list form"
 msgstr "تم تحميله بيانات is غير موجود في pair قائمة form"
 
-msgid "first argument must be a file name"
-msgstr "يجب أن يكون الأول وسيط ملف اسم"
-
-msgid "XDR write failed"
-msgstr "فشل XDR كتابة"
-
-msgid "XDR read failed"
-msgstr "فشل XDR قراءة"
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "لا يمكن حفظ البيانات -- تعذّر فتح '%s': %s"
+
+msgid "first argument must be a character vector"
+msgstr "يجب أن يكون الأول وسيط متجه نصي"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4556,6 +4524,9 @@ msgstr "'by' يحتوي على NAs"
 msgid "unknown or inappropriate output format"
 msgstr "غير معروف أو inappropriate إخراج format"
 
+msgid "read error"
+msgstr "قراءة خطأ"
+
 msgid "must specify ascii, binary, or xdr format"
 msgstr "must specify ascii, binary, أو xdr format"
 
@@ -4584,10 +4555,6 @@ msgstr "namespaces may ليس be متاح when loading"
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "WriteItem: نوع غير معروف %i"
-
-#, c-format
-msgid "version %d not supported"
-msgstr "إصدار %d غير مدعوم"
 
 msgid "reference index out of range"
 msgstr "مرجع فهرس خارج النطاق"
@@ -4624,6 +4591,22 @@ msgid ""
 "perhaps long vector from 64-bit version of R?"
 msgstr "سالب serialized متجه طول: perhaps متجه طويل من 64-bit إصدار من R?"
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "وسيط قائمة غير صالح"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "'mode' وسيط غير صالح"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "قيمة لـ '%s' غير صالح"
+
+#, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "unrecognized داخلي دالة اسم \"%s\""
+
 msgid "this version of R cannot read class references"
 msgstr "this إصدار من R لا يمكن قراءة صنف references"
 
@@ -4636,6 +4619,10 @@ msgstr "ReadItem: نوع غير معروف %i, perhaps written بواسطة late
 
 msgid "invalid length of encoding name"
 msgstr "طول من ترميز اسم غير صالح"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "embedded nul في سلسلة: '%s'"
 
 #, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -4668,7 +4655,8 @@ msgstr "فقط ascii format can be قراءة من نص نمط اتصالات"
 msgid "bad version value"
 msgstr "bad إصدار قيمة"
 
-msgid "binary-mode connection required for ascii=false"
+#, fuzzy
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "binary-نمط اتصال مطلوب لـ ascii=خطأ"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -4986,8 +4974,20 @@ msgstr "subscripting بواسطة نصي مصفوفة من %d أعمدة لا ma
 msgid "(subscript) logical subscript too long"
 msgstr "(subscript) منطقي subscript طويل جدًا"
 
+#, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "طول الكائن الأطول ليس مضاعفًا لطول الكائن الأقصر"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "number من items إلى replace ليس multiple من replacement طول"
+
 msgid "only 0's may be mixed with negative subscripts"
 msgstr "فقط 0's قد يكون mixed مع سالب subscripts"
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "subscript كبير جدًا لـ 32-bit R"
 
 msgid "subscript too large for 32-bit R"
 msgstr "subscript كبير جدًا لـ 32-bit R"
@@ -5781,6 +5781,10 @@ msgstr "لا يمكن أن يكون element (%d, %d) is zero, so the inverse com
 msgid "argument 'logarithm' must be logical"
 msgstr "يجب أن يكون وسيط 'logarithm' منطقي"
 
+#, fuzzy, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr "besselJ(x, nu): nu=%g > 1e7; كبير جدًا لـ bessel_j() algorithm"
+
 msgid "bessel_i allocation error"
 msgstr "bessel_i تخصيص خطأ"
 
@@ -5792,9 +5796,9 @@ msgstr "bessel_i(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. out من نطاق?
 msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_i(%g,nu=%g): precision lost في result\n"
 
-#, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
-msgstr "besselJ(x, nu): nu=%g كبير جدًا لـ bessel_j() algorithm"
+#, fuzzy, c-format
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
+msgstr "besselJ(x, nu): nu=%g > 1e7; كبير جدًا لـ bessel_j() algorithm"
 
 msgid "bessel_j allocation error"
 msgstr "bessel_j تخصيص خطأ"
@@ -5807,8 +5811,8 @@ msgstr "bessel_j(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. out من نطاق?
 msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_j(%g,nu=%g): precision lost في result\n"
 
-#, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+#, fuzzy, c-format
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr "besselJ(x, nu): nu=%g > 1e7; كبير جدًا لـ bessel_j() algorithm"
 
 msgid "bessel_k allocation error"
@@ -5822,8 +5826,8 @@ msgstr "bessel_k(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. out من نطاق?
 msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_k(%g,nu=%g): precision lost في result\n"
 
-#, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+#, fuzzy, c-format
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr "besselY(x, nu): nu=%g كبير جدًا لـ bessel_y() algorithm"
 
 msgid "bessel_y allocation error"
@@ -5836,6 +5840,10 @@ msgstr "bessel_y(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. out من نطاق?
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g): precision lost في result\n"
+
+#, fuzzy, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr "besselY(x, nu): nu=%g كبير جدًا لـ bessel_y() algorithm"
 
 #, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -6015,6 +6023,118 @@ msgstr "فشل إنشاء ملف مؤقت لـ '-e'"
 
 msgid "WARNING: Only editing the first in the list of files"
 msgstr "تحذير: سيتم تحرير الملف الأول فقط في قائمة الملفات"
+
+#~ msgid "a I read error occurred"
+#~ msgstr "I قراءة خطأ occurred"
+
+#~ msgid "a R read error occurred"
+#~ msgstr "R قراءة خطأ occurred"
+
+#~ msgid "a C read error occurred"
+#~ msgstr "C قراءة خطأ occurred"
+
+#~ msgid "a S read error occurred"
+#~ msgstr "S قراءة خطأ occurred"
+
+#~ msgid "a read error occurred"
+#~ msgstr "قراءة خطأ occurred"
+
+#~ msgid "unresolved node during restore"
+#~ msgstr "unresolved node during restore"
+
+#, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "restore compatibility خطأ - no إصدار %d compatibility"
+
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "bad SEXP نوع في بيانات ملف"
+
+#~ msgid "mismatch on types"
+#~ msgstr "mismatch على أنواع"
+
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "لا يمكن حفظ ملف position while restoring بيانات"
+
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "لا يمكن restore ملف position while restoring بيانات"
+
+#~ msgid "base namespace is not preserved in version 1 workspaces"
+#~ msgstr "base نطاق أسماء ليس preserved في إصدار 1 workspaces"
+
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "لا يمكن حفظ نطاق أسماء في إصدار 1 workspaces"
+
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "لا يمكن حفظ بيئة مع locked/active bindings في إصدار 1 workspaces"
+
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "لا يمكن حفظ weak references في إصدار 1 workspaces"
+
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "NewWriteVec مسمّى مع non-متجه نوع"
+
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "لا يمكن حفظ بايت code كائنات في إصدار 1 workspaces"
+
+#, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "NewWriteItem: نوع غير معروف %i"
+
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "NewReadVec مسمّى مع non-متجه نوع"
+
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "لا يمكن قراءة بايت code كائنات من إصدار 1 workspaces"
+
+#, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem: نوع غير معروف %i"
+
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "out من ذاكرة reading ascii سلسلة"
+
+#~ msgid "a binary read error occurred"
+#~ msgstr "binary قراءة خطأ occurred"
+
+#~ msgid "out of memory reading binary string"
+#~ msgstr "out من ذاكرة reading binary سلسلة"
+
+#~ msgid "a binary string read error occurred"
+#~ msgstr "binary سلسلة قراءة خطأ occurred"
+
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "xdr عدد صحيح بيانات كتابة خطأ occurred"
+
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "xdr عدد صحيح بيانات قراءة خطأ occurred"
+
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "xdr سلسلة بيانات كتابة خطأ occurred"
+
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "xdr real بيانات كتابة خطأ occurred"
+
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "xdr real بيانات قراءة خطأ occurred"
+
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "xdr مركب بيانات كتابة خطأ occurred"
+
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "xdr مركب بيانات قراءة خطأ occurred"
+
+#~ msgid "first argument must be a file name"
+#~ msgstr "يجب أن يكون الأول وسيط ملف اسم"
+
+#~ msgid "XDR write failed"
+#~ msgstr "فشل XDR كتابة"
+
+#~ msgid "XDR read failed"
+#~ msgstr "فشل XDR قراءة"
+
+#, c-format
+#~ msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#~ msgstr "besselJ(x, nu): nu=%g كبير جدًا لـ bessel_j() algorithm"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "طول-0 بُعد متجه هو غير صالح"

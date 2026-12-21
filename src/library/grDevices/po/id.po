@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.6.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2026-04-14 15:45+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: none\n"
@@ -644,10 +644,14 @@ msgstr ""
 msgid "argument must have positive length"
 msgstr ""
 
-msgid "invalid argument"
+msgid "NA argument is invalid"
 msgstr ""
 
-msgid "NA argument is invalid"
+#, c-format
+msgid "invalid '%s' argument"
+msgstr ""
+
+msgid "invalid argument"
 msgstr ""
 
 msgid "Killing locked device"
@@ -670,10 +674,6 @@ msgid "QuartzBitmap_Output - unable to open file '%s'"
 msgstr ""
 
 msgid "not a supported scheme, no image data written"
-msgstr ""
-
-#, c-format
-msgid "invalid '%s' argument"
 msgstr ""
 
 msgid "unimplemented cairo-based device"

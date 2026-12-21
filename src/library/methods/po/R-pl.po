@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
 "Language-Team: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
@@ -100,20 +100,21 @@ msgstr "jeśli dostarczono argument 'def', musi być funkcją, która wywołuje 
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "potrzeba dostarczyć strukturę funkcji dla %s, jawnie lub poprzez istniejącą funkcję"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr ""
-"Tworzenie ogólnej funkcji dla %s z pakietu %s w pakiecie %s\n"
-"    (z zachowanej niejawnej definicji)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "Tworzenie nowej ogólnej funkcji dla %s w pakiecie %s"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr "żadna ogólna wersja %s w pakiecie %s nie jest dozwolona; nowa ogólna funkcja będzie przypisana dla pakietu %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "Tworzenie ogólnej funkcji dla %s z pakietu %s w pakiecie %s"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "klasa %s ma zablokowaną definicję w pakiecie %s"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "klasa %s ma zablokowaną definicję w pakiecie %s"
 
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
 msgstr "funkcja fdef wygląda na ogólną funkcję ale z ogólną nazwą %s zamiast %s"
@@ -135,12 +136,6 @@ msgstr "Kopiowanie ogólnej funkcji %s do środowiska %s, ponieważ poprzednia w
 
 msgid "no existing definition for function %s"
 msgstr "brak istniejącej definicji dla funkcji %s"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "Tworzenie nowej ogólnej funkcji z funkcji %s w pakiecie %s"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "Tworzenie ogólnej funkcji dla %s z pakietu %s w pakiecie %s"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "metoda dla funkcji %s oraz sygnatury %s jest zamknięta i nie może być przedefiniowana"
@@ -773,6 +768,9 @@ msgstr "nie znaleziono nie-ogólnej funkcji %s"
 msgid "%s is not one of the element names"
 msgstr "%s nie jest jedną z nazw elementów"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "brak metody lub domyślnego schematu przekształcania %s w %s"
 
@@ -1176,7 +1174,8 @@ msgstr "pakiet %s nie jest dołączony przez co nie znaleziono dla niego przestr
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr "niepoprawny argument 'source': oczekiwano nazw plików lub połączenia, a otrzymano obiekt klasy %s"
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "nie można znaleźć środowiska odpowiadającego nazwie pakietu '%s'"
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1335,6 +1334,21 @@ msgid_plural "no definition of class %s in the specified position, %s, definitio
 msgstr[0] "brak definicji klasy %s we wskazanym położeniu, %s, definicja: %s"
 msgstr[1] "brak definicji klasy %s we wskazanym położeniu, %s, definicje: %s"
 msgstr[2] "brak definicji klasy %s we wskazanym położeniu, %s, definicje: %s"
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr ""
+#~ "Tworzenie ogólnej funkcji dla %s z pakietu %s w pakiecie %s\n"
+#~ "    (z zachowanej niejawnej definicji)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr "żadna ogólna wersja %s w pakiecie %s nie jest dozwolona; nowa ogólna funkcja będzie przypisana dla pakietu %s"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "Tworzenie nowej ogólnej funkcji z funkcji %s w pakiecie %s"
 
 #~ msgid "Function must be an S4 generic"
 #~ msgstr "Funkcja musi być generyczną funkcją klasy S4"

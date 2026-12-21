@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: \n"
@@ -333,6 +333,10 @@ msgstr "RNG_Init: %d는 구현되지 않은 난수발생기의 종류입니다"
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr "'.Random.seed'는 정수형 벡터가 아니라 타입 '%s'이므로 무시되어집니다"
 
+#, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr "'.Random.seed'는 잘못된 길이를 가지고 있습니다"
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr "'.Random.seed[1]'는 유효한 정수가 아니므로 무시됩니다"
 
@@ -347,6 +351,10 @@ msgstr "'.Random.seed[1] = 5' 이자만 사용자에 의하여 제공된 생성�
 #, fuzzy, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr "'.Random.seed[1]'는 올바른 난수생성 발생기의 종류가 아니므로 무시되어집니다"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr "'.Random.seed[1] = 5' 이자만 사용자에 의하여 제공된 생성기가 아니므로 무시되어집니다"
 
 msgid "'.Random.seed' has wrong length"
 msgstr "'.Random.seed'는 잘못된 길이를 가지고 있습니다"
@@ -423,6 +431,10 @@ msgid "Invalid symbol list."
 msgstr "심볼이 올바르지 않습니다"
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr ""
 
@@ -466,6 +478,14 @@ msgstr "'name'에 공간을 할당할 수 없습니다"
 #, fuzzy
 msgid "could not allocate space for 'DllInfo'"
 msgstr "'name'에 공간을 할당할 수 없습니다"
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
 
 msgid "path too long"
 msgstr "경로가 너무 깁니다"
@@ -961,10 +981,6 @@ msgid "argument not a list"
 msgstr "리스트가 아닌 인자입니다"
 
 #, c-format
-msgid "class name too long in '%s'"
-msgstr "'%s'내에 있는 클래스명이 너무 깁니다"
-
-#, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr "타입 '%s'으로부터 행렬을 생성할 수 없습니다"
 
@@ -1164,12 +1180,23 @@ msgstr "유효하지 않은 UTF-8 문자열 'new'입니다"
 msgid "invalid multibyte string 'new'"
 msgstr "유효하지 않은 멀티바이트 문자열 'new'입니다"
 
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "너무 적은 문자들을 기록했습니다"
+
 msgid "'old' is longer than 'new'"
 msgstr "'old'의 길이가 'new'의 길이보다 깁니다"
 
 #, fuzzy, c-format
 msgid "invalid input multibyte string %lld"
 msgstr "유효하지 않은 멀티바이트 문자열 %lld가 입력되었습니다"
+
+msgid "translated string is not representable in the current locale"
+msgstr ""
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "변수명들은 최대 %d 바이트까지 허용됩니다"
 
 msgid "strtrim() requires a character vector"
 msgstr "strtrim()는 문자형 벡터를 필요로 합니다"
@@ -1554,6 +1581,10 @@ msgid "'%s' is not a %s"
 msgstr "fifo '%s'가 준비되어 있지 않습니다"
 
 #, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "커넥션이 열려 있지 않습니다"
+
+#, fuzzy, c-format
 msgid "internal connection is not a %s"
 msgstr "커넥션이 열려 있지 않습니다"
 
@@ -1889,6 +1920,10 @@ msgstr "시간대를 설정하는 도중 문제가 발생했습니다"
 msgid "cannot set timezones on this system"
 msgstr "이 시스템에서는 시간대를 설정할 수 없습니다"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr ""
 
@@ -2111,6 +2146,14 @@ msgid "skipped \"../\" path component(s) in '%s'"
 msgstr ""
 
 #, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "디렉토리 '%s'를 만들 수 없습니다. 그 이유는 '%s'입니다"
+
+#, c-format
 msgid " not overwriting file '%s"
 msgstr " 파일 '%s을 오버라이딩하지 않습니다"
 
@@ -2330,6 +2373,9 @@ msgid "Fill ignored (device is appending path)"
 msgstr ""
 
 msgid "FillStroke ignored (device is appending path)"
+msgstr ""
+
+msgid "NULL glyphFont PSname"
 msgstr ""
 
 #, fuzzy
@@ -3170,11 +3216,19 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "잘못된 정규표현식입니다, 그 이유는 '%s'입니다"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
 "\tfor element %d"
 msgstr ""
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "파일 커넥션 할당을 할 수 없습니다"
 
 #, c-format
 msgid ""
@@ -3187,11 +3241,19 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "유효하지 않은 정규표현식 '%s'입니다"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "원시 커넥션의 할당 실패"
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
 "\t'%s'"
 msgstr ""
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "fifo 이름의 할당에 실패했습니다"
 
 #, c-format
 msgid ""
@@ -3218,6 +3280,10 @@ msgstr "'split' 문자열 %lld는 유효하지 않은 UTF-8입니다"
 #, fuzzy, c-format
 msgid "input string %lld is invalid"
 msgstr "입력된 문자열 %lld는 유효하지 않은 UTF-8입니다"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 #, fuzzy
 msgid "regular expression is invalid"
@@ -3586,6 +3652,10 @@ msgstr "길이가 0인 변수명을 사용하려고 시도했습니다"
 msgid "variable names are limited to %d bytes"
 msgstr "변수명들은 최대 %d 바이트까지 허용됩니다"
 
+#, c-format
+msgid "class name too long in '%s'"
+msgstr "'%s'내에 있는 클래스명이 너무 깁니다"
+
 msgid "invalid .Internal() argument"
 msgstr "유효하지 않은 .Internal() 인자입니다"
 
@@ -3706,12 +3776,12 @@ msgstr "제네릭 함수 \"%s\"로부터 반환된 객체가 하나가 아닌 �
 msgid "invalid primitive operation given for dispatch"
 msgstr "디스패치에 주어진 유효한 프리미티브 오퍼레이션이 아닙니다"
 
-msgid "dispatch error"
-msgstr "디스패치 에러"
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr ""
+
+msgid "dispatch error"
+msgstr "디스패치 에러"
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr "C 레벨 MAKE_CLASS 매크로가 NULL 문자열 포인터와 함께 호출되었습니다"
@@ -3843,6 +3913,10 @@ msgid "invalid value %d for '%s' argument"
 msgstr "'%s'의 값이 유효하지 않습니다"
 
 msgid "'decimal.mark' must be a string of one character"
+msgstr ""
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
 msgstr ""
 
 msgid "Impossible mode ( x )"
@@ -4257,114 +4331,12 @@ msgstr "복소수들에 대한 비교는 유효하지 않습니다"
 msgid "'a' and 'b' must have the same type"
 msgstr "'a'와 'b'는 반드시 같은 유형이어야 합니다"
 
-msgid "read error"
-msgstr "읽기 오류입니다"
-
-msgid "a I read error occurred"
-msgstr "정수값 I를 읽는데 에러가 발생했습니다"
-
-msgid "a R read error occurred"
-msgstr "실수값 R을 읽는데 에러가 발생했습니다"
-
-msgid "a C read error occurred"
-msgstr "문자 C를 읽는데 에러가 발생했습니다"
-
-msgid "a S read error occurred"
-msgstr "문자열 S를 읽는데 에러가 발생했습니다"
-
-msgid "a read error occurred"
-msgstr "읽기 에러가 발생했습니다"
-
-msgid "unresolved node during restore"
-msgstr ""
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "복원 호환성 에러입니다 - 버전 %d와 호환되지 않습니다0"
-
-msgid "bad SEXP type in data file"
-msgstr "데이터파일에 잘못된 SEXP 유형이 있습니다"
-
-msgid "mismatch on types"
-msgstr "타입들이 일치하지 않습니다"
-
-#, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "인식할 수 없는 인터널 함수명 \"%s\"입니다"
-
-msgid "cannot save file position while restoring data"
-msgstr "데이터를 복원중에는 파일의 위치를 저장할 수 없습니다"
-
-msgid "cannot restore file position while restoring data"
-msgstr "데이터를 복원하는 중에는 파일의 위치를 복원할 수 없습니다"
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr ""
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "버전 1의 워크스페이스에 네임스페이스를 저장할 수 없습니다"
-
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "버전 1의 워크스페이스에 잠겨있거나 활성중인 바인딩이 있는 인바이런먼트는 저장할 수 없습니다"
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "버전 1 워크스페이스에서는 weak reference들을 저장할 수 없습니다"
-
-msgid "NewWriteVec called with non-vector type"
-msgstr "벡터가 아닌 타입과 함께 호출된 NewWriteVec 입니다"
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "버전 1 워크스페이스에서는 바이트 코드 객체들을 저장할 수 없습니다"
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "NewWriteItem: %i는 알 수 없는 유형입니다"
-
-msgid "NewReadVec called with non-vector type"
-msgstr "벡터가 아닌 타입과 함께 호출된 NewReadVec입니다"
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "버전 1 워크스페이스로부터 바이트코드 객체들을 읽을 수 없습니다"
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem: %i는 알 수 없는 유형입니다"
-
-msgid "out of memory reading ascii string"
-msgstr "ascii 문자열을 읽는데 메모리가 부족합니다"
-
-msgid "a binary read error occurred"
-msgstr "바이너리 읽기 에러가 발생했습니다"
-
-msgid "out of memory reading binary string"
-msgstr "바이너리 문자열을 읽는데 메모리가 부족합니다"
-
-msgid "a binary string read error occurred"
-msgstr "바이너리 문자열 읽기 에러가 발생했습니다"
-
-msgid "an xdr integer data write error occurred"
-msgstr "xdr 정수 데이터 쓰기 에러가 발생했습니다"
-
-msgid "an xdr integer data read error occurred"
-msgstr "xdr 정수 데이터 읽기 에러가 발생했습니다"
-
-msgid "an xdr string data write error occurred"
-msgstr "xdr 문자열 데이터 쓰기 에러가 발생했습니다"
-
-msgid "an xdr real data write error occurred"
-msgstr "xdr 실수형 데이터 쓰기 에러가 발생했습니다"
-
-msgid "an xdr real data read error occurred"
-msgstr "xdr 실수형 데이터 읽기 에러가 발생했습니다"
-
-msgid "an xdr complex data write error occurred"
-msgstr "xdr 복소수형 데이터 쓰기 에러가 발생했습니다"
-
-msgid "an xdr complex data read error occurred"
-msgstr "xdr 복소수형 데이터 읽기 에러가 발생했습니다"
-
 msgid "write failed"
 msgstr "쓰기에 실패했습니다"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "복원하려는 파일이 비어있는 것 같습니다 -- 로드된 데이터가 없습니다"
 
 msgid "restore file may be empty -- no data loaded"
 msgstr "복원하려는 파일이 비어있는 것 같습니다 -- 로드된 데이터가 없습니다"
@@ -4387,8 +4359,9 @@ msgstr "'file'은 반드시 비어있지 않은 문자열이어야 합니다"
 msgid "'ascii' must be logical"
 msgstr "'ascii'는 반드시 논리적이어야 합니다"
 
-msgid "first argument must be a character vector"
-msgstr "첫번째 인자는 반드시 문자형 벡터이어야 합니다"
+#, c-format
+msgid "version %d not supported"
+msgstr "지원되지 않는 버전 %d입니다"
 
 msgid "not a valid named list"
 msgstr ""
@@ -4400,18 +4373,12 @@ msgstr "'%s'는 마치 2.4.0 이전의 S4 객체로 보이므로, 이를 다시 
 msgid "loaded data is not in pair list form"
 msgstr ""
 
-msgid "first argument must be a file name"
-msgstr "첫번째 인자는 반드시 파일이름이어야 합니다"
-
-msgid "XDR write failed"
-msgstr "XDR 쓰기에 실패했습니다"
-
-msgid "XDR read failed"
-msgstr "XDR 읽기에 실패했습니다"
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "데이터를 저장할 수 없습니다 -- '%1$s'를 열 수 없습니다: %2$s"
+
+msgid "first argument must be a character vector"
+msgstr "첫번째 인자는 반드시 문자형 벡터이어야 합니다"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4578,6 +4545,9 @@ msgstr ""
 msgid "unknown or inappropriate output format"
 msgstr "알 수 없거나 올바르지 않은 출력포맷입니다"
 
+msgid "read error"
+msgstr "읽기 오류입니다"
+
 msgid "must specify ascii, binary, or xdr format"
 msgstr "반드시 ascii, binary, 또는 xdr 포맷을 지정해야 합니다"
 
@@ -4606,10 +4576,6 @@ msgstr "로딩시에는 네임스페이스가 이용가능하지 않을 수도 �
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "WriteItem: 알 수 없는 타입 %i입니다"
-
-#, c-format
-msgid "version %d not supported"
-msgstr "지원되지 않는 버전 %d입니다"
 
 msgid "reference index out of range"
 msgstr ""
@@ -4646,6 +4612,22 @@ msgid ""
 "perhaps long vector from 64-bit version of R?"
 msgstr ""
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "인자 목록이 유효하지 않습니다"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "유효하지 않은 'mode' 인자입니다"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "'%s'의 값이 유효하지 않습니다"
+
+#, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "인식할 수 없는 인터널 함수명 \"%s\"입니다"
+
 msgid "this version of R cannot read class references"
 msgstr "이 버전의 R은 클래스 레퍼런스를 읽을 수 없습니다"
 
@@ -4659,6 +4641,10 @@ msgstr "ReadItem: 알 수 없는 타입 %i입니다. 아마도 R의 이후버전
 #, fuzzy
 msgid "invalid length of encoding name"
 msgstr "슬롯이름의 유형 또는 길이가 잘못되었습니다"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "문자열에 nul이 포함되어 있습니다: '%s'"
 
 #, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -4692,7 +4678,7 @@ msgid "bad version value"
 msgstr "잘못된 버전정보입니다"
 
 #, fuzzy
-msgid "binary-mode connection required for ascii=false"
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "ascii=FALSE에는 바이너리 모드 커넥션이 요구됩니다"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -5011,8 +4997,20 @@ msgstr ""
 msgid "(subscript) logical subscript too long"
 msgstr ""
 
+#, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "두 객체의 길이가 서로 배수관계에 있지 않습니다"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "두 객체의 길이가 서로 배수관계에 있지 않습니다"
+
 msgid "only 0's may be mixed with negative subscripts"
 msgstr ""
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "32 비트의 R에서는 너무 큰 첨자입니다"
 
 msgid "subscript too large for 32-bit R"
 msgstr "32 비트의 R에서는 너무 큰 첨자입니다"
@@ -5817,6 +5815,10 @@ msgstr ""
 msgid "argument 'logarithm' must be logical"
 msgstr "'logarithm' 인자는 반드시 논리형이어야 합니다."
 
+#, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr ""
+
 msgid "bessel_i allocation error"
 msgstr ""
 
@@ -5829,7 +5831,7 @@ msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr ""
 
 #, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
 msgstr ""
 
 msgid "bessel_j allocation error"
@@ -5844,7 +5846,7 @@ msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr ""
 
 #, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr ""
 
 msgid "bessel_k allocation error"
@@ -5859,7 +5861,7 @@ msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr ""
 
 #, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr ""
 
 msgid "bessel_y allocation error"
@@ -5872,6 +5874,10 @@ msgstr ""
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g): 결과가 정밀하지 않습니다\n"
+
+#, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr ""
 
 #, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -6056,6 +6062,108 @@ msgstr ""
 
 msgid "WARNING: Only editing the first in the list of files"
 msgstr "경고: 파일들의 목록에서 오로지 첫번째 것만을 편집합니다."
+
+#~ msgid "a I read error occurred"
+#~ msgstr "정수값 I를 읽는데 에러가 발생했습니다"
+
+#~ msgid "a R read error occurred"
+#~ msgstr "실수값 R을 읽는데 에러가 발생했습니다"
+
+#~ msgid "a C read error occurred"
+#~ msgstr "문자 C를 읽는데 에러가 발생했습니다"
+
+#~ msgid "a S read error occurred"
+#~ msgstr "문자열 S를 읽는데 에러가 발생했습니다"
+
+#~ msgid "a read error occurred"
+#~ msgstr "읽기 에러가 발생했습니다"
+
+#, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "복원 호환성 에러입니다 - 버전 %d와 호환되지 않습니다0"
+
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "데이터파일에 잘못된 SEXP 유형이 있습니다"
+
+#~ msgid "mismatch on types"
+#~ msgstr "타입들이 일치하지 않습니다"
+
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "데이터를 복원중에는 파일의 위치를 저장할 수 없습니다"
+
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "데이터를 복원하는 중에는 파일의 위치를 복원할 수 없습니다"
+
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "버전 1의 워크스페이스에 네임스페이스를 저장할 수 없습니다"
+
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "버전 1의 워크스페이스에 잠겨있거나 활성중인 바인딩이 있는 인바이런먼트는 저장할 수 없습니다"
+
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "버전 1 워크스페이스에서는 weak reference들을 저장할 수 없습니다"
+
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "벡터가 아닌 타입과 함께 호출된 NewWriteVec 입니다"
+
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "버전 1 워크스페이스에서는 바이트 코드 객체들을 저장할 수 없습니다"
+
+#, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "NewWriteItem: %i는 알 수 없는 유형입니다"
+
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "벡터가 아닌 타입과 함께 호출된 NewReadVec입니다"
+
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "버전 1 워크스페이스로부터 바이트코드 객체들을 읽을 수 없습니다"
+
+#, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem: %i는 알 수 없는 유형입니다"
+
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "ascii 문자열을 읽는데 메모리가 부족합니다"
+
+#~ msgid "a binary read error occurred"
+#~ msgstr "바이너리 읽기 에러가 발생했습니다"
+
+#~ msgid "out of memory reading binary string"
+#~ msgstr "바이너리 문자열을 읽는데 메모리가 부족합니다"
+
+#~ msgid "a binary string read error occurred"
+#~ msgstr "바이너리 문자열 읽기 에러가 발생했습니다"
+
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "xdr 정수 데이터 쓰기 에러가 발생했습니다"
+
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "xdr 정수 데이터 읽기 에러가 발생했습니다"
+
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "xdr 문자열 데이터 쓰기 에러가 발생했습니다"
+
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "xdr 실수형 데이터 쓰기 에러가 발생했습니다"
+
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "xdr 실수형 데이터 읽기 에러가 발생했습니다"
+
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "xdr 복소수형 데이터 쓰기 에러가 발생했습니다"
+
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "xdr 복소수형 데이터 읽기 에러가 발생했습니다"
+
+#~ msgid "first argument must be a file name"
+#~ msgstr "첫번째 인자는 반드시 파일이름이어야 합니다"
+
+#~ msgid "XDR write failed"
+#~ msgstr "XDR 쓰기에 실패했습니다"
+
+#~ msgid "XDR read failed"
+#~ msgstr "XDR 읽기에 실패했습니다"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "차원벡터의 길이가 0인 것은 유효하지 않습니다"

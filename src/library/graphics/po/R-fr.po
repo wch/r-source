@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.0.4\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
-"PO-Revision-Date: 2021-02-10 17:38+0100\n"
-"Last-Translator: Philippe Grosjean <phgrosjean@sciviews.org>\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
+"PO-Revision-Date: 2026-12-10 01:09+0000\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <R-core@r-project.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 2.4.2\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.7\n"
 
 msgid "'a' is overridden by 'reg'"
 msgstr "'a' est ignoré au bénéfice de 'reg'"
@@ -100,7 +100,7 @@ msgid "'at' must have same length as 'z$n', i.e. %d"
 msgstr "'at' doit avoir la même longueur que 'z$n', c'est-à-dire %d"
 
 msgid "panel.first ignored, it is not a function"
-msgstr ""
+msgstr "panel.first est ignoré, ce n'est pas une fonction"
 
 msgid "invalid boxplot widths"
 msgstr "largeurs des boites à dispersion incorrectes"
@@ -108,9 +108,8 @@ msgstr "largeurs des boites à dispersion incorrectes"
 msgid "some notches went outside hinges ('box'): maybe set notch=FALSE"
 msgstr "quelques indentations (\"notches\") dépassent des jointures (\"hinges\") ('box') : utilisez peut-être notch=FALSE"
 
-#, fuzzy
 msgid "panel.last ignored, it is not a function"
-msgstr "'include.lowest' ignoré car 'breaks' n'est pas un vecteur"
+msgstr "panel.last ignoré, ce n'est pas une fonction"
 
 msgid "'formula' should specify exactly two variables"
 msgstr "'formula' doit spécifier exactement deux variables"
@@ -167,7 +166,7 @@ msgid "'expr' did not evaluate to an object of length 'n'"
 msgstr "'expr' n'a pas été avalué vers un objet de taille 'n'"
 
 msgid "wrong method"
-msgstr "mauvaise méthode"
+msgstr "méthode incorrecte"
 
 msgid "Must specify 'breaks' in hist(<POSIXt>)"
 msgstr "'breaks' doit être spécifié dans hist(<POSIXt>)"
@@ -185,7 +184,7 @@ msgid "'x' is neither a vector nor a matrix: using as.numeric(x)"
 msgstr "'x' n'est ni un vecteur ni une matrice : utilisation de as.numeric(x)"
 
 msgid "'col' has length %d but should have length %d (= length(levels) - 1, with length(levels) = %d); colors will be recycled or ignored"
-msgstr ""
+msgstr "'col' a pour longueur %d et devrait valoir %d (= length(levels) - 1, with length(levels) = %d) ; les couleurs seront recyclées ou ignorées"
 
 msgid "'x' must be an array"
 msgstr "'x' doit être un tableau"
@@ -372,7 +371,7 @@ msgid "must have a response variable"
 msgstr "il doit y avoir une variable réponse"
 
 msgid "invalid plot type"
-msgstr "type de graphique incorrect"
+msgstr "type incorrect de graphe"
 
 msgid "plot type '%s' will be truncated to first character"
 msgstr "Le type de graphique '%s' sera tronqué au premier caractère"
@@ -406,6 +405,9 @@ msgstr "il doit y avoir au moins une variable numérique !"
 
 msgid "cannot hatch with logarithmic scale active"
 msgstr "le hachurage n'est pas réalisable avec une échelle logarithmique"
+
+msgid "'shape' has length zero"
+msgstr ""
 
 msgid "Invalid fill rule for graphics path"
 msgstr "Règle de remplissage incorrecte pour le chemin graphique"
@@ -477,7 +479,7 @@ msgid "exactly one symbol type must be specified"
 msgstr "exactement un type de symbole doit être donné"
 
 msgid "'labels' truncated to length %d"
-msgstr ""
+msgstr "la longueur de 'labels' est tronquée à %d"
 
 msgid "x log scale:  xinch() is nonsense"
 msgstr "l'échelle des x est logarithmique : xinch() n'a pas de sens"

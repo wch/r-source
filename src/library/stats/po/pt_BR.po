@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.1.1\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-07-08 08:22-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-10-19 19:25+0000\n"
 "Last-Translator: Renata Hirota <re.hirota@gmail.com>\n"
 "Language-Team: http://www.feferraz.net/br/P/Projeto_Traducao_R_Portugues\n"
@@ -199,6 +199,14 @@ msgid ""
 "Increase workspace or consider using 'simulate.p.value=TRUE'"
 msgstr ""
 
+#, fuzzy, c-format
+msgid ""
+"Fexact(): matrix is too large, %lld > INT_MAX\n"
+"Rather set 'simulate.p.value=TRUE'\n"
+msgstr ""
+"FEXACT[f3xact()] erro: chave de hash %.0g > INT_MAX, kyy=%d, it[i (= nco = %d)]= %d.\n"
+"Em vez disso, defina 'simulate.p.value=TRUE'\n"
+
 msgid "non-numeric argument"
 msgstr "argumento não numérico"
 
@@ -324,6 +332,14 @@ msgstr "comprimentos das variáveis diferem (encontradas em '%s')"
 msgid "invalid result from na.action"
 msgstr "resultado inválido de na.action"
 
+#, fuzzy, c-format
+msgid "variable %d has fewer elements than rows"
+msgstr "variável %d não tem níveis"
+
+#, c-format
+msgid "variable %d has codes outside the rows of its contrast matrix"
+msgstr ""
+
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "argumento '%s' inválido"
@@ -412,6 +428,10 @@ msgstr "'.' na fórmula e nenhum argumento 'data'"
 msgid "n must be at least two"
 msgstr "n deve ser pelo menos dois"
 
+#, c-format
+msgid "\"monoH.FC\" version invalid (%d) -- should never happen!"
+msgstr ""
+
 msgid "Argument m must be numeric"
 msgstr "Argumento m deve ser numérico"
 
@@ -430,6 +450,10 @@ msgstr "'m' deve ser uma lista"
 #, c-format
 msgid "'%s' absent"
 msgstr "'%s' ausente"
+
+#, fuzzy, c-format
+msgid "'%s' evaluated to length %d, not %d"
+msgstr "gradiente em optim retorna um objeto de comprimento %d ao invés de %d"
 
 msgid "singular gradient"
 msgstr "gradiente singular"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.15.1\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-03 23:24\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2012-11-27 01:11+0330\n"
 "Last-Translator: Seyed Mahmood Taghavi Shahri <taghavi_m@razi.tums.ac.ir>\n"
 "Language-Team: Persian\n"
@@ -899,6 +899,9 @@ msgstr ""
 msgid "input has been corrupted, with LF replaced by CR"
 msgstr ""
 
+msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
+msgstr ""
+
 msgid "bad 'file' argument"
 msgstr ""
 
@@ -1210,6 +1213,12 @@ msgstr ""
 msgid "undefined exports: %s"
 msgstr ""
 
+msgid "invalid native routine specification %s in useDynLib(\"%s\"): %s"
+msgstr ""
+
+msgid "invalid argument type(s) %s, allowed are %s"
+msgstr ""
+
 msgid "unable to re-encode some lines in NAMESPACE file"
 msgstr ""
 
@@ -1220,6 +1229,12 @@ msgid "empty name in directive '%s' in 'NAMESPACE' file"
 msgstr ""
 
 msgid "duplicate symbol names %s in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine(s) %s specified more than once in useDynLib(\"%s\")"
 msgstr ""
 
 msgid "bad 'S3method' directive: %s"

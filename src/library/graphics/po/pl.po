@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-04-25 10:48-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2018-03-31 19:47+0200\n"
 "Last-Translator: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
 "Language-Team: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
@@ -252,6 +252,10 @@ msgstr "nie można mieszać współrzędnych o zerowej i niezerowej długości"
 msgid "Empty raster"
 msgstr "Pusty raster"
 
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "niepoprawny argument '%s'"
+
 msgid "invalid arrow head length"
 msgstr "niepoprawna długość grotu strzałki"
 
@@ -269,10 +273,6 @@ msgstr "niepoprawne określenie 'a=', 'b='"
 
 msgid "'a' and 'b' must be finite"
 msgstr "argumenty 'a' oraz 'b' muszą być skończone"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "niepoprawny argument '%s'"
 
 #, c-format
 msgid "invalid number of points in %s"

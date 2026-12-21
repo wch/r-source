@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2026-04-14 15:40+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: RjpWiki Message Translation Team <mokada@md.tsukuba.ac.jp>\n"
@@ -99,22 +99,21 @@ msgstr "もし 'def' 引数が与えられるなら、それはメソッドを�
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "明示的もしくは既存の関数経由で %s に対する関数の骨格 (skelton) を与える必要があります"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr ""
-"%s に対する総称的関数を %s (%s 中の) から作成します\n"
-"    (セーブされた暗黙の定義から)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "新しい総称関数 %s を %s 中に生成します"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr ""
-"如何なる %s の総称バージョン (パッケージ %s に関する) も許されません;\n"
-"   新しい総称が %s に対して割り当てられます"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "%s に対する総称関数をパッケージ %s (%s 中にある) から作成します"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "クラス %s はパッケージ %s 中にロックされた定義を持ちます"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "クラス %s はパッケージ %s 中にロックされた定義を持ちます"
 
 #, fuzzy
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
@@ -137,12 +136,6 @@ msgstr "総称的関数 %s を環境 %s にコピーしています、なぜな�
 
 msgid "no existing definition for function %s"
 msgstr "関数 %s に対する既存の定義はありません"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "関数 %s (%s 中) から総称関数を生成します"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "%s に対する総称関数をパッケージ %s (%s 中にある) から作成します"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "関数 %s とシグネチァ (signature) %s に対するメソッドは封印 (sealed) されており、再定義出来ません"
@@ -783,6 +776,9 @@ msgstr "総称的でない関数 %s が見付かりません"
 msgid "%s is not one of the element names"
 msgstr "%s は要素名中にありません"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "%s を %s へ強制変換するためのメソッドや既定動作はありません"
 
@@ -1188,7 +1184,8 @@ msgstr "パッケージ %s が付加されておらず、それに対する名�
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr "不正な 'source' 引数です: ファイル名かコネクションが期待されますが、クラス %s のオブジェクトが得られました"
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "パッケージ名 \"%s\" に対応する環境を見付けることが出来ません"
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1309,6 +1306,23 @@ msgstr[0] "メソッド %s を選択 (%d 個の曖昧な可能性から)"
 msgid "no definition of class %s in the specified position, %s, definition on : %s"
 msgid_plural "no definition of class %s in the specified position, %s, definitions on : %s"
 msgstr[0] "クラス %s の定義は指定された位置 %s にありません、以下に関する定義です: %s"
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr ""
+#~ "%s に対する総称的関数を %s (%s 中の) から作成します\n"
+#~ "    (セーブされた暗黙の定義から)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr ""
+#~ "如何なる %s の総称バージョン (パッケージ %s に関する) も許されません;\n"
+#~ "   新しい総称が %s に対して割り当てられます"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "関数 %s (%s 中) から総称関数を生成します"
 
 #, fuzzy
 #~ msgid "Function must be an S4 generic"

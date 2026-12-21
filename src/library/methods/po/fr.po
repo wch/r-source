@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.0.4\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
-"PO-Revision-Date: 2021-02-10 17:45+0100\n"
-"Last-Translator: Philippe Grosjean <phgrosjean@sciviews.org>\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
+"PO-Revision-Date: 2026-12-09 00:22+0000\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <R-core@r-project.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 2.4.2\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.7\n"
 
 msgid "calling the C routine used as an initializer for 'externalptr' objects"
 msgstr "appel de la routine C utilisée comme initialisation pour des objets 'externalptr'"
@@ -29,10 +29,10 @@ msgid "unexpected type '%s' for condition message"
 msgstr "type inattendu '%s' pour le message de condition"
 
 msgid "condition message must be length 1"
-msgstr "le message de condition doit être de longueur unitaire"
+msgstr "le message de condition doit être de longueur 1"
 
 msgid "could not find the skeleton calls for 'methods' (package detached?): expect very bad things to happen"
-msgstr "impossible de trouver le squelette des appels pour 'methods' (package détaché ?) : attendez-vous à ce que des erreurs graves se produisent"
+msgstr "impossible de trouver le squelette des appels pour 'methods' (package détaché ?) : attendez-vous à ce que des erreurs graves se produisent"
 
 #, c-format
 msgid "no \"allMethods\" slot found in object of class \"%s\" used as methods list for function '%s'"
@@ -54,15 +54,19 @@ msgid "no generic function definition found for '%s' in the supplied environment
 msgstr "pas de définition de fonction générique trouvée pour '%s' dans l'environnement fourni"
 
 #, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "impossible de trouver la fonction générique pour la primitive \"%s\""
+
+#, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
-msgstr "objet de fonction générique incorrect pour la sélection de méthode de la fonction '%s' : une fonction ou une primitive était attendue et un objet de classe \"%s\" est renvoyé"
+msgstr "objet de fonction générique incorrect pour la sélection de méthode de la fonction '%s' : une fonction ou une primitive était attendue et un objet de classe \"%s\" est renvoyé"
 
 #, c-format
 msgid "no direct or inherited method for function '%s' for this call"
 msgstr "pas de méthode directe ou héritée pour la fonction '%s' dans cet appel"
 
 msgid "invalid object (non-function) used as method"
-msgstr "objet incorrect (autre chose qu'une fonction) utilisé dans cette méthode"
+msgstr "objet incorrect (autre chose qu'une fonction) utilisé comme méthode"
 
 #, c-format
 msgid "could not find symbol '%s' in frame of call"
@@ -70,18 +74,18 @@ msgstr "impossible de trouver le symbole '%s' dans le cadre de l'appel"
 
 #, c-format
 msgid "invalid symbol in checking for missing argument in method dispatch: expected a name, got an object of class \"%s\""
-msgstr "symbole incorrect dans la vérification des arguments manquants dans le dispatcheur de méthode : un nom est attendu et un objet de classe \"%s\" est renvoyé"
+msgstr "symbole incorrect dans la vérification des arguments manquants dans le dispatcheur de méthode : un nom est attendu et un objet de classe \"%s\" est renvoyé"
 
 msgid "use of NULL environment is defunct"
 msgstr "l'utilisation de l'environnement NULL n'est plus autorisée"
 
 #, c-format
 msgid "invalid environment in checking for missing argument, '%s', in methods dispatch: got an object of class \"%s\""
-msgstr "environnement incorrect lors de la vérification de l'argument manquant, '%s', dans le dispatcheur de méthodes : un objet de classe \"%s\" est renvoyé"
+msgstr "environnement incorrect lors de la vérification de l'argument manquant, '%s', dans le dispatcheur de méthodes : un objet de classe \"%s\" est renvoyé"
 
 #, c-format
 msgid "error in evaluating the argument '%s' in selecting a method for function '%s': %s"
-msgstr "erreur d'évaluation de l'argument '%s' lors de la sélection d'une méthode pour la fonction '%s' : %s"
+msgstr "erreur d'évaluation de l'argument '%s' lors de la sélection d'une méthode pour la fonction '%s' : %s"
 
 #, c-format
 msgid "object of class \"%s\" used as methods list for function '%s' ( no 'argument' slot)"
@@ -93,7 +97,7 @@ msgstr "(lors de la sélection d'une méthode pour la fonction '%s') '...' et le
 
 #, c-format
 msgid "(in selecting a method for function '%s') the 'environment' argument for dispatch must be an R environment; got an object of class \"%s\""
-msgstr "(lors de la sélection d'une méthode pour la fonction '%s') l'argument 'environnement' pour le dispatching doit être un environnement R ; Un objet de classe \"%s\" est renvoyé"
+msgstr "(lors de la sélection d'une méthode pour la fonction '%s') l'argument 'environment' pour le dispatching doit être un environnement R ; un objet de classe \"%s\" est renvoyé"
 
 #, c-format
 msgid "no matching method for function '%s' (argument '%s', with class \"%s\")"
@@ -105,7 +109,7 @@ msgstr "utilisation récursive de la fonction '%s' dans la sélection de méthod
 
 #, c-format
 msgid "error in evaluating a 'primitive' next method: %s"
-msgstr "erreur lors de l'évaluation d'une 'primitive' comme méthode suivante : %s"
+msgstr "erreur lors de l'évaluation d'une 'primitive' comme méthode suivante : %s"
 
 #, c-format
 msgid "'%s' must be a single string (got a character vector of length %d)"
@@ -113,7 +117,7 @@ msgstr "'%s' doit être une chaîne de caractères unique (un vecteur de caract�
 
 #, c-format
 msgid "'%s' must be a non-empty string; got an empty string"
-msgstr "'%s' doit être une chaîne de caractères non vide ; Une chaîne de caractères vide est renvoyée"
+msgstr "'%s' doit être une chaîne de caractères non vide ; une chaîne de caractères vide est renvoyée"
 
 #, c-format
 msgid "'%s' must be a single string (got an object of class \"%s\")"
@@ -121,10 +125,6 @@ msgstr "'%s' doit être une chaîne de caractères unique (un objet de classe \"
 
 msgid "class should be either a character-string name or a class definition"
 msgstr "class doit être soit un nom sous forme de chaîne de caractères, soit une définition de classe"
-
-#, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "impossible de trouver la fonction générique pour la primitive \"%s\""
 
 #, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

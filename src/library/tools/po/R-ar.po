@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2023-09-01 18:31+0000\n"
 "Last-Translator: Abdulrahman Alswaji <alswajiab@gmail.com>\n"
 "Language-Team: none\n"
@@ -322,12 +322,6 @@ msgstr "روابط مثبتة إلى حزمة وليست إلى موضوع في 
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "راجع قسم 'Cross-references' في دليل 'Writing R Extensions'."
 
-msgid "Call sequence:"
-msgstr "تسلسل الاستدعاء:"
-
-msgid "..."
-msgstr "..."
-
 msgid "No dataset created in 'envir'"
 msgstr "لم تُنشأ أي مجموعة بيانات في 'envir'"
 
@@ -372,84 +366,6 @@ msgstr "تعذّرت كتابة ملفات الكود"
 
 msgid "package 'methods' is used but not declared"
 msgstr "تُستخدم الحزمة 'methods' ولكن لم يُصرّح بها"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "استيرادات '::' أو ':::' غير مصرّح بها من:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "استيراد '::' أو ':::' غير مصرّح به من: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "استدعاءات 'library' أو 'require' غير مصرّح بها من:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "استدعاء 'library' أو 'require' غير مصرّح به من: %s"
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "استدعاءات 'loadNamespace' أو 'requireNamespace' غير مصرّح بها من:"
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "استدعاء 'loadNamespace' أو 'requireNamespace' غير مصرّح به من: %s"
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "استدعاءات 'library' أو 'require' لحزم مرفقة مسبقًا بواسطة Depends:"
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "استدعاء 'library' أو 'require' إلى %s وكان مرفقًا مسبقًا بواسطة Depends."
-
-msgid "'library' or 'require' calls in package code:"
-msgstr "استدعاءات 'library' أو 'require' في كود الحزمة:"
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr "استدعاء 'library' أو 'require' إلى %s في كود الحزمة."
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr "نطاقات أسماء في حقل Imports لم يتم الاستيراد منها:"
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "نطاق أسماء في حقل Imports لم يتم الاستيراد منه: %s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr "حزم في حقل Depends لم يتم الاستيراد منها:"
-
-msgid "Package in Depends field not imported from: %s"
-msgstr "حزمة في حقل Depends لم يتم الاستيراد منها: %s"
-
-msgid "Missing or unexported objects:"
-msgstr "كائنات مفقودة أو غير مصدّرة:"
-
-msgid "Missing or unexported object: %s"
-msgstr "كائن مفقود أو غير مصدّر: %s"
-
-msgid "':::' calls which should be '::':"
-msgstr "استدعاءات ':::' التي ينبغي أن تكون '::':"
-
-msgid "':::' call which should be '::': %s"
-msgstr "استدعاء ':::' ينبغي أن يكون '::': %s"
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr "كائنات مفقودة مستوردة بواسطة استدعاءات ':::':"
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "كائن مفقود مستورد بواسطة استدعاء ':::': %s"
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "كائنات غير مصدّرة مستوردة بواسطة استدعاءات ':::':"
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "كائن غير مصدّر مستورد بواسطة استدعاء ':::': %s"
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "نطاقات أسماء غير متاحة تم الاستيراد منها بواسطة استدعاءات ':::':"
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "نطاق أسماء غير متاح تم الاستيراد منه بواسطة استدعاء ':::': %s"
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "استدعاءات 'data(package=)' غير مصرّح بها من:"
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "استدعاء 'data(package=)' غير مصرّح به من: %s"
 
 msgid "Package has no 'Version' field"
 msgstr "لا تحتوي الحزمة على حقل 'Version'"
@@ -766,18 +682,6 @@ msgstr "تتطلب التغييرات تحديد 'style'"
 msgid "The default JSS style may not be modified."
 msgstr "لا يجوز تعديل نمط JSS الافتراضي."
 
-msgid "inst/doc"
-msgstr "inst/doc"
-
-msgid ","
-msgstr "،"
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr "تم تجاهله لأن الـ vignettes أُعيد بناؤها."
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr "شغّل R CMD build مع --no-build-vignettes لمنع إعادة البناء."
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "قيمة غير صالحة لـ '--compact-vignettes'، سيتم افتراض %s"
 
@@ -844,12 +748,6 @@ msgstr ""
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
 msgstr ""
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr "HTTPD-REQUEST %s%s"
-
-msgid "="
-msgstr "="
 
 msgid "No files in this directory"
 msgstr "لا توجد ملفات في هذا الدليل"
@@ -988,6 +886,9 @@ msgstr "تحذير: فشل نقل الحزمة إلى الموقع النهائ�
 
 msgid "cannot create unique directory for build"
 msgstr "لا يمكن إنشاء دليل فريد للبناء"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "لا يمكن إنشاء دليل مؤقت"
@@ -1371,6 +1272,9 @@ msgstr "يحتوي على سطر فارغ"
 msgid "cannot source package code:"
 msgstr "لا يمكن تنفيذ مصدر كود الحزمة:"
 
+msgid "Call sequence:"
+msgstr "تسلسل الاستدعاء:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1386,6 +1290,14 @@ msgstr "فشل الاستدعاء الأدنى"
 
 msgid "'text' must be a character vector"
 msgstr "يجب أن يكون 'text' متجهًا نصيًا"
+
+#, fuzzy
+msgid "'file' and 'x' are mutually exclusive"
+msgstr "'files' و'bytes' متنافيان"
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "يجب أن تكون \"%s\" سلسلة أحرف"
 
 msgid "parsing '%s'"
 msgstr "تحليل '%s'"
@@ -1606,15 +1518,6 @@ msgstr[3] "تعذّرت إعادة ترميز %s أسطر %s"
 msgstr[4] "تعذّرت إعادة ترميز %s سطرًا %s"
 msgstr[5] "تعذّرت إعادة ترميز %s سطر %s"
 
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "%s ملف\n"
-msgstr[1] "%s ملف\n"
-msgstr[2] "%s ملفان\n"
-msgstr[3] "%s ملفات\n"
-msgstr[4] "%s ملفًا\n"
-msgstr[5] "%s ملف\n"
-
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "لا توجد حقول مطلوبة مفقودة أو فارغة:"
@@ -1659,6 +1562,114 @@ msgstr[2] "مدخلا BibTeX المقابلان:"
 msgstr[3] "مدخلات BibTeX المقابلة:"
 msgstr[4] "مدخلات BibTeX المقابلة:"
 msgstr[5] "مدخل/مدخلات BibTeX المقابلة:"
+
+#~ msgid "..."
+#~ msgstr "..."
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "استيرادات '::' أو ':::' غير مصرّح بها من:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "استيراد '::' أو ':::' غير مصرّح به من: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "استدعاءات 'library' أو 'require' غير مصرّح بها من:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "استدعاء 'library' أو 'require' غير مصرّح به من: %s"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "استدعاءات 'loadNamespace' أو 'requireNamespace' غير مصرّح بها من:"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "استدعاء 'loadNamespace' أو 'requireNamespace' غير مصرّح به من: %s"
+
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "استدعاءات 'library' أو 'require' لحزم مرفقة مسبقًا بواسطة Depends:"
+
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "استدعاء 'library' أو 'require' إلى %s وكان مرفقًا مسبقًا بواسطة Depends."
+
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "استدعاءات 'library' أو 'require' في كود الحزمة:"
+
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "استدعاء 'library' أو 'require' إلى %s في كود الحزمة."
+
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "نطاقات أسماء في حقل Imports لم يتم الاستيراد منها:"
+
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "نطاق أسماء في حقل Imports لم يتم الاستيراد منه: %s"
+
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "حزم في حقل Depends لم يتم الاستيراد منها:"
+
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "حزمة في حقل Depends لم يتم الاستيراد منها: %s"
+
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "كائنات مفقودة أو غير مصدّرة:"
+
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "كائن مفقود أو غير مصدّر: %s"
+
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "استدعاءات ':::' التي ينبغي أن تكون '::':"
+
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "استدعاء ':::' ينبغي أن يكون '::': %s"
+
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "كائنات مفقودة مستوردة بواسطة استدعاءات ':::':"
+
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "كائن مفقود مستورد بواسطة استدعاء ':::': %s"
+
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "كائنات غير مصدّرة مستوردة بواسطة استدعاءات ':::':"
+
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "كائن غير مصدّر مستورد بواسطة استدعاء ':::': %s"
+
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "نطاقات أسماء غير متاحة تم الاستيراد منها بواسطة استدعاءات ':::':"
+
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "نطاق أسماء غير متاح تم الاستيراد منه بواسطة استدعاء ':::': %s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "استدعاءات 'data(package=)' غير مصرّح بها من:"
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "استدعاء 'data(package=)' غير مصرّح به من: %s"
+
+#~ msgid "inst/doc"
+#~ msgstr "inst/doc"
+
+#~ msgid ","
+#~ msgstr "،"
+
+#~ msgid "ignored as vignettes have been rebuilt."
+#~ msgstr "تم تجاهله لأن الـ vignettes أُعيد بناؤها."
+
+#~ msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
+#~ msgstr "شغّل R CMD build مع --no-build-vignettes لمنع إعادة البناء."
+
+#~ msgid "HTTPD-REQUEST %s%s"
+#~ msgstr "HTTPD-REQUEST %s%s"
+
+#~ msgid "="
+#~ msgstr "="
+
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "%s ملف\n"
+#~ msgstr[1] "%s ملف\n"
+#~ msgstr[2] "%s ملفان\n"
+#~ msgstr[3] "%s ملفات\n"
+#~ msgstr[4] "%s ملفًا\n"
+#~ msgstr[5] "%s ملف\n"
 
 #~ msgid "'cc' is not on the path"
 #~ msgstr "'cc' ليس في المسار"

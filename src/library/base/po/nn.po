@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nn\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-22 18:05+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
@@ -333,6 +333,10 @@ msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr ".Random.seed er ikkje ein heiltalsvektor, men av typen «%s»"
 
 #, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr ".Random.seed har feil lengd"
+
+#, fuzzy
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr ".Random.seed[1] er ikkje eit gyldig heiltal"
 
@@ -347,6 +351,10 @@ msgstr ".Random.seed[1] er 5, men ingen generator er oppgjeven"
 #, fuzzy, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr ".Random.seed[1] er ikkje ein gyldig RNG-type (kode)"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr ".Random.seed[1] er 5, men ingen generator er oppgjeven"
 
 #, fuzzy
 msgid "'.Random.seed' has wrong length"
@@ -426,6 +434,10 @@ msgid "Invalid symbol list."
 msgstr "ugyldig symbol"
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr ""
 
@@ -470,6 +482,14 @@ msgstr "fann ikkje ledig plass til «name»"
 #, fuzzy
 msgid "could not allocate space for 'DllInfo'"
 msgstr "fann ikkje ledig plass til «name»"
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
 
 msgid "path too long"
 msgstr "adressa er for lang"
@@ -973,10 +993,6 @@ msgstr "gjenteke formelt argument: «use.names»"
 msgid "argument not a list"
 msgstr "argumentet er ikkje ei liste"
 
-#, c-format
-msgid "class name too long in '%s'"
-msgstr "klassenamnet er for langt i «%s»"
-
 #, fuzzy, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr "kan ikkje laga matrise frå desse typane"
@@ -1182,12 +1198,23 @@ msgstr "ugyldig UTF-8-streng: «new»"
 msgid "invalid multibyte string 'new'"
 msgstr "ugyldig multibyte-streng: «new»"
 
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "skreiv for få teikn"
+
 msgid "'old' is longer than 'new'"
 msgstr "«old» er lengre enn «new»"
 
 #, fuzzy, c-format
 msgid "invalid input multibyte string %lld"
 msgstr "ugyldig multibyte-inntekst %lld"
+
+msgid "translated string is not representable in the current locale"
+msgstr ""
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "variabelnamn må vera mindre enn %d byte"
 
 msgid "strtrim() requires a character vector"
 msgstr "strtrim() tek berre ein teiknvektor"
@@ -1580,6 +1607,10 @@ msgid "'%s' is not a %s"
 msgstr "fifo-en «%s» er ikkje klar"
 
 #, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "sambandet er ikkje ope"
+
+#, fuzzy, c-format
 msgid "internal connection is not a %s"
 msgstr "sambandet er ikkje ope"
 
@@ -1933,6 +1964,10 @@ msgstr "feil ved setjing av tidssone"
 msgid "cannot set timezones on this system"
 msgstr "kan ikkje setja tidssonar på dette systemet"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr ""
 
@@ -2158,6 +2193,14 @@ msgstr ""
 #, c-format
 msgid "skipped \"../\" path component(s) in '%s'"
 msgstr ""
+
+#, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "kan ikkje oppretta mappa «%s», av grunnen «%s»"
 
 #, c-format
 msgid " not overwriting file '%s"
@@ -2390,6 +2433,9 @@ msgid "Fill ignored (device is appending path)"
 msgstr ""
 
 msgid "FillStroke ignored (device is appending path)"
+msgstr ""
+
+msgid "NULL glyphFont PSname"
 msgstr ""
 
 #, fuzzy
@@ -3243,11 +3289,19 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "ugyldig regulært uttrykk: %s"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
 "\tfor element %d"
 msgstr ""
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "feil ved reservering av filsamband"
 
 #, c-format
 msgid ""
@@ -3263,6 +3317,10 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "ugyldig regulært uttrykk: %s"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "feil ved reservering av råsamband"
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
@@ -3270,6 +3328,10 @@ msgid ""
 msgstr ""
 "Feil ved kompilering av PCRE-mønster JIT\n"
 "\t«%s»"
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "feil ved reservering av fifo-samband"
 
 #, c-format
 msgid ""
@@ -3298,6 +3360,10 @@ msgstr "«split»-teksten «%lld» er ugyldig UTF-8"
 #, fuzzy, c-format
 msgid "input string %lld is invalid"
 msgstr "innteksten «%lld» er ugyldig UTF-8"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 #, fuzzy
 msgid "regular expression is invalid"
@@ -3672,6 +3738,10 @@ msgstr "variabelnamn av lengd null"
 msgid "variable names are limited to %d bytes"
 msgstr "variabelnamn må vera mindre enn %d byte"
 
+#, c-format
+msgid "class name too long in '%s'"
+msgstr "klassenamnet er for langt i «%s»"
+
 msgid "invalid .Internal() argument"
 msgstr "ugyldig .Internal()-argument"
 
@@ -3798,12 +3868,12 @@ msgstr "objekt returnert som den generiske funksjonen «%s» ser ikkje ut til å
 msgid "invalid primitive operation given for dispatch"
 msgstr "ugyldig primitivoperasjon gjeven for avsending"
 
-msgid "dispatch error"
-msgstr "avsendingsfeil"
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr "primitivfunksjonen «%s» er sett for metodar, men ingen generisk funksjon er oppgjeven"
+
+msgid "dispatch error"
+msgstr "avsendingsfeil"
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr "MAKE_CLASS-makro på C-nivå kalla med NULL-strengpeikar"
@@ -3941,6 +4011,10 @@ msgstr "ugyldig verdi for «%s»"
 #, fuzzy
 msgid "'decimal.mark' must be a string of one character"
 msgstr "«dec» må vera eitt teikn"
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
 
 msgid "Impossible mode ( x )"
 msgstr "umogleg modus (x)"
@@ -4380,115 +4454,12 @@ msgstr "ugyldig samanlikning med komplekse verdiar"
 msgid "'a' and 'b' must have the same type"
 msgstr "«path» må vera ein teiknvektor"
 
-msgid "read error"
-msgstr "lesefeil"
-
-msgid "a I read error occurred"
-msgstr "det oppstod ein I-lesefeil"
-
-msgid "a R read error occurred"
-msgstr "det oppstod ein R-lesefeil"
-
-msgid "a C read error occurred"
-msgstr "det oppstod ein C-lesefeil"
-
-msgid "a S read error occurred"
-msgstr "det oppstod ein S-lesefeil"
-
-msgid "a read error occurred"
-msgstr "det oppstod ein lesefeil"
-
-msgid "unresolved node during restore"
-msgstr "uløyst node ved gjenoppretting"
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "kompatiblitetsfeil ved gjenoppretting – versjon %d ikkje støtta"
-
-msgid "bad SEXP type in data file"
-msgstr "ugyldig SEXP-type i datafil"
-
-msgid "mismatch on types"
-msgstr "ulike typar"
-
-#, fuzzy, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "fann ikkje funksjonen «%s»"
-
-msgid "cannot save file position while restoring data"
-msgstr "kan ikkje lagra filplassering ved gjenoppretting av data"
-
-msgid "cannot restore file position while restoring data"
-msgstr "kan ikkje gjenoppretta filplassering ved gjenoppretting av data"
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr "«base»-namnerom ikkje bevart i versjon 1-arbeidsområde"
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "kan ikkje lagra namneområde i versjon 1-arbeidsområde"
-
-#, fuzzy
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "kan ikkje lagra omgjevnad med låste/verksame bindingar i versjon 1-namnerom"
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "kan ikkje lagra svak referanse i versjon 1-arbeidsområde"
-
-msgid "NewWriteVec called with non-vector type"
-msgstr "NewWriteVec kalla med type som ikkje er vektor"
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "kan ikkje lagra bytekode-objekt i versjon 1-namneområde"
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "NewWriteItem: ukjend type %i"
-
-msgid "NewReadVec called with non-vector type"
-msgstr "NewReadVec kalla med type som ikkje er vektor"
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "kan ikkje lesa bytekode-objekt frå versjon 1-namneområde"
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem: ukjend type %i"
-
-msgid "out of memory reading ascii string"
-msgstr "slapp opp for minne ved lesing av ASCII-streng"
-
-msgid "a binary read error occurred"
-msgstr "det oppstod ein binærlesefeil"
-
-msgid "out of memory reading binary string"
-msgstr "slapp opp for minne ved lesing av binærstreng"
-
-msgid "a binary string read error occurred"
-msgstr "det oppstod ein feil ved lesing av binærstreng"
-
-msgid "an xdr integer data write error occurred"
-msgstr "det oppstod ein skrivefeil ved lagring av xdr-heiltalsdata"
-
-msgid "an xdr integer data read error occurred"
-msgstr "det oppstod ein lesefeil ved lesing av xdr-heiltalsdata"
-
-msgid "an xdr string data write error occurred"
-msgstr "det oppstod ein skrivefeil ved lagring av xdr-strengdata"
-
-msgid "an xdr real data write error occurred"
-msgstr "det oppstod ein skrivefeil ved lagring av xdr-realdata"
-
-msgid "an xdr real data read error occurred"
-msgstr "det oppstod ein lesefeil ved lesing av xdr-heiltalsdata"
-
-msgid "an xdr complex data write error occurred"
-msgstr "det oppstod ein skrivefeil ved lagring av xdr-kompleksdata"
-
-msgid "an xdr complex data read error occurred"
-msgstr "det oppstod ein lesing ved lesing av xdr-kompleksdata"
-
 msgid "write failed"
 msgstr "feil ved skriving"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "gjenopprettingsfila kan vera tom – ingen data lasta"
 
 msgid "restore file may be empty -- no data loaded"
 msgstr "gjenopprettingsfila kan vera tom – ingen data lasta"
@@ -4511,8 +4482,9 @@ msgstr "«file» må vera ein ikkje-tom teiknstreng"
 msgid "'ascii' must be logical"
 msgstr "«ascii» må vera ein logisk verdi"
 
-msgid "first argument must be a character vector"
-msgstr "det første argumentet må vera ein teiknvektor"
+#, c-format
+msgid "version %d not supported"
+msgstr "versjon %d er ikkje støtta"
 
 msgid "not a valid named list"
 msgstr "ikkje ei gyldig liste med namn"
@@ -4524,18 +4496,12 @@ msgstr "«%s» ser ut til å vera eit S4-objekt frå før R 2.4.0. Du må laga d
 msgid "loaded data is not in pair list form"
 msgstr "lasta data er ikkje i para listeform"
 
-msgid "first argument must be a file name"
-msgstr "det første argumentet må vera eit filnamn"
-
-msgid "XDR write failed"
-msgstr "feil ved XDR-skriving"
-
-msgid "XDR read failed"
-msgstr "feil ved XDR-lesing"
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "klarte ikkje lagra data – klarte ikkje opna «%s»: %s"
+
+msgid "first argument must be a character vector"
+msgstr "det første argumentet må vera ein teiknvektor"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4707,6 +4673,9 @@ msgstr ""
 msgid "unknown or inappropriate output format"
 msgstr "ukjent eller feil utformat"
 
+msgid "read error"
+msgstr "lesefeil"
+
 msgid "must specify ascii, binary, or xdr format"
 msgstr "må velja ascii-, binary- eller xdr-format"
 
@@ -4735,10 +4704,6 @@ msgstr "namneromma er kanskje ikkje tilgjengelege ved lasting"
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "WriteItem: ukjend type %i"
-
-#, c-format
-msgid "version %d not supported"
-msgstr "versjon %d er ikkje støtta"
 
 msgid "reference index out of range"
 msgstr "referanseindeks utanfor verdiområdet"
@@ -4777,6 +4742,22 @@ msgid ""
 "perhaps long vector from 64-bit version of R?"
 msgstr ""
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "ugyldig argumentliste"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "ugyldig «modus»-argument"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "ugyldig verdi for «%s»"
+
+#, fuzzy, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "fann ikkje funksjonen «%s»"
+
 msgid "this version of R cannot read class references"
 msgstr "denne versjonen av R kan ikkje lesa klassereferansar"
 
@@ -4790,6 +4771,10 @@ msgstr "ReadItem: kjend type %i, kanskje skriven av ein seinare versjon av R"
 #, fuzzy
 msgid "invalid length of encoding name"
 msgstr "ugyldig type eller lengd på slot-namn"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "nul inni streng: «%s»"
 
 #, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -4823,7 +4808,7 @@ msgid "bad version value"
 msgstr "ugyldig versjonsverdi"
 
 #, fuzzy
-msgid "binary-mode connection required for ascii=false"
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "binæroperasjonar krev to argument"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -5149,8 +5134,20 @@ msgstr ""
 msgid "(subscript) logical subscript too long"
 msgstr "(subscript) logisk indeks for lang"
 
+#, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "lengda til det lengste objektet er ikkje eit multiplum av lengda til det kortaste"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "talet på element å byta ut er ikkje eit multiplum av ubytingslengda"
+
 msgid "only 0's may be mixed with negative subscripts"
 msgstr "berre 0-verdiar kan blandast med negative indeksar"
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "indeksen ligg utanfor grensene"
 
 msgid "subscript too large for 32-bit R"
 msgstr ""
@@ -5992,6 +5989,10 @@ msgstr "elementet (%d, %d) er null, så inversen kan ikkje reknast ut"
 msgid "argument 'logarithm' must be logical"
 msgstr "argumentet «logarithm» må vera logisk"
 
+#, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr ""
+
 msgid "bessel_i allocation error"
 msgstr "bessel_i-reserveringsfeil"
 
@@ -6004,7 +6005,7 @@ msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_i(%g,nu=%g): tapt presisjon i resultatet\n"
 
 #, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
 msgstr ""
 
 msgid "bessel_j allocation error"
@@ -6019,7 +6020,7 @@ msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_j(%g,nu=%g): tapt presisjon i resultat\n"
 
 #, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr ""
 
 msgid "bessel_k allocation error"
@@ -6034,7 +6035,7 @@ msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_k(%g,nu=%g): tapt presisjon i resultat\n"
 
 #, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr ""
 
 msgid "bessel_y allocation error"
@@ -6047,6 +6048,10 @@ msgstr "bessel_y(%g): ncalc (=%ld) != nb (=%ld); alpha=%g. Argument utanfor gyld
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g): tapt presisjon i resultat\n"
+
+#, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr ""
 
 #, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -6227,6 +6232,115 @@ msgstr "feil ved oppretting av mellombels fil for «-e»"
 
 msgid "WARNING: Only editing the first in the list of files"
 msgstr "ÅTVARING: Redigerer berre den første i lista over filer"
+
+#~ msgid "a I read error occurred"
+#~ msgstr "det oppstod ein I-lesefeil"
+
+#~ msgid "a R read error occurred"
+#~ msgstr "det oppstod ein R-lesefeil"
+
+#~ msgid "a C read error occurred"
+#~ msgstr "det oppstod ein C-lesefeil"
+
+#~ msgid "a S read error occurred"
+#~ msgstr "det oppstod ein S-lesefeil"
+
+#~ msgid "a read error occurred"
+#~ msgstr "det oppstod ein lesefeil"
+
+#~ msgid "unresolved node during restore"
+#~ msgstr "uløyst node ved gjenoppretting"
+
+#, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "kompatiblitetsfeil ved gjenoppretting – versjon %d ikkje støtta"
+
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "ugyldig SEXP-type i datafil"
+
+#~ msgid "mismatch on types"
+#~ msgstr "ulike typar"
+
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "kan ikkje lagra filplassering ved gjenoppretting av data"
+
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "kan ikkje gjenoppretta filplassering ved gjenoppretting av data"
+
+#~ msgid "base namespace is not preserved in version 1 workspaces"
+#~ msgstr "«base»-namnerom ikkje bevart i versjon 1-arbeidsområde"
+
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "kan ikkje lagra namneområde i versjon 1-arbeidsområde"
+
+#, fuzzy
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "kan ikkje lagra omgjevnad med låste/verksame bindingar i versjon 1-namnerom"
+
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "kan ikkje lagra svak referanse i versjon 1-arbeidsområde"
+
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "NewWriteVec kalla med type som ikkje er vektor"
+
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "kan ikkje lagra bytekode-objekt i versjon 1-namneområde"
+
+#, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "NewWriteItem: ukjend type %i"
+
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "NewReadVec kalla med type som ikkje er vektor"
+
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "kan ikkje lesa bytekode-objekt frå versjon 1-namneområde"
+
+#, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem: ukjend type %i"
+
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "slapp opp for minne ved lesing av ASCII-streng"
+
+#~ msgid "a binary read error occurred"
+#~ msgstr "det oppstod ein binærlesefeil"
+
+#~ msgid "out of memory reading binary string"
+#~ msgstr "slapp opp for minne ved lesing av binærstreng"
+
+#~ msgid "a binary string read error occurred"
+#~ msgstr "det oppstod ein feil ved lesing av binærstreng"
+
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "det oppstod ein skrivefeil ved lagring av xdr-heiltalsdata"
+
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "det oppstod ein lesefeil ved lesing av xdr-heiltalsdata"
+
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "det oppstod ein skrivefeil ved lagring av xdr-strengdata"
+
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "det oppstod ein skrivefeil ved lagring av xdr-realdata"
+
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "det oppstod ein lesefeil ved lesing av xdr-heiltalsdata"
+
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "det oppstod ein skrivefeil ved lagring av xdr-kompleksdata"
+
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "det oppstod ein lesing ved lesing av xdr-kompleksdata"
+
+#~ msgid "first argument must be a file name"
+#~ msgstr "det første argumentet må vera eit filnamn"
+
+#~ msgid "XDR write failed"
+#~ msgstr "feil ved XDR-skriving"
+
+#~ msgid "XDR read failed"
+#~ msgstr "feil ved XDR-lesing"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "dimensjonsvektoren kan ikkje ha lengd 0"

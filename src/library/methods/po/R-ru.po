@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2024-03-25 14:47+0300\n"
 "Last-Translator: Ivan Krylov <ikrylov@disroot.org>\n"
 "Language-Team: Russian <ru@li.org>\n"
@@ -106,22 +106,21 @@ msgstr "если предоставлен аргумент 'def' , он долж
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "необходимо предоставить каркас %s, явно либо через вызов существующей функции"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr ""
-"Создаю общую функцию для %s из %s в %s\n"
-"    (из сохраненного подразумеваемого определения)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "Создание новой общей функции для %s в %s"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr ""
-"не разрешена общая версия %s в пакете %s;\n"
-"   новая общая функция будет присвоена %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "Создание новой общей функции для %s из пакета %s в %s"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "класс %s имеет заблокированное определение в пакете %s"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "класс %s имеет заблокированное определение в пакете %s"
 
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
 msgstr "функция fdef, кажется, является общей функцией, но с общим именем %s вместо %s"
@@ -143,12 +142,6 @@ msgstr "Копирую общую функцию %s в окружение %s, п
 
 msgid "no existing definition for function %s"
 msgstr "нет существующего определения для функции %s"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "Создание новой общей функции из функции %s в %s"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "Создание новой общей функции для %s из пакета %s в %s"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "метод для функции %s и подпись %s запечатаны и не могут быть изменены"
@@ -781,6 +774,9 @@ msgstr "не найдено не общей функции %s"
 msgid "%s is not one of the element names"
 msgstr "%s не является одним из имен элемента"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "нет метода или значения по умолчанию для приведения %s к %s"
 
@@ -1183,7 +1179,8 @@ msgstr "пакет %s не присоединен и его пространст
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr "неправильный исходный аргумент: ждал имени файлов или соединения, а получил объект класса %s"
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "не могу найти окружение, соответствующее имени пакета '%s\""
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1342,6 +1339,23 @@ msgid_plural "no definition of class %s in the specified position, %s, definitio
 msgstr[0] "нет определения класса %s в указанной позиции, %s, определение: %s"
 msgstr[1] "нет определения класса %s в указанной позиции, %s, определения: %s"
 msgstr[2] "нет определения класса %s в указанной позиции, %s, определения: %s"
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr ""
+#~ "Создаю общую функцию для %s из %s в %s\n"
+#~ "    (из сохраненного подразумеваемого определения)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr ""
+#~ "не разрешена общая версия %s в пакете %s;\n"
+#~ "   новая общая функция будет присвоена %s"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "Создание новой общей функции из функции %s в %s"
 
 #~ msgid "Function must be an S4 generic"
 #~ msgstr "Функция должна быть S4 общей"

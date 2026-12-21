@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-19 12:53+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Chinese\n"
@@ -330,6 +330,10 @@ msgstr "RNG_Init: RNG类型%d目前没有实现"
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr "'.Random.seed'不是整数向量，而是类型为“%s”，因此被忽略"
 
+#, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr "'.Random.seed'的长度有误"
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr "'.Random.seed[1]' 不是一个有效的整数，因此被忽略"
 
@@ -344,6 +348,10 @@ msgstr "'.Random.seed[1] = 5'，但没有用户提供的生成器，因此被忽
 #, fuzzy, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr "'.Random.seed[1]' 不是有效的RNG kind ，因此被忽略"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr "'.Random.seed[1] = 5'，但没有用户提供的生成器，因此被忽略"
 
 msgid "'.Random.seed' has wrong length"
 msgstr "'.Random.seed'的长度有误"
@@ -417,6 +425,10 @@ msgid "Invalid symbol list."
 msgstr "符号列表无效。"
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr "%d 处的符号没有注册信息。"
 
@@ -458,6 +470,14 @@ msgstr "无法为'name'分配空间"
 
 msgid "could not allocate space for 'DllInfo'"
 msgstr "无法为“DllInfo”分配空间"
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
 
 msgid "path too long"
 msgstr "路径太长"
@@ -956,10 +976,6 @@ msgid "argument not a list"
 msgstr "参数不是列表"
 
 #, c-format
-msgid "class name too long in '%s'"
-msgstr "'%s'里的类别名称太长"
-
-#, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr "无法从类型“%s”创建矩阵"
 
@@ -1159,12 +1175,23 @@ msgstr "UTF-8字符串'new'有错误"
 msgid "invalid multibyte string 'new'"
 msgstr "多字节字符串'new'有错误"
 
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "写了的字符数目太小"
+
 msgid "'old' is longer than 'new'"
 msgstr "'old'比'new'要长"
 
 #, fuzzy, c-format
 msgid "invalid input multibyte string %lld"
 msgstr "输入的多字节字符串%lld有错误"
+
+msgid "translated string is not representable in the current locale"
+msgstr ""
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "变量名限制于%d字节"
 
 msgid "strtrim() requires a character vector"
 msgstr "strtrim()需要字符向量"
@@ -1548,6 +1575,10 @@ msgstr "原始链结分配失败"
 msgid "'%s' is not a %s"
 msgstr "“%s”不是一个 %s"
 
+#, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "内部连接不是 %s"
+
 #, c-format
 msgid "internal connection is not a %s"
 msgstr "内部连接不是 %s"
@@ -1889,6 +1920,10 @@ msgstr "设定时区时出了问题"
 msgid "cannot set timezones on this system"
 msgstr "无法为本系统设时差区"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr ""
 
@@ -2112,6 +2147,14 @@ msgid "skipped \"../\" path component(s) in '%s'"
 msgstr ""
 
 #, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "由于'%2$s'的原因，无法建立'%1$s'文件目录"
+
+#, c-format
 msgid " not overwriting file '%s"
 msgstr " 无法覆盖'%s'文件"
 
@@ -2329,6 +2372,9 @@ msgid "Fill ignored (device is appending path)"
 msgstr ""
 
 msgid "FillStroke ignored (device is appending path)"
+msgstr ""
+
+msgid "NULL glyphFont PSname"
 msgstr ""
 
 #, fuzzy
@@ -3170,11 +3216,19 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "正则表达式无效, 原因是'%s'"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
 "\tfor element %d"
 msgstr ""
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "文件链结分配失败"
 
 #, c-format
 msgid ""
@@ -3190,6 +3244,10 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "正则表达式’%s'无效"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "原始链结分配失败"
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
@@ -3197,6 +3255,10 @@ msgid ""
 msgstr ""
 "PCRE JIT模式编缉错误\n"
 "\t'%s'"
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "先进先出名称分配失败"
 
 #, c-format
 msgid ""
@@ -3225,6 +3287,10 @@ msgstr "'split'字符串%lld不是UTF-8"
 #, fuzzy, c-format
 msgid "input string %lld is invalid"
 msgstr "输入的字符串%lld不是UTF-8"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 #, fuzzy
 msgid "regular expression is invalid"
@@ -3594,6 +3660,10 @@ msgstr "不能用零长度变量名"
 msgid "variable names are limited to %d bytes"
 msgstr "变量名限制于%d字节"
 
+#, c-format
+msgid "class name too long in '%s'"
+msgstr "'%s'里的类别名称太长"
+
 msgid "invalid .Internal() argument"
 msgstr ".Internal()参数无效"
 
@@ -3714,12 +3784,12 @@ msgstr "回归为同属函数的目标对象\"%s\"看起来不象"
 msgid "invalid primitive operation given for dispatch"
 msgstr "不能分派原始运算"
 
-msgid "dispatch error"
-msgstr "分派错误"
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr "原始函数\"%s\"有了设定的方法，但却没有同属函数"
+
+msgid "dispatch error"
+msgstr "分派错误"
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr "调用C层的MAKE_TYPE宏时不能用NULL字符串指针"
@@ -3856,6 +3926,10 @@ msgstr "'%s'的值无效"
 #, fuzzy
 msgid "'decimal.mark' must be a string of one character"
 msgstr "'dec'必需为单节字符"
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
 
 msgid "Impossible mode ( x )"
 msgstr "不可能出现这种状态(x)"
@@ -4272,114 +4346,12 @@ msgstr "不能比较复数值"
 msgid "'a' and 'b' must have the same type"
 msgstr "'a'和'b'的类型必需相同"
 
-msgid "read error"
-msgstr "读取错误"
-
-msgid "a I read error occurred"
-msgstr "发生了I类读取错误"
-
-msgid "a R read error occurred"
-msgstr "发生了R类读取错误"
-
-msgid "a C read error occurred"
-msgstr "发生了C类读取错误"
-
-msgid "a S read error occurred"
-msgstr "发生了S类读取错误"
-
-msgid "a read error occurred"
-msgstr "发生了读取错误"
-
-msgid "unresolved node during restore"
-msgstr "復原时遇到了无法解析的节点"
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "復原相容错误：没有同版本%d相容的功能"
-
-msgid "bad SEXP type in data file"
-msgstr "数据文件里SEXP类型出错"
-
-msgid "mismatch on types"
-msgstr "类型不匹配"
-
-#, fuzzy, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "没有\"%s\"这个函数"
-
-msgid "cannot save file position while restoring data"
-msgstr "在复原数据时无法保存文件位置"
-
-msgid "cannot restore file position while restoring data"
-msgstr "在复原数据时无法复原文件位置"
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr "一号版本的工作空间不能保全基本命名空间"
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "一号版本的工作空间无法保存命名空间"
-
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "一号版本的工作空间不能保存锁定的/活动的联编"
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "一号版本的工作空间无法保存弱引用"
-
-msgid "NewWriteVec called with non-vector type"
-msgstr "NewWriteVec不适用于非向量类型"
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "一号版本的工作空间无法保存位元组码对象"
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "NewWriteItem: 没有%i这一类型"
-
-msgid "NewReadVec called with non-vector type"
-msgstr "NewReadVec不适用于非向量类型"
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "无法从一号版本的工作空间里读取位元组码对象"
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem: 没有%i这一类型"
-
-msgid "out of memory reading ascii string"
-msgstr "读取ascii字符串时内存不足"
-
-msgid "a binary read error occurred"
-msgstr "二进列读取时发生了错误"
-
-msgid "out of memory reading binary string"
-msgstr "读取二进列字符串时内存不足"
-
-msgid "a binary string read error occurred"
-msgstr "读取二进列字符串时发生了错误"
-
-msgid "an xdr integer data write error occurred"
-msgstr "xdr整数数据写入错误"
-
-msgid "an xdr integer data read error occurred"
-msgstr "xdr整数数据读取错误"
-
-msgid "an xdr string data write error occurred"
-msgstr "xdr字符串数据写入错误"
-
-msgid "an xdr real data write error occurred"
-msgstr "xdr实数数据写入错误"
-
-msgid "an xdr real data read error occurred"
-msgstr "xdr实数数据读取错误"
-
-msgid "an xdr complex data write error occurred"
-msgstr "xdr复数数据写入错误"
-
-msgid "an xdr complex data read error occurred"
-msgstr "xdr复数数据读取错误"
-
 msgid "write failed"
 msgstr "写入失败"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "復原文件可能是空的 -- 没有载入任何数据"
 
 msgid "restore file may be empty -- no data loaded"
 msgstr "復原文件可能是空的 -- 没有载入任何数据"
@@ -4402,8 +4374,9 @@ msgstr "'file'必需是非空字符串"
 msgid "'ascii' must be logical"
 msgstr "'ascii’必需是逻辑值"
 
-msgid "first argument must be a character vector"
-msgstr "第一参数必需是字符向量"
+#, c-format
+msgid "version %d not supported"
+msgstr "不支持版本%d"
 
 msgid "not a valid named list"
 msgstr "带名称的列表不正确"
@@ -4415,18 +4388,12 @@ msgstr "'%s'看起来好象是2.4.0前的S4目标对象；请重新创造"
 msgid "loaded data is not in pair list form"
 msgstr "载入数据没有成双列表形式"
 
-msgid "first argument must be a file name"
-msgstr "第一参数必需是文件名称"
-
-msgid "XDR write failed"
-msgstr "XDR写入失败"
-
-msgid "XDR read failed"
-msgstr "XDR读取失败"
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "无法保存数据 -- 无法打开%s: %s"
+
+msgid "first argument must be a character vector"
+msgstr "第一参数必需是字符向量"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4595,6 +4562,9 @@ msgstr ""
 msgid "unknown or inappropriate output format"
 msgstr "输出格式不正确"
 
+msgid "read error"
+msgstr "读取错误"
+
 msgid "must specify ascii, binary, or xdr format"
 msgstr "必需指定ascii， binary， 或xdr格式中的一个"
 
@@ -4623,10 +4593,6 @@ msgstr "载入时命名空间可能无用"
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "WriteItem不正确: 没有这一类型%i"
-
-#, c-format
-msgid "version %d not supported"
-msgstr "不支持版本%d"
 
 msgid "reference index out of range"
 msgstr "引用索引在范围外"
@@ -4665,6 +4631,22 @@ msgstr ""
 "负序列化的向量长度：\n"
 "也许向量是从64位版本的R来的？"
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "参数列表无效"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "'mode'参数无效"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "'%s'的值无效"
+
+#, fuzzy, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "没有\"%s\"这个函数"
+
 msgid "this version of R cannot read class references"
 msgstr "本R版本无法读取类别引用"
 
@@ -4678,6 +4660,10 @@ msgstr "ReadItem: 不存在%i 这一类型，可能是因为由新的R版本所�
 #, fuzzy
 msgid "invalid length of encoding name"
 msgstr "名称类型的类别或长度无效"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "字符串里嵌入了nul：'%s'"
 
 #, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -4711,7 +4697,7 @@ msgid "bad version value"
 msgstr "版本值不正确"
 
 #, fuzzy
-msgid "binary-mode connection required for ascii=false"
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "二进列链结需要设定ascii=FALSE"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -5035,8 +5021,20 @@ msgstr ""
 msgid "(subscript) logical subscript too long"
 msgstr "(下标)逻辑下标太长"
 
+#, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "长的对象长度不是短的对象长度的整倍数"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "被替换的项目不是替换值长度的倍数"
+
 msgid "only 0's may be mixed with negative subscripts"
 msgstr "只有负下标里才能有零"
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "标过大，因为是32位的R"
 
 msgid "subscript too large for 32-bit R"
 msgstr "标过大，因为是32位的R"
@@ -5855,6 +5853,10 @@ msgstr "元素(%d,%d)为零, 因此无法求逆"
 msgid "argument 'logarithm' must be logical"
 msgstr "参数'logarithm'必需是逻辑值"
 
+#, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr ""
+
 msgid "bessel_i allocation error"
 msgstr "bessel_i分配错误"
 
@@ -5867,7 +5869,7 @@ msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_i(%g,nu=%g): 结果的精确度有损害\n"
 
 #, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
 msgstr ""
 
 msgid "bessel_j allocation error"
@@ -5882,7 +5884,7 @@ msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_j(%g,nu=%g): 结果的精确度有损害\n"
 
 #, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr ""
 
 msgid "bessel_k allocation error"
@@ -5897,7 +5899,7 @@ msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_k(%g,nu=%g): 结果的精确度有损害\n"
 
 #, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr ""
 
 msgid "bessel_y allocation error"
@@ -5910,6 +5912,10 @@ msgstr "bessel_y(%g): ncalc (=%ld)!= nb (=%ld); alpha=%g. 参数在范围外?\n"
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g): 结果的精确度有损害\n"
+
+#, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr ""
 
 #, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -6088,6 +6094,114 @@ msgstr "为'-e'建立临时文件失败"
 
 msgid "WARNING: Only editing the first in the list of files"
 msgstr "警告: 只修改文件列表中的第一个元素"
+
+#~ msgid "a I read error occurred"
+#~ msgstr "发生了I类读取错误"
+
+#~ msgid "a R read error occurred"
+#~ msgstr "发生了R类读取错误"
+
+#~ msgid "a C read error occurred"
+#~ msgstr "发生了C类读取错误"
+
+#~ msgid "a S read error occurred"
+#~ msgstr "发生了S类读取错误"
+
+#~ msgid "a read error occurred"
+#~ msgstr "发生了读取错误"
+
+#~ msgid "unresolved node during restore"
+#~ msgstr "復原时遇到了无法解析的节点"
+
+#, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "復原相容错误：没有同版本%d相容的功能"
+
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "数据文件里SEXP类型出错"
+
+#~ msgid "mismatch on types"
+#~ msgstr "类型不匹配"
+
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "在复原数据时无法保存文件位置"
+
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "在复原数据时无法复原文件位置"
+
+#~ msgid "base namespace is not preserved in version 1 workspaces"
+#~ msgstr "一号版本的工作空间不能保全基本命名空间"
+
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "一号版本的工作空间无法保存命名空间"
+
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "一号版本的工作空间不能保存锁定的/活动的联编"
+
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "一号版本的工作空间无法保存弱引用"
+
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "NewWriteVec不适用于非向量类型"
+
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "一号版本的工作空间无法保存位元组码对象"
+
+#, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "NewWriteItem: 没有%i这一类型"
+
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "NewReadVec不适用于非向量类型"
+
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "无法从一号版本的工作空间里读取位元组码对象"
+
+#, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem: 没有%i这一类型"
+
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "读取ascii字符串时内存不足"
+
+#~ msgid "a binary read error occurred"
+#~ msgstr "二进列读取时发生了错误"
+
+#~ msgid "out of memory reading binary string"
+#~ msgstr "读取二进列字符串时内存不足"
+
+#~ msgid "a binary string read error occurred"
+#~ msgstr "读取二进列字符串时发生了错误"
+
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "xdr整数数据写入错误"
+
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "xdr整数数据读取错误"
+
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "xdr字符串数据写入错误"
+
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "xdr实数数据写入错误"
+
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "xdr实数数据读取错误"
+
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "xdr复数数据写入错误"
+
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "xdr复数数据读取错误"
+
+#~ msgid "first argument must be a file name"
+#~ msgstr "第一参数必需是文件名称"
+
+#~ msgid "XDR write failed"
+#~ msgstr "XDR写入失败"
+
+#~ msgid "XDR read failed"
+#~ msgstr "XDR读取失败"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "不能有零长度的大小向量"

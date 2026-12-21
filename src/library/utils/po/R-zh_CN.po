@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.3.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Chinese\n"
@@ -250,6 +250,9 @@ msgstr "'FUN'的值必需是函数或NULL"
 
 msgid "cannot handle S4 methods yet"
 msgstr "还不能处理S4方法"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 #, fuzzy
 msgid "'package' must be a character vector or NULL"
@@ -769,11 +772,9 @@ msgstr "无法在非互交情况下设定貯藏處"
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr "'package'的值必需是字符串或NULL"
 
-msgid "No matching repositories found for"
-msgstr ""
-
-msgid ","
-msgstr ","
+#, fuzzy
+msgid "no matching repositories found for %s"
+msgstr "找不到与%s有关的帮助文件"
 
 msgid "--- Please select repositories for use in this session ---"
 msgstr "--- 请选用一个貯藏處 ---"
@@ -1128,18 +1129,6 @@ msgstr "'compressed'必需是字符向量"
 msgid "No %s command found"
 msgstr "找不到'%s'这个对象"
 
-msgid "gzip"
-msgstr ""
-
-msgid "bzip2"
-msgstr ""
-
-msgid "xz"
-msgstr ""
-
-msgid "zstd"
-msgstr ""
-
 msgid "failed to create directory %s"
 msgstr "无法建立目录%s"
 
@@ -1160,6 +1149,12 @@ msgid "path contains '..'"
 msgstr "指向%s的路径里不能有空格,"
 
 msgid "cannot extract through symlink"
+msgstr ""
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
@@ -1480,6 +1475,9 @@ msgstr[0] "最后一个记录不完全，%d行忽略不用"
 msgid "invalid roman numeral: %s"
 msgid_plural "invalid roman numerals: %s"
 msgstr[0] "罗马数字无效：%s"
+
+#~ msgid ","
+#~ msgstr ","
 
 #~ msgid "'tar' returned non-zero exit code %d"
 #~ msgstr "'tar'退出码为%d"

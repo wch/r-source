@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-4-3-BRANCH\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-04-25 10:48-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2022-10-14 10:16+0200\n"
 "Last-Translator: Daniele Medri <dmedri@gmail.com>\n"
 "Language-Team: Italian https://github.com/dmedri/R-italian-lang\n"
@@ -256,6 +256,10 @@ msgstr "non è possibile mischiare coordinate di lunghezza-zero con quelle di lu
 msgid "Empty raster"
 msgstr "Raster vuoto"
 
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "argomento '%s' non valido"
+
 msgid "invalid arrow head length"
 msgstr "lunghezza non valida per la punta della freccia"
 
@@ -273,10 +277,6 @@ msgstr "specificazione a=, b= non valida"
 
 msgid "'a' and 'b' must be finite"
 msgstr "'a' e 'b' devono essere finiti"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "argomento '%s' non valido"
 
 #, c-format
 msgid "invalid number of points in %s"

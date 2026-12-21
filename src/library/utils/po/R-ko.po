@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: \n"
@@ -249,6 +249,9 @@ msgstr "'FUN'은 반드시 함수 또는 NULL이어야 합니다"
 
 msgid "cannot handle S4 methods yet"
 msgstr "S4 메소드를 아직 처리할 수 없습니다"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 #, fuzzy
 msgid "'package' must be a character vector or NULL"
@@ -766,11 +769,9 @@ msgstr "비대화식으로 저장소드을 설정할 수 없습니다"
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr "'package'는 반드시 문자열 또는 NULL이어야 합니다"
 
-msgid "No matching repositories found for"
-msgstr ""
-
-msgid ","
-msgstr ""
+#, fuzzy
+msgid "no matching repositories found for %s"
+msgstr "%s에 대한 도움말을 찾을 수 없습니다"
 
 msgid "--- Please select repositories for use in this session ---"
 msgstr "--- 현재 세션에서 사용할 저장소를 선택해주세요 ---"
@@ -1112,18 +1113,6 @@ msgstr "'compressed'는 반드시 논리값 또는 문자이어야 합니다"
 msgid "No %s command found"
 msgstr "객체 '%s'를 찾을 수 없습니다"
 
-msgid "gzip"
-msgstr ""
-
-msgid "bzip2"
-msgstr ""
-
-msgid "xz"
-msgstr ""
-
-msgid "zstd"
-msgstr ""
-
 msgid "failed to create directory %s"
 msgstr "디렉토리 %s를 생성하는데 실패했습니다"
 
@@ -1144,6 +1133,12 @@ msgid "path contains '..'"
 msgstr "%s의 위치를 지정하는 파일경로에 공백이 포함되어 있습니다."
 
 msgid "cannot extract through symlink"
+msgstr ""
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"

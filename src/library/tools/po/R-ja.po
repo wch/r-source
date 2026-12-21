@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: RjpWiki Message Translation Team <mokada@md.tsukuba.ac.jp>\n"
@@ -348,12 +348,6 @@ msgstr "ドキュメントオブジェクト '%s' 中に疑わしいリンクが
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "マニュアル 'Writing R Extensions' の節 'Cross-references' 中の情報を参照してください."
 
-msgid "Call sequence:"
-msgstr "呼び出しシーケンス:"
-
-msgid "..."
-msgstr "..."
-
 msgid "No dataset created in 'envir'"
 msgstr ""
 
@@ -398,84 +392,6 @@ msgstr "コードファイルを書き込めません"
 
 msgid "package 'methods' is used but not declared"
 msgstr "パッケージ 'methods' が使われていますが、宣言されていません"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "'::' もしくは ':::' によるインポートが以下から宣言されていません:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "'::' もしくは ':::' によるインポートが以下から宣言されていません: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "'library' もしくは 'requires' による呼出しが以下から宣言されていません:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "'library' もしくは 'requires' による呼出しが以下から宣言されていません: %s"
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "'loadNamespace' もしくは 'requireNamespace' 呼出しが以下から宣言されていません:"
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "'loadNamespace' もしくは 'requireNamespace' 呼出しが以下から宣言されていません: %s"
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "'library' もしくは 'require' により呼び出されたパッケージは、すでに Depends: によりアタッチされています:"
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "'library' もしくは 'requires' により、すでにDepends によりアタッチされた %s が呼び出されました"
-
-msgid "'library' or 'require' calls in package code:"
-msgstr "'library' もしくは 'require' による呼出しがパッケージのコード中にあります:"
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr "'library' もしくは 'require' による %s の呼出しがパッケージのコード中にあります."
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr "Imports フィールド中のネームスペースは, 以下からはインポートされませんでした:"
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "Imports フィールド中のネームスペースは, 以下からはインポートされませんでした: %s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr "Dependsフィールド中のパッケージは, 以下からはインポートされませんでした:"
-
-msgid "Package in Depends field not imported from: %s"
-msgstr "Dependsフィールド中のパッケージは, 以下からはインポートされませんでした: %s"
-
-msgid "Missing or unexported objects:"
-msgstr "存在しないか、もしくはエクスポートされていないオブジェクト:"
-
-msgid "Missing or unexported object: %s"
-msgstr "存在しないか、もしくはエクスポートされていないオブジェクト: %s"
-
-msgid "':::' calls which should be '::':"
-msgstr "':::' による呼び出しですが、 '::' であるべきです:"
-
-msgid "':::' call which should be '::': %s"
-msgstr "':::' による呼び出しですが、 '::' であるべきです: %s"
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr "':::' によりインポートされるオブジェクトがありません:"
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "':::' によりインポートされるオブジェクトがありません: %s"
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "':::' によりインポートされるオブジェクトがエクスポートされていません:"
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "':::' によりインポートされるオブジェクトがエクスポートされていません: %s"
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "':::' によりインポートされるネームスペースが利用できません:"
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "':::' によりインポートされるネームスペースが利用できません: %s"
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "'data(package=)' コールは以下から宣言されていません:"
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "'data(package=)' コールは以下から宣言されていません: %s"
 
 msgid "Package has no 'Version' field"
 msgstr "パッケージに 'Verision' フィールドがありません"
@@ -811,18 +727,6 @@ msgstr "指定された 'style' の変更が必要です"
 msgid "The default JSS style may not be modified."
 msgstr "既定の JSS スタイルは変更できないかもしれません"
 
-msgid "inst/doc"
-msgstr ""
-
-msgid ","
-msgstr ","
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr ""
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr ""
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "'--compact-vignettes' に対する不正な値です、%s であるとします"
 
@@ -890,12 +794,6 @@ msgstr ""
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
 msgstr ""
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr ""
-
-msgid "="
-msgstr "="
 
 msgid "No files in this directory"
 msgstr "このディレクトリにはファイルが存在しません"
@@ -1038,6 +936,9 @@ msgstr ""
 #, fuzzy
 msgid "cannot create unique directory for build"
 msgstr "ディレクトリ '%s' を生成することが出来ません"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "一時ディレクトリを生成することが出来ません"
@@ -1447,6 +1348,9 @@ msgstr "空白行があります"
 msgid "cannot source package code:"
 msgstr "パッケージコードを読み込めません:"
 
+msgid "Call sequence:"
+msgstr "呼び出しシーケンス:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1461,6 +1365,13 @@ msgstr ""
 
 msgid "'text' must be a character vector"
 msgstr "'text' は文字型ベクトルでなければなりません"
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "'x' は 1 つの文字でなければなりません"
 
 msgid "parsing '%s'"
 msgstr "'%s' を構文解析中"
@@ -1569,10 +1480,6 @@ msgid "unable to re-encode %s line %s"
 msgid_plural "unable to re-encode %s lines %s"
 msgstr[0] "%s (%s行) を再エンコード出来ません"
 
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "%s ファイル\n"
-
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "必要なフィールドがないか、空です:"
@@ -1592,6 +1499,97 @@ msgstr[0] "パッケージテストのうち %d 個が失敗しました"
 msgid "Corresponding BibTeX entry:"
 msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] ""
+
+#~ msgid "..."
+#~ msgstr "..."
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "'::' もしくは ':::' によるインポートが以下から宣言されていません:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "'::' もしくは ':::' によるインポートが以下から宣言されていません: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "'library' もしくは 'requires' による呼出しが以下から宣言されていません:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "'library' もしくは 'requires' による呼出しが以下から宣言されていません: %s"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "'loadNamespace' もしくは 'requireNamespace' 呼出しが以下から宣言されていません:"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "'loadNamespace' もしくは 'requireNamespace' 呼出しが以下から宣言されていません: %s"
+
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "'library' もしくは 'require' により呼び出されたパッケージは、すでに Depends: によりアタッチされています:"
+
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "'library' もしくは 'requires' により、すでにDepends によりアタッチされた %s が呼び出されました"
+
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "'library' もしくは 'require' による呼出しがパッケージのコード中にあります:"
+
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "'library' もしくは 'require' による %s の呼出しがパッケージのコード中にあります."
+
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "Imports フィールド中のネームスペースは, 以下からはインポートされませんでした:"
+
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "Imports フィールド中のネームスペースは, 以下からはインポートされませんでした: %s"
+
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "Dependsフィールド中のパッケージは, 以下からはインポートされませんでした:"
+
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "Dependsフィールド中のパッケージは, 以下からはインポートされませんでした: %s"
+
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "存在しないか、もしくはエクスポートされていないオブジェクト:"
+
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "存在しないか、もしくはエクスポートされていないオブジェクト: %s"
+
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "':::' による呼び出しですが、 '::' であるべきです:"
+
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "':::' による呼び出しですが、 '::' であるべきです: %s"
+
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "':::' によりインポートされるオブジェクトがありません:"
+
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "':::' によりインポートされるオブジェクトがありません: %s"
+
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "':::' によりインポートされるオブジェクトがエクスポートされていません:"
+
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "':::' によりインポートされるオブジェクトがエクスポートされていません: %s"
+
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "':::' によりインポートされるネームスペースが利用できません:"
+
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "':::' によりインポートされるネームスペースが利用できません: %s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "'data(package=)' コールは以下から宣言されていません:"
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "'data(package=)' コールは以下から宣言されていません: %s"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "="
+#~ msgstr "="
+
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "%s ファイル\n"
 
 #~ msgid "Unknown encoding with non-ASCII data: converting to ASCII"
 #~ msgstr "非 ASCII データをもつ未知のエンコーディングです: ASCII に変換します"

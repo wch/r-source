@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-03 23:24\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2024-03-25 16:30+0300\n"
 "Last-Translator: Ivan Krylov <ikrylov@disroot.org>\n"
 "Language-Team: Russian\n"
@@ -932,6 +932,9 @@ msgstr "пустой (ноль бит) входной файл"
 msgid "input has been corrupted, with LF replaced by CR"
 msgstr "ввод поврежден, LF заменен на CR"
 
+msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
+msgstr ""
+
 msgid "bad 'file' argument"
 msgstr "неправильный аргумент 'file'"
 
@@ -1252,6 +1255,13 @@ msgstr "не могу добавить к экспорту из запечата
 msgid "undefined exports: %s"
 msgstr "неопределенные экспорты: %s"
 
+#, fuzzy
+msgid "invalid native routine specification %s in useDynLib(\"%s\"): %s"
+msgstr "неправильное указание версии %s"
+
+msgid "invalid argument type(s) %s, allowed are %s"
+msgstr ""
+
 msgid "unable to re-encode some lines in NAMESPACE file"
 msgstr "не могу переконвертировать некоторые строки в файле NAMESPACE"
 
@@ -1263,6 +1273,12 @@ msgstr "пустое имя в директиве '%s' из файла 'NAMESPAC
 
 msgid "duplicate symbol names %s in useDynLib(\"%s\")"
 msgstr "повторяющиеся имена символов %s в useDynLib(\"%s\")"
+
+msgid "native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine(s) %s specified more than once in useDynLib(\"%s\")"
+msgstr ""
 
 msgid "bad 'S3method' directive: %s"
 msgstr "неправильная директива 'S3method': %s"

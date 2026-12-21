@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2023-09-01 11:37+0000\n"
 "Last-Translator: Norbert Solymosi <solymosi.norbert@gmail.com>\n"
 "Language-Team: none\n"
@@ -926,9 +926,6 @@ msgstr ""
 msgid "not enough observations"
 msgstr ""
 
-msgid "computing Newton updated failed in %s"
-msgstr ""
-
 msgid "incorrect dimensions"
 msgstr ""
 
@@ -1074,6 +1071,12 @@ msgstr ""
 msgid "maximum number of iterations must be > 0"
 msgstr ""
 
+msgid "value of 'tol' must be >= 0"
+msgstr ""
+
+msgid "value of 'wtol' must be >= 0"
+msgstr ""
+
 msgid "'family' argument seems not to be a valid family object"
 msgstr ""
 
@@ -1084,6 +1087,9 @@ msgid "invalid fitted means in empty model"
 msgstr ""
 
 msgid "length of 'start' should equal %d and correspond to initial coefs for %s"
+msgstr ""
+
+msgid "weights smaller than tolerance wtol*sum(w) = %g treated as zero"
 msgstr ""
 
 msgid "NAs in V(mu)"
@@ -1284,12 +1290,6 @@ msgstr ""
 msgid "not enough 'x' data"
 msgstr ""
 
-msgid "Parameter(s)"
-msgstr ""
-
-msgid "ignored"
-msgstr ""
-
 msgid "not enough 'y' data"
 msgstr ""
 
@@ -1341,9 +1341,6 @@ msgid "incompatible dimensions"
 msgstr ""
 
 msgid "missing or negative weights not allowed"
-msgstr ""
-
-msgid "weights smaller than tolerance wtol*sum(w) = %g treated as zero"
 msgstr ""
 
 msgid "invalid 'lm' object:  no 'terms' component"
@@ -1612,8 +1609,12 @@ msgstr ""
 msgid "Unparseable 'response' \"%s\"; use is deprecated.  Use as.name(.) or `..`!"
 msgstr ""
 
-msgid "'termobj' must be a object of class %s"
+msgid "'%s' must be an object of class \"%s\""
 msgstr ""
+
+#, fuzzy
+msgid "'%s' must be numeric or NULL"
+msgstr "'x' numerikus kell legyen"
 
 msgid "setting '%s' in terms.formula() is deprecated"
 msgstr ""
@@ -1645,13 +1646,13 @@ msgstr ""
 msgid "model frame and formula mismatch in model.matrix()"
 msgstr ""
 
-msgid "non-list contrasts argument ignored"
-msgstr ""
-
 msgid "'contrasts.arg' argument must be named"
 msgstr ""
 
-msgid "variable '%s' is absent, its contrast will be ignored"
+msgid "non-list contrasts argument ignored"
+msgstr ""
+
+msgid "cannot set contrasts for variable '%s'"
 msgstr ""
 
 msgid "using type = \"numeric\" with a factor response will be ignored"
@@ -1661,6 +1662,9 @@ msgid "invalid response type"
 msgstr ""
 
 msgid "invalid 'data' argument"
+msgstr ""
+
+msgid "the string \"%s\""
 msgstr ""
 
 msgid "all times contain an NA"
@@ -1893,6 +1897,14 @@ msgstr ""
 
 msgid "'nterms' is missing with no default"
 msgstr ""
+
+#, fuzzy
+msgid "'nterms' must be a positive integer"
+msgstr "'file' karakterlánc vagy összeköttetés kell hogy legyen"
+
+#, fuzzy
+msgid "'max.terms' must be at least 'nterms'"
+msgstr "'file' karakterlánc vagy összeköttetés kell hogy legyen"
 
 msgid "'ppr' applies only to numerical variables"
 msgstr ""
@@ -2151,6 +2163,9 @@ msgstr ""
 msgid "not a valid \"smooth.spline\" object"
 msgstr ""
 
+msgid "'deriv' must be a non-negative integer"
+msgstr ""
+
 msgid "'span' must be between 0 and 1."
 msgstr ""
 
@@ -2194,6 +2209,12 @@ msgid "'spline' requires n >= 1"
 msgstr ""
 
 msgid "spline: first and last y values differ - using y[1L] for both"
+msgstr ""
+
+msgid "method = 'monoH.FC' may give a non-monotone fit; maybe use 'monoH.FCv2' instead"
+msgstr ""
+
+msgid "invalid 'method' inside \"monoH.FC\" - should not happen, please report"
 msgstr ""
 
 msgid "'deriv' must be between 0 and 3"

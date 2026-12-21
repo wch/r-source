@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.7.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-11-27 20:20\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2185,6 +2185,12 @@ msgid "'spline' requires n >= 1"
 msgstr ""
 
 msgid "spline: first and last y values differ - using y[1L] for both"
+msgstr ""
+
+msgid "method = 'monoH.FC' may give a non-monotone fit; maybe use 'monoH.FCv2' instead"
+msgstr ""
+
+msgid "invalid 'method' inside \"monoH.FC\" - should not happen, please report"
 msgstr ""
 
 msgid "'deriv' must be between 0 and 3"

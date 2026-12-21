@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.1.1\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-11-23 14:58+0100\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: R-core <R-core@R-project.org>\n"
@@ -314,7 +314,7 @@ msgid "Save script"
 msgstr "スクリプトを保存する"
 
 #: src/gnuwin32/editor.c:824 src/gnuwin32/pager.c:465
-#: src/library/grDevices/src/devWindows.c:1622
+#: src/library/grDevices/src/devWindows.c:1626
 msgid "Return focus to Console"
 msgstr "コンソールに戻る"
 
@@ -323,13 +323,13 @@ msgid "Print script"
 msgstr "スクリプトを印刷する"
 
 #: src/gnuwin32/editor.c:829 src/gnuwin32/pager.c:460 src/gnuwin32/rui.c:1192
-#: src/library/grDevices/src/devWindows.c:1616
+#: src/library/grDevices/src/devWindows.c:1620
 msgid "Print"
 msgstr "印刷"
 
 #: src/gnuwin32/editor.c:847 src/gnuwin32/pager.c:481 src/gnuwin32/rui.c:1210
 #: src/library/utils/src/windows/dataentry.c:1837
-#: src/library/grDevices/src/devWindows.c:1654
+#: src/library/grDevices/src/devWindows.c:1658
 msgid "File"
 msgstr "ファイル"
 
@@ -350,8 +350,8 @@ msgid "Save as..."
 msgstr "別名で保存..."
 
 #: src/gnuwin32/editor.c:857 src/gnuwin32/pager.c:484 src/gnuwin32/rui.c:1226
-#: src/library/grDevices/src/devWindows.c:1675
-#: src/library/grDevices/src/devWindows.c:1717
+#: src/library/grDevices/src/devWindows.c:1679
+#: src/library/grDevices/src/devWindows.c:1721
 msgid "Print..."
 msgstr "印刷..."
 
@@ -433,7 +433,7 @@ msgstr "コマンドをコンソールにペースト"
 
 #: src/gnuwin32/pager.c:324 src/gnuwin32/rui.c:946
 #: src/library/utils/src/windows/dataentry.c:1750
-#: src/library/grDevices/src/devWindows.c:1714
+#: src/library/grDevices/src/devWindows.c:1718
 msgid "Stay on top"
 msgstr "ウィンドウを常にトップに置く"
 
@@ -795,27 +795,27 @@ msgstr "base メニューが存在しません"
 msgid "failed to allocate menu"
 msgstr "メニューの割り当てに失敗しました"
 
-#: src/gnuwin32/rui.c:1476 src/gnuwin32/rui.c:1600
+#: src/gnuwin32/rui.c:1476 src/gnuwin32/rui.c:1601
 msgid "menu + item is limited to 1000 bytes"
 msgstr "menu + item は半角英数字で 1000 文字までに制限されています"
 
-#: src/gnuwin32/rui.c:1484 src/gnuwin32/rui.c:1567
+#: src/gnuwin32/rui.c:1484 src/gnuwin32/rui.c:1568
 msgid "menu does not exist"
 msgstr "メニューは存在しません"
 
-#: src/gnuwin32/rui.c:1502 src/gnuwin32/rui.c:1525 src/gnuwin32/rui.c:1530
+#: src/gnuwin32/rui.c:1502 src/gnuwin32/rui.c:1526 src/gnuwin32/rui.c:1531
 msgid "failed to allocate char storage"
 msgstr "char storage の割り当てに失敗しました"
 
-#: src/gnuwin32/rui.c:1538
+#: src/gnuwin32/rui.c:1539
 msgid "failed to allocate menuitem"
 msgstr "メニューアイテムの割り当てに失敗しました"
 
-#: src/gnuwin32/rui.c:1590
+#: src/gnuwin32/rui.c:1591
 msgid "menu not found"
 msgstr "メニューが見つかりません"
 
-#: src/gnuwin32/rui.c:1608
+#: src/gnuwin32/rui.c:1609
 msgid "menu or item does not exist"
 msgstr "メニューまたはアイテムが存在しません"
 
@@ -1035,185 +1035,185 @@ msgstr "セルの幅 ..."
 msgid "Data editor"
 msgstr "データエディタ"
 
-#: src/library/grDevices/src/devWindows.c:958
+#: src/library/grDevices/src/devWindows.c:962
 msgid "Portable network graphics file"
 msgstr "ポータブル・ネットワークグラフィックファイル"
 
-#: src/library/grDevices/src/devWindows.c:961
+#: src/library/grDevices/src/devWindows.c:965
 msgid "Windows bitmap file"
 msgstr "Windows ビットマップファイル"
 
-#: src/library/grDevices/src/devWindows.c:964
+#: src/library/grDevices/src/devWindows.c:968
 msgid "TIFF file"
 msgstr "TIFF ファイル"
 
-#: src/library/grDevices/src/devWindows.c:967
+#: src/library/grDevices/src/devWindows.c:971
 msgid "Jpeg file"
 msgstr "Jpeg ファイル"
 
-#: src/library/grDevices/src/devWindows.c:989
+#: src/library/grDevices/src/devWindows.c:993
 msgid "Postscript file"
 msgstr "ポストスクリプトファイル"
 
-#: src/library/grDevices/src/devWindows.c:1001
+#: src/library/grDevices/src/devWindows.c:1005
 msgid "PDF file"
 msgstr "PDF ファイル"
 
-#: src/library/grDevices/src/devWindows.c:1013
+#: src/library/grDevices/src/devWindows.c:1017
 msgid "Enhanced metafiles"
 msgstr "拡張メタファイル"
 
-#: src/library/grDevices/src/devWindows.c:1016
-#: src/library/grDevices/src/devWindows.c:3572
+#: src/library/grDevices/src/devWindows.c:1020
+#: src/library/grDevices/src/devWindows.c:3576
 msgid "file path selected is too long: only 512 bytes are allowed"
 msgstr "選択されたファイルパスが長すぎます: 512 バイトまでです"
 
-#: src/library/grDevices/src/devWindows.c:1227
+#: src/library/grDevices/src/devWindows.c:1231
 msgid "No plot to replace!"
 msgstr "置換すべきプロットがありません!"
 
-#: src/library/grDevices/src/devWindows.c:1277
+#: src/library/grDevices/src/devWindows.c:1281
 msgid "Variable name"
 msgstr "変数名"
 
-#: src/library/grDevices/src/devWindows.c:1286
+#: src/library/grDevices/src/devWindows.c:1290
 msgid "Variable doesn't contain any plots!"
 msgstr "変数が存在しないか、いかなるプロットも含んでいません!"
 
-#: src/library/grDevices/src/devWindows.c:1301
+#: src/library/grDevices/src/devWindows.c:1305
 msgid "Name of variable to save to"
 msgstr "変数名の保存"
 
-#: src/library/grDevices/src/devWindows.c:1610
+#: src/library/grDevices/src/devWindows.c:1614
 msgid "Copy to the clipboard as a metafile"
 msgstr "メタファイルとしてクリップボードにコピー"
 
-#: src/library/grDevices/src/devWindows.c:1628
-#: src/library/grDevices/src/devWindows.c:1639
+#: src/library/grDevices/src/devWindows.c:1632
+#: src/library/grDevices/src/devWindows.c:1643
 msgid "Stop locator"
 msgstr "locator を停止"
 
-#: src/library/grDevices/src/devWindows.c:1638
 #: src/library/grDevices/src/devWindows.c:1642
+#: src/library/grDevices/src/devWindows.c:1646
 msgid "Stop"
 msgstr "停止"
 
-#: src/library/grDevices/src/devWindows.c:1644
+#: src/library/grDevices/src/devWindows.c:1648
 msgid "Continue"
 msgstr "続く"
 
-#: src/library/grDevices/src/devWindows.c:1648
+#: src/library/grDevices/src/devWindows.c:1652
 msgid "Next"
 msgstr "次"
 
-#: src/library/grDevices/src/devWindows.c:1649
+#: src/library/grDevices/src/devWindows.c:1653
 msgid "Next plot"
 msgstr "次のプロット"
 
-#: src/library/grDevices/src/devWindows.c:1655
+#: src/library/grDevices/src/devWindows.c:1659
 msgid "Save as"
 msgstr "別名で保存"
 
-#: src/library/grDevices/src/devWindows.c:1664
-#: src/library/grDevices/src/devWindows.c:1666
 #: src/library/grDevices/src/devWindows.c:1668
+#: src/library/grDevices/src/devWindows.c:1670
+#: src/library/grDevices/src/devWindows.c:1672
 #, c-format
 msgid "%s quality..."
 msgstr "%s の品質..."
 
-#: src/library/grDevices/src/devWindows.c:1670
+#: src/library/grDevices/src/devWindows.c:1674
 msgid "Copy to the clipboard"
 msgstr "クリップボードにコピー"
 
-#: src/library/grDevices/src/devWindows.c:1671
+#: src/library/grDevices/src/devWindows.c:1675
 msgid "as a Bitmap\tCTRL+C"
 msgstr "ビットマップとして\tCTRL+C"
 
-#: src/library/grDevices/src/devWindows.c:1672
+#: src/library/grDevices/src/devWindows.c:1676
 msgid "as a Metafile\tCTRL+W"
 msgstr "メタファイルとして\tCTRL+W"
 
-#: src/library/grDevices/src/devWindows.c:1677
+#: src/library/grDevices/src/devWindows.c:1681
 msgid "close Device"
 msgstr "デバイスを閉じる"
 
-#: src/library/grDevices/src/devWindows.c:1678
+#: src/library/grDevices/src/devWindows.c:1682
 msgid "History"
 msgstr "履歴"
 
-#: src/library/grDevices/src/devWindows.c:1679
+#: src/library/grDevices/src/devWindows.c:1683
 msgid "Recording"
 msgstr "記録"
 
-#: src/library/grDevices/src/devWindows.c:1682
+#: src/library/grDevices/src/devWindows.c:1686
 msgid "Add\tINS"
 msgstr "追加\tINS"
 
-#: src/library/grDevices/src/devWindows.c:1683
+#: src/library/grDevices/src/devWindows.c:1687
 msgid "Replace"
 msgstr "置換"
 
-#: src/library/grDevices/src/devWindows.c:1685
+#: src/library/grDevices/src/devWindows.c:1689
 msgid "Previous\tPgUp"
 msgstr "戻る\tPgUp"
 
-#: src/library/grDevices/src/devWindows.c:1686
+#: src/library/grDevices/src/devWindows.c:1690
 msgid "Next\tPgDown"
 msgstr "進む\tPgDown"
 
-#: src/library/grDevices/src/devWindows.c:1688
+#: src/library/grDevices/src/devWindows.c:1692
 msgid "Save to variable..."
 msgstr "変数へ保存..."
 
-#: src/library/grDevices/src/devWindows.c:1689
+#: src/library/grDevices/src/devWindows.c:1693
 msgid "Get from variable..."
 msgstr "変数から取得..."
 
-#: src/library/grDevices/src/devWindows.c:1691
+#: src/library/grDevices/src/devWindows.c:1695
 msgid "Clear history"
 msgstr "履歴の消去"
 
-#: src/library/grDevices/src/devWindows.c:1692
+#: src/library/grDevices/src/devWindows.c:1696
 msgid "Resize"
 msgstr "サイズ変更"
 
-#: src/library/grDevices/src/devWindows.c:1693
+#: src/library/grDevices/src/devWindows.c:1697
 msgid "R mode"
 msgstr "R モード"
 
-#: src/library/grDevices/src/devWindows.c:1695
+#: src/library/grDevices/src/devWindows.c:1699
 msgid "Fit to window"
 msgstr "ウインドウに合わせる"
 
-#: src/library/grDevices/src/devWindows.c:1697
+#: src/library/grDevices/src/devWindows.c:1701
 msgid "Fixed size"
 msgstr "固定サイズ"
 
-#: src/library/grDevices/src/devWindows.c:1704
+#: src/library/grDevices/src/devWindows.c:1708
 msgid "Copy as metafile"
 msgstr "メタファイルにコピー"
 
-#: src/library/grDevices/src/devWindows.c:1706
+#: src/library/grDevices/src/devWindows.c:1710
 msgid "Copy as bitmap"
 msgstr "ビットマップにコピー"
 
-#: src/library/grDevices/src/devWindows.c:1709
+#: src/library/grDevices/src/devWindows.c:1713
 msgid "Save as metafile..."
 msgstr "メタファイルに保存..."
 
-#: src/library/grDevices/src/devWindows.c:1711
+#: src/library/grDevices/src/devWindows.c:1715
 msgid "Save as postscript..."
 msgstr "ポストスクリプトに保存..."
 
-#: src/library/grDevices/src/devWindows.c:3232
+#: src/library/grDevices/src/devWindows.c:3236
 msgid "Locator is active"
 msgstr "Locator はアクティブです"
 
-#: src/library/grDevices/src/devWindows.c:3899
+#: src/library/grDevices/src/devWindows.c:3903
 msgid "Waiting to confirm page change..."
 msgstr "ページ変更を確認するまで待機中..."
 
-#: src/library/grDevices/src/devWindows.c:3911
+#: src/library/grDevices/src/devWindows.c:3915
 msgid "Click or hit ENTER for next page"
 msgstr "クリックまたは ENTER キーを押すと次のページに移ります"
 

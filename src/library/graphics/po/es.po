@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-04-25 10:48-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-04-22 22:09+0200\n"
 "Last-Translator: Patricia loto <patricia.andrea.loto@gmail.com>\n"
 "Language-Team: Spanish <pabloemilio.verde@uni-duesseldorf.de>\n"
@@ -257,6 +257,10 @@ msgstr "no se pueden mezclar coordenadas de longitud cero con otras"
 msgid "Empty raster"
 msgstr "ráster vacío"
 
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "argumento '%s' no válido"
+
 msgid "invalid arrow head length"
 msgstr "longitud de flecha no válido"
 
@@ -274,10 +278,6 @@ msgstr "especificación a=, b= no válida"
 
 msgid "'a' and 'b' must be finite"
 msgstr "'a' y 'b' deben ser finitos"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "argumento '%s' no válido"
 
 #, c-format
 msgid "invalid number of points in %s"

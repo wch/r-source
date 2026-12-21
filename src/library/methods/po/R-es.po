@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-05-25 12:54\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2023-04-05 09:17+0000\n"
 "Last-Translator: Richard Detomasi <richard.detomasi@gmail.com>\n"
 "Language-Team: none\n"
@@ -98,22 +98,21 @@ msgstr ""
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "debe proporcionar un esqueleto de función para %s, explícitamente o a través de una función existente"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr ""
-"Creación de una función genérica para %s a partir de %s en %s\n"
-"    (a partir de la definición implícita guardada)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "Creación de una nueva función genérica para %s en %s"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr ""
-"no se permite ninguna versión genérica de %s en el paquete %s;\n"
-"   Se asignará un nuevo genérico para %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "Creación de una función genérica para %s a partir del paquete %s en %s"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "La clase %s tiene una definición bloqueada en el paquete %s"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "La clase %s tiene una definición bloqueada en el paquete %s"
 
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
 msgstr "fdef parece ser una función genérica, pero con el nombre genérico %s en lugar de %s"
@@ -135,12 +134,6 @@ msgstr ""
 
 msgid "no existing definition for function %s"
 msgstr "No existe una definición para la función %s"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "Creación de una función genérica a partir de la función %s en %s"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "Creación de una función genérica para %s a partir del paquete %s en %s"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "El método para la función %s y la firma %s está sellado y no se puede volver a definir"
@@ -772,6 +765,9 @@ msgstr "no se encontró la función no genérica %s"
 msgid "%s is not one of the element names"
 msgstr "%s no es uno de los nombres de los elementos"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "no se encontró método o método por defecto para convertir %s a %s"
 
@@ -1173,7 +1169,8 @@ msgstr "el paquete %s no está adjunto y no se encontró un espacio de nombres p
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr ""
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "no se puede encontrar un entorno correspondiente al nombre de paquete \"%s\""
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1309,3 +1306,20 @@ msgid "no definition of class %s in the specified position, %s, definition on : 
 msgid_plural "no definition of class %s in the specified position, %s, definitions on : %s"
 msgstr[0] ""
 msgstr[1] ""
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr ""
+#~ "Creación de una función genérica para %s a partir de %s en %s\n"
+#~ "    (a partir de la definición implícita guardada)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr ""
+#~ "no se permite ninguna versión genérica de %s en el paquete %s;\n"
+#~ "   Se asignará un nuevo genérico para %s"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "Creación de una función genérica a partir de la función %s en %s"

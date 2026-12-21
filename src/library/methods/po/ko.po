@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2018-04-09 12:07-0600\n"
 "Last-Translator: Chel Hee Lee <gnustats@gmail.com>\n"
 "Language-Team: \n"
@@ -52,6 +52,10 @@ msgstr "'%s'을 위한 제네릭 함수정의를 찾을 수 없습니다"
 #, c-format
 msgid "no generic function definition found for '%s' in the supplied environment"
 msgstr "주어진 environment에서 '%s'를 위한 제네릭 함수정의를 찾을 수 없습니다"
+
+#, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "프리미티브 \"%s\"를 위한 제네릭을 얻는데 실패했습니다"
 
 #, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
@@ -121,10 +125,6 @@ msgstr "'%s'는 반드시 단일 문자열이어야 합니다 (클래스 \"%s\"�
 
 msgid "class should be either a character-string name or a class definition"
 msgstr "클래스는 문자열 이름 또는 클래스 정의 중 하나 이어야 합니다"
-
-#, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "프리미티브 \"%s\"를 위한 제네릭을 얻는데 실패했습니다"
 
 #, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

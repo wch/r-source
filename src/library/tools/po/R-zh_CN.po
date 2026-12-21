@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2024-03-19 12:53+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Chinese\n"
@@ -360,12 +360,6 @@ msgstr "使用文档对象'%s'联结可能不对:"
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "请参考'如何写R附加软件'文档中'交叉引用'这一段。"
 
-msgid "Call sequence:"
-msgstr "调用序列:"
-
-msgid "..."
-msgstr "…"
-
 msgid "No dataset created in 'envir'"
 msgstr ""
 
@@ -411,91 +405,6 @@ msgstr "无法写编码文件"
 
 msgid "package 'methods' is used but not declared"
 msgstr "用了'methods'这个程序包却没有被声明"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "'::'或':::'引进没有被声明:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "'::'或':::'引进没有被声明: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "'library'或'require'调用没有被声明:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "'library'或'require'调用没有被声明: %s"
-
-#, fuzzy
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "'library'或'require'调用没有被声明:"
-
-#, fuzzy
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "'library'或'require'调用没有被声明: %s"
-
-#, fuzzy
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "'library'或'require'调用没有被声明:"
-
-#, fuzzy
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "'library'或'require'调用没有被声明: %s"
-
-#, fuzzy
-msgid "'library' or 'require' calls in package code:"
-msgstr "'library'或'require'调用没有被声明:"
-
-#, fuzzy
-msgid "'library' or 'require' call to %s in package code."
-msgstr "'library'或'require'调用没有被声明:"
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr ""
-
-#, fuzzy
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "不需要命名空间从属: %s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr ""
-
-msgid "Package in Depends field not imported from: %s"
-msgstr ""
-
-msgid "Missing or unexported objects:"
-msgstr ""
-
-msgid "Missing or unexported object: %s"
-msgstr ""
-
-msgid "':::' calls which should be '::':"
-msgstr ""
-
-msgid "':::' call which should be '::': %s"
-msgstr ""
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr ""
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr ""
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr ""
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr ""
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr ""
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr ""
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "'data(package=)'调用没有被声明:"
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "'data(package=)'调用没有被声明: %s"
 
 #, fuzzy
 msgid "Package has no 'Version' field"
@@ -841,18 +750,6 @@ msgstr "改动需要特别'style'"
 msgid "The default JSS style may not be modified."
 msgstr "不能对缺省JSS式样进行修改"
 
-msgid "inst/doc"
-msgstr ""
-
-msgid ","
-msgstr ","
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr ""
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr ""
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "--compact-vignettes的值无效，假定用%s"
 
@@ -920,12 +817,6 @@ msgstr ""
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
 msgstr ""
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr ""
-
-msgid "="
-msgstr "="
 
 msgid "No files in this directory"
 msgstr "目录里没有任何文件"
@@ -1069,6 +960,9 @@ msgstr ""
 #, fuzzy
 msgid "cannot create unique directory for build"
 msgstr "无法建立目录'%s'"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "无法建立临时性目录"
@@ -1477,6 +1371,9 @@ msgstr "带空行"
 msgid "cannot source package code:"
 msgstr "无法读取程序包源编码"
 
+msgid "Call sequence:"
+msgstr "调用序列:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1492,6 +1389,13 @@ msgstr ""
 #, fuzzy
 msgid "'text' must be a character vector"
 msgstr "参数'x'必需是字符向量"
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "'%s' 必需是字符串"
 
 msgid "parsing '%s'"
 msgstr "文名分析'%s'"
@@ -1606,10 +1510,6 @@ msgid "unable to re-encode %s line %s"
 msgid_plural "unable to re-encode %s lines %s"
 msgstr[0] "无法重新编码%s行%s"
 
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "%s文件\n"
-
 #, fuzzy
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
@@ -1630,6 +1530,65 @@ msgstr[0] ""
 msgid "Corresponding BibTeX entry:"
 msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] ""
+
+#~ msgid "..."
+#~ msgstr "…"
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "'::'或':::'引进没有被声明:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "'::'或':::'引进没有被声明: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "'library'或'require'调用没有被声明:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "'library'或'require'调用没有被声明: %s"
+
+#, fuzzy
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "'library'或'require'调用没有被声明:"
+
+#, fuzzy
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "'library'或'require'调用没有被声明: %s"
+
+#, fuzzy
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "'library'或'require'调用没有被声明:"
+
+#, fuzzy
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "'library'或'require'调用没有被声明: %s"
+
+#, fuzzy
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "'library'或'require'调用没有被声明:"
+
+#, fuzzy
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "'library'或'require'调用没有被声明:"
+
+#, fuzzy
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "不需要命名空间从属: %s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "'data(package=)'调用没有被声明:"
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "'data(package=)'调用没有被声明: %s"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "="
+#~ msgstr "="
+
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "%s文件\n"
 
 #~ msgid "Unknown encoding with non-ASCII data: converting to ASCII"
 #~ msgstr "没有这样带非ASCII数据的编码: 转换为ASCII"

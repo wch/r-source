@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2026-04-14 15:43+0000\n"
 "Last-Translator: Kylie Ainslie <ainslie.kylie@gmail.com>\n"
 "Language-Team: none\n"
@@ -224,6 +224,9 @@ msgid "'FUN' must be a function or NULL"
 msgstr ""
 
 msgid "cannot handle S4 methods yet"
+msgstr ""
+
+msgid "file '%s' has an inconsistent number of fields"
 msgstr ""
 
 msgid "'package' must be a character vector or NULL"
@@ -724,10 +727,7 @@ msgstr ""
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr ""
 
-msgid "No matching repositories found for"
-msgstr ""
-
-msgid ","
+msgid "no matching repositories found for %s"
 msgstr ""
 
 msgid "--- Please select repositories for use in this session ---"
@@ -1056,18 +1056,6 @@ msgstr ""
 msgid "No %s command found"
 msgstr ""
 
-msgid "gzip"
-msgstr ""
-
-msgid "bzip2"
-msgstr ""
-
-msgid "xz"
-msgstr ""
-
-msgid "zstd"
-msgstr ""
-
 msgid "failed to create directory %s"
 msgstr ""
 
@@ -1087,6 +1075,12 @@ msgid "path contains '..'"
 msgstr ""
 
 msgid "cannot extract through symlink"
+msgstr ""
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"

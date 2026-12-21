@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-07-08 08:22-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: none\n"
@@ -209,6 +209,12 @@ msgstr ""
 "  (pastp=%g, ipn_0:=ipoin[itp=%d]=%d, stp[ipn_0]=%g).\n"
 "Aumente el espacio de trabajo o considere la posibilidad de usar 'simulate.p.value=TRUE'"
 
+#, c-format
+msgid ""
+"Fexact(): matrix is too large, %lld > INT_MAX\n"
+"Rather set 'simulate.p.value=TRUE'\n"
+msgstr ""
+
 msgid "non-numeric argument"
 msgstr "argumento no numérico"
 
@@ -334,6 +340,14 @@ msgstr "las longitudes variables difieren (encontradas para '%s')"
 msgid "invalid result from na.action"
 msgstr "Resultado no válido en na.action"
 
+#, fuzzy, c-format
+msgid "variable %d has fewer elements than rows"
+msgstr "variable %d no tiene niveles"
+
+#, c-format
+msgid "variable %d has codes outside the rows of its contrast matrix"
+msgstr ""
+
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "argumento '%s' no válido"
@@ -421,6 +435,10 @@ msgstr "'.' en la fórmula y sin argumento 'data'"
 msgid "n must be at least two"
 msgstr "n debería ser al menos dos"
 
+#, c-format
+msgid "\"monoH.FC\" version invalid (%d) -- should never happen!"
+msgstr ""
+
 msgid "Argument m must be numeric"
 msgstr "el argumento m debería ser numérico"
 
@@ -439,6 +457,10 @@ msgstr "'m' debe ser una lista"
 #, c-format
 msgid "'%s' absent"
 msgstr "'%s' ausente"
+
+#, fuzzy, c-format
+msgid "'%s' evaluated to length %d, not %d"
+msgstr "gradiente en 'optim' de tamaño %d, no %d"
 
 msgid "singular gradient"
 msgstr "gradiente singular"

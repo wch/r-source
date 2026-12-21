@@ -6,10 +6,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.0.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2011-11-29 09:10+0200\n"
 "Last-Translator: Joe <joedalton2@yahoo.dk>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language-Team: Danish <debian-l10n-danish@lists.debian.org>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -51,6 +51,10 @@ msgstr "ingen generisk funktionsdefinition fundet for '%s'"
 #, fuzzy, c-format
 msgid "no generic function definition found for '%s' in the supplied environment"
 msgstr "Ingen generisk funktionsdefinition fundet for '%s' i det angivne miljø"
+
+#, fuzzy, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "Kunne ikke indhente den generiske for primitive »%s«"
 
 #, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
@@ -121,10 +125,6 @@ msgstr "'%s' skal være en enkel streng (fik et objekt af klasse »%s«)"
 #, fuzzy
 msgid "class should be either a character-string name or a class definition"
 msgstr "Klasse skal enten være et tegn-streng navn eller en klassedefinition"
-
-#, fuzzy, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "Kunne ikke indhente den generiske for primitive »%s«"
 
 #, fuzzy, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

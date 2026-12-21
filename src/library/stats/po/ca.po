@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-07-08 08:22-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-20 03:05+0000\n"
 "Last-Translator: Lluís <lluis.revilla+weblate@gmail.com>\n"
 "Language-Team: none\n"
@@ -240,6 +240,14 @@ msgstr ""
 "  (pastp=%g, ipn0:=ipoin[itp=%d]=%d, stp[ipn0]=%g).\n"
 "Augmenta l'espai de treball o considereu utilitzar «simulate.p.value=TRUE»"
 
+#, fuzzy, c-format
+msgid ""
+"Fexact(): matrix is too large, %lld > INT_MAX\n"
+"Rather set 'simulate.p.value=TRUE'\n"
+msgstr ""
+"FEXACT[f3xact()] error: clau hash %.0g . INTMAX, kyy=%d, it[i (= nco = %d)]= %d.\n"
+"Més aviat defineix 'simulate.p.value=TRUE'\n"
+
 #, fuzzy
 msgid "non-numeric argument"
 msgstr "argument no numèric"
@@ -389,6 +397,14 @@ msgstr "les longituds de les variables difereixen (es troben per a «%s»)"
 msgid "invalid result from na.action"
 msgstr "resultat no vàlid de na.action"
 
+#, fuzzy, c-format
+msgid "variable %d has fewer elements than rows"
+msgstr "la variable %d no té nivells"
+
+#, c-format
+msgid "variable %d has codes outside the rows of its contrast matrix"
+msgstr ""
+
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "argument «%s» no vàlid"
@@ -493,6 +509,10 @@ msgstr "'.' a la fórmula i sense argument 'data'"
 msgid "n must be at least two"
 msgstr "n ha de ser com a mínim dos"
 
+#, c-format
+msgid "\"monoH.FC\" version invalid (%d) -- should never happen!"
+msgstr ""
+
 #, fuzzy
 msgid "Argument m must be numeric"
 msgstr "L'argument m ha de ser numèric"
@@ -516,6 +536,10 @@ msgstr "«m» ha de ser una llista"
 #, fuzzy, c-format
 msgid "'%s' absent"
 msgstr "«%s» absent"
+
+#, fuzzy, c-format
+msgid "'%s' evaluated to length %d, not %d"
+msgstr "gradient en l'òptim avaluat a la longitud %d no %d"
 
 #, fuzzy
 msgid "singular gradient"

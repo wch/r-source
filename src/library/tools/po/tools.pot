@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.7.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -68,90 +68,90 @@ msgstr ""
 msgid "at most one asterisk '*' is supported in each conversion specification"
 msgstr ""
 
-#: gramLatex.c:2874 gramRd.c:3990
+#: gramLatex.c:2879
 #, c-format
 msgid "unable to allocate buffer for long string at line %d"
 msgstr ""
 
-#: gramLatex.c:3193 gramRd.c:4575 gramRd.c:4581
+#: gramLatex.c:3198 gramRd.c:4674 gramRd.c:4680
 #, c-format
 msgid "invalid '%s' value"
 msgstr ""
 
-#: gramRd.c:2586 gramRd.c:2589
+#: gramRd.c:2645 gramRd.c:2648
 #, c-format
 msgid "bad markup (extra space?) at %s:%d:%d"
 msgstr ""
 
-#: gramRd.c:3124
+#: gramRd.c:3195
 #, c-format
 msgid "Macro '%s' previously defined."
 msgstr ""
 
-#: gramRd.c:3134
+#: gramRd.c:3205
 #, c-format
 msgid "At most 4 arguments are allowed for user defined macros."
 msgstr ""
 
-#: gramRd.c:3176
+#: gramRd.c:3247
 #, c-format
 msgid "No macro definition for '%s'."
 msgstr ""
 
-#: gramRd.c:3239
+#: gramRd.c:3310
 #, c-format
 msgid "Not enough arguments passed to user macro '%s'"
 msgstr ""
 
-#: gramRd.c:3385 gramRd.c:3389
+#: gramRd.c:3456 gramRd.c:3460
 #, c-format
 msgid "newline within quoted string at %s:%d"
 msgstr ""
 
-#: gramRd.c:3408
+#: gramRd.c:3479
 #, c-format
 msgid "unable to allocate buffer for long macro at line %d"
 msgstr ""
 
-#: gramRd.c:3438
+#: gramRd.c:3527 gramRd.c:3533
 msgid "macros nested too deeply: infinite recursion?"
 msgstr ""
 
-#: gramRd.c:3847
+#: gramRd.c:3944
 #, c-format
 msgid "Unable to find macro %s"
 msgstr ""
 
-#: gramRd.c:4051
+#: gramRd.c:4147
 #, c-format
 msgid "Unexpected end of input (in %c quoted string opened at %s:%d:%d)"
 msgstr ""
 
-#: gramRd.c:4557
+#: gramRd.c:4656
 msgid "'parse_Rd' is not re-entrant"
 msgstr ""
 
-#: gramRd.c:4588
+#: gramRd.c:4687
 msgid "cannot open the connection"
 msgstr ""
 
-#: gramRd.c:4595
+#: gramRd.c:4694
 msgid "cannot read from this connection"
 msgstr ""
 
-#: gramRd.c:4607
+#: gramRd.c:4706
 msgid "invalid Rd file"
 msgstr ""
 
-#: gramRd.c:4627
+#: gramRd.c:4726
 msgid "'deparseRd' only supports deparsing character elements"
 msgstr ""
 
-#: gramRd.c:4630
+#: gramRd.c:4729
 msgid "bad state"
 msgstr ""
 
-#: gramRd.c:4643
+#: gramRd.c:4742
 #, c-format
 msgid "bad text mode %d in 'deparseRd'"
 msgstr ""

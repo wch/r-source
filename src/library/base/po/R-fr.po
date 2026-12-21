@@ -7,19 +7,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.0.4\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-03 23:24\n"
-"PO-Revision-Date: 2024-03-19 12:53+0000\n"
-"Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
+"PO-Revision-Date: 2026-12-04 14:56+0000\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <R-core@r-project.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.16.4\n"
+"X-Generator: Weblate 2026.7\n"
 
 msgid "'%s' is defunct."
-msgstr "'%s' est obsolète et retiré de R."
+msgstr "'%s' n'existe plus."
 
 msgid "Use '%s' instead."
 msgstr "Utilisez plutôt ‘%s’."
@@ -40,7 +40,7 @@ msgid "See help(\"Deprecated\")"
 msgstr "Voir help(\"Deprecated\")"
 
 msgid "argument to 'La.svd' must be numeric or complex"
-msgstr "l'argument pour 'La.svd' doit être numérique ou complexe"
+msgstr "l'argument de 'La.svd' doit être numérique ou complexe"
 
 msgid "infinite or missing values in 'x'"
 msgstr "valeurs infinies ou manquantes dans 'x'"
@@ -64,20 +64,19 @@ msgid "'kind' must be a character string (RNG to be used)."
 msgstr "'kind' doit être une chaîne de caractères (RNG à utiliser)."
 
 msgid "'%s' is not a valid abbreviation of an RNG"
-msgstr "'%s' n'est pas une abbréviation valide d'un RNG"
+msgstr "'%s' n'est pas une abréviation valide d'un RNG"
 
 msgid "'%s' must be a character string"
 msgstr "'%s' doit être une chaîne de caractères"
 
-#, fuzzy
 msgid "'%s' is not valid for '%s'"
-msgstr "'%s' n'est pas un choix correct"
+msgstr "'%s' n'est pas correct pour '%s'"
 
 msgid "'%s' is not a valid choice"
 msgstr "'%s' n'est pas un choix correct"
 
 msgid "malformed version string"
-msgstr "chaîne de caractères de version incorrecte"
+msgstr "chaîne de version mal formatée"
 
 msgid "target is %s, current is %s"
 msgstr "la cible est %s, l'actuel est %s"
@@ -89,25 +88,25 @@ msgid "'scale' should be numeric or NULL"
 msgstr "'scale' doit être numérique ou NULL"
 
 msgid "'%s' must be logical"
-msgstr "'%s' doit être une valeur logique"
+msgstr "'%s' doit être un booléen"
 
 msgid "dim(X) must have a positive length"
-msgstr "dim(X) doit avoir un longueur positive"
+msgstr "dim(X) doit avoir une longueur positive"
 
 msgid "'X' must have named dimnames"
 msgstr "'X' doit avoir des dimnames nommés"
 
 msgid "not all elements of 'MARGIN' are names of dimensions"
-msgstr "les éléments de 'MARGIN' ne sont pas tous les noms des dimensions"
+msgstr "les éléments de 'MARGIN' ne sont pas tous des noms de dimensions"
 
 msgid "'MARGIN' does not match dim(X)"
 msgstr "'MARGIN' ne correspond pas à dim(X)"
 
 msgid "'dim' cannot be of length 0"
-msgstr "'dim' ne peut être de longueur 1"
+msgstr "'dim' ne doit pas avoir pour longueur 0"
 
 msgid "'dim' specifies too large an array"
-msgstr "'dim' est trop large pour un tableau"
+msgstr "'dim' est trop grand pour un tableau"
 
 msgid "'x' must have named dimnames"
 msgstr "'x' doit avoir des dimensions nommées (dimnames)"
@@ -122,7 +121,7 @@ msgid "'pos=1' is not possible and has been warned about for years"
 msgstr "'pos=1' n'est pas possible et ce, depuis plusieurs années"
 
 msgid "file '%s' not found"
-msgstr "fichier '%s' introuvable"
+msgstr "fichier '%s' non trouvé"
 
 msgid "invalid 'name' argument"
 msgstr "argument 'name' incorrect"
@@ -131,22 +130,22 @@ msgid "package %s is required by %s, which may no longer work correctly"
 msgstr "le package %s est requis par %s, qui ne fonctionne probablement plus correctement"
 
 msgid "package %s is required by %s so will not be detached"
-msgstr "le package '%s est nécessaire pour %s et n'est donc pas détachable"
+msgstr "le package %s est nécessaire pour %s et n'est donc pas détachable"
 
 msgid ""
 "%s failed in %s() for '%s', details:\n"
 "  call: %s\n"
 "  error: %s"
 msgstr ""
-"%s a échoué dans %s() pour '%s', détails :\n"
-"  appel : %s\n"
-"  erreur : %s"
+"%s a échoué dans %s() pour '%s', détails :\n"
+"  appel : %s\n"
+"  erreur : %s"
 
 msgid "%s namespace cannot be unloaded:"
-msgstr "l'espace de noms %s ne peut être déchargé :"
+msgstr "l'espace de noms %s ne peut pas être déchargé :"
 
 msgid "%s converted to character string"
-msgstr "%s convertis en chaînes de caractères"
+msgstr "%s converti en chaîne de caractères"
 
 msgid "replaced regular expression pattern '[' by  '\\\\['"
 msgstr "le motif d'expression régulière '[' est remplacé par '\\\\['"
@@ -164,10 +163,10 @@ msgid "autoloader did not find '%s' in '%s'"
 msgstr "le chargement automatique n'a pas trouvé '%s' dans '%s'"
 
 msgid "can only splice inside a call"
-msgstr "épissure (splice) seulement utilisable dans un appel"
+msgstr "fusion seulement utilisable dans un appel"
 
 msgid "can only splice vectors"
-msgstr "épissure (splice) seulement utilisable pour des vecteurs"
+msgstr "fusion seulement utilisable pour des vecteurs"
 
 msgid "the LINPACK argument has been defunct since R 3.1.0"
 msgstr "l’argument LINPACK n’est plus utilisable depuis R 3.1.0"
@@ -182,7 +181,7 @@ msgid "invalid 'dims'"
 msgstr "'dims' incorrect"
 
 msgid "condition handlers must be specified with a condition class"
-msgstr "le gestionnaire de condition doit être spécifié avec une classe de condition"
+msgstr "les gestionnaires de condition doiventt être spécifiés avec une classe de condition"
 
 msgid "no 'restart' '%s' found"
 msgstr "aucun 'restart' '%s' trouvé"
@@ -191,25 +190,25 @@ msgid "not an interactive session"
 msgstr "ceci n'est pas une session interactive"
 
 msgid "not a valid restart specification"
-msgstr "mauvaise spécification de redémarrage"
+msgstr "spécification incorrecte de redémarrage"
 
 msgid "condition handlers must be functions"
-msgstr "le manipulateur de données (handler) doit être une fonction"
+msgstr "les gestionnaires de condition doivent être des fonctions"
 
 msgid "pushing duplicate `%s` handler on top of the stack"
-msgstr "le manipulateur de données `%s`est poussé au dessus de la pile"
+msgstr "un double du manipulateur de données `%s`est poussé au dessus de la pile"
 
 msgid "argument 'where' of length 0"
 msgstr "argument 'where' de longueur nulle"
 
 msgid "can only write character objects"
-msgstr "seuls des objets de mode caractères peuvent être écrits"
+msgstr "seuls les objets de mode caractères peuvent être écrits"
 
 msgid "'headers' must have names and must not be NA"
-msgstr "'headers' doit être nommé et ne peut pas être NA"
+msgstr "'headers' doivent être nommés et ne peuvent pas être NA"
 
 msgid "'origin' must be one of 'start', 'current' or 'end'"
-msgstr "'origin' doit être un de 'start', 'current' ou 'end'"
+msgstr "'origin' doit être une valeur de 'start', 'current', ou 'end'"
 
 msgid "can only truncate an open connection"
 msgstr "seule une connexion ouverte peut être tronquée"
@@ -218,7 +217,7 @@ msgid "invalid 'endian' argument"
 msgstr "argument 'endian' incorrect"
 
 msgid "can only write vector objects"
-msgstr "seuls des objects vectoriels peuvent être écrits"
+msgstr "seuls les objets vectoriels peuvent être écrits"
 
 msgid "'timeout' must be NULL or a non-negative number"
 msgstr "'timeout' doit être soit NULL, soit un nombre non négatif"
@@ -245,7 +244,7 @@ msgid "invalid 'make.names'"
 msgstr "'make.names' incorrect"
 
 msgid "duplicate 'row.names' are not allowed"
-msgstr "les duplications dans 'row.names' ne sont pas autorisées"
+msgstr "les doublons dans 'row.names' ne sont pas autorisés"
 
 msgid "missing values in 'row.names' are not allowed"
 msgstr "les valeurs manquantes dans 'row.names' ne sont pas autorisées"
@@ -266,19 +265,19 @@ msgid "mismatch of row names in arguments of 'data.frame', item %d"
 msgstr "erreur dans le nom des lignes dans les arguments de 'data.frame', élément %d"
 
 msgid "some row.names duplicated: %s --> row.names NOT used"
-msgstr "quelques 'row.names' sont dupliqués : %s --> row.names nest PAS utilisé"
+msgstr "quelques 'row.names' sont dupliqués : %s --> row.names n'est PAS utilisé"
 
 msgid "duplicate row.names: %s"
-msgstr "'row.names' dupliqués : %s"
+msgstr "'row.names' dupliqués : %s"
 
 msgid "arguments imply differing number of rows: %s"
-msgstr "les arguments impliquent des nombres de lignes différents : %s"
+msgstr "les arguments impliquent des nombres de lignes différents : %s"
 
 msgid "'row.names' should specify one of the variables"
-msgstr "'row.names' doit spécifier l'une des variables"
+msgstr "'row.names' doit spécifier une des variables"
 
 msgid "row names supplied are of the wrong length"
-msgstr "les noms de lignes donnés ne sont pas de la bonne longueur"
+msgstr "les noms de lignes donnés n'ont pas la bonne longueur"
 
 msgid "row names were found from a short variable and have been discarded"
 msgstr "les noms de lignes sont trouvés dans une variable courte et ont été éliminés"
@@ -302,7 +301,7 @@ msgid "number of items to replace is not a multiple of replacement length"
 msgstr "le nombre d'éléments à remplacer n'est pas un multiple de la longueur de remplacement"
 
 msgid "'value' is the wrong length"
-msgstr "'value' n'est pas de la bonne longueur"
+msgstr "'value' n'a pas la bonne longueur"
 
 msgid "unsupported matrix index in replacement"
 msgstr "indiçage de matrice non supporté pour le remplacement"
@@ -311,10 +310,10 @@ msgid "need 0, 1, or 2 subscripts"
 msgstr "il faut 0, 1 ou 2 indices"
 
 msgid "missing values are not allowed in subscripted assignments of data frames"
-msgstr "les valeurs manquantes ne sont pas permises dans les affectations indiçées des tableaux de données"
+msgstr "les valeurs manquantes ne sont pas permises dans les affectations indicées des tableaux de données"
 
 msgid "non-existent rows not allowed"
-msgstr "les lignes inexistantes ne sont pas permises"
+msgstr "les lignes non existantes ne sont pas permises"
 
 msgid "column name \"\" cannot match any column"
 msgstr "le nom de colonne \"\" ne correspond à aucune colonne"
@@ -329,10 +328,10 @@ msgid "only valid calls are x[[j]] <- value or x[[i,j]] <- value"
 msgstr "les seuls appels valides sont x[[j]] <- valeur ou x[[i,j]] <- valeur"
 
 msgid "replacing element in non-existent column: %s"
-msgstr "remplacement d'élément dans une colonne non existante : %s"
+msgstr "remplacement d'élément dans une colonne non existante : %s"
 
 msgid "only a single element should be replaced"
-msgstr "seulement un élement devrait être remplacé"
+msgstr "un élément seul doit être remplacé"
 
 msgid "names do not match previous names"
 msgstr "les noms ne correspondent pas aux noms précédents"
@@ -341,26 +340,25 @@ msgid "numbers of columns of arguments do not match"
 msgstr "les nombres de colonnes des arguments ne correspondent pas"
 
 msgid "invalid list argument: all variables should have the same length"
-msgstr "liste d'arguments incorrecte : toutes les variables doivent avoir la même longueur"
+msgstr "liste d'arguments incorrecte : toutes les variables doivent avoir la même longueur"
 
-#, fuzzy
 msgid "number of columns of result, %d, is not a multiple of vector length %d of arg %d"
-msgstr "le nombre d'éléments à remplacer n'est pas un multiple de la longueur de remplacement"
+msgstr "le nombre de colonnes du résultat, %d, n'est pas un multiple de la longueur du vecteur %d de l 'argument %d"
 
 msgid "<0 rows> (or 0-length row.names)"
-msgstr "<0 lignes> (ou 'row.names' de longueur nulle)"
+msgstr "<0 ligne> (ou 'row.names' de longueur nulle)"
 
 msgid "invalid 'max' / getOption(\"max.print\"):"
-msgstr "'max' / getOption(\"max.print\") incorrect :"
+msgstr "'max' ou getOption(\"max.print\") incorrect :"
 
 msgid "non-numeric-alike variable(s) in data frame:"
-msgstr "variable(s) non numérique ou similaire dans le tableau de données (data frame) :"
+msgstr "variable(s) non numérique ou similaire dans le tableau de données (data frame) :"
 
 msgid "%s only defined for equally-sized data frames"
-msgstr "%s seulement défini pour des tableaux de données de même taille"
+msgstr "%s n'est défini que pour des tableaux de données de même taille"
 
 msgid "list of length %d not meaningful"
-msgstr "une liste de longueur %d n'a aucun sens"
+msgstr "une liste de longueur %d n'a pas de sens"
 
 msgid "only defined on a data frame with all numeric-alike variables"
 msgstr "seulement défini pour des tableaux de données dont toutes les variables sont numériques ou apparentées"
@@ -381,7 +379,7 @@ msgid "binary + is not defined for \"Date\" objects"
 msgstr "l'addition binaire (+) n'est pas définie pour les objets \"Date\""
 
 msgid "can only subtract from \"Date\" objects"
-msgstr "il est seulement possible de soustraire d'objets \"Date\""
+msgstr "il est seulement possible de soustraire aux objets \"Date\""
 
 msgid "unary - is not defined for \"Date\" objects"
 msgstr "l'opération moins unaire (-) n'est pas définie pour les objets \"Date\""
@@ -393,21 +391,19 @@ msgid "unary %s not defined for \"Date\" objects"
 msgstr "l'opération unaire %s n'est pas définie pour les objets \"Date\""
 
 msgid "%s not defined for \"Date\" objects"
-msgstr "%s pas défini pour des objets \"Date\""
+msgstr "%s n'est pas défini pour des objets \"Date\""
 
 msgid "'%s' must be of length 1"
-msgstr "'%s' doit être de longeur 1"
+msgstr "'%s' doit être de longueur 1"
 
 msgid "without 'by', at least one of 'to' and 'from' must be specified"
-msgstr "sans 'by', au moins un 'to' et un 'from' doivent être spécifiés"
+msgstr "sans 'by', au moins un de 'to' et 'from' doit être spécifié"
 
-#, fuzzy
 msgid "without 'by', when one of 'to', 'from' is missing, 'length.out' / 'along.with' must be specified"
-msgstr "exactement deux arguments parmi 'to', 'by' et 'length.out' / 'along.with' doivent être donnés"
+msgstr "sans 'by', si 'to' ou 'from' est absent, alors 'length.out' / 'along.with' doivent être fournis"
 
-#, fuzzy
 msgid "given 'by', exactly two of 'to', 'from' and 'length.out' / 'along.with' must be specified"
-msgstr "exactement deux arguments parmi 'to', 'by' et 'length.out' / 'along.with' doivent être donnés"
+msgstr "avec 'by', il faut fournir exactement deux arguments parmi 'to', 'from' et 'length.out' / 'along.with'"
 
 msgid "invalid 'by' string"
 msgstr "chaîne de caractères 'by' incorrecte"
@@ -431,10 +427,10 @@ msgid "'lag' and 'differences' must be integers >= 1"
 msgstr "'lag' et 'differences' doivent être des entiers >= 1"
 
 msgid "unable to deduce timezone name from"
-msgstr "impossible de déduire timezone de"
+msgstr "impossible de déduire le nom de la timezone"
 
 msgid "wrong class"
-msgstr "mauvaise classe"
+msgstr "classe incorrecte"
 
 msgid "binary '+' is not defined for \"POSIXt\" objects"
 msgstr "l'opérateur binaire '+' n'est pas défini pour les objets \"POSIXt\""
@@ -452,56 +448,55 @@ msgid "unary '%s' not defined for \"POSIXt\" objects"
 msgstr "l'opérateur unaire '%s' n'est pas défini pour les objets \"POSIXt\""
 
 msgid "'%s' not defined for \"POSIXt\" objects"
-msgstr "'%s' non défini pour des objets \"POSIXt\""
+msgstr "'%s' n'est pas défini pour des objets \"POSIXt\""
 
 msgid "'tzone' attributes are inconsistent"
-msgstr "les attributs 'tzone' ne correspondent pas"
+msgstr "les attributs 'tzone' sont incohérents"
 
 msgid "as.character(td, ..) no longer obeys a 'format' argument; use format(td, ..) ?"
-msgstr "as.character(td, ..) n’obéit plus à un argument 'format' ; Utiliser format(td, ..) ?"
+msgstr "as.character(td, ..) n'exploite plus l'argument 'format' ; utiliser format(td, ..) ?"
 
 msgid "'digits' must be numeric, integer valued"
 msgstr "'digits' doit être une valeur numérique entière"
 
 msgid "'tim' is not character or numeric"
-msgstr "tim' n'est pas une chaîne de caractères ou une valeur numérique"
+msgstr "'tim' n'est pas une chaîne de caractères ni une valeur numérique"
 
 msgid "need explicit units for numeric conversion"
 msgstr "unités explicites requises pour la conversion en valeur numérique"
 
 msgid "invalid units specified"
-msgstr "unités incorrectes"
+msgstr "unités fournies incorrectes"
 
 msgid "unary '%s' not defined for \"difftime\" objects"
-msgstr "l'opérateur unaire '%s' n'est pas défini pour des objets \"difftime\""
+msgstr "l'opérateur unaire '%s' n'est pas défini pour les objets \"difftime\""
 
 msgid "'%s' not defined for \"difftime\" objects"
-msgstr "'%s' non defini pour des objets \"difftime\""
+msgstr "'%s' non défini pour les objets \"difftime\""
 
 msgid "both arguments of * cannot be \"difftime\" objects"
-msgstr "les deux arguments de * ne peuvent simultanément être des objets \"difftime\""
+msgstr "les deux arguments de * ne peuvent pas simultanément être des objets \"difftime\""
 
 msgid "second argument of / cannot be a \"difftime\" object"
 msgstr "le second argument de / ne peut être un objet \"difftime\""
 
-#, fuzzy
 msgid "exactly three of 'to', 'from', 'by' and 'length.out' / 'along.with' must be specified"
-msgstr "exactement deux arguments parmi 'to', 'by' et 'length.out' / 'along.with' doivent être donnés"
+msgstr "fournir exactement trois arguments parmi 'to', 'from', 'by' et 'length.out' / 'along.with'"
 
 msgid "'%s' must be a \"%s\" object"
 msgstr "'%s' doit être un objet \"%s\""
 
 msgid "component subscript must be a character string"
-msgstr "l’indiçage de composant doit être une chaîne de caractères"
+msgstr "l’indice du composant doit être une chaîne de caractères"
 
 msgid "no Olson database found"
-msgstr "aucune base de donnée Olson trouvée"
+msgstr "base de données Olson non trouvée"
 
 msgid "No element named \"%s\" found in x, did you mean x[, \"%1$s\"] instead?"
-msgstr "Aucun élément nommé \"%s\" n'a été trouvé dans x, pensiez-vous plutôt à x[, \"%1$s\"] à la place ?"
+msgstr "Aucun élément nommé \"%s\" n'a été trouvé dans x, pensiez-vous plutôt à x[, \"%1$s\"] à la place ?"
 
 msgid "'file' must be a character string or connection"
-msgstr "'file' doit être une chîne de caractères ou une connection"
+msgstr "'file' doit être une chaîne de caractères ou une connexion"
 
 msgid ""
 "Invalid DCF format.\n"
@@ -526,13 +521,13 @@ msgstr ""
 "%s"
 
 msgid "failed to load the methods package for debugging by signature"
-msgstr "incapable de charge le package methods pour le déboggage par signature"
+msgstr "impossible de charger le package 'methods' pour le débogage par signature"
 
 msgid "failed to load methods package for undebugging by signature"
-msgstr "incapable de charge le package methods pour arrêter le déboggage par signature"
+msgstr "impossible de charger le package 'methods' pour arrêter le débogage par signature"
 
 msgid "failed to load methods package for handling signature"
-msgstr "incapable de charge le package methods pour manipuler la signature"
+msgstr "impossible de charger le package 'methods' pour traiter la signature"
 
 msgid "'x' must be a square matrix"
 msgstr "'x' doit être une matrice carrée"
@@ -550,7 +545,7 @@ msgid "only matrix diagonals can be replaced"
 msgstr "seules les diagonales des matrices peuvent être remplacées"
 
 msgid "replacement diagonal has wrong length"
-msgstr "la diagonale a une mauvaise longueur pour le remplacement"
+msgstr "la diagonale a une longueur incorrecte pour le remplacement"
 
 msgid "MARGIN = %s is invalid for dim = %s"
 msgstr "MARGIN = %s est incorrect pour dim = %s"
@@ -568,7 +563,7 @@ msgid "must specify DLL via a %s object. See getLoadedDLLs()"
 msgstr "la DLL doit être spécifiée via un objet %s. Voyez getLoadedDLLs()"
 
 msgid "function is not in a namespace, so cannot locate associated DLL"
-msgstr "la fonction n'est pas dans l'espace de noms, impossible de localiser la DLL associée"
+msgstr "la fonction n'est pas dans un espace de noms, impossible donc de localiser la DLL associée"
 
 msgid "looking for DLL for native routine call, but no DLLs in namespace of call"
 msgstr "recherche d'une DLL pour un appel natif de sous-programme, mais aucune DLL n'est trouvée dans l'espace de noms de l'appel"
@@ -583,10 +578,10 @@ msgid "invalid nrow(x)"
 msgstr "nrow(x) incorrect"
 
 msgid "invalid 'labels'; length %d should be 1 or %d"
-msgstr "'labels' incorrect ; la longueur %d doit être 1 ou %d"
+msgstr "'labels' incorrect ; la longueur %d doit être 1 ou %d"
 
 msgid "number of levels differs"
-msgstr "le nombre de niveaux diffère"
+msgstr "le nombre de niveaux est différent"
 
 msgid "%s not meaningful for factors"
 msgstr "%s n'est pas pertinent pour des variables facteurs"
@@ -606,9 +601,8 @@ msgstr "'%s' n'est pas défini pour des facteurs ordonnés"
 msgid "'%s' is only meaningful for ordered factors if all arguments have the same level sets"
 msgstr "'%s' n'a de sens pour des facteurs ordonnés que si tous les arguments ont les mêmes niveaux"
 
-#, fuzzy
 msgid "directories are ignored"
-msgstr "les vecteurs longs ne sont pas supportés"
+msgstr "les répertoires sont ignorés"
 
 msgid "no files to copy to"
 msgstr "aucun fichier vers où copier"
@@ -620,7 +614,7 @@ msgid "more 'from' files than 'to' files"
 msgstr "plus de fichiers 'from' que de fichiers 'to'"
 
 msgid "'recursive' will be ignored as 'to' is not a single existing directory"
-msgstr "'recursive' sera ignoré puisque 'to' n'est pas un unique répertoire existant"
+msgstr "'recursive' sera ignoré puisque 'to' n'est pas un répertoire unique existant"
 
 msgid "cannot overwrite a non-directory with a directory"
 msgstr "impossible de remplacer un fichier par un répertoire"
@@ -629,7 +623,7 @@ msgid "directories are omitted unless 'recursive = TRUE'"
 msgstr "les répertoires sont omis sauf si 'recursive = TRUE'"
 
 msgid "file can not be copied both 'from' and 'to'"
-msgstr "un fichier à copier ne peut à la fois être 'from' et 'to'"
+msgstr "un fichier à copier ne peut pas être à la fois 'from' et 'to'"
 
 msgid "no files to link from"
 msgstr "aucun fichier vers où pointer un lien"
@@ -638,7 +632,7 @@ msgid "no files/directory to link to"
 msgstr "aucun fichier / répertoire vers où pointer un lien"
 
 msgid "no files to link to"
-msgstr "aucuns fichiers vers où pointer"
+msgstr "aucun fichier vers où pointer"
 
 msgid "no file found"
 msgstr "fichier introuvable"
@@ -665,10 +659,10 @@ msgid "class of 'x' was discarded"
 msgstr "la classe de 'x' est éliminée"
 
 msgid "'flag' should contain only characters from [0+- #'I]"
-msgstr "'flag' ne peut contenir que des [0+- #’I]"
+msgstr "'flag' ne peut contenir que des caractères de [0+- #’I]"
 
 msgid "'mode' must be \"double\" (\"real\"), \"integer\" or \"character\""
-msgstr "'mode' doit être un de \"double\" (\"real\"), \"integer\" ou \"character\""
+msgstr "'mode' doit être un \"double\" (\"real\"), \"integer\" ou \"character\""
 
 msgid "coercing argument to \"character\" for format=\"s\""
 msgstr "conversion automatique de l'argument en \"character\" pour format=\"s\""
@@ -680,7 +674,7 @@ msgid "'digits' reduced to %d"
 msgstr "'digits' réduit à %d"
 
 msgid "corrupt data frame: columns will be truncated or padded with NAs"
-msgstr "tableau de données corrompu : les colonnes seront tronquées ou complétées avec des NAs"
+msgstr "tableau de données corrompu : les colonnes seront tronquées ou complétées avec des NAs"
 
 msgid "'zero.print' has length > 1"
 msgstr "'zero.print' a une longueur > 1"
@@ -689,10 +683,10 @@ msgid "'zero.print' must be character, logical or NULL"
 msgstr "'zero.print' doit être une chaîne de caractères, une valeur logique ou NULL"
 
 msgid "'zero.print' is truncated to fit into formatted zeros; consider 'replace=TRUE'"
-msgstr "'zero.print' est tronqué pour rentré dans le formatage de zéros ; considérez 'replace=TRUE'"
+msgstr "'zero.print' est tronqué pour cadrer avec le formatage des zéros ; considérez 'replace=TRUE'"
 
 msgid "'big.mark' and 'decimal.mark' are both '%s', which could be confusing"
-msgstr "'big.mark' et 'decimal.mark' sont tous deux '%s', cela peut porter à confusion"
+msgstr "'big.mark' et 'decimal.mark' sont tous deux '%s', ce qui peut porter à confusion"
 
 msgid "'input.d.mark' has no characters"
 msgstr "‘input.d.mark’ ne contient aucun caractère"
@@ -700,9 +694,8 @@ msgstr "‘input.d.mark’ ne contient aucun caractère"
 msgid "'subset' must be logical"
 msgstr "'subset' doit être une valeur logique"
 
-#, fuzzy
 msgid "No functions specified"
-msgstr "Aucunes variables 'factor's spécifiées"
+msgstr "Aucune fonction spécifiée"
 
 msgid "value for %s not found"
 msgstr "valeur pour %s introuvable"
@@ -714,13 +707,13 @@ msgid "argument '%s' will be ignored"
 msgstr "l'argument '%s' sera ignoré"
 
 msgid "match distance components must be non-negative"
-msgstr "les composantes 'match distance' ne peuvent être négatives"
+msgstr "les composants correspondants ne peuvent pas être à des distances négatives"
 
 msgid "unknown match distance components ignored"
-msgstr "composantes de distance sans correspondance ignorées"
+msgstr "les composants inconnus à distance correspondante sont ignorés"
 
 msgid "unknown cost components ignored"
-msgstr "composantes de coût inconnues et donc ignorées"
+msgstr "les composantes de coût inconnues sont ignorées"
 
 msgid "cost components must be non-negative"
 msgstr "les composantes de coût ne peuvent pas être négatives"
@@ -729,7 +722,7 @@ msgid "%s and %s must have the same length"
 msgstr "%s et %s doivent avoir la même longueur"
 
 msgid "need non-overlapping matches for %s"
-msgstr "des correspondances non chevauchantes sont requises pour %s"
+msgstr "des correspondances sans chevauchement sont requises pour %s"
 
 msgid "missing replacement values are not allowed"
 msgstr "les valeurs de remplacement manquantes ne sont pas autorisées"
@@ -738,7 +731,7 @@ msgid "must have replacement values for matches"
 msgstr "des valeurs de remplacement doivent être fournies pour les correspondances"
 
 msgid "value does not provide any replacement values"
-msgstr "la valeur ne propose aucunes valeurs de remplacement"
+msgstr "la valeur ne propose pas de valeurs de remplacement"
 
 msgid "must have replacements for non-matches"
 msgstr "des remplacements doivent être fournis pour les non-correspondances"
@@ -747,7 +740,7 @@ msgid "must have replacements for matches"
 msgstr "des remplacements doivent être fournis pour les correspondances"
 
 msgid "No factors specified"
-msgstr "Aucunes variables 'factor's spécifiées"
+msgstr "Aucun 'factor' n'est spécifié"
 
 msgid "invalid '%s': type \"%s\""
 msgstr "'%s' incorrect : type \"%s\""
@@ -765,10 +758,10 @@ msgid "using 1-norm approximation for approximate 2-norm"
 msgstr "Utilisation de l’approximation de la norme 1 pour l’approximation de la norme 2"
 
 msgid "norm=\"%s\" not available here; using norm=\"1\""
-msgstr "norm=\"%s\" non disponible ici ; en utilisant norm=\"1\""
+msgstr "norm=\"%s\" non disponible ici ; norm=\"1\" est utilisé"
 
 msgid "unknown conflict policy: %s"
-msgstr "règle de gestion de conflit inconnue : %s"
+msgstr "règle de gestion de conflit inconnue : %s"
 
 msgid "only one of 'include.only' and 'exclude' can be used"
 msgstr "un seul parmi 'include.only' et 'exclude' peut être utilisé"
@@ -777,13 +770,13 @@ msgid "package %s has not been installed properly"
 msgstr "le package '%s' n'a pas été installé correctement"
 
 msgid "package %s was built before R 3.0.0: please re-install it"
-msgstr "le package %s a été compilé avant R 3.0.0 : veuillez le réinstaller, s'il-vous-plait"
+msgstr "le package %s a été compilé avant R 3.0.0 : veuillez le réinstaller, s'il-vous-plait"
 
 msgid "This is R %s, package %s needs %s %s"
 msgstr "Ceci est R %s, le package %s nécessite %s %s"
 
 msgid "package %s was built under R version %s"
-msgstr "le package %s a été compilé avec la version R %s"
+msgstr "le package %s a été compilé avant R %s"
 
 msgid "package %s was built for %s"
 msgstr "le package %s a été compilé pour %s"
@@ -795,20 +788,20 @@ msgid ""
 "Conflicts attaching package %s:\n"
 "%s"
 msgstr ""
-"Conflits après attachement du package : %s\n"
+"Conflits après attachement du package : %s\n"
 "%s"
 
 msgid "Attaching package: %s"
-msgstr "Attachement du package : %s"
+msgstr "Attachement du package : %s"
 
 msgid "'verbose' and 'quietly' are both true; being verbose then .."
-msgstr "'verbose' et 'quietly' sont tous les deux vrais ; nous serons \"verbeux\" alors ..."
+msgstr "'verbose' et 'quietly' sont tous les deux vrais ; nous serons \"verbeux\" alors ..."
 
 msgid "invalid package name"
 msgstr "nom de package incorrect"
 
 msgid "there is no package called %s"
-msgstr "aucun package nommé %s n'est trouvé"
+msgstr "il n'y a pas de package nommé %s"
 
 msgid "no library trees found in 'lib.loc'"
 msgstr "aucune arborescence de bibliothèque n'est trouvée dans 'lib.loc'"
@@ -823,14 +816,14 @@ msgid ""
 "Package %s version %s cannot be unloaded:\n"
 " %s"
 msgstr ""
-"Le package %s version %s ne peut pas être chargé :\n"
+"Le package %s version %s ne peut pas être déchargé :\n"
 "%s"
 
 msgid ""
 "package or namespace load failed for %s%s:\n"
 " %s"
 msgstr ""
-"le chargement du package ou de l'espace de noms a échoué pour %s%s :\n"
+"le chargement du package ou de l'espace de noms a échoué pour %s%s :\n"
 "%s"
 
 msgid "package %s already present in search()"
@@ -840,7 +833,7 @@ msgid "'DESCRIPTION' has an 'Encoding' field and re-encoding is not possible"
 msgstr "'DESCRIPTION' a un champ 'Encoding' et le réencodage n'est pas possible"
 
 msgid "%sPackages in library %s:"
-msgstr "%sPackages dans la bibliothèque %s :"
+msgstr "%sPackages dans la bibliothèque %s :"
 
 msgid "no packages found"
 msgstr "aucun package trouvé"
@@ -849,13 +842,13 @@ msgid "R packages available"
 msgstr "Packages R disponibles"
 
 msgid "DLL %s not found: maybe not installed for this architecture?"
-msgstr "La DLL %s est introuvable : elle n'est peut-être pas installée pour cette architecture ?"
+msgstr "La DLL %s est introuvable : elle n'est peut-être pas installée pour cette architecture ?"
 
 msgid "shared object %s not found"
 msgstr "objet partagé %s introuvable"
 
 msgid "DLL %s already loaded"
-msgstr "La librairie partagée %s est déjà chargée"
+msgstr "La DLL %s est déjà chargée"
 
 msgid "shared object '%s' already loaded"
 msgstr "l'objet partagé '%s' est déjà chargé"
@@ -864,13 +857,13 @@ msgid "now dyn.load(\"%s\") ..."
 msgstr "dyn.load(\"%s\") en cours ..."
 
 msgid "no DLL was specified"
-msgstr "aucune librarie partagée (DLL) n'est spécifiée"
+msgstr "aucune DLL spécifiée"
 
 msgid "no shared object was specified"
 msgstr "aucun objet partagé n'est spécifié"
 
 msgid "DLL %s was not loaded"
-msgstr "La librairie partagée (DLL) %s n'est pas chargée"
+msgstr "La DLL %s n'est pas chargée"
 
 msgid "shared object %s was not loaded"
 msgstr "l'objet partagé %s n'est pas chargé"
@@ -885,26 +878,26 @@ msgid "now dyn.unload(\"%s\") ..."
 msgstr "dyn.unload(\"%s\") en cours ..."
 
 msgid "Loading required package: %s"
-msgstr "Le chargement a nécessité le package : %s"
+msgstr "Chargement du package nécessaire : %s"
 
 msgid "none of the packages are loaded"
-msgstr "aucun des packages n'est chargé"
+msgstr "aucun des packages n'a été chargé"
 
 msgid ""
 "package %s found more than once, using the first from\n"
 "  %s"
 msgstr ""
-"le package %s est trouvé en plusieurs exemplaires, utilisation de celui trouvé dans\n"
+"le package %s est trouvé plusieurs fois, utilisation du premier dans\n"
 "  %s"
 
 msgid "Further information is available in the following vignettes in directory %s:"
-msgstr "Plus d'information disponible dans les vignettes suivantes dans le répertoire %s :"
+msgstr "Informations supplémentaires dans les vignettes suivantes du répertoire %s :"
 
 msgid "Description:"
-msgstr "Description :"
+msgstr "Description :"
 
 msgid "Index:"
-msgstr "Index :"
+msgstr "Index :"
 
 msgid "Information on package %s"
 msgstr "Information sur le package %s"
@@ -913,22 +906,25 @@ msgid "Documentation for package %s"
 msgstr "Documentation pour le package %s"
 
 msgid "package %s required by %s could not be found"
-msgstr "le package %s nécessaire pour %s, mais est introuvable"
+msgstr "le package %s nécessaire pour %s n'a pas pu être trouvé"
 
 msgid "version %s of %s masked by %s in %s"
 msgstr "la version %s de %s est masquée par %s dans %s"
 
 msgid "package %s could not be loaded"
-msgstr "le package %s ne peut être chargé"
+msgstr "le package %s n'a pas pu être chargé"
 
 msgid "empty (zero-byte) input file"
-msgstr "fichier d'entrée vide (0 octets)"
+msgstr "fichier d'entrée vide (0 octet)"
 
 msgid "input has been corrupted, with LF replaced by CR"
 msgstr "l'entrée est corrompue, avec LF remplacé par CR"
 
+msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
+msgstr ""
+
 msgid "bad 'file' argument"
-msgstr "mauvais argument 'file'"
+msgstr "argument 'file' incorrect"
 
 msgid "'file' must be specified"
 msgstr "'file' doit être spécifié"
@@ -940,44 +936,43 @@ msgid "'%s' must be a non-empty character string"
 msgstr "'%s' doit être une chaîne de caractères non vide"
 
 msgid "'compress' must be logical or character"
-msgstr "'compress' ou une valeur logique ou une chaîne de caractères"
+msgstr "'compress' doit être une valeur logique ou une chaîne de caractères"
 
 msgid "'compress = \"%s\"' is invalid"
 msgstr "'compress = \"%s\"' est incorrect"
 
 msgid "bad file argument"
-msgstr "mauvais argument 'file'"
+msgstr "l'argument fichier est incorrect"
 
 msgid "can only save to a binary connection"
 msgstr "la sauvegarde n'est possible que vers une connexion binaire"
 
 msgid "image could not be renamed and is left in %s"
-msgstr "l'image d'environnement ne peut être renommée et est laissée dans %s"
+msgstr "l'image ne peut pas être renommée et reste dans %s"
 
 msgid "[Previously saved workspace restored]"
-msgstr "[Sauvegarde de la session précédente restaurée]"
+msgstr "[Sauvegarde précédente de l'espace de travail restaurée]"
 
 msgid "Attempting to load the environment %s"
 msgstr "Tentative de chargement de l'environnement %s"
 
 msgid "Specified environment not found: using '.GlobalEnv' instead"
-msgstr "L'environnement spécifié est introuvable : utilisation de '.GlobalEnv' à la place"
+msgstr "L'environnement spécifié est introuvable : utilisation de '.GlobalEnv' à la place"
 
 msgid "invalid 'category' argument"
 msgstr "argument 'category' incorrect"
 
 msgid "must specify names of formal arguments for 'vectorize'"
-msgstr "les noms d'arguments formels doivent être spécifiés pour 'vectorize'"
+msgstr "le nom des arguments formels doit être spécifié pour 'vectorize'"
 
-#, fuzzy
 msgid "%s may not have argument(s) %s"
-msgstr "ne peut avoir d’argument(s) nommé(s)"
+msgstr "%s ne peut pas avoir d’argument(s) %s"
 
 msgid "'arg' must be NULL or a character vector"
-msgstr "'arg' doit être NULL ou une chaîne de caractères"
+msgstr "'arg' doit valoir NULL ou un vecteur de caractères"
 
 msgid "'several.ok' must be logical or a string starting with \"all\""
-msgstr ""
+msgstr "'several.ok' doit être une valeur logique ou une chaîne commençant par \"all\""
 
 msgid "'arg' must be of length >= 1"
 msgstr "'arg'' doit être de longueur >= 1"
@@ -989,25 +984,25 @@ msgid "'input' must have length 1"
 msgstr "'input' doit être de longueur 1"
 
 msgid "'input' and 'target' must be character vectors"
-msgstr "'input' et 'target' doivent être des vecteurs caractères"
+msgstr "'input' et 'target' doivent être des vecteurs de caractères"
 
 msgid "cannot mtfrm"
 msgstr "impossible d’appliquer mtfrm"
 
 msgid "'%s' is not a function, character or symbol"
-msgstr "'%s' n'est pas une fonction, une chaîne de caractères ou un symbole"
+msgstr "'%s' n'est pas une fonction, un caractère ou un symbole"
 
 msgid "found non-function '%s'"
-msgstr "'%s' est trouvé, mais n'est pas une fonction"
+msgstr "'%s' est trouvé mais ce n'est pas une fonction"
 
 msgid "attempt to set 'rownames' on an object with no dimensions"
-msgstr "tentative de modification de 'rownames' sur un objet sans dimensions"
+msgstr "tentative pour initialiser 'rownames' avec un objet sans dimension"
 
 msgid "attempt to set 'colnames' on an object with less than two dimensions"
-msgstr "tentative de modification de 'colnames' sur un objet ayant moins de deux dimensions"
+msgstr "tentative pour initialiser 'colnames' avec un objet ayant moins de deux dimensions"
 
 msgid "argument is not numeric or logical: returning NA"
-msgstr "l'argument n'est ni numérique, ni logique : renvoi de NA"
+msgstr "l'argument n'est ni numérique, ni logique : renvoie NA"
 
 msgid "'trim' must be numeric of length one"
 msgstr "'trim' doit être une valeur numérique de longueur un"
@@ -1016,7 +1011,7 @@ msgid "trimmed means are not defined for complex data"
 msgstr "les moyennes tronquées ne sont pas définies pour des données complexes"
 
 msgid "'by' must match numbers of columns"
-msgstr "'by' doit correspondre au nombre de colonnes"
+msgstr "'by' doit correspondre aux nombres de colonnes"
 
 msgid "'by' must match number of columns"
 msgstr "'by' doit correspondre au nombre de colonnes"
@@ -1031,7 +1026,7 @@ msgid "'by.x' and 'by.y' specify different numbers of columns"
 msgstr "'by.x' et 'by.y' spécifient des nombres différents de colonnes"
 
 msgid "'incomparables' is supported only for merging on a single column"
-msgstr "'incomparables' est seulement utilisable pour la fusion à partir d’une colonne unique"
+msgstr "'incomparables' est seulement utilisable pour la fusion en une colonne unique"
 
 msgid "additional arguments ignored in message()"
 msgstr "arguments supplémentaires ignorés dans message()"
@@ -1040,13 +1035,13 @@ msgid "tracing functions requires the 'methods' package, but unable to load the 
 msgstr "les fonctions de traçage nécessite le package 'methods', mais impossible de charger l'espace de noms de 'methods'"
 
 msgid "invalid to change the storage mode of a factor"
-msgstr "le mode de stockage d'un objet \"factor\" ne peut être modifié"
+msgstr "le mode de stockage d'un objet \"factor\" ne peut pas être modifié"
 
 msgid ""
 "namespace %s is not available and has been replaced\n"
 "by .GlobalEnv when processing object %s"
 msgstr ""
-"l'espace de nom %s n'est pas disponible et a été remplacé\n"
+"l'espace de noms %s n'est pas disponible et a été remplacé\n"
 "par .GlobalEnv lors du traitement de l'objet %s"
 
 msgid "namespace is already attached"
@@ -1057,7 +1052,7 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
-"introuvable dans l’espace de noms %s : \n"
+"introuvable dans l’espace de noms %s : \n"
 "\n"
 "%s"
 
@@ -1065,14 +1060,13 @@ msgid "%s not found"
 msgstr "%s introuvable"
 
 msgid "'versionCheck' must be NULL or a list with components 'op' and 'version'"
-msgstr ""
+msgstr "'versionCheck' doit valoir NULL ou être une liste avec les composants 'op' et 'version'"
 
 msgid "namespace %s %s is already loaded, but %s %s is required"
-msgstr "le package %s %s est déjà chargé, mais %s %s est requis"
+msgstr "l'espace de noms %s %s est déjà chargé, mais %s %s est requis"
 
-#, fuzzy
 msgid "namespace '%s' is already loaded so argument '%s' will be ignored."
-msgstr "le package %s %s est déjà chargé, mais %s %s est requis"
+msgstr "l'espace de noms '%s' est déjà chargé, l'argument '%s' est donc ignoré."
 
 msgid "- loading"
 msgstr "- chargement en cours"
@@ -1084,19 +1078,19 @@ msgid "failed to assign RegisteredNativeSymbol for %s to %s since %s is already 
 msgstr "impossible d'assigner RegisteredNativeSymbol pour %s à %s parce que %s est déjà défini dans l'espace de noms %s"
 
 msgid "failed to assign NativeSymbolInfo for %s to %s since %s is already defined in the %s namespace"
-msgstr "impossible d'attribuer NativeSymbolInfo pour %s à %s depuis %s est déjà défini dans l'espace de nom %s"
+msgstr "impossible d'assigner NativeSymbolInfo pour %s à %s car %s est déjà défini dans l'espace de noms %s"
 
 msgid "failed to assign NativeSymbolInfo for %s since %s is already defined in the %s namespace"
-msgstr "impossible d'attribuer NativeSymbolInfo pour %s depuis %s est déjà défini dans l'espace de nom %s"
+msgstr "impossible d'assigner NativeSymbolInfo pour %s car %s est déjà défini dans l'espace de noms %s"
 
 msgid "package %s does not have a namespace"
 msgstr "le package %s n'a pas d'espace de noms"
 
 msgid "package %s was installed before R 4.0.0: please re-install it"
-msgstr "le package %s a été installé avant R 4.0.0 : veuillez le réinstaller, s'il-vous-plait"
+msgstr "le package %s a été installé avant R 4.0.0 : veuillez le réinstaller"
 
 msgid "namespace %s %s is being loaded, but %s %s is required"
-msgstr "l'espace de noms %s %s est en train de charger, mais %s %s est requis"
+msgstr "l'espace de noms %s %s est en train de se charger, mais %s %s est requis"
 
 msgid "package %s has no 'package.rds' in Meta/"
 msgstr "le package %s n'a aucun 'package.rds' dans Meta/"
@@ -1107,18 +1101,20 @@ msgstr "le package %s a une licence que vous devez accepter dans une session int
 msgid "package %s has a license that you need to accept after viewing"
 msgstr "le package %s a une licence que vous devez accepter après l'avoir lue"
 
-#, fuzzy
 msgid ""
 "package %s has a license that you need to accept:\n"
 "  according to the DESCRIPTION file it is\n"
 "  %s"
-msgstr "le package %s a une licence que vous devez accepter après l'avoir lue"
+msgstr ""
+"le package %s a une licence que vous devez accepter :\n"
+"  d'après le fichier DESCRIPTION il s'agit de\n"
+"  %s"
 
 msgid "license for package %s not accepted"
 msgstr "la licence du package %s n'est pas acceptée"
 
 msgid "package %s was installed by an R version with different internals; it needs to be reinstalled for use with this R version"
-msgstr "le package %s a été installé par une version de R avec des fonctions internes différentes ; Il doit être réinstallé pour être utilisable avec cette version de R"
+msgstr "le package %s a été installé par une version de R avec des fonctions internes différentes ; Il doit être réinstallé pour être utilisable avec cette version de R"
 
 msgid "-- processing imports for"
 msgstr "-- traitement des imports pour"
@@ -1130,7 +1126,7 @@ msgid "-- loading code for"
 msgstr "-- chargement du code pour"
 
 msgid "unable to load R code in package %s"
-msgstr "impossible de charger le code R depuis le package %s"
+msgstr "impossible de charger le code R du package %s"
 
 msgid "-- loading sysdata for"
 msgstr "-- chargement de sysdata pour"
@@ -1154,7 +1150,7 @@ msgid "S4 exports specified in 'NAMESPACE' but not defined in package %s"
 msgstr "Exportations S4 spécifiées dans le fichier 'NAMESPACE' mais non définies dans le package %s"
 
 msgid "-- processing S4 stuff for"
-msgstr "-- traitement de S4 pour"
+msgstr "-- traitement des éléments S4 pour"
 
 msgid "--- caching metadata"
 msgstr "-- mise en cache des métadonnées"
@@ -1166,19 +1162,19 @@ msgid "--- processing classes"
 msgstr "--- traitement des classes"
 
 msgid "'exportClassPattern' specified in 'NAMESPACE' but no matching classes in package %s"
-msgstr "'exportClassPattern' spécifié dans le fichier 'NAMESPACE', mais aucune classe ne correspond dans le package %s"
+msgstr "'exportClassPattern' spécifié dans le fichier 'NAMESPACE' mais aucune classe ne correspond dans le package %s"
 
 msgid "in package %s classes %s were specified for export but not defined"
-msgstr "dans le package %s, les classes %s sont spécifiées pour l'exportation, mais ne sont pas définies"
+msgstr "dans le package %s, les classes %s sont spécifiées pour l'exportation mais ne sont pas définies"
 
 msgid "no function found corresponding to methods exports from %s for: %s"
-msgstr "pas de fonction correspondant aux méthodes exportées de %s pour : %s"
+msgstr "pas de fonction correspondant aux méthodes exportées de %s pour : %s"
 
 msgid "in %s methods for export not found: %s"
-msgstr "méthodes à exporter non trouvées dans %s : %s"
+msgstr "méthodes à exporter non trouvées dans %s : %s"
 
 msgid "---- export method"
-msgstr "---- exportation des méthodes"
+msgstr "---- exportation de la méthode"
 
 msgid "multiple methods tables found for %s"
 msgstr "tables de méthodes multiples trouvées pour %s"
@@ -1187,40 +1183,40 @@ msgid "failed to find metadata object for %s"
 msgstr "objet métadonnées introuvable pour %s"
 
 msgid "in package %s methods %s were specified for export but not defined"
-msgstr "dans le package %s, les méthodes %s sont spécifées à l'exportation, mais aucune n'est définie"
+msgstr "dans le package %s, les méthodes %s sont spécifiées pour l'exportation mais non définies"
 
 msgid "-- done processing S4 stuff for"
-msgstr "-- fin de traitement de S4 pour"
+msgstr "-- fin de traitement des éléments S4 pour"
 
 msgid "--- processing exports for"
 msgstr "--- traitement des exportations pour"
 
 msgid "--- sealing exports for"
-msgstr "--- scellement des exportations pour"
+msgstr "--- fermeture des exportations pour"
 
 msgid "- done loading"
 msgstr "- fin de chargement"
 
 msgid "Loading required namespace: %s"
-msgstr "Le chargement a nécessité le package : %s"
+msgstr "Le chargement a nécessité l'espace de noms : %s"
 
 msgid "not loading a namespace"
 msgstr "un espace de noms n'est pas chargé"
 
 msgid "namespace %s is imported by %s so cannot be unloaded"
-msgstr "l'espace de noms %s est importé par %s et ne peut, donc, pas être déchargé"
+msgstr "l'espace de noms %s est importé par %s et ne peut donc pas être déchargé"
 
 msgid "not a namespace"
 msgstr "ceci n'est pas un espace de noms"
 
 msgid "operation not allowed on base namespace"
-msgstr "opération non tolérée sur l'espace de noms de base"
+msgstr "opération non autorisée dans l'espace de noms de base"
 
 msgid "duplicate import names %s"
 msgstr "noms d'importation dupliqués %s"
 
 msgid "replacing local value with import %s when loading %s"
-msgstr "remplacement de la valeur locale avec importation de %s lorsque %s est chargé"
+msgstr "remplacement de la valeur locale par l'importation de %s lorsque %s est chargé"
 
 msgid "cannot import into a sealed namespace"
 msgstr "impossible d'importer vers un espace de noms verrouillé"
@@ -1238,19 +1234,26 @@ msgid "replacing previous import %s by %s when loading %s"
 msgstr "remplacement de l'importation précédente %s par %s lors du chargement de %s"
 
 msgid "No generic function %s found corresponding to requested imported methods from package %s when loading %s (malformed exports?)"
-msgstr "Pas de fonction générique %s trouvée pour les méthodes importées requises du package %s lors du chargement de %s (exports incorrect ?)"
+msgstr "Pas de fonction générique %s trouvée pour les méthodes importées requises du package %s lors du chargement de %s (exports incorrect ?)"
 
 msgid "cannot add to exports of a sealed namespace"
 msgstr "impossible d'ajouter aux exportations d'un espace de noms verrouillé"
 
 msgid "undefined exports: %s"
-msgstr "exportations non définies : %s"
+msgstr "exportations non définies : %s"
+
+#, fuzzy
+msgid "invalid native routine specification %s in useDynLib(\"%s\"): %s"
+msgstr "spécification de version incorrecte %s"
+
+msgid "invalid argument type(s) %s, allowed are %s"
+msgstr ""
 
 msgid "unable to re-encode some lines in NAMESPACE file"
-msgstr "impossible de réencoder des lignes du fichier NAMESPACE"
+msgstr "impossible de réencoder certaines lignes du fichier NAMESPACE"
 
 msgid "package %s has no 'NAMESPACE' file"
-msgstr "le package %s n'a aucun fichier 'NAMESPACE'"
+msgstr "le package %s n'a pas de fichier 'NAMESPACE'"
 
 msgid "empty name in directive '%s' in 'NAMESPACE' file"
 msgstr "nom vide dans la directive '%s' dans le fichier 'NAMESPACE'"
@@ -1258,11 +1261,17 @@ msgstr "nom vide dans la directive '%s' dans le fichier 'NAMESPACE'"
 msgid "duplicate symbol names %s in useDynLib(\"%s\")"
 msgstr "noms de symboles dupliqués %s dans useDynlib(\"%s\")"
 
+msgid "native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine(s) %s specified more than once in useDynLib(\"%s\")"
+msgstr ""
+
 msgid "bad 'S3method' directive: %s"
-msgstr "mauvaise directive 'S3method' : %s"
+msgstr "directive 'S3method' incorrecte : %s"
 
 msgid "unknown namespace directive: %s"
-msgstr "directive inconnue dans l'espace de noms : %s"
+msgstr "directive d'espace de noms inconnue : %s"
 
 msgid "S3 method %s was declared but not found"
 msgstr "La méthode S3 %s est déclarée mais est introuvable"
@@ -1274,10 +1283,10 @@ msgid "object '%s' not found whilst loading namespace '%s'"
 msgstr "l'objet '%s' est introuvable pendant le chargement de l'espace de noms '%s'"
 
 msgid "While loading namespace \"%s\": \"%s\" differ in ncol(.), env=%d, newNS=%d."
-msgstr "Lors du chargement de l’espace de noms \"%s\" : \"%s\" diffère dans ncol(.), env=%d, newNS=%d."
+msgstr "Lors du chargement de l’espace de noms \"%s\" : \"%s\" diffère dans ncol(.), env=%d, newNS=%d."
 
 msgid "Maybe package installed with version of R newer than %s ?"
-msgstr "Peut-être est-ce un package installé avec une version de R plus récente que %s ?"
+msgstr "Peut-être est-ce un package installé avec une version de R plus récente que %s ?"
 
 msgid "'%s' is not implemented yet"
 msgstr "'%s' n'est pas encore implémenté"
@@ -1295,7 +1304,7 @@ msgid "using ... with FUN = \"*\" is an error"
 msgstr "l'utilisation de ... avec FUN = \"*\" est incorrecte"
 
 msgid "no arguments"
-msgstr "pas d'arguments"
+msgstr "pas d'argument"
 
 msgid "an argument will be fractionally recycled"
 msgstr "un argument sera recyclé partiellement"
@@ -1310,10 +1319,10 @@ msgid "first argument must be a QR decomposition"
 msgstr "le premier argument doit être une décomposition QR"
 
 msgid "invalid nrow(qr$qr)"
-msgstr "nrow(qr$qr) incorrecte"
+msgstr "nrow(qr$qr) incorrect"
 
 msgid "invalid ncol(qr$qr)"
-msgstr "ncol(qr$qr) incorrecte"
+msgstr "ncol(qr$qr) incorrect"
 
 msgid "invalid ncol(qr$rank)"
 msgstr "ncol(qr$rank) incorrect"
@@ -1331,7 +1340,7 @@ msgid "argument is not a QR decomposition"
 msgstr "l'argument n'est pas une décomposition QR"
 
 msgid "invalid NCOL(y)"
-msgstr "incorrect NCOL(y)"
+msgstr "NCOL(y) incorrect"
 
 msgid "not implemented for complex 'qr'"
 msgstr "pas implémenté pour un 'qr' complexe"
@@ -1346,7 +1355,7 @@ msgid "need larger value of 'ncol' as pivoting occurred"
 msgstr "une valeur plus grande de 'ncol' est nécessaire car un pivotement s'est produit"
 
 msgid "invalid NCOL(R)"
-msgstr "incorrect NCOL(R)"
+msgstr "NCOL(R) incorrect"
 
 msgid "'x' must be a vector of an atomic type"
 msgstr "'x' doit être un vecteur atomique"
@@ -1376,7 +1385,7 @@ msgid "length of 'scale' must equal the number of columns of 'x'"
 msgstr "la longueur de 'scale' doit être égale au nombre de colonnes de 'x'"
 
 msgid "either specify 'nmax' or 'n', but not both."
-msgstr "spécifiez soit 'nmax', soit 'n', mais pas les deux à la fois."
+msgstr "spécifiez soit 'nmax', soit 'n', mais pas les deux ensemble."
 
 msgid "'from' must be a finite number"
 msgstr "'from' doit être un nombre fini"
@@ -1403,7 +1412,7 @@ msgid "too many arguments"
 msgstr "trop d'arguments"
 
 msgid "invalid 'compress' argument:"
-msgstr "argument 'compress' incorrect :"
+msgstr "argument 'compress' incorrect :"
 
 msgid "'compress' is ignored unless 'file' is a file name"
 msgstr "'compress' est ignoré à moins que 'file' ne soit le nom d'un fichier"
@@ -1430,7 +1439,7 @@ msgid "only square matrices can be inverted"
 msgstr "seules les matrices carrées peuvent être inversées"
 
 msgid "solve.default called with a \"qr\" object: use 'qr.solve'"
-msgstr "solve.default appelé avec un objet \"qr\" : utilisation de 'qr.solve'"
+msgstr "solve.default appelé avec un objet \"qr\" : utilisation de 'qr.solve'"
 
 msgid "singular matrix 'a' in solve"
 msgstr "matrice 'a' singulière dans solve"
@@ -1440,7 +1449,7 @@ msgid ""
 "Did you intend to set 'partial'?"
 msgstr ""
 "'decreasing' doit être un vecteur logique unitaire.\n"
-"Aviez-vous l'intention de définir 'partial'?"
+"Aviez-vous l'intention de définir 'partial' ?"
 
 msgid "'partial' sorting not supported by radix method"
 msgstr "tri 'partial' non supporté pour la méthode radix"
@@ -1461,7 +1470,7 @@ msgid "non-finite 'partial'"
 msgstr "'partial' non fini"
 
 msgid "'decreasing' of length > 1 is only for method = \"radix\""
-msgstr "'décroissant' de longueur > 1 est uniquement pour la méthode = \"radix\""
+msgstr "'decreasing' de longueur > 1 est uniquement pour method = \"radix\""
 
 msgid "argument lengths differ"
 msgstr "la longueur des arguments diffère"
@@ -1474,10 +1483,10 @@ msgid ""
 "Have you called 'sort' on a list?"
 msgstr ""
 "'x' doit être atomique pour 'sort.list', méthodes \"shell\" et \"quick\"\n"
-"Avez-vous appelé 'sort' sur une liste ?"
+"Avez-vous appelé 'sort' sur une liste ?"
 
 msgid "cannot xtfrm 'x'"
-msgstr "impossible d’appliquer xterm sur 'x'"
+msgstr "impossible d’appliquer xtfrm sur 'x'"
 
 msgid "'local' must be TRUE, FALSE or an environment"
 msgstr "'local' doit être TRUE, FALSE ou un environnement"
@@ -1486,25 +1495,25 @@ msgid "'echo' must be logical"
 msgstr "'echo' doit être une valeur logique"
 
 msgid "'verbose' is TRUE, 'echo' not; ... coercing 'echo <- TRUE'"
-msgstr "'verbose' est TRUE, 'echo' non ; ... forçage 'echo <- TRUE'"
+msgstr "'verbose' est TRUE, 'echo' non ; ... forçage 'echo <- TRUE'"
 
 msgid "empty file/url name"
-msgstr "Nom de fichier/URL vide"
+msgstr "nom de fichier ou d'url vide"
 
 msgid "unable to find a plausible encoding"
 msgstr "impossible de trouver un encodage plausible"
 
 msgid "encoding = \"%s\" chosen"
-msgstr "l'encodage 'encoding = \"%s\" est sélectionné"
+msgstr "encoding = \"%s\" est sélectionné"
 
 msgid "'chdir = TRUE' makes no sense for a URL"
 msgstr "'chdir = TRUE' n'a pas de sens pour une URL"
 
 msgid "cannot 'chdir' as current directory is unknown"
-msgstr "impossible de changer de répertoire car le répertoire actuel est inconnu"
+msgstr "'chdir' impossible car le répertoire actuel est inconnu"
 
 msgid "'chdir = TRUE' makes no sense for a connection"
-msgstr "'chdir = TRUE' n'a pas de sens pour une connection"
+msgstr "'chdir = TRUE' n'a pas de sens pour une connexion"
 
 msgid "specify either 'file' or 'exprs' but not both"
 msgstr "spécifiez soit 'file', soit 'exprs', mais pas les deux à la fois"
@@ -1519,7 +1528,7 @@ msgid "Unexpected LHS in 'formula' has been ignored."
 msgstr "La LHS inattendue dans 'formula' a été ignorée."
 
 msgid "Unexpected LHS in 'formula' has been combined with RHS."
-msgstr "La LHS inattendue dans la « formule » a été combinée avec la RHS."
+msgstr "La LHS inattendue dans 'formula' a été combinée avec la RHS."
 
 msgid "Timestamp of %s has changed"
 msgstr "La date d'enregistrement de %s a changé"
@@ -1531,13 +1540,13 @@ msgid "additional arguments ignored in stop()"
 msgstr "arguments supplémentaires ignorés dans stop()"
 
 msgid "Only one of 'exprs', 'exprObject' or expressions, not more"
-msgstr "Seulement un seul permis 'exprs', 'exprObject' ou expressions, pas plus"
+msgstr "Un seul parmi 'exprs', 'exprObject' ou expressions, et pas plus"
 
 msgid ""
 "%s and %s are not equal:\n"
 "  %s"
 msgstr ""
-"%s et %s ne sont pas égaux :\n"
+"%s et %s ne sont pas égaux :\n"
 "  %s"
 
 msgid "additional arguments ignored in warning()"
@@ -1568,7 +1577,7 @@ msgid "length(STATS) or dim(STATS) do not match dim(x)[MARGIN]"
 msgstr "length(STATS) ou dim(STATS) ne correspond pas à dim(x)[MARGIN]"
 
 msgid "'exclude' containing NA and 'useNA' != \"no\"' are a bit contradicting"
-msgstr "'exclude' contenant NA et 'useNA' != \"no\"' sont un peu contradictoires"
+msgstr "'exclude' contenant NA et 'useNA' != \"no\"' sont un peu contradictoires"
 
 msgid "nothing to tabulate"
 msgstr "rien à tabuler"
@@ -1586,7 +1595,7 @@ msgid "'x' must inherit from class %s"
 msgstr "'x' doit hériter de la classe %s"
 
 msgid "cannot coerce to a table"
-msgstr "impossible de convertir automatiquement en un tableau de contingence ('table')"
+msgstr "impossible de convertir automatiquement en tableau"
 
 msgid "'x' is not an array"
 msgstr "'x' n'est pas un tableau"
@@ -1598,10 +1607,10 @@ msgid "invalid value of %s"
 msgstr "valeur incorrecte pour %s"
 
 msgid "'X' must be a data frame when 'INDEX' is a formula"
-msgstr "'X' doit être un cadre de données alors que 'INDEX' est une formule"
+msgstr "'X' doit être un tableau de données alors que 'INDEX' est une formule"
 
 msgid "'INDEX' is of length zero"
-msgstr "'INDEX' est de longueur nulle"
+msgstr "'INDEX' est de longueur zéro"
 
 msgid "arguments must have same length"
 msgstr "les arguments doivent avoir même longueur"
@@ -1610,7 +1619,7 @@ msgid "total number of levels >= 2^31"
 msgstr "nombre total de niveaux >= 2^31"
 
 msgid "handler must be a function"
-msgstr "le manipulateur de données (handler) doit être une fonction"
+msgstr "le gestionnaire doit être une fonction"
 
 msgid "no such element '%s'"
 msgstr "l'élément '%s' n'existe pas"
@@ -1619,16 +1628,16 @@ msgid "invalid 'which' argument"
 msgstr "argument 'which' incorrect"
 
 msgid "'which' must be character or numeric"
-msgstr "'which' n'est pas une chaîne de caractères ou une valeur numérique"
+msgstr "'which' doit être type caractère ou une valeur numérique"
 
 msgid "Removing %s"
-msgstr "Elimination de %s"
+msgstr "Élimination de %s"
 
 msgid "Registering 'evaluate' as low-level callback"
-msgstr "Enregistrement de 'evaluate' comme rappel de bas niveau"
+msgstr "Enregistrement de 'evaluate' comme fonction de rappel de bas niveau"
 
 msgid "Timing stopped at:"
-msgstr "Chronométrage arrêté à :"
+msgstr "Chronométrage arrêté à :"
 
 msgid "user"
 msgstr "utilisateur"
@@ -1643,7 +1652,7 @@ msgid "'width' must be positive"
 msgstr "'width' doit être postif"
 
 msgid "No traceback available"
-msgstr "Pas d'historique des fonctions appelées ('traceback') disponible"
+msgstr "Pas d'historique disponible des fonctions appelées"
 
 msgid "'recursive' must be a length-1 vector"
 msgstr "'recursive' doit être un vecteur de longueur 1"
@@ -1661,7 +1670,7 @@ msgid "invalid 'value'"
 msgstr "'value' incorrecte"
 
 msgid "unary '%s' not defined for \"numeric_version\" objects"
-msgstr "opérateur unaire '%s' non défini pour des objets \"numeric_version\""
+msgstr "opérateur unaire '%s' est non défini pour les objets \"numeric_version\""
 
 msgid "'%s' not defined for \"numeric_version\" objects"
 msgstr "'%s' non défini pour des objets \"numeric_version\""
@@ -1670,13 +1679,13 @@ msgid "%s not defined for \"numeric_version\" objects"
 msgstr "%s non défini pour des objets \"numeric_version\""
 
 msgid "<0 elements>"
-msgstr "<0 éléments>"
+msgstr "<0 élément>"
 
 msgid "'tags' must be a character vector of the same length as 'x'"
-msgstr "'tags' doit être un vecteur de chaînes de caractères de la même longueur que 'x'"
+msgstr "'tags' doit être un vecteur de caractères de la même longueur que 'x'"
 
 msgid "Summary of (a total of %d) warning messages:"
-msgstr "Résumé des messages d’avis (au total %d messages) :"
+msgstr "Résumé des messages d’avertissement (au total %d messages) :"
 
 msgid "invalid 'digits'"
 msgstr "'digits' incorrect"
@@ -1703,7 +1712,7 @@ msgid "'receive.console.signals' must be TRUE or FALSE"
 msgstr "'receive.console.signals' doit être TRUE ou FALSE"
 
 msgid "'input' must be a character vector or 'NULL'"
-msgstr "'input' doit être un vecteur de chaînes de caractères ou 'NULL'"
+msgstr "'input' doit être un vecteur de caractères ou 'NULL'"
 
 msgid "arguments 'minimized' and 'invisible' are for Windows only"
 msgstr "les arguments 'minimized' et 'invisible' sont seulement pour Windows"
@@ -1712,10 +1721,10 @@ msgid "setting stdout = TRUE"
 msgstr "stdout = TRUE est utilisé"
 
 msgid "'stdout' must be of length 1"
-msgstr "'stdout' doit être de longeur 1"
+msgstr "'stdout' doit être de longueur 1"
 
 msgid "'stderr' must be of length 1"
-msgstr "'stderr' doit être de longeur 1"
+msgstr "'stderr' doit être de longueur 1"
 
 msgid "'which' was not found on this platform"
 msgstr "'which' est introuvable sur cette plateforme"
@@ -1751,21 +1760,21 @@ msgid "-l option without value"
 msgstr "option -l sans valeur"
 
 msgid "ERROR: no packages specified"
-msgstr "ERREUR : aucun package spécifié"
+msgstr "ERREUR : aucun package spécifié"
 
 msgid "Removing from library"
-msgstr "Elimination de la bibliothèque"
+msgstr "Retrait de la bibliothèque"
 
 msgid "ERROR: cannot cd to directory"
-msgstr "ERREUR : impossible de rendre le répertoire actif"
+msgstr "ERREUR : cd impossible pour changer de répertoire"
 
 msgid "ERROR: no permission to remove from directory"
-msgstr "ERREUR : pas de permission d'effacer du répertoire"
+msgstr "ERREUR : pas de privilège pour supprimer du répertoire"
 
 msgid "deparse option %s is not recognized"
 msgid_plural "deparse options %s are not recognized"
-msgstr[0] "l'option de reconstruction de code (deparse) %s n'est pas reconnue"
-msgstr[1] "les options de reconstruction de code (deparse) %s ne sont pas reconnues"
+msgstr[0] "l'option 'deparse' %s n'est pas reconnue"
+msgstr[1] "les options 'deparse' %s ne sont pas reconnues"
 
 msgid "The following object is masked _by_ %s:"
 msgid_plural "The following objects are masked _by_ %s:"
@@ -1784,18 +1793,18 @@ msgstr[1] "'row.names' incorrect, longueur %d pour un tableau de données ayant 
 
 msgid "supplied %d row name for %d rows"
 msgid_plural "supplied %d row names for %d rows"
-msgstr[0] "%d nom de ligne donnés pour %d lignes"
-msgstr[1] "%d noms de lignes donnés pour %d lignes"
+msgstr[0] "%d nom de ligne fourni pour %d lignes"
+msgstr[1] "%d noms de lignes fournis pour %d lignes"
 
 msgid "replacement has %d row, data has %d"
 msgid_plural "replacement has %d rows, data has %d"
-msgstr[0] "le tableau de remplacement a %d ligne, le tableau remplacé en a %d"
-msgstr[1] "le tableau de remplacement a %d lignes, le tableau remplacé en a %d"
+msgstr[0] "le remplacement a %d ligne, les données %d"
+msgstr[1] "le remplacement a %d lignes, les données %d"
 
 msgid "replacement has %d item, need %d"
 msgid_plural "replacement has %d items, need %d"
-msgstr[0] "le tableau de remplacement a %d élément, et il en faut %d"
-msgstr[1] "le tableau de remplacement a %d éléments, et il en faut %d"
+msgstr[0] "le remplacement a %d élément, et il en faut %d"
+msgstr[1] "le remplacement a %d éléments, et il en faut %d"
 
 msgid "replacement element %d is a matrix/data frame of %d row, need %d"
 msgid_plural "replacement element %d is a matrix/data frame of %d rows, need %d"
@@ -1824,13 +1833,13 @@ msgstr[1] "les données de remplacement ont %d lignes pour remplacer %d lignes"
 
 msgid "provided %d variable to replace %d variables"
 msgid_plural "provided %d variables to replace %d variables"
-msgstr[0] "%d variable sont fournies pour remplacer %d variables"
-msgstr[1] "%d variables sont fournies pour remplacer %d variables"
+msgstr[0] "%d variable fournie pour remplacer %d variables"
+msgstr[1] "%d variables fournies pour remplacer %d variables"
 
 msgid "data frame with 0 columns and %d row"
 msgid_plural "data frame with 0 columns and %d rows"
-msgstr[0] "tableau de données (data frame) avec 0 colonnes et %d ligne"
-msgstr[1] "tableau de données (data frame) avec 0 colonnes et %d lignes"
+msgstr[0] "tableau de données (data frame) avec 0 colonne et %d ligne"
+msgstr[1] "tableau de données (data frame) avec 0 colonne et %d lignes"
 
 msgid "library %s contains no packages"
 msgid_plural "libraries %s contain no packages"
@@ -1839,13 +1848,13 @@ msgstr[1] "les bibliothèques %s ne contiennent aucun package"
 
 msgid "package %s is not loaded"
 msgid_plural "packages %s are not loaded"
-msgstr[0] "la package %s n'est pas chargé"
+msgstr[0] "le package %s n'est pas chargé"
 msgstr[1] "les packages %s ne sont pas chargés"
 
 msgid "there is no package called"
 msgid_plural "there are no packages called"
-msgstr[0] "il n'y a aucun package nommé"
-msgstr[1] "il n'y a aucuns packages nommés"
+msgstr[0] "il n'y a pas de package nommé"
+msgstr[1] "il n'y a pas de packages nommés"
 
 msgid "object %s not found"
 msgid_plural "objects %s not found"
@@ -1855,7 +1864,7 @@ msgstr[1] "objets %s introuvables"
 msgid "'arg' should be %s"
 msgid_plural "'arg' should be one of %s"
 msgstr[0] "'arg' doit être %s"
-msgstr[1] "'arg' doit être un de %s"
+msgstr[1] "'arg' doit être un parmi %s"
 
 msgid "'by' must specify a uniquely valid column"
 msgid_plural "'by' must specify uniquely valid columns"
@@ -1864,18 +1873,18 @@ msgstr[1] "'by' doit spécifier des colonnes uniques correctes"
 
 msgid "Function found when exporting methods from the namespace %s which is not S4 generic: %s"
 msgid_plural "Functions found when exporting methods from the namespace %s which are not S4 generic: %s"
-msgstr[0] "Une fonction qui n'est pas générique S4 est trouvée lors de l'exportation des méthodes de l'espace de noms %s : %s"
-msgstr[1] "Des fonctions qui ne sont pas génériques S4 sont trouvées lors de l'exportation des méthodes de l'espace de noms %s : %s"
+msgstr[0] "Une fonction qui n'est pas générique S4 est trouvée lors de l'exportation des méthodes de l'espace de noms %s : %s"
+msgstr[1] "Des fonctions qui ne sont pas génériques S4 sont trouvées lors de l'exportation des méthodes de l'espace de noms %s : %s"
 
 msgid "No methods found in package %s for request: %s when loading %s"
 msgid_plural "No methods found in package %s for requests: %s when loading %s"
-msgstr[0] "Pas de méthodes trouvées dans le package %s pour la requête : %s lors du chargement de %s"
-msgstr[1] "Pas de méthodes trouvées dans le package %s pour les requêtes : %s lors du chargement de %s"
+msgstr[0] "Pas de méthode trouvée dans le package %s pour la requête : %s lors du chargement de %s"
+msgstr[1] "Pas de méthode trouvée dans le package %s pour les requêtes : %s lors du chargement de %s"
 
 msgid "requested method not found in environment/package %s: %s when loading %s"
 msgid_plural "requested methods not found in environment/package %s: %s when loading %s"
-msgstr[0] "des méthode demandées sont introuvables dans l'environnement / le package %s : %s lors du chargement de %s"
-msgstr[1] "des méthodes demandées sont introuvables dans l'environnement / le package %s : %s lors du chargement de %s"
+msgstr[0] "la méthode demandée est introuvable dans l'environnement / le package %s : %s lors du chargement de %s"
+msgstr[1] "les méthodes demandées sont introuvables dans l'environnement / le package %s : %s lors du chargement de %s"
 
 msgid "class %s is not exported by 'namespace:%s'"
 msgid_plural "classes %s are not exported by 'namespace:%s'"
@@ -1904,8 +1913,8 @@ msgstr[1] "%s ne sont pas TRUE"
 
 msgid "Warning message:\n"
 msgid_plural "Warning messages:\n"
-msgstr[0] "Message d'avis :\n"
-msgstr[1] "Messages d'avis :\n"
+msgstr[0] "Message d'avertissement :\n"
+msgstr[1] "Messages d'avertissement :\n"
 
 msgid ""
 "In %s :\n"
@@ -1914,10 +1923,10 @@ msgid_plural ""
 "In %s :\n"
 " extra arguments %s will be disregarded"
 msgstr[0] ""
-"Dans %s :\n"
+"Dans %s :\n"
 "l'argument supplémentaire %s sera ignoré"
 msgstr[1] ""
-"Dans %s :\n"
+"Dans %s :\n"
 "les arguments supplémentaires %s seront ignorés"
 
 #~ msgid "there is more than one match in 'match.arg'"

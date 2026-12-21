@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2024-03-25 14:29+0300\n"
 "Last-Translator: Ivan Krylov <ikrylov@disroot.org>\n"
 "Language-Team: Russian\n"
@@ -220,6 +220,9 @@ msgstr "Путь к файлу шрифта длиннее 500 байт буде
 
 msgid "Font family longer than 200 will be truncated"
 msgstr "Название шрифта длиннее 200 байт будет усечено"
+
+msgid "NULL PSname; using NA"
+msgstr ""
 
 msgid "PostScript font name longer than 200 will be truncated"
 msgstr "PostScript-название шрифта длиннее 200 байт будет усечено"
@@ -472,14 +475,9 @@ msgstr "'res' должен быть определен до тех пор пок
 msgid "'filename' must be a non-empty character string"
 msgstr "'filename' должен быть непустой символьной строкой"
 
-msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
-msgstr "type = \"quartz\" недоступно. пробую \"Xlib\""
-
-msgid "type = \"cairo\" is unavailable. trying \"Xlib\""
+#, fuzzy
+msgid "%s is unavailable; trying %s"
 msgstr "type = \"cairo\" недоступно. пробую \"Xlib\""
-
-msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
-msgstr "type = \"cairo-png\" недоступно. пробую \"Xlib\""
 
 msgid "compression is not supported for type = \"quartz\""
 msgstr "сжатие не поддерживается для type = \"quartz\""
@@ -567,6 +565,12 @@ msgid_plural "%d %s values <= 0 omitted from logarithmic plot"
 msgstr[0] "%d значение %s <= 0 пропущено на логарифмическом графике"
 msgstr[1] "%d значения %s <= 0 пропущено на логарифмическом графике"
 msgstr[2] "%d значений %s <= 0 пропущено на логарифмическом графике"
+
+#~ msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
+#~ msgstr "type = \"quartz\" недоступно. пробую \"Xlib\""
+
+#~ msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
+#~ msgstr "type = \"cairo-png\" недоступно. пробую \"Xlib\""
 
 #~ msgid "%d y value <= 0 omitted from logarithmic plot"
 #~ msgid_plural "%d y values <= 0 omitted from logarithmic plot"

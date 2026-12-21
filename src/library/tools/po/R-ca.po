@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2024-03-19 12:53+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: none\n"
@@ -346,13 +346,6 @@ msgstr "Enllaç(s) no compartits de paquets en l'objecte de documentació «%s»
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "Vegeu la secció «Cross-references» al manual «Writing R Extensions»."
 
-#, fuzzy
-msgid "Call sequence:"
-msgstr "Seqüència de trucada:"
-
-msgid "..."
-msgstr "..."
-
 msgid "No dataset created in 'envir'"
 msgstr "No s'ha creat cap conjunt de dades a «envir»"
 
@@ -398,106 +391,6 @@ msgstr "no s'han pogut escriure els fitxers de codi"
 
 msgid "package 'methods' is used but not declared"
 msgstr "el paquet «methods» s'utilitza però no s'ha declarat"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "Les importacions amb «::» o «:::» no s'han declarat per:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "no s'ha declarat la importació «::» o «:::» des de: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "Les trucades «library» o «require» no s'han declarat de:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "no s'ha declarat la crida 'library' o 'require' de: %s"
-
-#, fuzzy
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "Les crides «loadNamespace» o «requireNamespace» no s'han declarat des de:"
-
-#, fuzzy
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "no s'ha declarat la crida «loadNamespace» o «requireNamespace» des de: %s"
-
-#, fuzzy
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "Crides «biblioteca» o «requereix» als paquets ja adjuntats per Depends:"
-
-#, fuzzy
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "Crida 'biblioteca' o 'requereix' a %s que ja estava adjuntada per Depends."
-
-#, fuzzy
-msgid "'library' or 'require' calls in package code:"
-msgstr "Crides «biblioteca» o «requereix» en el codi del paquet:"
-
-#, fuzzy
-msgid "'library' or 'require' call to %s in package code."
-msgstr "Crida 'biblioteca' o 'requereix' a %s en el codi del paquet."
-
-#, fuzzy
-msgid "Namespaces in Imports field not imported from:"
-msgstr "Espais de noms en el camp Importacions no importats de:"
-
-#, fuzzy
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "Espai de noms en el camp Importacions no importat de: %s"
-
-#, fuzzy
-msgid "Packages in Depends field not imported from:"
-msgstr "Paquets en el camp Depends no importats des de:"
-
-#, fuzzy
-msgid "Package in Depends field not imported from: %s"
-msgstr "Paquet en el camp Depends no importat de: %s"
-
-#, fuzzy
-msgid "Missing or unexported objects:"
-msgstr "Objectes que manquen o no s'han exportat:"
-
-#, fuzzy
-msgid "Missing or unexported object: %s"
-msgstr "Manca un objecte o no exportat: %s"
-
-#, fuzzy
-msgid "':::' calls which should be '::':"
-msgstr "«:::» crides que haurien de ser «::»:"
-
-#, fuzzy
-msgid "':::' call which should be '::': %s"
-msgstr "crida «:::» que hauria de ser «::»: %s"
-
-#, fuzzy
-msgid "Missing objects imported by ':::' calls:"
-msgstr "Manquen objectes importats per les crides «:::»:"
-
-#, fuzzy
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "Manca un objecte importat per una crida «:::»: %s"
-
-#, fuzzy
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "Objectes no exportats importats per crides «:::»:"
-
-#, fuzzy
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "Objecte no exportat importat per una crida «:::»: %s"
-
-#, fuzzy
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "Espais de noms no disponibles importats des de les crides «:::»:"
-
-#, fuzzy
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "Espai de noms no disponible importat des d'una crida «:::»: %s"
-
-#, fuzzy
-msgid "'data(package=)' calls not declared from:"
-msgstr "Les crides «data(package=)» no s'han declarat des de:"
-
-#, fuzzy
-msgid "'data(package=)' call not declared from: %s"
-msgstr "no s'ha declarat la crida 'data(package=)' des de: %s"
 
 #, fuzzy
 msgid "Package has no 'Version' field"
@@ -916,21 +809,6 @@ msgid "The default JSS style may not be modified."
 msgstr "L'estil JSS per defecte no es pot modificar."
 
 #, fuzzy
-msgid "inst/doc"
-msgstr "inst/doc"
-
-msgid ","
-msgstr ","
-
-#, fuzzy
-msgid "ignored as vignettes have been rebuilt."
-msgstr "s'ha ignorat ja que s'han reconstruït vinyetes."
-
-#, fuzzy
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr "Executa la construcció de l'R CMD amb --no-build-vignettes per evitar la reconstrucció."
-
-#, fuzzy
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "valor no vàlid per a «--compact-vignettes», s'assumeix %s"
 
@@ -1013,14 +891,6 @@ msgstr "<p>Per veure la sortida al navegador, cal instal·lar el paquet <a href=
 #, fuzzy
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
 msgstr "<p>Per veure la sortida al navegador, cal instal·lar el paquet <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> i la variable d'entorn <code>RHELPENABLEENHANCEDHTML</code> a TRUE.</p>"
-
-#, fuzzy
-msgid "HTTPD-REQUEST %s%s"
-msgstr "HTTPD-REQUESTA %s%s"
-
-#, fuzzy
-msgid "="
-msgstr "="
 
 #, fuzzy
 msgid "No files in this directory"
@@ -1202,6 +1072,9 @@ msgstr "AVÍS: no s'ha pogut moure el paquet a la ubicació final, s'està copia
 #, fuzzy
 msgid "cannot create unique directory for build"
 msgstr "no s'ha pogut crear un directori únic per a la construcció"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 #, fuzzy
 msgid "cannot create temporary directory"
@@ -1695,6 +1568,10 @@ msgstr "conté una línia en blanc"
 msgid "cannot source package code:"
 msgstr "no es pot font el codi del paquet:"
 
+#, fuzzy
+msgid "Call sequence:"
+msgstr "Seqüència de trucada:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1710,6 +1587,13 @@ msgstr "Ha fallat la crida inferior"
 #, fuzzy
 msgid "'text' must be a character vector"
 msgstr "«text» ha de ser un vector de caràcters"
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "«%s» ha de ser una cadena de caràcters"
 
 #, fuzzy
 msgid "parsing '%s'"
@@ -1868,12 +1752,6 @@ msgstr[0] "no s'ha pogut tornar a codificar la línia %s %s"
 msgstr[1] "no s'ha pogut tornar a codificar %s línies %s"
 
 #, fuzzy
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "Fitxer %s\n"
-msgstr[1] "%s fitxers\n"
-
-#, fuzzy
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "Camp obligatori perdut o buit:"
@@ -1901,6 +1779,138 @@ msgid "Corresponding BibTeX entry:"
 msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] "Entrada BibTeX corresponent:"
 msgstr[1] "Entrades corresponents de BibTeX:"
+
+#~ msgid "..."
+#~ msgstr "..."
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "Les importacions amb «::» o «:::» no s'han declarat per:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "no s'ha declarat la importació «::» o «:::» des de: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "Les trucades «library» o «require» no s'han declarat de:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "no s'ha declarat la crida 'library' o 'require' de: %s"
+
+#, fuzzy
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "Les crides «loadNamespace» o «requireNamespace» no s'han declarat des de:"
+
+#, fuzzy
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "no s'ha declarat la crida «loadNamespace» o «requireNamespace» des de: %s"
+
+#, fuzzy
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "Crides «biblioteca» o «requereix» als paquets ja adjuntats per Depends:"
+
+#, fuzzy
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "Crida 'biblioteca' o 'requereix' a %s que ja estava adjuntada per Depends."
+
+#, fuzzy
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "Crides «biblioteca» o «requereix» en el codi del paquet:"
+
+#, fuzzy
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "Crida 'biblioteca' o 'requereix' a %s en el codi del paquet."
+
+#, fuzzy
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "Espais de noms en el camp Importacions no importats de:"
+
+#, fuzzy
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "Espai de noms en el camp Importacions no importat de: %s"
+
+#, fuzzy
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "Paquets en el camp Depends no importats des de:"
+
+#, fuzzy
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "Paquet en el camp Depends no importat de: %s"
+
+#, fuzzy
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "Objectes que manquen o no s'han exportat:"
+
+#, fuzzy
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "Manca un objecte o no exportat: %s"
+
+#, fuzzy
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "«:::» crides que haurien de ser «::»:"
+
+#, fuzzy
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "crida «:::» que hauria de ser «::»: %s"
+
+#, fuzzy
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "Manquen objectes importats per les crides «:::»:"
+
+#, fuzzy
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "Manca un objecte importat per una crida «:::»: %s"
+
+#, fuzzy
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "Objectes no exportats importats per crides «:::»:"
+
+#, fuzzy
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "Objecte no exportat importat per una crida «:::»: %s"
+
+#, fuzzy
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "Espais de noms no disponibles importats des de les crides «:::»:"
+
+#, fuzzy
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "Espai de noms no disponible importat des d'una crida «:::»: %s"
+
+#, fuzzy
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "Les crides «data(package=)» no s'han declarat des de:"
+
+#, fuzzy
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "no s'ha declarat la crida 'data(package=)' des de: %s"
+
+#, fuzzy
+#~ msgid "inst/doc"
+#~ msgstr "inst/doc"
+
+#~ msgid ","
+#~ msgstr ","
+
+#, fuzzy
+#~ msgid "ignored as vignettes have been rebuilt."
+#~ msgstr "s'ha ignorat ja que s'han reconstruït vinyetes."
+
+#, fuzzy
+#~ msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
+#~ msgstr "Executa la construcció de l'R CMD amb --no-build-vignettes per evitar la reconstrucció."
+
+#, fuzzy
+#~ msgid "HTTPD-REQUEST %s%s"
+#~ msgstr "HTTPD-REQUESTA %s%s"
+
+#, fuzzy
+#~ msgid "="
+#~ msgstr "="
+
+#, fuzzy
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "Fitxer %s\n"
+#~ msgstr[1] "%s fitxers\n"
 
 #, fuzzy
 #~ msgid "Unknown encoding with non-ASCII data: converting to ASCII"

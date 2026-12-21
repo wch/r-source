@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-08-31 20:16+0000\n"
 "Last-Translator: Ayush Bipin Patel <ayush.ap58@gmail.com>\n"
 "Language-Team: none\n"
@@ -323,6 +323,9 @@ msgstr ""
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr ""
 
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr ""
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr ""
 
@@ -335,6 +338,9 @@ msgstr ""
 
 #, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
+msgstr ""
+
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
 msgstr ""
 
 msgid "'.Random.seed' has wrong length"
@@ -409,6 +415,10 @@ msgid "Invalid symbol list."
 msgstr ""
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr ""
 
@@ -449,6 +459,14 @@ msgid "could not allocate space for 'name'"
 msgstr ""
 
 msgid "could not allocate space for 'DllInfo'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
 msgstr ""
 
 msgid "path too long"
@@ -938,10 +956,6 @@ msgid "argument not a list"
 msgstr "आर्गुमेंट (argument) एक लीस्ट (list) होनी चाहिए"
 
 #, c-format
-msgid "class name too long in '%s'"
-msgstr ""
-
-#, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr ""
 
@@ -1143,11 +1157,21 @@ msgstr ""
 msgid "invalid multibyte string 'new'"
 msgstr ""
 
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "'from 'अनिर्मित या तोह अक्षर होना चाहिए"
+
 msgid "'old' is longer than 'new'"
 msgstr ""
 
 #, c-format
 msgid "invalid input multibyte string %lld"
+msgstr ""
+
+msgid "translated string is not representable in the current locale"
+msgstr ""
+
+msgid "R character strings are limited to 2^31-1 bytes"
 msgstr ""
 
 msgid "strtrim() requires a character vector"
@@ -1543,6 +1567,10 @@ msgid "'%s' is not a %s"
 msgstr "'%s' मान्य विकल्प नहीं है"
 
 #, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr ""
+
+#, c-format
 msgid "internal connection is not a %s"
 msgstr ""
 
@@ -1890,6 +1918,10 @@ msgstr ""
 msgid "cannot set timezones on this system"
 msgstr "इस सिस्टम पर 'iconvlist' उपलब्ध नहीं है"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr ""
 
@@ -2114,6 +2146,14 @@ msgstr ""
 #, c-format
 msgid "skipped \"../\" path component(s) in '%s'"
 msgstr ""
+
+#, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "सिर्फ खुले हुए कनेक्शन को ही छोटा किया जा सकता है"
 
 #, c-format
 msgid " not overwriting file '%s"
@@ -2347,6 +2387,9 @@ msgid "Fill ignored (device is appending path)"
 msgstr ""
 
 msgid "FillStroke ignored (device is appending path)"
+msgstr ""
+
+msgid "NULL glyphFont PSname"
 msgstr ""
 
 msgid "Index out of bounds"
@@ -3197,10 +3240,17 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "'[' रेगूलर एक्सप्रेशन को '\\\\[' मैं बदल दिया गया है"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
 "\tfor element %d"
+msgstr ""
+
+msgid "allocation of PCRE compile context failed"
 msgstr ""
 
 #, c-format
@@ -3214,10 +3264,16 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "'[' रेगूलर एक्सप्रेशन को '\\\\[' मैं बदल दिया गया है"
 
+msgid "allocation of PCRE match context failed"
+msgstr ""
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
 "\t'%s'"
+msgstr ""
+
+msgid "allocation of PCRE match data failed"
 msgstr ""
 
 #, c-format
@@ -3244,6 +3300,10 @@ msgstr ""
 
 #, c-format
 msgid "input string %lld is invalid"
+msgstr ""
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
 msgstr ""
 
 msgid "regular expression is invalid"
@@ -3617,6 +3677,10 @@ msgstr ""
 msgid "variable names are limited to %d bytes"
 msgstr ""
 
+#, c-format
+msgid "class name too long in '%s'"
+msgstr ""
+
 #, fuzzy
 msgid "invalid .Internal() argument"
 msgstr "'endian' आर्गुमेंट मान्य नहीं है"
@@ -3740,11 +3804,11 @@ msgstr ""
 msgid "invalid primitive operation given for dispatch"
 msgstr ""
 
-msgid "dispatch error"
-msgstr ""
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
+msgstr ""
+
+msgid "dispatch error"
 msgstr ""
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
@@ -3883,6 +3947,10 @@ msgstr "अमान्य 'name' आर्गुमेंट"
 #, fuzzy
 msgid "'decimal.mark' must be a string of one character"
 msgstr "'नाम 'सिर्फ एक करैक्टर की string होनी चाहिए"
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
 
 msgid "Impossible mode ( x )"
 msgstr ""
@@ -4310,113 +4378,10 @@ msgstr ""
 msgid "'a' and 'b' must have the same type"
 msgstr ""
 
-msgid "read error"
-msgstr ""
-
-msgid "a I read error occurred"
-msgstr ""
-
-msgid "a R read error occurred"
-msgstr ""
-
-msgid "a C read error occurred"
-msgstr ""
-
-msgid "a S read error occurred"
-msgstr ""
-
-msgid "a read error occurred"
-msgstr ""
-
-msgid "unresolved node during restore"
-msgstr ""
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr ""
-
-msgid "bad SEXP type in data file"
-msgstr ""
-
-msgid "mismatch on types"
-msgstr ""
-
-#, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr ""
-
-msgid "cannot save file position while restoring data"
-msgstr ""
-
-msgid "cannot restore file position while restoring data"
-msgstr ""
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr ""
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr ""
-
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr ""
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr ""
-
-msgid "NewWriteVec called with non-vector type"
-msgstr ""
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr ""
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr ""
-
-msgid "NewReadVec called with non-vector type"
-msgstr ""
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr ""
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr ""
-
-msgid "out of memory reading ascii string"
-msgstr ""
-
-msgid "a binary read error occurred"
-msgstr ""
-
-msgid "out of memory reading binary string"
-msgstr ""
-
-msgid "a binary string read error occurred"
-msgstr ""
-
-msgid "an xdr integer data write error occurred"
-msgstr ""
-
-msgid "an xdr integer data read error occurred"
-msgstr ""
-
-msgid "an xdr string data write error occurred"
-msgstr ""
-
-msgid "an xdr real data write error occurred"
-msgstr ""
-
-msgid "an xdr real data read error occurred"
-msgstr ""
-
-msgid "an xdr complex data write error occurred"
-msgstr ""
-
-msgid "an xdr complex data read error occurred"
-msgstr ""
-
 msgid "write failed"
+msgstr ""
+
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
 msgstr ""
 
 msgid "restore file may be empty -- no data loaded"
@@ -4441,9 +4406,9 @@ msgstr ""
 msgid "'ascii' must be logical"
 msgstr "'%s' लॉजिकल होना चाहिए"
 
-#, fuzzy
-msgid "first argument must be a character vector"
-msgstr "'नाम 'सिर्फ एक करैक्टर की string होनी चाहिए"
+#, c-format
+msgid "version %d not supported"
+msgstr ""
 
 msgid "not a valid named list"
 msgstr ""
@@ -4455,19 +4420,13 @@ msgstr ""
 msgid "loaded data is not in pair list form"
 msgstr ""
 
-#, fuzzy
-msgid "first argument must be a file name"
-msgstr "दूसरा आर्गुमेंट एक सूची होना चाहिए"
-
-msgid "XDR write failed"
-msgstr ""
-
-msgid "XDR read failed"
-msgstr ""
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr ""
+
+#, fuzzy
+msgid "first argument must be a character vector"
+msgstr "'नाम 'सिर्फ एक करैक्टर की string होनी चाहिए"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4637,6 +4596,9 @@ msgstr ""
 msgid "unknown or inappropriate output format"
 msgstr ""
 
+msgid "read error"
+msgstr ""
+
 msgid "must specify ascii, binary, or xdr format"
 msgstr ""
 
@@ -4665,10 +4627,6 @@ msgstr "%s नेमस्पेस फिलहाल अनलोड नही
 
 #, c-format
 msgid "WriteItem: unknown type %i"
-msgstr ""
-
-#, c-format
-msgid "version %d not supported"
 msgstr ""
 
 msgid "reference index out of range"
@@ -4706,6 +4664,22 @@ msgid ""
 "perhaps long vector from 64-bit version of R?"
 msgstr ""
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "अमान्य 'name' आर्गुमेंट"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "अमान्य 'mode' आर्ग्युमेंट (argument)"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "'dims ' अमान्य है"
+
+#, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr ""
+
 msgid "this version of R cannot read class references"
 msgstr ""
 
@@ -4718,6 +4692,10 @@ msgstr ""
 
 #, fuzzy
 msgid "invalid length of encoding name"
+msgstr "'endian' आर्गुमेंट मान्य नहीं है"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
 msgstr "'endian' आर्गुमेंट मान्य नहीं है"
 
 #, c-format
@@ -4751,7 +4729,7 @@ msgstr ""
 msgid "bad version value"
 msgstr ""
 
-msgid "binary-mode connection required for ascii=false"
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr ""
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -5076,7 +5054,17 @@ msgstr ""
 msgid "(subscript) logical subscript too long"
 msgstr ""
 
+msgid "object length is not a multiple of subscript length"
+msgstr ""
+
+#, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr ""
+
 msgid "only 0's may be mixed with negative subscripts"
+msgstr ""
+
+msgid "subscript too large"
 msgstr ""
 
 msgid "subscript too large for 32-bit R"
@@ -5884,6 +5872,10 @@ msgstr ""
 msgid "argument 'logarithm' must be logical"
 msgstr "अर्ग्युमेंट (argument) 'logarithm' का लोजिकल (logical) होना अनिवार्य है"
 
+#, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr ""
+
 msgid "bessel_i allocation error"
 msgstr ""
 
@@ -5896,7 +5888,7 @@ msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr ""
 
 #, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
 msgstr ""
 
 msgid "bessel_j allocation error"
@@ -5911,7 +5903,7 @@ msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr ""
 
 #, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr ""
 
 msgid "bessel_k allocation error"
@@ -5926,7 +5918,7 @@ msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr ""
 
 #, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr ""
 
 msgid "bessel_y allocation error"
@@ -5938,6 +5930,10 @@ msgstr ""
 
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
+msgstr ""
+
+#, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr ""
 
 #, c-format
@@ -6118,6 +6114,10 @@ msgstr ""
 
 msgid "WARNING: Only editing the first in the list of files"
 msgstr ""
+
+#, fuzzy
+#~ msgid "first argument must be a file name"
+#~ msgstr "दूसरा आर्गुमेंट एक सूची होना चाहिए"
 
 #, fuzzy
 #~ msgid "argument 'x' must be a numeric vector"

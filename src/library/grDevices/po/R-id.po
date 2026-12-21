@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.6.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2026-04-14 15:45+0000\n"
 "Last-Translator: Erika Siregar <erika.mukhlisina@gmail.com>\n"
 "Language-Team: none\n"
@@ -210,6 +210,9 @@ msgid "Font file longer than 500 will be truncated"
 msgstr ""
 
 msgid "Font family longer than 200 will be truncated"
+msgstr ""
+
+msgid "NULL PSname; using NA"
 msgstr ""
 
 msgid "PostScript font name longer than 200 will be truncated"
@@ -460,13 +463,7 @@ msgstr ""
 msgid "'filename' must be a non-empty character string"
 msgstr ""
 
-msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
-msgstr ""
-
-msgid "type = \"cairo\" is unavailable. trying \"Xlib\""
-msgstr ""
-
-msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
+msgid "%s is unavailable; trying %s"
 msgstr ""
 
 msgid "compression is not supported for type = \"quartz\""

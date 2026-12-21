@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-07-08 08:22-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-09-18 03:05+0000\n"
 "Last-Translator: Shun Wang <shuonwang@gmail.com>\n"
 "Language-Team: Chinese\n"
@@ -196,6 +196,12 @@ msgid ""
 "Increase workspace or consider using 'simulate.p.value=TRUE'"
 msgstr ""
 
+#, c-format
+msgid ""
+"Fexact(): matrix is too large, %lld > INT_MAX\n"
+"Rather set 'simulate.p.value=TRUE'\n"
+msgstr ""
+
 msgid "non-numeric argument"
 msgstr "非数值参数"
 
@@ -323,6 +329,14 @@ msgstr "变量的长度不一样('%s')"
 msgid "invalid result from na.action"
 msgstr "na.action的结果有错误"
 
+#, fuzzy, c-format
+msgid "variable %d has fewer elements than rows"
+msgstr "变量%d没有因子层"
+
+#, c-format
+msgid "variable %d has codes outside the rows of its contrast matrix"
+msgstr ""
+
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "'%s'参数无效"
@@ -410,6 +424,10 @@ msgstr "公式里有'.'，而没有'data'这一参数"
 msgid "n must be at least two"
 msgstr "n至少需要是二"
 
+#, c-format
+msgid "\"monoH.FC\" version invalid (%d) -- should never happen!"
+msgstr ""
+
 msgid "Argument m must be numeric"
 msgstr "参数m必需为数值"
 
@@ -428,6 +446,10 @@ msgstr "'m'的值必需是列表"
 #, c-format
 msgid "'%s' absent"
 msgstr "需要设定'%s'"
+
+#, fuzzy, c-format
+msgid "'%s' evaluated to length %d, not %d"
+msgstr "optim梯度长度被评估为%d，而不是%d"
 
 msgid "singular gradient"
 msgstr "奇异梯度"

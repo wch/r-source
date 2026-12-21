@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-4.0.4\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
-"PO-Revision-Date: 2024-03-19 12:53+0000\n"
-"Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
+"PO-Revision-Date: 2026-12-10 15:13+0000\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <R-core@r-project.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.16.4\n"
+"X-Generator: Weblate 2026.7\n"
 
 msgid "non-finite value supplied by 'optim'"
 msgstr "valeur non-finie fournie par 'optim'"
@@ -48,19 +48,19 @@ msgstr "trace, REPORT doit être >= 0 (method = \"SANN\")"
 
 #, c-format
 msgid "R_pretty(): infinite range; *ndiv=%d, should have ndiv >= 2"
-msgstr "R_pretty() : gamme infinie  ; *ndiv=%d, devrait avoir ndiv >= 2"
+msgstr "R_pretty() : gamme infinie  ; *ndiv=%d, devrait avoir ndiv >= 2"
 
-#, fuzzy, c-format
+#, c-format
 msgid "R_pretty(): very small range 'cell'=%.3g, increased to %g"
-msgstr "R_pretty() : intervalle trop petit 'cell'=%g, corrigé en %g"
+msgstr "R_pretty() : intervalle trop petit 'cell'=%.3g, corrigé en %g"
 
-#, fuzzy, c-format
+#, c-format
 msgid "R_pretty(): very large range 'cell'=%.3g, decreased to %g"
-msgstr "R_pretty() : intervalle trop grand 'cell'=%g, corrigé en %g"
+msgstr "R_pretty() : intervalle trop grand 'cell'=%.3g, corrigé en %g"
 
 #, c-format
 msgid "DLL attempted to change FPU control word from %x to %x"
-msgstr "La DLL a essayé de changer le code de contrôle de %x à %x"
+msgstr "La DLL a essayé de changer le code de contrôle FPU de %x à %x"
 
 msgid "cannot get working directory"
 msgstr "répertoire de travail introuvable"
@@ -70,11 +70,11 @@ msgstr "R_HOME non déclaré"
 
 #, c-format
 msgid "'%s' not found"
-msgstr "'%s' introuvable"
+msgstr "'%s' non trouvé"
 
 #, c-format
 msgid "file association for '%s' not available or invalid"
-msgstr "association de fichier pour '%s' indisponible ou incorrecte"
+msgstr "association de fichier pour '%s' non disponible ou incorrecte"
 
 #, c-format
 msgid "access to '%s' denied"
@@ -90,7 +90,7 @@ msgstr "'%ls' introuvable"
 
 #, c-format
 msgid "file association for '%ls' not available or invalid"
-msgstr "association de fichier pour '%ls' indisponible ou incorrecte"
+msgstr "association de fichier pour '%ls' non disponible ou incorrecte"
 
 #, c-format
 msgid "access to '%ls' denied"
@@ -112,7 +112,7 @@ msgid "cannot resolve current user or domain: '%s'"
 msgstr "impossible de déterminer l'utilisateur actuel ou le domaine : '%s'"
 
 msgid "'path' must be a character vector"
-msgstr "'path' doit être un vecteur de chaîne de caractères"
+msgstr "'path' doit être un vecteur de caractères"
 
 msgid "invalid device"
 msgstr "périphérique incorrect"
@@ -134,26 +134,26 @@ msgid "'CreateProcess' failed to run '%s'"
 msgstr "'CreateProcess' a échoué au lancement de '%s'"
 
 msgid "Child process not responding.  R will terminate it."
-msgstr "Le processus fils ne répond pas, R va s'arrêter."
+msgstr "Le processus fils ne répond pas, R va l'arrêter."
 
 #, c-format
 msgid "Exit code was %d"
-msgstr "Le code de sortie est %d"
+msgstr "Le code de sortie était %d"
 
 msgid "Insufficient memory (rpipeOpen)"
 msgstr "Mémoire insuffisante (rpipeOpen)"
 
 msgid "seek not enabled for this connection"
-msgstr "parcours interdit pour cette connexion"
+msgstr "seek est interdit pour cette connexion"
 
 msgid "truncate not enabled for this connection"
 msgstr "troncature interdite pour cette connexion"
 
 msgid "printing of extremely long output is truncated"
-msgstr "impression tronquée d'une sortie extrêmement longue"
+msgstr "l'impression d'une sortie extrêmement longue sera tronquée"
 
 msgid "allocation of pipe connection failed"
-msgstr "l'affectation de la conduite de connexion a échoué"
+msgstr "l'affectation de la connexion 'pipe' a échoué"
 
 msgid "'names' is not a character vector"
 msgstr "'names' n'est pas un vecteur de caractères"
@@ -163,6 +163,8 @@ msgid ""
 "expanded path length %llu would be too long for\n"
 "%s\n"
 msgstr ""
+"la longueur du chemin expansé %llu serait trop longue pour\n"
+"%s\n"
 
 msgid "character string expected as first argument"
 msgstr "chaîne de caractères attendue comme premier argument"
@@ -172,7 +174,7 @@ msgstr "chaîne de caractères attendue comme troisième argument"
 
 #, c-format
 msgid "invalid %s argument"
-msgstr "argument '%s' incorrect"
+msgstr "argument %s incorrect"
 
 #, c-format
 msgid "command '%s' timed out after %ds"
@@ -196,7 +198,7 @@ msgstr "limite de temps processeur atteinte"
 
 #, c-format
 msgid "Fatal error: %s\n"
-msgstr "Erreur fatale : %s\n"
+msgstr "Erreur fatale : %s\n"
 
 #, c-format
 msgid "encoding '%s' is not recognised"
@@ -204,19 +206,19 @@ msgstr "l'encodage '%s' n'est pas reconnu"
 
 #, c-format
 msgid "<ERROR: re-encoding failure from encoding '%s'>\n"
-msgstr "<ERREUR : réencodage erroné pour l'encodage '%s'>\n"
+msgstr "<ERREUR : échec de réencodage pour l'encodage '%s'>\n"
 
 #, c-format
 msgid "cannot open file '%s': %s"
-msgstr "impossible d'ouvrir le fichier '%s' : %s"
+msgstr "impossible d'ouvrir le fichier '%s' : %s"
 
 #, c-format
 msgid "file.show(): file '%s' does not exist\n"
-msgstr "file.show() : fichier '%s' inexistant\n"
+msgstr "file.show() : fichier '%s' inexistant\n"
 
 #, c-format
 msgid "Not enough memory"
-msgstr "mémoire insuffisante"
+msgstr "Pas assez de mémoire"
 
 #, c-format
 msgid "ARGUMENT '%s' __ignored__\n"
@@ -232,84 +234,84 @@ msgstr "l'option '%s' nécessite un argument non vide"
 
 #, c-format
 msgid "WARNING: '-e %s' omitted as input is too long\n"
-msgstr "AVIS : '-e %s' omis comme entrée trop longue\n"
+msgstr "AVIS : '-e %s' omis car l'entrée est trop longue\n"
 
 #, c-format
 msgid "WARNING: unknown option '%s'\n"
-msgstr "AVIS : option inconnue '%s'\n"
+msgstr "AVERTISSEMENT : option inconnue '%s'\n"
 
 msgid "cannot use -e with -f or --file"
-msgstr "utilisation de -e avec -f ou --file interdite"
+msgstr "utilisation interdite de -e avec -f ou --file"
 
 msgid "creation of tmpfile failed -- set TMPDIR suitably?"
-msgstr "la création de tmpfile a échoué -- redéfinir TMPDIR ?"
+msgstr "la création de tmpfile a échoué -- redéfinir TMPDIR ?"
 
 msgid "you must specify '--save', '--no-save' or '--vanilla'"
 msgstr "vous devez spécifier '--save', '--no-save' ou '--vanilla'"
 
 msgid "impossible to create 'reader thread'; you must free some system resources"
-msgstr "impossible de créer le 'reader thread' ; vous devez libérer des ressources système"
+msgstr "impossible de créer le 'reader thread' ; vous devez libérer des ressources système"
 
 msgid "subscript out of bounds"
 msgstr "indice hors limites"
 
 #, c-format
 msgid "object of type '%s' is not subsettable"
-msgstr "objet de type '%s' non indiçable"
+msgstr "l'objet de type '%s' n'est pas indiçable"
 
 msgid "missing subscript"
 msgstr "indice manquant"
 
 msgid "WARNING: no value given for --encoding"
-msgstr "AVIS : aucune valeur donnée pour --encoding"
+msgstr "AVERTISSEMENT : aucune valeur donnée pour --encoding"
 
 #, c-format
 msgid "WARNING: option '%s' no longer supported"
-msgstr "AVIS : l'option '%s' n'est plus disponible"
+msgstr "AVERTISSEMENT : l'option '%s' n'est plus disponible"
 
 #, c-format
 msgid "WARNING: no value given for '%s'"
-msgstr "AVIS : aucune valeur donnée pour '%s'"
+msgstr "AVERTISSEMENT : aucune valeur donnée pour '%s'"
 
 #, c-format
 msgid "WARNING: '%s' value is invalid: ignored"
-msgstr "AVIS : valeur '%s' incorrecte : ignorée"
+msgstr "AVERTISSEMENT : valeur '%s' incorrecte et ignorée"
 
 #, c-format
 msgid "WARNING: %s: too large and ignored"
-msgstr "AVIS : %s : trop grand et ignoré"
+msgstr "AVERTISSEMENT : %s : trop grand et ignoré"
 
 msgid "WARNING: no value given for '--max-ppsize'"
-msgstr "AVIS : aucune valeur donnée pour '--max-ppsize'"
+msgstr "AVERTISSEMENT : aucune valeur donnée pour '--max-ppsize'"
 
 msgid "WARNING: '--max-ppsize' value is negative: ignored"
-msgstr "AVIS : valeur de '--max-ppsize' strictement négative : ignorée"
+msgstr "AVERTISSEMENT : '--max-ppsize' est négatif : ignoré"
 
 msgid "WARNING: '--max-ppsize' value is too small: ignored"
-msgstr "AVIS : valeur de '--max-ppsize' trop petite : ignorée"
+msgstr "AVERTISSEMENT : la valeur '--max-ppsize' est trop petite : ignorée"
 
 msgid "WARNING: '--max-ppsize' value is too large: ignored"
-msgstr "AVIS : valeur de '--max-ppsize' trop grande : ignorée"
+msgstr "AVERTISSEMENT : la valeur de '--max-ppsize' trop grande : ignorée"
 
 msgid "WARNING: no value given for '--max-connections'"
-msgstr "AVIS : aucune valeur donnée pour '--max-connections'"
+msgstr "AVERTISSEMENT : aucune valeur fournie pour '--max-connections'"
 
 msgid "WARNING: '--max-connections' value is negative: ignored"
-msgstr "AVIS : valeur de '--max-connections' strictement négative : ignorée"
+msgstr "AVERTISSEMENT : valeur de '--max-connections' négative : ignorée"
 
 msgid "WARNING: '--max-connections' value is too small: ignored"
-msgstr "AVIS : valeur de '--max-connections' trop petite : ignorée"
+msgstr "AVERTISSEMENT : valeur de '--max-connections' trop petite : ignorée"
 
 msgid "WARNING: '--max-connections' value is too large: ignored"
-msgstr "AVIS : valeur de '--max-connections' trop grande : ignorée"
+msgstr "AVERTISSEMENT : valeur de '--max-connections' trop grande : ignorée"
 
 #, c-format
 msgid "unif_rand: unimplemented RNG kind %d"
-msgstr "unif_rand : type RNG (générateur de nombres pseudo-aléatoires) %d non implémenté"
+msgstr "unif_rand : type RNG (générateur de nombres pseudo-aléatoires) %d non implémenté"
 
 #, c-format
 msgid "FixupSeeds: unimplemented RNG kind %d"
-msgstr "FixupSeeds : type RNG (générateur de nombres pseudo-aléatoires) %d non implémenté"
+msgstr "FixupSeeds : type RNG (générateur de nombres pseudo-aléatoires) %d non implémenté"
 
 msgid "'user_unif_rand' not in load table"
 msgstr "'user_unif_rand' absent de la table de chargement"
@@ -318,46 +320,53 @@ msgid "cannot read seeds unless 'user_unif_nseed' is supplied"
 msgstr "impossible de lire les valeurs d'initialisation tant que 'user_unif_nseed' n'est pas fourni"
 
 msgid "seed length must be in 0...625; ignored"
-msgstr "la longueur du vecteur de valeurs d'initialisation doit être comprise entre 0 et 625 : ignoré"
+msgstr "la longueur du vecteur de valeurs d'initialisation doit être comprise entre 0 et 625 : ignoré"
 
 #, c-format
 msgid "RNG_Init: unimplemented RNG kind %d"
-msgstr "RNG_Init : type RNG (générateur de nombres pseudo-aléatoires) %d non implémenté"
+msgstr "RNG_Init : type RNG (générateur de nombres pseudo-aléatoires) %d non implémenté"
 
 #, c-format
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr "'.Random.seed' n'est pas un vecteur d'entiers, mais est de type '%s', et sera donc ignoré"
 
+#, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr "'.Random.seed' de taille incorrecte"
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr "'.Random.seed[1]' n'est pas un entier correct, et sera donc ignoré"
 
-#, fuzzy
 msgid "'.Random.seed[1]' is not a valid Normal | Sample | Binom type, so ignored"
-msgstr "'.Random.seed[1]' n'est pas un type Normal correct, et sera donc ignoré"
+msgstr "'.Random.seed[1]' type incorrect autre que Normal | Sample | Binom , sera ignoré"
 
-#, fuzzy, c-format
+#, c-format
 msgid "'.Random.seed[1] %% 100 = 5' but no user-supplied generator, so ignored"
-msgstr "'.Random.seed[1] = 5' mais aucun générateur de nombres fourni par l'utilisateur, il sera donc ignoré"
+msgstr "'.Random.seed[1] %% 100 = 5' mais aucun générateur de nombres fourni par l'utilisateur, il sera donc ignoré"
 
-#, fuzzy, c-format
+#, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
-msgstr "'.Random.seed[1]' n'est pas un RNG (générateur de nombres pseudo-aléatoires) correct et sera donc ignoré"
+msgstr "'.Random.seed[1] %% 100' n'est pas un RNG (générateur de nombres pseudo-aléatoires) correct et sera donc ignoré"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr "'.Random.seed[1] %% 100 = 5' mais aucun générateur de nombres fourni par l'utilisateur, il sera donc ignoré"
 
 msgid "'.Random.seed' has wrong length"
 msgstr "'.Random.seed' de taille incorrecte"
 
 msgid "RNGkind: Marsaglia-Multicarry has poor statistical properties"
-msgstr "RNGkind : Marsaglia-Multicarry a des mauvaises propriétés statistiques"
+msgstr "RNGkind : Marsaglia-Multicarry a trop peu de propriétés statistiques"
 
 #, c-format
 msgid "RNGkind: unimplemented RNG kind %d"
-msgstr "RNGkind : type %d de RNG non implémenté"
+msgstr "RNGkind : type %d de RNG non implémenté"
 
 msgid "RNGkind: severe deviations from normality for Kinderman-Ramage + Marsaglia-Multicarry"
-msgstr "RNGkind : forts écarts à la normalité pour Kinderman-Ramage + Marsaglia-Multicarry"
+msgstr "RNGkind : écarts trop grands par rapport à la normalité pour Kinderman-Ramage + Marsaglia-Multicarry"
 
 msgid "RNGkind: deviations from normality for Ahrens-Dieter + Marsaglia-Multicarry"
-msgstr "RNGkind : écarts à la normalité pour Ahrens-Dieter + Marsaglia-Multicarry"
+msgstr "RNGkind : écarts à la normalité pour Ahrens-Dieter + Marsaglia-Multicarry"
 
 msgid "invalid Normal type in 'RNGkind'"
 msgstr "type Normal incorrect dans 'RNGkind'"
@@ -366,11 +375,10 @@ msgid "'user_norm_rand' not in load table"
 msgstr "'user_norm_rand' absent de la table de chargement"
 
 msgid "invalid sample type in 'RNGkind'"
-msgstr "type ‘sample’ incorrect dans 'RNGkind'"
+msgstr "type d'échantillon incorrect dans 'RNGkind'"
 
-#, fuzzy
 msgid "invalid binom type in 'RNGkind'"
-msgstr "type Normal incorrect dans 'RNGkind'"
+msgstr "type binomial incorrect dans 'RNGkind'"
 
 msgid "supplied seed is not a valid integer"
 msgstr "la valeur d'initialisation fournie n'est pas un entier correct"
@@ -388,11 +396,11 @@ msgid "R_MAX_NUM_DLLS cannot be bigger than %d when fd limit is not known"
 msgstr "R_MAX_NUM_DLLS ne peut être supérieur à %d lorsque la limite fd est inconnue"
 
 msgid "the limit on the number of open files is too low"
-msgstr "la limite pour le nombre de fichiers ouverts est trop basse"
+msgstr "la limite du nombre de fichiers ouverts est trop basse"
 
 #, c-format
 msgid "R_MAX_NUM_DLLS bigger than %d may exhaust open files limit"
-msgstr "R_MAX_NUM_DLLS plus large que %d peut épuiser le nombre de fichiers ouverts possibles"
+msgstr "R_MAX_NUM_DLLS supérieur à %d peut épuiser le nombre de fichiers ouverts possibles"
 
 msgid "could not allocate space for DLL table"
 msgstr "impossible d'allouer de l'espace pour la table DLL"
@@ -413,6 +421,10 @@ msgstr "Composant '%s' absent dans l'objet symbole."
 
 msgid "Invalid symbol list."
 msgstr "Liste de symboles incorrecte."
+
+#, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
 
 #, c-format
 msgid "Symbol at %d does not have registration information."
@@ -457,6 +469,14 @@ msgstr "impossible d'allouer de l'espace pour 'name'"
 msgid "could not allocate space for 'DllInfo'"
 msgstr "impossible d'allouer de l'espace pour 'DllInfo'"
 
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
+
 msgid "path too long"
 msgstr "chemin trop long"
 
@@ -468,7 +488,7 @@ msgid ""
 "unable to load shared object '%s':\n"
 "  %s"
 msgstr ""
-"impossible de charger l'objet partagé '%s' :\n"
+"impossible de charger l'objet partagé '%s' :\n"
 "  %s"
 
 #, c-format
@@ -478,8 +498,8 @@ msgstr "l'objet partagé '%s' n'a pas été chargé"
 #, c-format
 msgid "cannot allocate memory for registered native symbol (%d byte)"
 msgid_plural "cannot allocate memory for registered native symbol (%d bytes)"
-msgstr[0] "impossible d'allouer de la mémoire pour le symbole natif enregistré (%d byte)"
-msgstr[1] "impossible d'allouer de la mémoire pour les symboles natifs enregistrés (%d bytes)"
+msgstr[0] "impossible d'allouer de la mémoire pour le symbole natif enregistré (%d octet)"
+msgstr[1] "impossible d'allouer de la mémoire pour les symboles natifs enregistrés (%d octets)"
 
 msgid "NULL value passed for DllInfo"
 msgstr "Valeur NULL passée pour DllInfo"
@@ -515,23 +535,23 @@ msgstr "le fichier '%s' ne peut être ouvert en lecture"
 
 #, c-format
 msgid "use of %s for input is not supported"
-msgstr "l'utilisation de %s pour entrée n'est pas permise"
+msgstr "l'utilisation de %s pour l'entrée n'est pas permise"
 
 msgid "invalid multibyte input string"
-msgstr "chaîne de caractères multioctets incorrecte en entrée"
+msgstr "chaîne de caractères multi-octets incorrecte en entrée"
 
 msgid "input string is too long"
 msgstr "chaîne de caractères en entrée trop longue"
 
 msgid "invalid multibyte format string"
-msgstr "chaîne de caractères multioctets incorrecte"
+msgstr "chaîne de format multi-octets incorrecte"
 
 msgid "format string is too long"
-msgstr "chaîne de caractères de formattage trop longue"
+msgstr "chaîne de caractères de formatage trop longue"
 
 #, c-format
 msgid "argument '%s' has length > 1 and only the first element will be used"
-msgstr "l'argument %s a une longueur > 1 et seul le premier élément est utilisé"
+msgstr "l'argument %s a une longueur > 1 et seul le premier élément sera utilisé"
 
 msgid "'pattern' must be a non-empty character string"
 msgstr "'pattern' doit être une chaîne de caractères non vide"
@@ -541,7 +561,7 @@ msgstr "expression régulière incorrecte dans cet environnement linguistique"
 
 #, c-format
 msgid "regcomp error:  '%s'"
-msgstr "erreur rgcomp : '%s'"
+msgstr "erreur rgcomp : '%s'"
 
 #, c-format
 msgid "input string %lld is invalid in this locale"
@@ -561,7 +581,7 @@ msgstr "la chaîne de caractères entrée y[%d] est incorrecte dans cet environn
 
 #, c-format
 msgid "regcomp error: '%s'"
-msgstr "erreur regcomp : '%s'"
+msgstr "erreur regcomp : '%s'"
 
 msgid "'FUN.VALUE' must be a vector"
 msgstr "'FUN.VALUE' doit être un vecteur"
@@ -574,7 +594,7 @@ msgid "invalid length"
 msgstr "taille incorrecte"
 
 msgid "long vectors are not supported for matrix/array results"
-msgstr "les longs vecteurs ne sont pas supportés pour des résultats matrix/array"
+msgstr "les vecteurs longs ne sont pas supportés pour le résultat des matrices ou des tableaux"
 
 #, c-format
 msgid "type '%s' is not supported"
@@ -594,7 +614,7 @@ msgid ""
 " but FUN(X[[%lld]]) result is type '%s'"
 msgstr ""
 "les valeurs doivent être de type '%s',\n"
-" mais FUN(X[[%lld]]) a fourni un type '%s'"
+" mais FUN(X[[%lld]]) a fourni le type '%s'"
 
 #, c-format
 msgid "dimnames(<value>) is neither NULL nor list of length %d"
@@ -611,13 +631,13 @@ msgid "non-numeric argument to mathematical function"
 msgstr "argument non numérique pour une fonction mathématique"
 
 msgid "probable complete loss of accuracy in modulus"
-msgstr "perte totale de précision probable dans modulus"
+msgstr "perte totale de précision possible dans modulus"
 
 msgid "NAs produced by integer overflow"
-msgstr "NA produit par débordement d'entier par le haut"
+msgstr "NA produits par débordement par le haut d'entiers"
 
 msgid "operator needs one or two arguments"
-msgstr "l'opérateur a besoin d'un ou de deux arguments"
+msgstr "l'opérateur a besoin d'un ou deux arguments"
 
 msgid "non-numeric argument to binary operator"
 msgstr "argument non numérique pour un opérateur binaire"
@@ -659,10 +679,10 @@ msgid "unimplemented real function of %d numeric arguments"
 msgstr "fonction réelle de %d arguments numériques non implémentée"
 
 msgid "invalid second argument of length 0"
-msgstr "second argument de taille nulle incorrect"
+msgstr "second argument de taille 0 incorrect"
 
 msgid "invalid argument 'base' of length 0"
-msgstr "argument 'base' de taille nulle incorrect"
+msgstr "argument 'base' de taille 0 incorrect"
 
 #, c-format
 msgid "'data' must be of a vector type, was '%s'"
@@ -693,7 +713,7 @@ msgstr "la longueur des données [%lld] n'est pas un sous-multiple ni un multipl
 
 #, c-format
 msgid "data length differs from size of matrix: [%lld != %d x %d]"
-msgstr "la longueur des données n'est pas égale à la taille de la matrice : [%lld != %d x %d]"
+msgstr "la longueur des données n'est pas égale à la taille de la matrice : [%lld != %d x %d]"
 
 msgid "non-empty data for zero-extent matrix"
 msgstr "données non vides pour une matrice d'extension zéro"
@@ -705,17 +725,16 @@ msgid "negative extents to matrix"
 msgstr "plage négative pour la matrice"
 
 msgid "allocMatrix: too many elements specified"
-msgstr "allocMatrix : trop d'éléments fournis"
+msgstr "allocMatrix : trop d'éléments fournis"
 
 msgid "negative extents to 3D array"
-msgstr "plage négative pour une tableau 3D"
+msgstr "plage négative pour un tableau 3D"
 
 msgid "'alloc3DArray': too many elements specified"
-msgstr "'alloc3Darray' : trop d'éléments fournis"
+msgstr "'alloc3Darray' : trop d'éléments fournis"
 
-#, fuzzy
 msgid "'dim' cannot be of length 0"
-msgstr "'dims' doit être de longueur 0"
+msgstr "'dim' ne doit pas avoir pour longueur 0"
 
 msgid "the dims contain missing values"
 msgstr "les dimensions contiennent des valeurs manquantes"
@@ -724,7 +743,7 @@ msgid "the dims contain negative values"
 msgstr "les dimensions contiennent des valeurs négatives"
 
 msgid "'allocArray': too many elements specified by 'dims'"
-msgstr "'allocArray' : trop d'éléments fournis par 'dims'"
+msgstr "'allocArray' : trop d'éléments fournis par 'dims'"
 
 #, c-format
 msgid "'%s' must be a list or atomic vector"
@@ -745,7 +764,7 @@ msgid "more than 2 arguments passed to default method of '%s'"
 msgstr "plus de 2 arguments passés à la méthode par défaut de '%s'"
 
 msgid "requires numeric/complex matrix/vector arguments"
-msgstr "nécessite des arguments numériques/complexes matrice/vecteur"
+msgstr "nécessite des arguments numériques, ou matrices complexes, ou vecteur"
 
 msgid "non-conformable arguments"
 msgstr "arguments inadéquats"
@@ -759,14 +778,14 @@ msgstr "premier argument incorrect, doit être %s"
 
 #, c-format
 msgid "'perm' is of wrong length %d (!= %d)"
-msgstr "'perm' est d'une mauvaise longueur %d (!= %d)"
+msgstr "'perm' a une longueur incorrecte %d (!= %d)"
 
 msgid "'a' does not have named dimnames"
 msgstr "'a' n'a pas de noms de dimensions"
 
 #, c-format
 msgid "'perm[%d]' does not match a dimension name"
-msgstr "'perm[%d]' ne correspond pas à une dimension de nom"
+msgstr "'perm[%d]' ne correspond pas à un nom de dimension"
 
 msgid "'resize' must be TRUE or FALSE"
 msgstr "'resize' doit être TRUE ou FALSE"
@@ -774,15 +793,14 @@ msgstr "'resize' doit être TRUE ou FALSE"
 msgid "value out of range in 'perm'"
 msgstr "valeur de 'perm' hors intervalle"
 
-#, fuzzy
 msgid "'x' must be numeric or complex"
-msgstr "'x' doit être numérique"
+msgstr "'x' doit être numérique ou complexe"
 
 msgid "'x' is too short"
 msgstr "'x' est trop court"
 
 msgid "'x' must have positive length"
-msgstr "'x' doit avoir une longueur strictement positive"
+msgstr "'x' doit avoir une longueur positive"
 
 #, c-format
 msgid "singular matrix in 'backsolve'. First zero in diagonal [%d]"
@@ -793,15 +811,14 @@ msgstr "tentative d'initialisation d'un attribut NULL"
 
 #, c-format
 msgid "row names must be 'character' or 'integer', not '%s'"
-msgstr "les noms de lignes doivent être un vecteur de caractères ou d'entiers, pas '%s'"
+msgstr "le nom des lignes doit être de type caractère ou entier, mais pas '%s'"
 
 #, c-format
 msgid "getAttrib: invalid type (%s) for TAG"
-msgstr "getAttrib : type incorrect (%s) pour TAG"
+msgstr "getAttrib : type incorrect (%s) pour TAG"
 
-#, fuzzy
 msgid "'name' is not a symbol or a scalar string"
-msgstr "'names' n'est pas un vecteur de caractères"
+msgstr "'name' n'est pas un symbole ni une chaîne scalaire"
 
 #, c-format
 msgid "cannot set an attribute on a '%s'"
@@ -809,18 +826,18 @@ msgstr "impossible de définir l’attribut sur un '%s'"
 
 #, c-format
 msgid "invalid type (%s) for 'names': must be vector or NULL"
-msgstr "type incorrect (%s) pour 'names' : doit être un vecteur ou NULL"
+msgstr "type incorrect (%s) pour 'names' : doit être un vecteur ou NULL"
 
 #, c-format
 msgid "'names' attribute [%lld] must be the same length as the vector [%lld]"
 msgstr "l'attribut 'names' [%lld] doit avoir la même longueur que le vecteur [%lld]"
 
 msgid "names() applied to a non-vector"
-msgstr "names() appliqué à un object autre qu'un vecteur"
+msgstr "names() appliqué à un objet autre qu'un vecteur"
 
-#, fuzzy, c-format
+#, c-format
 msgid "invalid time series parameters specified (%d)"
-msgstr "paramètres de série temporelle fournis incorrects"
+msgstr "paramètres de série temporelle fournis incorrects (%d)"
 
 msgid "'tsp' attribute must be numeric"
 msgstr "l'attribut 'tsp' doit être numérique"
@@ -829,16 +846,16 @@ msgid "'tsp' attribute must be numeric of length three"
 msgstr "l'attribut 'tsp' doit être numérique de longueur 3"
 
 msgid "cannot assign 'tsp' to zero-length vector"
-msgstr "impossible d'affecter 'tsp' à un vecteur de longueur nulle"
+msgstr "impossible d'affecter 'tsp' à un vecteur de longueur 0"
 
 msgid "attempt to set invalid 'comment' attribute"
-msgstr "tentative de changer l'attribut 'comment' à une valeur incorrecte"
+msgstr "tentative pour initialiser l'attribut 'comment' avec une valeur incorrecte"
 
 msgid "adding class \"factor\" to an invalid object"
-msgstr "ajout d'une classe \"factor\" à un objet incorrect"
+msgstr "ajout de la classe \"factor\" à un objet incorrect"
 
 msgid "attempt to set invalid 'class' attribute"
-msgstr "tentative de changer l'attribut 'class' à une valeur incorrecte"
+msgstr "tentative pour initialiser l'attribut 'class' avec une valeur incorrecte"
 
 #, c-format
 msgid "invalid to use names()<- on an S4 object of class '%s'"
@@ -849,7 +866,7 @@ msgstr "argument 'names' incompatible"
 
 #, c-format
 msgid "invalid type (%s) to set 'names' attribute"
-msgstr "type incorrect (%s) pour l'attribut 'names'"
+msgstr "type incorrect (%s) pour initialiser l'attribut 'names'"
 
 msgid "'dimnames' applied to non-array"
 msgstr "'dimnames' appliqué à autre chose qu'un tableau"
@@ -876,14 +893,14 @@ msgstr "second argument incorrect, doit être %s"
 
 #, c-format
 msgid "dims [product %lld] do not match the length of object [%lld]"
-msgstr "dims [produit %lld] n'a pas la longueur de l'objet [%lld]"
+msgstr "dims [produit %lld] ne correspond pas à la longueur de l'objet [%lld]"
 
 #, c-format
 msgid "factor level [%lld] is duplicated"
 msgstr "le niveau [%lld] de la variable facteur est dupliqué"
 
 msgid "attributes must be a list or NULL"
-msgstr "les attributs doivent être dans une liste, ou alors la valeur 'NULL'"
+msgstr "les attributs doivent être une liste, ou valoir NULL"
 
 msgid "attributes must be named"
 msgstr "les attributs doivent être nommés"
@@ -893,7 +910,7 @@ msgid "all attributes must have names [%d does not]"
 msgstr "tous les attributs doivent être nommés [%d ne l'est pas]"
 
 msgid "'which' must be of mode character"
-msgstr "'which' doit être en mode caractère"
+msgstr "'which' doit être de mode caractère"
 
 msgid "exactly one attribute 'which' must be given"
 msgstr "un et un seul attribut 'which' doit être fourni"
@@ -903,17 +920,16 @@ msgstr "longueur incorrecte du nom de slot"
 
 #, c-format
 msgid "invalid type '%s' for slot name"
-msgstr "type incorrect '%s' pour le nom d'un slot"
+msgstr "type incorrect '%s' pour le nom de slot"
 
 msgid "'name' must be non-null character string"
 msgstr "'name' doit être une chaîne de caractères non nulle"
 
-#, fuzzy
 msgid "'name' must be a scalar string"
-msgstr "'method' doit être une chaîne de caractères"
+msgstr "'name' doit être une chaîne scalaire"
 
 msgid "invalid type or length for slot name"
-msgstr "type ou longueur incorrect pour le nom d'un slot"
+msgstr "type ou longueur incorrecte du nom de slot"
 
 #, c-format
 msgid "cannot get a slot (\"%s\") from an object of type \"%s\""
@@ -921,10 +937,10 @@ msgstr "impossible d'obtenir un slot (\"%s\") d'un objet de type \"%s\""
 
 #, c-format
 msgid "no slot of name \"%s\" for this object of class \"%s\""
-msgstr "aucun slot de nom \"%s\" pour cet objet de la classe \"%s\""
+msgstr "aucun slot de nom \"%s\" pour cet objet de classe \"%s\""
 
 msgid "attempt to set slot on NULL object"
-msgstr "tentative de changer le slot d'un objet en NULL"
+msgstr "tentative pour définir un slot sur un objet NULL"
 
 msgid "formal classes cannot be used without the 'methods' package"
 msgstr "les classes formelles ne peuvent être utilisées sans le package 'methods'"
@@ -933,9 +949,8 @@ msgstr "les classes formelles ne peuvent être utilisées sans le package 'metho
 msgid "no applicable method for `@` applied to an object of class \"%s\""
 msgstr "pas de méthode pour `@` applicable à un objet de classe '%s'"
 
-#, fuzzy
 msgid "bad attribute tag"
-msgstr "attribut de nom erroné"
+msgstr "balise d'attribut erronée"
 
 #, c-format
 msgid "resulting vector exceeds vector length limit in '%s'"
@@ -943,7 +958,7 @@ msgstr "le vecteur résultant à une taille supérieure à la valeur maximale pe
 
 #, c-format
 msgid "type '%s' is unimplemented in '%s'"
-msgstr "type '%s' est indisponible dans '%s'"
+msgstr "le type '%s' n'est pas implémenté dans '%s'"
 
 msgid "repeated formal argument 'recursive'"
 msgstr "argument formel 'recursive' répété"
@@ -955,12 +970,8 @@ msgid "argument not a list"
 msgstr "l'argument n'est pas une liste"
 
 #, c-format
-msgid "class name too long in '%s'"
-msgstr "nom de classe trop long dans '%s'"
-
-#, c-format
 msgid "cannot create a matrix from type '%s'"
-msgstr "impossible de créer une matrice à partir de du type '%s'"
+msgstr "impossible de créer une matrice à partir du type '%s'"
 
 #, c-format
 msgid "number of rows of matrices must match (see arg %d)"
@@ -968,23 +979,23 @@ msgstr "le nombre de lignes des matrices doit correspondre (voir argument %d)"
 
 #, c-format
 msgid "cannot create a matrix of type '%s'"
-msgstr "impossible de créer une matrice à partir de du type '%s'"
+msgstr "impossible de créer une matrice de type '%s'"
 
 #, c-format
 msgid "number of columns of matrices must match (see arg %d)"
 msgstr "le nombre de colonnes des matrices doit correspondre (voir argument %d)"
 
 msgid "vector size cannot be NA"
-msgstr "la taille de vecteur ne peut être NA"
+msgstr "la taille du vecteur ne peut pas être NA"
 
 msgid "vector size cannot be NA/NaN"
-msgstr "la taille de vecteur ne peut être NA/NaN"
+msgstr "la taille de vecteur ne peut pas être NA ou NaN"
 
 msgid "vector size cannot be infinite"
-msgstr "la longueur d'un vecteur ne peut être infinie"
+msgstr "la longueur d'un vecteur ne peut pas être infinie"
 
 msgid "vector size specified is too large"
-msgstr "la longueur choisie pour le vecteur est trop grande"
+msgstr "la longueur fournie pour le vecteur est trop grande"
 
 msgid "invalid first argument"
 msgstr "premier argument incorrect"
@@ -1005,25 +1016,25 @@ msgid "'enclos' must be an environment"
 msgstr "'enclos' doit être un environnement"
 
 msgid "argument is not an environment"
-msgstr "l'argument n'est pas un environnment"
+msgstr "l'argument n'est pas un environnement"
 
 msgid "the empty environment has no parent"
 msgstr "l'environnement vide n'a pas de parent"
 
 msgid "can not set parent of the empty environment"
-msgstr "impossible de fixer le parent de l'environnement vide"
+msgstr "impossible de définir le parent de l'environnement vide"
 
 msgid "can not set the parent environment of a namespace"
-msgstr "impossible de définir l'environnement parent d’un espace de noms"
+msgstr "impossible de définir l'environnement parent pour un espace de noms"
 
 msgid "can not set the parent environment of package imports"
-msgstr "impossible de définir l’environnement parent d’une importation de package"
+msgstr "impossible de définir l’environnement parent pour les importations de package"
 
 msgid "'parent' is not an environment"
 msgstr "'parent' n'est pas un environnement"
 
 msgid "cannot write to this connection"
-msgstr "impossible d'écrire vers cette connexion"
+msgstr "impossible d'écrire sur cette connexion"
 
 #, c-format
 msgid "invalid '%s' specification"
@@ -1038,7 +1049,7 @@ msgstr "argument %d (type '%s') pas encore traité par 'cat'"
 
 #, c-format
 msgid "vector: cannot make a vector of mode '%s'."
-msgstr "vector : impossible de créer un vecteur de mode ‘%s’."
+msgstr "vector : impossible de créer un vecteur de mode ‘%s’."
 
 msgid "cannot set length of non-(vector or list)"
 msgstr "impossible de modifier la longueur d'un objet qui n'est pas un vecteur ou une liste"
@@ -1051,14 +1062,14 @@ msgstr "la longueur de NULL ne peut pas être modifiée"
 
 #, c-format
 msgid "wrong length for '%s' argument"
-msgstr "mauvaise longueur pour l'argument '%s'"
+msgstr "longueur incorrecte de l'argument '%s'"
 
 msgid "'...' used in an incorrect context"
 msgstr "'...' utilisé dans un contexte incorrect"
 
 #, c-format
 msgid "duplicate 'switch' defaults: '%s' and '%s'"
-msgstr "multiples valeurs par défaut dans 'switch' : '%s' et ''%s'"
+msgstr "valeurs par défaut répétées pour 'switch' : '%s' et '%s'"
 
 msgid "'EXPR' is missing"
 msgstr "'EXPR' est manquant"
@@ -1071,7 +1082,7 @@ msgid ""
 "EXPR is a \"factor\", treated as integer.\n"
 " Consider using '%s' instead."
 msgstr ""
-"EXPR est une variable \"factor\", elle sera traitée comme des entiers.\n"
+"EXPR est une variable \"factor\", elle sera traitée comme un entier.\n"
 " Pensez à utiliser plutôt '%s'."
 
 msgid "'switch' with no alternatives"
@@ -1085,11 +1096,11 @@ msgstr[1] "%d arguments passés à '%s' qui en exige entre %d et %d"
 
 #, c-format
 msgid "'%s' requires a character vector"
-msgstr "'%s' exige un vecteur de caractères comme argument"
+msgstr "'%s' nécessite un vecteur de caractères"
 
 #, c-format
 msgid "invalid multibyte string, %s"
-msgstr "chaîne de charactères multioctets incorrecte, %s"
+msgstr "chaîne de caractères multi-octets incorrecte, %s"
 
 #, c-format
 msgid "number of characters is not computable in \"bytes\" encoding, %s"
@@ -1099,23 +1110,23 @@ msgstr "nombre de caractères impossible à calculer dans l'encodage \"bytes”,
 msgid "width is not computable for %s in \"bytes\" encoding"
 msgstr "largeur impossible à calculer pour %s dans l'encodage \"bytes\""
 
-#, fuzzy, c-format
+#, c-format
 msgid "invalid multibyte string, element %lld"
-msgstr "chaîne de charactères multioctets incorrecte %ld"
+msgstr "chaîne de charactères multioctets incorrecte, élément %lld"
 
-#, fuzzy, c-format
+#, c-format
 msgid "number of characters is not computable in \"bytes\" encoding, element %lld"
-msgstr "nombre de caractères impossible à calculer dans l'encodage \"bytes”, élément %ld"
+msgstr "nombre de caractères impossible à calculer dans l'encodage \"bytes”, élément %lld"
 
-#, fuzzy, c-format
+#, c-format
 msgid "width is not computable in \"bytes\" encoding, element %lld"
-msgstr "largeur impossible à calculer pour l'élément %ld dans l'encodage \"bytes\""
+msgstr "largeur impossible à calculer pour l'élément %lld dans l'encodage \"bytes\""
 
 msgid "extracting substrings from a non-character object"
-msgstr "extraction d'une chaîne d'un objet ne contenant pas des caractères"
+msgstr "extraction de sous-chaînes d'un objet qui n'est pas de type caractères"
 
 msgid "invalid substring arguments"
-msgstr "arguments de type chaîne incorrects"
+msgstr "arguments de sous-chaîne incorrects"
 
 msgid "non-character object(s)"
 msgstr "ce ou ces objets ne sont pas des chaînes de caractères"
@@ -1127,47 +1138,59 @@ msgid "the first argument must be a character vector"
 msgstr "le premier argument doit être un vecteur de caractères"
 
 msgid "abbreviate used with non-ASCII chars"
-msgstr "abbreviate utilisé avec des caractères non ASCII"
+msgstr "abbreviate est utilisé avec des caractères non ASCII"
 
 msgid "non-character names"
 msgstr "les noms ne sont pas des chaînes de caractères"
 
 #, c-format
 msgid "invalid multibyte string %lld"
-msgstr "chaîne de charactères multioctets incorrecte %lld"
+msgstr "chaîne de caractères multi-octets incorrecte %lld"
 
 msgid "non-character argument"
-msgstr "argument qui n’est pas une chaîne de caractères"
+msgstr "l'argument n’est pas une chaîne de caractères"
 
 #, c-format
 msgid "decreasing range specification ('%lc-%lc')"
-msgstr "spécification de plage décroissante ('%lc-%lc')"
+msgstr "spécification d'intervalle décroissant ('%lc-%lc')"
 
 #, c-format
 msgid "decreasing range specification ('%c-%c')"
-msgstr "spécification de plage décroissante ('%c-%c')"
+msgstr "spécification d'intervalle décroissant ('%c-%c')"
 
 msgid "invalid UTF-8 string 'old'"
 msgstr "chaîne de charactères UTF-8 'old' incorrecte"
 
 msgid "invalid multibyte string 'old'"
-msgstr "chaîne de charactères multioctets 'old' incorrecte"
+msgstr "chaîne de caractères multi-octets 'old' incorrecte"
 
 msgid "invalid UTF-8 string 'new'"
-msgstr "chaîne de charactères uTF-8 'new' incorrecte"
+msgstr "chaîne de caractères UTF-8 'new' incorrecte"
 
 msgid "invalid multibyte string 'new'"
-msgstr "chaîne de charactères multioctets 'new' incorrecte"
+msgstr "chaîne de caractères multi-octets 'new' incorrecte"
+
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "écriture de trop peu de caractères"
 
 msgid "'old' is longer than 'new'"
 msgstr "'old' est plus long que 'new'"
 
 #, c-format
 msgid "invalid input multibyte string %lld"
-msgstr "chaîne de caractères multioctets %lld incorrecte en entrée"
+msgstr "chaîne de caractères multi-octets %lld incorrecte en entrée"
+
+#, fuzzy
+msgid "translated string is not representable in the current locale"
+msgstr "les chaînes de caractères qui ne peuvent pas être représentées dans l’encodage natif ne seront pas traduites"
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "les noms de variables sont limités à %d octets"
 
 msgid "strtrim() requires a character vector"
-msgstr "strtrim() exige un vecteur de caractères comme argument"
+msgstr "strtrim() nécessite un vecteur de caractères"
 
 msgid "invalid 'mode' argument"
 msgstr "argument 'mode' incorrect"
@@ -1179,13 +1202,13 @@ msgid "NAs introduced by coercion"
 msgstr "NAs introduits lors de la conversion automatique"
 
 msgid "NAs introduced by coercion to integer range"
-msgstr "NAs introduits lors de la conversion automatique en 'integer'"
+msgstr "NAs introduits lors de la conversion automatique dans l'intervalle des entiers"
 
 msgid "imaginary parts discarded in coercion"
 msgstr "les parties imaginaires sont perdues lors de la conversion automatique"
 
 msgid "out-of-range values treated as 0 in coercion to raw"
-msgstr "valeurs hors plages traitées comme 0 lors de la conversion automatique en type raw"
+msgstr "les valeurs hors plages sont traitées comme 0 dans la conversion automatique en type raw"
 
 #, c-format
 msgid "invalid data of mode '%s' (too short)"
@@ -1196,7 +1219,7 @@ msgid "'%s' object cannot be coerced to type '%s'"
 msgstr "l'objet '%s' ne peut être converti automatiquement en un type '%s'"
 
 msgid "no method for coercing this S4 class to a vector"
-msgstr "pas de méthode pour convertir automatiquement cette classe S4 en vecteur"
+msgstr "pas de méthode pour convertir automatiquement cette classe S4 en un vecteur"
 
 msgid "environments cannot be coerced to other types"
 msgstr "les environnements ne peuvent être convertis vers d'autres types"
@@ -1205,10 +1228,10 @@ msgid "attempting to coerce non-factor"
 msgstr "tentative de conversion automatique d'autre chose qu'un facteur"
 
 msgid "malformed factor"
-msgstr "variable facteur mal formée"
+msgstr "variable facteur mal formatée"
 
 msgid "list argument expected"
-msgstr "liste d'arguments attendue"
+msgstr "argument de type liste attendu"
 
 msgid "invalid environment"
 msgstr "environnement incorrect"
@@ -1220,23 +1243,23 @@ msgid "invalid body for function"
 msgstr "corps de fonction incorrect"
 
 msgid "argument must be character"
-msgstr "l'argument doit être une chaîne de caractères"
+msgstr "l'argument doit être de type caractère"
 
 msgid "argument must be a character string"
 msgstr "l'argument doit être une chaîne de caractères"
 
 #, c-format
 msgid "parsing result not of length one, but %d"
-msgstr "le résultat de l’analyse de code n’est pas de longueur un, mais de %d"
+msgstr "le résultat de l’analyse n’est pas de longueur 1, mais %d"
 
 msgid "invalid length 0 argument"
-msgstr "argument de longueur nulle incorrect"
+msgstr "argument de longueur 0 incorrect"
 
 msgid "as.call(<character>) not feasible; consider str2lang(<char.>)"
-msgstr "as.call(<character>) pas utilisable : considérez str2lang(<char.>)"
+msgstr "as.call(<character>) n'est pas utilisable : considérez str2lang(<char.>)"
 
 msgid "invalid argument list"
-msgstr "liste d'arguments incorrect"
+msgstr "liste d'arguments incorrecte"
 
 #, c-format
 msgid "'length = %lld' in coercion to '%s'"
@@ -1257,7 +1280,7 @@ msgstr "%s() appliqué à un objet de type '%s' qui n'est ni une liste, ni un ve
 
 #, c-format
 msgid "default method not implemented for type '%s'"
-msgstr "méthode par défaut indisponible pour le type '%s'"
+msgstr "méthode par défaut non implémentée pour le type '%s'"
 
 msgid "'name' is missing"
 msgstr "'name' est manquant"
@@ -1275,7 +1298,7 @@ msgid "invalid environment specified"
 msgstr "environnement spécifié incorrect"
 
 msgid "Setting class(x) to NULL;   result will no longer be an S4 object"
-msgstr "La class(x) est mise à NULL ; le résultat ne sera plus un objet S4"
+msgstr "La class(x) est mise à NULL ;   le résultat ne sera plus un objet S4"
 
 #, c-format
 msgid "Setting class(x) to multiple strings (\"%s\", \"%s\", ...); result will no longer be an S4 object"
@@ -1303,7 +1326,7 @@ msgid "'value' must be non-null character string"
 msgstr "'value' doit être une chaîne de caractères non nulle"
 
 msgid "invalid to change the storage mode of a factor"
-msgstr "la modification du mode de stockage d'un objet 'factor' n'est pas autorisée"
+msgstr "le mode de stockage d'un objet \"factor\" ne peut pas être modifié"
 
 msgid "invalid complex unary operator"
 msgstr "opérateur complexe unitaire incorrect"
@@ -1374,18 +1397,18 @@ msgid "file truncation failed"
 msgstr "la troncature du fichier a échoué"
 
 msgid "file truncation unavailable on this platform"
-msgstr "troncature de fichier indisponible sur cette architecture"
+msgstr "troncature de fichier non disponible sur cette architecture"
 
 msgid "allocation of file connection failed"
 msgstr "l'affectation d'une connexion sur fichier a échoué"
 
 #, c-format
 msgid "cannot create fifo '%s', reason '%s'"
-msgstr "impossible de créer le fifo '%s', à cause de '%s'"
+msgstr "impossible de créer le fifo '%s', motif : '%s'"
 
 #, c-format
 msgid "'%s' exists but is not a fifo"
-msgstr "'%s' existe, mais n'est pas un fifo"
+msgstr "'%s' existe mais n'est pas une fifo"
 
 #, c-format
 msgid "fifo '%s' is not ready"
@@ -1396,14 +1419,14 @@ msgid "cannot open fifo '%s'"
 msgstr "impossible d'ouvrir le fifo '%s'"
 
 msgid "too large a block specified"
-msgstr "bloc trop large fourni"
+msgstr "le bloc fourni est trop large"
 
 msgid "allocation of fifo name failed"
-msgstr "l'allocation dun nom d'une connexion fifo a échoué"
+msgstr "l'allocation d'un nom de connexion fifo a échoué"
 
 #, c-format
 msgid "cannot open fifo '%s', reason '%s'"
-msgstr "impossible d'ouvrir la connexion fifo '%s', à cause de '%s'"
+msgstr "impossible d'ouvrir la connexion fifo '%s', motif : '%s'"
 
 msgid "allocation of fifo buffer failed"
 msgstr "l'allocation d'un tampon pour une connexion fifo a échoué"
@@ -1422,22 +1445,22 @@ msgid "only first element of 'description' argument used"
 msgstr "seul le premier élément de l'argument 'description' est utilisé"
 
 msgid "fifo(\"\") only supports open = \"w+\" and open = \"w+b\": using the former"
-msgstr "fifo(\"\") accepte seulement open = \"w+\" et open = \"w+b\" : utilisation du premier"
+msgstr "fifo(\"\") accepte seulement open = \"w+\" et open = \"w+b\" : utilisation du premier"
 
 msgid "fifo connections are not available on this system"
 msgstr "les connexions fifo ne sont pas disponibles sur ce système"
 
 #, c-format
 msgid "cannot pipe() cmd '%ls': %s"
-msgstr "impossible d'ouvrir la commande pipe() '%ls' : %s"
+msgstr "impossible d'ouvrir la commande pipe() '%ls' : %s"
 
 #, c-format
 msgid "cannot open pipe() cmd '%s': %s"
-msgstr "impossible d'ouvrir la commande pipe() '%s' : %s"
+msgstr "impossible d'ouvrir la commande pipe() '%s' : %s"
 
 #, c-format
 msgid "cannot open compressed file '%s', probable reason '%s'"
-msgstr "impossible d'ouvrir le fichier compressé '%s', cause probable : '%s'"
+msgstr "impossible d'ouvrir le fichier compressé '%s', cause probable : '%s'"
 
 msgid "whence = \"end\" is not implemented for gzfile connections"
 msgstr "whence = \"end\" n'est pas implémenté pour les connexions gzfile"
@@ -1450,11 +1473,11 @@ msgstr "l'allocation d'une connexion gzfile a échoué"
 
 #, c-format
 msgid "cannot open bzip2-ed file '%s', probable reason '%s'"
-msgstr "impossible d'ouvrir le fichier bzip-2 '%s', cause probable : '%s'"
+msgstr "impossible d'ouvrir le fichier bzip-2 '%s', cause probable : '%s'"
 
 #, c-format
 msgid "file '%s' appears not to be compressed by bzip2"
-msgstr "le fichier '%s' apparaît comme n'étant pas compressé à l'aide de bzip2"
+msgstr "le fichier '%s' semble ne pas avoir été compressé avec bzip2"
 
 #, c-format
 msgid "initializing bzip2 compression for file '%s' failed"
@@ -1465,7 +1488,7 @@ msgstr "l'allocation du tampon de dépassement pour le fichier bzfile a échoué
 
 #, c-format
 msgid "file '%s' has trailing content that appears not to be compressed by bzip2"
-msgstr "le contenu de fin du fichier '%s' semble ne pas être compressé avec bzip2"
+msgstr "la fin du fichier '%s' semble ne pas avoir été compressée avec bzip2"
 
 msgid "allocation of bzfile connection failed"
 msgstr "l'allocation d'une connexion bzfile a échoué"
@@ -1479,23 +1502,23 @@ msgid "cannot initialize lzma encoder, error %d"
 msgstr "impossible d'initialiser l'encodeur lzma, erreur %d"
 
 msgid "allocation of xzfile connection failed"
-msgstr "l'allocation d'une connexion gzfile a échoué"
+msgstr "l'allocation d'une connexion xzfile a échoué"
 
 msgid "cannot initialize zstd decompressor"
 msgstr "impossible d'initialiser le décompresseur zstd"
 
 msgid "cannot initialize zstd compressor"
-msgstr "impossible d'initialiser le décompresseur zstd"
+msgstr "impossible d'initialiser le compresseur zstd"
 
 msgid "allocation of zstdfile connection failed"
 msgstr "l'allocation d'une connexion zstdfile a échoué"
 
 #, c-format
 msgid "this is a %s-compressed file which this build of R does not support"
-msgstr "ceci est un fichier compressé par %s pour lequel cette version de R ne propose pas de support"
+msgstr "ceci est un fichier compressé par %s que cette version de R ne prend pas en charge"
 
 msgid "memory allocation to copy clipboard failed"
-msgstr "l'allocation de mémoire pour une copie dans le presse-papier a échoué"
+msgstr "l'allocation de mémoire pour copier dans le presse-papier a échoué"
 
 msgid "clipboard cannot be opened or contains no text"
 msgstr "presse-papier impossible à ouvrir ou ne contenant aucun texte"
@@ -1510,7 +1533,7 @@ msgid "unable to write to the clipboard"
 msgstr "impossible d'écrire dans le presse-papier"
 
 msgid "attempt to seek outside the range of the clipboard"
-msgstr "tentative de recherche de données en mode aléatoire en dehors des limites du presse-papier"
+msgstr "tentative de recherche de données en mode aléatoire hors des limites du presse-papier"
 
 msgid "clipboard connection is open for reading only"
 msgstr "la connexion presse-papier est ouverte en lecture seule"
@@ -1519,10 +1542,10 @@ msgid "clipboard buffer is full and output lost"
 msgstr "le tampon du presse-papier est plein et des données sont perdues en sortie"
 
 msgid "'mode' for the clipboard must be 'r' or 'w'"
-msgstr "le 'mode' pour le presse-papier doit être 'r' (lecture) ou 'w' (écriture)"
+msgstr "'mode' pour le presse-papier doit valoir 'r' (lecture) ou 'w' (écriture)"
 
 msgid "'mode' for the clipboard must be 'r' on Unix"
-msgstr "le 'mode' pour le presse-papier doit être 'r' (lecture) sous Unix"
+msgstr "'mode' pour le presse-papier doit valoir 'r' (lecture) sous Unix"
 
 msgid "allocation of clipboard connection failed"
 msgstr "l'allocation d'une connexion presse-papier a échoué"
@@ -1534,27 +1557,31 @@ msgid "attempting to add too many elements to raw vector"
 msgstr "tentative d'ajout d'un trop grand nombre d'éléments à un vecteur 'raw'"
 
 msgid "attempt to seek outside the range of the raw connection"
-msgstr "tentative de recherche de données en dehors des limites pour une connexion de type 'raw'"
+msgstr "tentative de recherche de données hors des limites de la connexion de type 'raw'"
 
 msgid "allocation of raw connection failed"
 msgstr "erreur d'allocation d'une connexion de type 'raw'"
 
 #, c-format
 msgid "'%s' is not a %s"
-msgstr "le '%s' n'est pas un %s"
+msgstr "'%s' n'est pas un %s"
+
+#, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "la connexion interne n’est pas un %s"
 
 #, c-format
 msgid "internal connection is not a %s"
 msgstr "la connexion interne n’est pas un %s"
 
 msgid "'con' is not an output rawConnection"
-msgstr "'con' n'est pas une connexion en sortie de type 'rawConnection'"
+msgstr "'con' n'est pas une connexion de sortie de type 'rawConnection'"
 
 msgid "too many characters for text connection"
 msgstr "trop de caractères pour une connexion textuelle"
 
 msgid "cannot allocate memory for text connection"
-msgstr "impossible d'allouer de la mémoire pour une connexion textuelle"
+msgstr "impossible d'allouer la mémoire pour une connexion textuelle"
 
 msgid "seek is not relevant for text connection"
 msgstr "le mode d'accès aléatoire n'est pas pertinent pour une connexion textuelle"
@@ -1563,10 +1590,10 @@ msgid "allocation of text connection failed"
 msgstr "l'allocation d'une connexion textuelle a échoué"
 
 msgid "text connection: appending to a non-existent char vector"
-msgstr "connexion textuelle : ajout à un vecteur de caractères inexistant"
+msgstr "connexion textuelle : ajout à un vecteur de caractères inexistant"
 
 msgid "unsupported mode"
-msgstr "mode indisponible"
+msgstr "mode non pris en charge"
 
 msgid "'con' is not an output textConnection"
 msgstr "'con' n'est pas une connexion en sortie"
@@ -1575,7 +1602,7 @@ msgid "'con' is not a connection"
 msgstr "'con' n'est pas une connexion"
 
 msgid "cannot open standard connections"
-msgstr "impossible d'ouvrir les connexions standards"
+msgstr "impossible d'ouvrir les connexions standard"
 
 msgid "connection is already open"
 msgstr "la connexion est déjà ouverte"
@@ -1585,13 +1612,13 @@ msgstr "valeur 'rw' inconnue"
 
 #, c-format
 msgid "Problem closing connection:  %s"
-msgstr "Problème lors de la fermeture de la connexion : %s"
+msgstr "Problème lors de la fermeture de la connexion : %s"
 
 msgid "Problem closing connection"
 msgstr "Problème lors de la fermeture de la connexion"
 
 msgid "cannot close standard connections"
-msgstr "impossible de fermer les connexions standards"
+msgstr "impossible de fermer les connexions standard"
 
 msgid "cannot close 'output' sink connection"
 msgstr "impossible de fermer la connexion 'output' en sortie"
@@ -1608,10 +1635,10 @@ msgstr "ligne plus longue que la taille du tampon %lu"
 
 #, c-format
 msgid "Error writing to connection:  %s"
-msgstr "Erreur d'écriture vers la connexion : %s"
+msgstr "Erreur d'écriture sur la connexion : %s"
 
 msgid "Error writing to connection"
-msgstr "Erreur d'écriture vers la connexion"
+msgstr "Erreur d'écriture sur la connexion"
 
 msgid "cannot read from this connection"
 msgstr "impossible de lire depuis cette connexion"
@@ -1634,13 +1661,13 @@ msgid "incomplete string at end of file has been discarded"
 msgstr "la chaîne de caractères incomplète à la fin du fichier a été éliminée"
 
 msgid "null terminator not found: breaking string at 10000 bytes"
-msgstr "terminaison 'null' non trouvée : coupure de la chaîne à 10000 octets"
+msgstr "terminaison 'null' non trouvée : la chaîne est tronquée à 10000 octets"
 
 msgid "can only read from a binary connection"
-msgstr "lecture seulement possible pour une connexion binaire"
+msgstr "seule la lecture est possible pour une connexion binaire"
 
 msgid "size changing is not supported for complex vectors"
-msgstr "changement de taille indisponible pour des vecteurs de nombres complexes"
+msgstr "le changement de taille n'est pas pris en charge pour les vecteurs de nombres complexes"
 
 #, c-format
 msgid "size %d is unknown on this machine"
@@ -1656,28 +1683,28 @@ msgid "'x' is not an atomic vector type"
 msgstr "'x' n'est pas un type de vecteur atomique"
 
 msgid "can only write to a binary connection"
-msgstr "l'écriture est seulement possible vers une connexion binaire"
+msgstr "seule l'écriture est possible sur une connexion binaire"
 
 msgid "only 2^31-1 bytes can be written to a raw vector"
 msgstr "seuls 2^31-1 octets peuvent être écrits dans un vecteur 'raw'"
 
 msgid "only 2^31-1 bytes can be written in a single writeBin() call"
-msgstr "seuls 2^31-1 octets peuvent être écrits lors d'un appel unique writeBin()"
+msgstr "seuls 2^31-1 octets peuvent être écrits dans un appel unique à writeBin()"
 
 msgid "problem writing to connection"
-msgstr "problème lors de l'écriture vers la connexion"
+msgstr "problème lors de l'écriture sur la connexion"
 
 msgid "size changing is not supported for raw vectors"
-msgstr "changement de taille indisponible pour des vecteurs de type raw"
+msgstr "changement de taille non pris en charge pour les vecteurs de type raw"
 
 msgid "invalid UTF-8 input in readChar()"
 msgstr "entrée UTF-8 incorrecte dans readChar()"
 
 msgid "truncating string with embedded nuls"
-msgstr "la chaîne de caractère est tronquée car un caractère nul s’y trouve"
+msgstr "la chaîne de caractères est tronquée en incluant des caractères nul"
 
 msgid "can only read in bytes in a non-UTF-8 MBCS locale"
-msgstr "seuls des octets dand un environnement linguistique différent de UTF-8 MBCS peuvent être lus"
+msgstr "seuls peuvent être lus des octets dans un environnement linguistique différent de UTF-8 MBCS"
 
 #, c-format
 msgid "text connection used with %s(), results may be incorrect"
@@ -1687,19 +1714,19 @@ msgid "'object' is too short"
 msgstr "'object' est trop court"
 
 msgid "writeChar: more bytes requested than are in the string - will zero-pad"
-msgstr "writeChar : demande de plus de caractères que ceux disponibles dans la chaîne - comblement avec des zéros"
+msgstr "writeChar : demande plus de caractères qu'il y en a dans la chaîne - complété avec des zéros"
 
 msgid "writeChar: more characters requested than are in the string - will zero-pad"
-msgstr "writeChar : demande de plus de caractères que ceux disponibles dans la chaîne - comblement avec des 0"
+msgstr "writeChar : demande plus de caractères qu'il y en a dans la chaîne - complété avec des zéros"
 
 msgid "maximum number of pushback lines exceeded"
 msgstr "nombre maximum de lignes en 'pushback' dépassé"
 
 msgid "could not allocate space for pushback"
-msgstr "impossible d'allouer de l'espace pour pushBack"
+msgstr "impossible d'allouer de l'espace pour le pushback"
 
 msgid "can only push back on open readable connections"
-msgstr "repoussage seulement possible sur des connexions ouvertes en lecture"
+msgstr "le pushback n'est possible que sur des connexions ouvertes en lecture"
 
 msgid "can only push back on text-mode connections"
 msgstr "repoussage seulement possible sur des connexions en mode texte"
@@ -1751,11 +1778,10 @@ msgstr "erreur d'écriture lors du vidage de tampon d'une connexion 'gzcon'"
 
 #, c-format
 msgid "crc error %lx %lx\n"
-msgstr "erreur CRC %lx %lx\n"
+msgstr "erreur crc %lx %lx\n"
 
-#, fuzzy
 msgid "file stream has trailing content that appears not to be compressed by gzip"
-msgstr "le contenu de fin du fichier '%s' semble ne pas être compressé avec bzip2"
+msgstr "le contenu de la fin du fichier semble ne pas être compressé avec gzip"
 
 msgid "write error on 'gzcon' connection"
 msgstr "erreur d'écriture sur une connexion 'gzcon'"
@@ -1857,9 +1883,8 @@ msgstr "'cummax' non défini pour les nombres complexes"
 msgid "'cummin' not defined for complex numbers"
 msgstr "'cummin' non défini pour les nombres complexes"
 
-#, fuzzy
 msgid "'cumvar' not defined for complex numbers"
-msgstr "'cummax' non défini pour les nombres complexes"
+msgstr "'cumvar' n'est pas défini pour les nombres complexes"
 
 msgid "unknown cumxxx function"
 msgstr "fonction cumxxx inconnue"
@@ -1875,6 +1900,10 @@ msgstr "problème lors de la détermination du fuseau horaire"
 
 msgid "cannot set timezones on this system"
 msgstr "impossible de définir le fuseau horaire sur ce système"
+
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
 
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr "un objet \"POSIXlt\" valide est une liste d'au moins 9 éléments"
@@ -1896,14 +1925,14 @@ msgstr "un objet \"POSIXlt\" valide a un élément de type caractère %s"
 
 #, c-format
 msgid "invalid '%s'"
-msgstr "valeur '%s' incorrecte"
+msgstr "'%s' incorrect"
 
 msgid "attr(x, \"tzone\") should have length 1 or 3"
 msgstr "attr(x, \"tzone\") doit avoir une longueur de 1 ou 3"
 
 #, c-format
 msgid "zero-length component [[%d]] in non-empty \"POSIXlt\" structure"
-msgstr "composante de longueur nulle [[%d]] dans une structure \"POSIXlt\" non vide"
+msgstr "composant de longueur nulle [[%d]] dans une structure \"POSIXlt\" non vide"
 
 #, c-format
 msgid "'%s' is not a \"%s\""
@@ -2094,7 +2123,15 @@ msgstr "les pairlists sont passées comme SEXP depuis R 2.15.0"
 
 #, c-format
 msgid "skipped \"../\" path component(s) in '%s'"
+msgstr "les composants du chemin '../' sont ignorés dans '%s'"
+
+#, c-format
+msgid "cannot extract '%s' through a symbolic link"
 msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "impossible de créer le répertoire '%s', à cause de '%s'"
 
 #, c-format
 msgid " not overwriting file '%s"
@@ -2246,7 +2283,7 @@ msgid "font face %d not supported for font family '%s'"
 msgstr "la police de caractère %d n'est pas disponible pour la famille de fontes '%s'"
 
 msgid "no graphics device is active"
-msgstr "aucun périphérique graphiques actif"
+msgstr "aucun périphérique graphique n'est actif"
 
 #, c-format
 msgid "pch value '%d' is invalid in this locale"
@@ -2319,9 +2356,11 @@ msgstr "Remplissage ignoré (l'équipement ajoute le chemin)"
 msgid "FillStroke ignored (device is appending path)"
 msgstr "Les caractères de remplissage sont ignorés (l'équipement ajoute le chemin)"
 
-#, fuzzy
+msgid "NULL glyphFont PSname"
+msgstr ""
+
 msgid "Index out of bounds"
-msgstr "indice %d en dehors des limites"
+msgstr "indice hors limites"
 
 #, c-format
 msgid "cannot change value of locked binding for '%s'"
@@ -2331,7 +2370,7 @@ msgid "cannot add bindings to a locked environment"
 msgstr "impossible d'ajouter des liens à un environnement verrouillé"
 
 msgid "cycle detected in promise chain"
-msgstr ""
+msgstr "boucle détectée dans la chaîne des promesses"
 
 msgid "not a symbol"
 msgstr "ceci n'est pas un symbole"
@@ -2356,9 +2395,8 @@ msgstr "l'argument à '%s' n'est pas un environnment"
 msgid "indexing '...' with non-positive index %d"
 msgstr "indiçage de '...' avec un indice nul ou négatif %d"
 
-#, fuzzy
 msgid "bad ... value"
-msgstr "mauvaise valeur"
+msgstr "mauvaise ... valeur"
 
 #, c-format
 msgid "the ... list contains fewer than %d element"
@@ -2377,10 +2415,10 @@ msgid "incorrect context: the current call has no '...' to look in"
 msgstr "mauvais contexte : l’appel actuel n’a aucun '...' où chercher"
 
 msgid "not a delayed ... element"
-msgstr ""
+msgstr "n'est pas un élément ... retardé"
 
 msgid "not a forced ... element"
-msgstr ""
+msgstr "n'est pas un élément ... forcé"
 
 msgid "cannot assign values in the empty environment"
 msgstr "impossible d'assigner des valeurs dans l'environnement vide"
@@ -2492,21 +2530,17 @@ msgstr "le symbole a déjà un lien régulier"
 msgid "cannot change active binding if binding is locked"
 msgstr "impossible de changer un lien actif si le lien est verrouillé"
 
-#, fuzzy
 msgid "unbound variable"
-msgstr "mauvais noms de variables"
+msgstr "variable infinie"
 
-#, fuzzy
 msgid "not a delayed or forced binding"
-msgstr "impossible d'éliminer un lien verrouillé"
+msgstr "n'est pas un lien retardé ou forcé"
 
-#, fuzzy
 msgid "not a delayed binding"
-msgstr "impossible d'éliminer un lien verrouillé"
+msgstr "n'est pas un lien retardé"
 
-#, fuzzy
 msgid "not a forced binding"
-msgstr "impossible d'éliminer un lien verrouillé"
+msgstr "n'est pas un lien forcé"
 
 #, c-format
 msgid "no active binding for \"%s\""
@@ -2531,7 +2565,7 @@ msgid "namespace not registered"
 msgstr "espace de noms non enregistré"
 
 msgid "bad variable name"
-msgstr "mauvais noms de variables"
+msgstr "mauvais nom de variable"
 
 msgid "bad namespace"
 msgstr "espace de nom erroné"
@@ -2821,14 +2855,13 @@ msgid "cannot do complex assignments in base environment"
 msgstr "impossible d'effectuer des assignations complexes dans l'environnement de base"
 
 msgid "existing `*tmp*` binding is locked"
-msgstr ""
+msgstr "les liens `*tmp*` existants sont verrouillés"
 
-#, fuzzy
 msgid "existing `*tmp*` binding is an active binding"
-msgstr "impossible d'éliminer un lien actif"
+msgstr "les liens `*tmp*` existants sont actifs"
 
 msgid "invalid function in complex assignment"
-msgstr "fonction incorrecte dans un assignation complexe"
+msgstr "fonction incorrecte dans une affectation complexe"
 
 msgid "invalid (do_set) left-hand side to assignment"
 msgstr "membre gauche de l'assignation (do_set) incorrect"
@@ -2930,9 +2963,9 @@ msgstr "profilage d'autre chose que du pseudo-code"
 msgid "byte code profiling is not supported in this build"
 msgstr "le profilage de pseudo-code ne fonctionne pas dans cette compilation"
 
-#, fuzzy, c-format
+#, c-format
 msgid "'%s' is not of type %s"
-msgstr "le '%s' n'est pas un %s"
+msgstr "'%s' n'est pas de type %s"
 
 #, c-format
 msgid "'%s' events not supported in this device"
@@ -3152,6 +3185,10 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "expression régulière incorrecte, à cause de '%s'"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
@@ -3160,6 +3197,10 @@ msgstr ""
 "Erreur PCRE\n"
 "\t’%s’\n"
 "\tpour l’élément %d"
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "l'affectation d'une connexion sur fichier a échoué"
 
 #, c-format
 msgid ""
@@ -3175,6 +3216,10 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "expression régulière incorrecte '%s'"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "erreur d'allocation d'une connexion de type 'raw'"
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
@@ -3182,6 +3227,10 @@ msgid ""
 msgstr ""
 "Erreur de compilation JIT du motif PCRE\n"
 "\t'%s'"
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "l'allocation d'un nom de connexion fifo a échoué"
 
 #, c-format
 msgid ""
@@ -3210,6 +3259,10 @@ msgstr "la chaîne de caractères 'split' %lld est incorrecte"
 #, c-format
 msgid "input string %lld is invalid"
 msgstr "la chaîne de caractères entrée %lld est incorrecte"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 msgid "regular expression is invalid"
 msgstr "l’expression régulière est incorrecte"
@@ -3491,13 +3544,13 @@ msgstr "impossible de modifier le type d'une cellule de liaison"
 msgid "SETLENGTH() can only be applied to a standard vector, not a '%s'"
 msgstr "SETLENGTH() peut seulement être appliqué à un vecteur standard, pas à '%s'"
 
-#, fuzzy, c-format
+#, c-format
 msgid "attempt access index %lld/%lld in STRING_ELT"
-msgstr "tentative de modification de l'index %lld/%lld dans SET_STRING_ELT"
+msgstr "tentative d'accès à l'index %lld/%lld dans STRING_ELT"
 
-#, fuzzy, c-format
+#, c-format
 msgid "attempt access index %lld/%lld in VECTOR_ELT"
-msgstr "tentative de modification de l'index %lld/%lld dans SET_VECTOR_ELT"
+msgstr "tentative d'accès à l'index %lld/%lld dans VECTOR_ELT"
 
 #, c-format
 msgid "attempt to set index %lld/%lld in SET_STRING_ELT"
@@ -3536,27 +3589,24 @@ msgstr "Rprofmem : impossible d'ouvrir le fichier '%s'"
 msgid "long vectors not supported yet: %s:%d"
 msgstr "les vecteurs longs ne sont pas encore supportés : %s:%d"
 
-#, fuzzy, c-format
+#, c-format
 msgid "cannot make a resizable vector of type '%s'"
-msgstr "impossible de créer une matrice à partir de du type '%s'"
+msgstr "impossible de créer un vecteur redimensionnable de type '%s'"
 
 msgid "ALTREP objects cannot be made resizable"
-msgstr ""
+msgstr "Les objets ALTREP ne peuvent pas être rendus redimensionnables"
 
 msgid "cannot make non-vector objects resizable"
-msgstr ""
+msgstr "les objets non vectoriels ne peuvent pas être rendus redimensionnables"
 
-#, fuzzy
 msgid "invalid negative 'newlen'"
-msgstr "fin de ligne incorrecte"
+msgstr "valeur négative de 'newlen' incorrecte"
 
-#, fuzzy
 msgid "not a resizable vector"
-msgstr "ce n'est pas un vecteur 'raw'"
+msgstr "n'est pas un vecteur redimensionnable"
 
-#, fuzzy
 msgid "'newlen' is too large"
-msgstr "vecteur trop long"
+msgstr "'newlen' est trop grand"
 
 msgid "string argument required"
 msgstr "argument chaîne de caractères requis"
@@ -3570,6 +3620,10 @@ msgstr "tentative d'utilisation de nom de variable de longueur nulle"
 #, c-format
 msgid "variable names are limited to %d bytes"
 msgstr "les noms de variables sont limités à %d octets"
+
+#, c-format
+msgid "class name too long in '%s'"
+msgstr "nom de classe trop long dans '%s'"
 
 msgid "invalid .Internal() argument"
 msgstr "argument .Internal() incorrect"
@@ -3690,12 +3744,12 @@ msgstr "l'objet renvoyé comme fonction générique \"%s\" ne semble pas en êtr
 msgid "invalid primitive operation given for dispatch"
 msgstr "opération primitive incorrecte fournie pour le dispatcheur"
 
-msgid "dispatch error"
-msgstr "erreur de branchement de méthode"
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr "la fonction primitive \"%s\" est appliquée pour les méthodes mais aucune fonction générique n'a été fournie"
+
+msgid "dispatch error"
+msgstr "erreur de branchement de méthode"
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr "La macro de niveau C MAKE_CLASS est appelée avec un pointeur de chaîne NULL"
@@ -3792,7 +3846,7 @@ msgid "'%s' is deprecated and will be disabled"
 msgstr "'%s' est obsolète et sera désactivé"
 
 msgid "cannot set both options 'quiet' and 'verbose' to TRUE"
-msgstr ""
+msgstr "les options 'quiet' et 'verbose' ne peuvent pas être simultanément valoir TRUE"
 
 msgid "invalid argument"
 msgstr "argument incorrect"
@@ -3826,6 +3880,10 @@ msgstr "valeur incorrecte %d pour l’argument '%s'"
 msgid "'decimal.mark' must be a string of one character"
 msgstr "'decimal.mark' doit être un seul caractère"
 
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
+
 msgid "Impossible mode ( x )"
 msgstr "Mode impossible ( x )"
 
@@ -3845,7 +3903,7 @@ msgid "invalid filename specification"
 msgstr "choix de nom de fichier incorrect"
 
 msgid "write error during file append"
-msgstr "erreur en écriture lors du rajout dans un fichier"
+msgstr "erreur en écriture lors de l'ajout dans un fichier"
 
 msgid "nothing to append to"
 msgstr "rien à ajouter à"
@@ -3919,13 +3977,13 @@ msgid "error while listing a directory: '%s'"
 msgstr "erreur lors du listage du contenu d'un répertoire : '%s'"
 
 msgid "over-long path"
-msgstr "chemin trop long"
+msgstr "chemin beaucoup trop long"
 
 msgid "invalid 'pattern' regular expression"
 msgstr "expression régulière 'pattern' incorrecte"
 
 msgid "unable to determine R home location"
-msgstr "incapable de localiser R home"
+msgstr "impossible de déterminer où est R"
 
 msgid "file name too long"
 msgstr "nom de fichier trop long"
@@ -3938,7 +3996,7 @@ msgid "read error on '%s'"
 msgstr "erreur de lecture sur '%s'"
 
 msgid "setting 'LC_NUMERIC' may cause R to function strangely"
-msgstr "changer 'LC_NUMERIC' peut résulter en un fonctionnement étrange de R"
+msgstr "modifier 'LC_NUMERIC' peut résulter en un fonctionnement étrange de R"
 
 #, c-format
 msgid "%s does not exist on Windows"
@@ -3946,7 +4004,7 @@ msgstr "%s n'existe pas sous Windows"
 
 #, c-format
 msgid "OS reports request to set locale to \"%s\" cannot be honored"
-msgstr "La requête OS pour spécifier la localisation à \"%s\" n'a pas pu être honorée"
+msgstr "La requête OS pour définir la localisation à \"%s\" n'a pas pu être honorée"
 
 #, c-format
 msgid "using locale code page other than %d%s may cause problems"
@@ -4018,10 +4076,10 @@ msgstr "'%s' doit être au moins de longueur unitaire"
 
 #, c-format
 msgid "contour(): circular/long seglist -- set %s > %d?"
-msgstr "contour() : seglist longue / circulaire -- est-ce que %s > %d ?"
+msgstr "contour() : seglist longue / circulaire -- déclarer %s > %d ?"
 
 msgid "all z values are equal"
-msgstr "toutes les valeurs en z sont égales"
+msgstr "toutes les valeurs de z sont égales"
 
 msgid "all z values are NA"
 msgstr "toutes les valeurs z sont NA"
@@ -4111,7 +4169,7 @@ msgstr[1] " %d morceaux"
 
 #, c-format
 msgid "the decimal mark is %s than one character wide; this will become an error"
-msgstr "le séparateur décimal doit être un caractère unique mais il a pour longueur %s ; ce sera une erreur à l'avenir"
+msgstr "le séparateur décimal doit être un caractère unique mais il a pour longueur %s ; ce sera une erreur à l'avenir"
 
 #, c-format
 msgid "too large string (nchar=%d) => 5*nchar + 8 > SIZE_MAX"
@@ -4131,7 +4189,7 @@ msgid "argument %d is not a vector"
 msgstr "l'argument %d n'est pas un vecteur"
 
 msgid "argument lengths differ"
-msgstr "arguments de tailles différentes"
+msgstr "la longueur des arguments diffère"
 
 msgid "length(decreasing) must match the number of order arguments"
 msgstr "length(decreasing) doit correspondre au nombre d'arguments de l'ordre"
@@ -4140,7 +4198,7 @@ msgid "'decreasing' elements must be TRUE or FALSE"
 msgstr "les éléments 'decreasing' doivent être TRUE ou FALSE"
 
 msgid "long vectors not supported"
-msgstr "les vecteurs longs ne sont pas supportés"
+msgstr "les vecteurs longs ne sont pas pris en charge"
 
 msgid "invalid arguments"
 msgstr "arguments incorrects"
@@ -4233,114 +4291,12 @@ msgstr "comparaison incorrecte pour des valeurs complexes"
 msgid "'a' and 'b' must have the same type"
 msgstr "'a' et 'b' doivent être de même type"
 
-msgid "read error"
-msgstr "erreur de lecture"
-
-msgid "a I read error occurred"
-msgstr "erreur de lecture I"
-
-msgid "a R read error occurred"
-msgstr "erreur de lecture R"
-
-msgid "a C read error occurred"
-msgstr "erreur de lecture C"
-
-msgid "a S read error occurred"
-msgstr "erreur de lecture S"
-
-msgid "a read error occurred"
-msgstr "erreur de lecture"
-
-msgid "unresolved node during restore"
-msgstr "noeud non résolu pendant la restauration"
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "erreur de compatibilité de restauration - absence de compatibilité avec la version %d"
-
-msgid "bad SEXP type in data file"
-msgstr "mauvais type SEXP dans le fichier de données"
-
-msgid "mismatch on types"
-msgstr "incohérence de types"
-
-#, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "impossible de trouver le nom de la fonction interne \"%s\""
-
-msgid "cannot save file position while restoring data"
-msgstr "impossible de sauvegarder la position dans le fichier lors de la restauration des données"
-
-msgid "cannot restore file position while restoring data"
-msgstr "impossible de restaurer la position dans le fichier lors de la restauration des données"
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr "espace de noms de base perdu dans la version 1 des environnements de travail"
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "sauvegarde impossible des espaces de nom dans la version 1 des environnements de travail"
-
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "sauvegarde impossible de l'environnement avec des liens verrouillés / actifs dans la version 1 des environnements de travail"
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "sauvegarde impossible des références légères dans la version 1 des environnements de travail"
-
-msgid "NewWriteVec called with non-vector type"
-msgstr "NewWriteVec appelé avec un type non vectoriel"
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "impossible de sauvegarder les objets en pseudo-code dans la version 1 des environnements de travail"
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "NewWriteItem : type %i inconnu"
-
-msgid "NewReadVec called with non-vector type"
-msgstr "NewReadVec appelé avec un type non vectoriel"
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "lecture d'objets en pseudo-code impossible depuis la version 1 des environnements de travail"
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem : type %i inconnu"
-
-msgid "out of memory reading ascii string"
-msgstr "mémoire saturée en lisant une chaîne ascii"
-
-msgid "a binary read error occurred"
-msgstr "erreur de lecture binaire"
-
-msgid "out of memory reading binary string"
-msgstr "mémoire saturée en lisant une chaîne binaire"
-
-msgid "a binary string read error occurred"
-msgstr "erreur de lecture d'une chaîne binaire"
-
-msgid "an xdr integer data write error occurred"
-msgstr "erreur xdr d'écriture de données d'entiers"
-
-msgid "an xdr integer data read error occurred"
-msgstr "erreur xdr de lecture de données d'entiers"
-
-msgid "an xdr string data write error occurred"
-msgstr "erreur xdr d'écriture de données chaînes de caractères"
-
-msgid "an xdr real data write error occurred"
-msgstr "erreur xdr d'écriture de données de réels"
-
-msgid "an xdr real data read error occurred"
-msgstr "erreur xdr de lecture de données de réels"
-
-msgid "an xdr complex data write error occurred"
-msgstr "erreur xdr d'écriture de données de complexes"
-
-msgid "an xdr complex data read error occurred"
-msgstr "erreur xdr de lecture de données de complexes"
-
 msgid "write failed"
 msgstr "échec de l'écriture"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "fichier de restauration peut-être vide -- aucune donnée chargée"
 
 msgid "restore file may be empty -- no data loaded"
 msgstr "fichier de restauration peut-être vide -- aucune donnée chargée"
@@ -4363,8 +4319,9 @@ msgstr "'file' doit être une chaîne de caractères non vide"
 msgid "'ascii' must be logical"
 msgstr "'ascii' doit être une valeur logique"
 
-msgid "first argument must be a character vector"
-msgstr "le premier argument doit être un vecteur de caractères"
+#, c-format
+msgid "version %d not supported"
+msgstr "version %d non prise en charge"
 
 msgid "not a valid named list"
 msgstr "liste nommée incorrecte"
@@ -4376,18 +4333,12 @@ msgstr "'%s' semble être un objet S4 antérieur à la version 2.4.0 : veuillez 
 msgid "loaded data is not in pair list form"
 msgstr "les données chargées ne sont pas sous forme de listes appariées"
 
-msgid "first argument must be a file name"
-msgstr "le premier argument doit être un nom de fichier"
-
-msgid "XDR write failed"
-msgstr "Échec d'écriture XDR"
-
-msgid "XDR read failed"
-msgstr "Échec de lecture XDR"
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "impossible de sauvegarder les données -- impossible d'ouvrir %s : %s"
+
+msgid "first argument must be a character vector"
+msgstr "premier argument : doit être un vecteur de caractères"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4447,7 +4398,7 @@ msgid "invalid decimal separator"
 msgstr "séparateur décimal incorrect"
 
 msgid "invalid quote symbol set"
-msgstr "symbole de chaîne de caractères incorrect"
+msgstr "ensemble incorrect de symboles pour mettre du texte entre guillemets"
 
 msgid "embedded nul(s) found in input"
 msgstr "caractère(s) 'nul' au milieu de l'entrée"
@@ -4489,13 +4440,13 @@ msgstr "impossible de répliquer NULL vers une longueur non nulle"
 msgid "first element used of '%s' argument"
 msgstr "seul le premier élément de l'argument '%s' est utilisé"
 
-#, fuzzy, c-format
+#, c-format
 msgid "length(x) * '%s' * '%s' is too large"
-msgstr "la longueur %d est trop grande pour le hachage"
+msgstr "length(x) * '%s' * '%s' est trop grande"
 
-#, fuzzy, c-format
+#, c-format
 msgid "invalid '%s' argument, given the value of '%s'"
-msgstr "argument '%s' incorrect de type '%s'"
+msgstr "argument '%s' incorrect, par défaut il vaudra '%s'"
 
 #, c-format
 msgid "'%s' must be a finite number"
@@ -4506,23 +4457,22 @@ msgstr "'length.out' doit être un nombre positif ou nul"
 
 #, c-format
 msgid "'%s' must be of length 1"
-msgstr "'%s' doit être de longeur 1"
+msgstr "'%s' doit être de longueur 1"
 
 msgid "invalid '(to - from)/by'"
-msgstr "'(to - from)/by' incorrect"
+msgstr "(to - from) / by incorrect"
 
 msgid "'by' argument is much too small"
-msgstr "argument 'by' bien trop petit"
+msgstr "l'argument 'by' est bien trop petit"
 
 msgid "wrong sign in 'by' argument"
-msgstr "signe incorrect pour l'argument 'by'"
+msgstr "signe incorrect de l'argument 'by'"
 
 msgid "argument must be coercible to non-negative integer"
 msgstr "l'argument doit être convertible automatiquement en un entier non négatif"
 
-#, fuzzy
 msgid "'nvec' is not of mode integer"
-msgstr "'by' n'est pas de mode integer"
+msgstr "'nvec' n'est pas de type integer"
 
 msgid "'from' is not of mode integer"
 msgstr "'from' n'est pas de mode integer"
@@ -4532,15 +4482,14 @@ msgstr "'by' n'est pas de mode integer"
 
 #, c-format
 msgid "'%s' has length 0, but not 'nvec'; 'recycle = TRUE' returns empty here"
-msgstr ""
+msgstr "'%s' a pour longueur 0, mais pas 'nvec' ; 'recycle = TRUE' renvoie vide ici"
 
 #, c-format
 msgid "%s -- future R's default 'recycle = TRUE' will recycle 'nvec'"
-msgstr ""
+msgstr "%s -- la valeur par défaut 'recycle = TRUE' du prochain R va recycler 'nvec'"
 
-#, fuzzy
 msgid "'nvec' must be a vector of non-negative integers"
-msgstr "'lengths' doit être un vecteur d’entiers non négatifs"
+msgstr "'nvec' doit être un vecteur d’entiers non négatifs"
 
 msgid "'from' contains NAs"
 msgstr "'from' contient des NAs"
@@ -4550,6 +4499,9 @@ msgstr "'by' contient des NAs"
 
 msgid "unknown or inappropriate output format"
 msgstr "format de sortie inconnu ou inadapté"
+
+msgid "read error"
+msgstr "erreur de lecture"
 
 msgid "must specify ascii, binary, or xdr format"
 msgstr "spécifier le format ascii, binary ou xdr"
@@ -4579,10 +4531,6 @@ msgstr "espaces de nom peut-être indisponibles pendant le chargement"
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "WriteItem : type %i inconnu"
-
-#, c-format
-msgid "version %d not supported"
-msgstr "version %d non prise en charge"
 
 msgid "reference index out of range"
 msgstr "indice de référence hors intervalle"
@@ -4621,6 +4569,22 @@ msgstr ""
 "longueur négative de vecteur sérialisé :\n"
 "ce sont peut-être des vecteurs longs issus d'une version 64-bit de R ?"
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "liste d'arguments incorrecte"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "argument 'mode' incorrect"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "valeur incorrecte pour '%s'"
+
+#, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "impossible de trouver le nom de la fonction interne \"%s\""
+
 msgid "this version of R cannot read class references"
 msgstr "lecture de références de classes impossible avec cette version de R"
 
@@ -4633,6 +4597,10 @@ msgstr "ReadItem : type inconnu %i, peut-être écrit avec une version ultérieu
 
 msgid "invalid length of encoding name"
 msgstr "longueur incorrect pour le nom de l’encodage"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "caractère nul au milieu de la chaîne : '%s'"
 
 #, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -4648,13 +4616,13 @@ msgstr "échec de lecture"
 msgid "error reading from ascii connection"
 msgstr "erreur de lecture de la connexion ascii"
 
-#, fuzzy, c-format
+#, c-format
 msgid "unexpected format in ascii connection '%s'"
-msgstr "format inattendu dans la connexion ascii"
+msgstr "format non attendu dans la connexion ascii '%s'"
 
-#, fuzzy, c-format
+#, c-format
 msgid "error reading from connection '%s'"
-msgstr "erreur de lecture de la connexion"
+msgstr "erreur de lecture sur la connexion '%s'"
 
 msgid "only ascii format can be written to text mode connections"
 msgstr "seul le format ascii peut être écrit dans les connexions en mode texte"
@@ -4665,7 +4633,8 @@ msgstr "seul le format ascii peut être lu depuis les connexions en mode texte"
 msgid "bad version value"
 msgstr "mauvais numéro de version"
 
-msgid "binary-mode connection required for ascii=false"
+#, fuzzy
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "connexion en mode binaire nécessaire si ascii=false"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -4779,7 +4748,7 @@ msgid "required resulting string length %d is greater than maximal %d"
 msgstr "longueur de chaîne résultante requise %d plus grande que la longueur maximale %d"
 
 msgid "'fmt' is not a character vector"
-msgstr "'fmt' n'est pas un vecteur de chaînes de caractères"
+msgstr "'fmt' n'est pas un vecteur de caractères"
 
 #, c-format
 msgid "only %d arguments are allowed"
@@ -4794,7 +4763,7 @@ msgstr "les arguments ne peuvent être recyclés à la même taille"
 
 #, c-format
 msgid "'fmt' length exceeds maximal format length %d"
-msgstr "la longueur de 'fmt' dépasse la longueur du format maximal %d"
+msgstr "la longueur de 'fmt' dépasse la longueur maximale du format %d"
 
 #, c-format
 msgid "unrecognised format specification '%s'"
@@ -4882,7 +4851,7 @@ msgid "replacement has length zero"
 msgstr "l'argument de remplacement est de longueur nulle"
 
 msgid "number of items to replace is not a multiple of replacement length"
-msgstr "le nombre d'objets à remplacer n'est pas multiple de la taille du remplacement"
+msgstr "le nombre d'éléments à remplacer n'est pas un multiple de la longueur de remplacement"
 
 msgid "incorrect number of subscripts on matrix"
 msgstr "nombre d'indices incorrect sur la matrice"
@@ -4986,8 +4955,20 @@ msgstr "indicer par caractère une matrice de %d colonnes ne vérifie pas length
 msgid "(subscript) logical subscript too long"
 msgstr "(subscript) indice logique trop long"
 
+#, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "la taille d'un objet plus long n'est pas multiple de la taille d'un objet plus court"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "le nombre d'éléments à remplacer n'est pas un multiple de la longueur de remplacement"
+
 msgid "only 0's may be mixed with negative subscripts"
 msgstr "les indices négatifs ne peuvent être mélangés qu'à des 0"
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "indices subscript trop larges pour un R 32-bit"
 
 msgid "subscript too large for 32-bit R"
 msgstr "indices subscript trop larges pour un R 32-bit"
@@ -5047,7 +5028,7 @@ msgid "argument to 'which' is not logical"
 msgstr "l'argument 'which' doit être de type logique"
 
 msgid "no arguments"
-msgstr "pas d'arguments"
+msgstr "pas d'argument"
 
 msgid "invalid input type"
 msgstr "type d'entrée incorrect"
@@ -5316,7 +5297,7 @@ msgstr "'breaks' n'est pas trié"
 
 #, c-format
 msgid "long vector '%s' is not supported"
-msgstr "le vectuer long '%s' n'est pas supporté"
+msgstr "le vecteur long '%s' n'est pas supporté"
 
 msgid "'eps.correct' must be 0, 1, or 2"
 msgstr "'eps.correct' doit être 0, 1, ou 2"
@@ -5429,7 +5410,7 @@ msgid "X cannot set locale modifiers"
 msgstr "X ne peut fixer les modificateurs d'environnement linguistique"
 
 msgid "no png support in this version of R"
-msgstr "format PNG indisponible dans cette version de R"
+msgstr "format png non pris en charge dans cette version de R"
 
 msgid "filename too long in png() call"
 msgstr "nom de fichier trop long dans un appel a png()"
@@ -5439,7 +5420,7 @@ msgid "could not open PNG file '%s'"
 msgstr "impossible d'ouvrir le fichier PNG '%s'"
 
 msgid "no jpeg support in this version of R"
-msgstr "format JPEG indisponible dans cette version de R"
+msgstr "format jpeg non pris en charge dans cette version de R"
 
 msgid "filename too long in jpeg() call"
 msgstr "nom de fichier trop long dans un appel a jpeg()"
@@ -5449,7 +5430,7 @@ msgid "could not open JPEG file '%s'"
 msgstr "impossible d'ouvrir le fichier JPEG '%s'"
 
 msgid "no tiff support in this version of R"
-msgstr "format TIFF indisponible dans cette version de R"
+msgstr "format tiff non pris en charge dans cette version de R"
 
 msgid "filename too long in tiff() call"
 msgstr "nom de fichier trop long dans l'appel tiff()"
@@ -5489,7 +5470,7 @@ msgid "unable to create pixmap"
 msgstr "impossible de créer un pixmap"
 
 msgid "invalid font specification"
-msgstr "choix de fonte incorrect"
+msgstr "police de caractères choisie incorrecte"
 
 msgid "font family not found in X11 font database"
 msgstr "famille de police introuvable dans la base de données des polices X11"
@@ -5559,7 +5540,7 @@ msgid "scheme not supported in URL '%s'"
 msgstr "schéma non supporté dans '%s'"
 
 msgid "allocation of url connection failed"
-msgstr "erreur d'allocation d'une connexion URL"
+msgstr "échec d'allocation d'une connexion d'url"
 
 msgid "only first element of 'url' argument used"
 msgstr "seul le premier élément de l'argument 'url' est utilisé"
@@ -5795,6 +5776,10 @@ msgstr "l'élément (%d, %d) est nul, donc l'inverse ne peut être calculé"
 msgid "argument 'logarithm' must be logical"
 msgstr "l'argument 'logarithm' doit être de type logique"
 
+#, fuzzy, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr "besselJ(x, nu): nu=%g est trop large pour l’algorithme bessel_j()"
+
 msgid "bessel_i allocation error"
 msgstr "erreur d'allocation pour bessel_i"
 
@@ -5806,9 +5791,9 @@ msgstr "bessel_i(%g) : ncalc (=%d) != nb (=%d) ; alpha=%g. Argument hors limit
 msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_i(%g,nu=%g) : perte de précision dans le résultat\n"
 
-#, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
-msgstr "besselJ(x, nu) : nu=%g est trop grand pour l’algorithme bessel_j()"
+#, fuzzy, c-format
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
+msgstr "besselJ(x, nu): nu=%g est trop large pour l’algorithme bessel_j()"
 
 msgid "bessel_j allocation error"
 msgstr "erreur d'allocation pour bessel_j"
@@ -5822,7 +5807,7 @@ msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_j(%g,nu=%g) : perte de précision dans le résultat\n"
 
 #, fuzzy, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr "besselJ(x, nu): nu=%g est trop large pour l’algorithme bessel_j()"
 
 msgid "bessel_k allocation error"
@@ -5836,8 +5821,8 @@ msgstr "bessel_k(%g) : ncalc (=%d) != nb (=%d) ; alpha=%g. Argument hors limit
 msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_k(%g,nu=%g) : perte de précision dans le résultat\n"
 
-#, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+#, fuzzy, c-format
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr "besselY(x, nu) : nu=%g est trop grand pour l’algorithme bessel_y()"
 
 msgid "bessel_y allocation error"
@@ -5850,6 +5835,10 @@ msgstr "bessel_y(%g) : ncalc (=%d) != nb (=%d) ; alpha=%g. Argument hors limit
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g) : perte de précision dans le résultat\n"
+
+#, fuzzy, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr "besselY(x, nu) : nu=%g est trop grand pour l’algorithme bessel_y()"
 
 #, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -5924,7 +5913,7 @@ msgid "X11 module cannot be loaded"
 msgstr "Impossible de charger le module X11"
 
 msgid "X11 is not available"
-msgstr "X11 indisponible"
+msgstr "X11 n'est pas disponible"
 
 msgid "Explicit local dynamic loading not supported on this platform. Using default."
 msgstr "Chargement dynamique local explicite indisponible sur cette architecture. Utilisation de la valeur par défaut."
@@ -5946,6 +5935,8 @@ msgid ""
 "expanded path length %lld would be too long for\n"
 "%s\n"
 msgstr ""
+"la longueur du chemin développé %lld serait trop longue pour\n"
+"%s\n"
 
 msgid "An unusual circumstance has arisen in the nesting of readline input. Please report using bug.report()"
 msgstr "Une situation inhabituelle s'est produite dans l'imbrication des entrées readline. Veuillez signaler l'anomalie à l'aide de bug.report()"
@@ -5978,7 +5969,7 @@ msgid "no history available to save"
 msgstr "aucun historique des commandes disponible pour la sauvegarde"
 
 msgid "invalid timestamp"
-msgstr "marque (timestamp) incorrecte"
+msgstr "horodatage (timestamp) incorrect"
 
 #, c-format
 msgid "running command '%s' had status %d and error message '%s'"
@@ -6028,7 +6019,119 @@ msgid "creating temporary file for '-e' failed"
 msgstr "la création d'un fichier temporaire pour '-e' a échoué"
 
 msgid "WARNING: Only editing the first in the list of files"
-msgstr "AVIS : édition uniquement du premier fichier de la liste"
+msgstr "AVERTISSEMENT : édition uniquement du premier fichier de la liste"
+
+#~ msgid "a I read error occurred"
+#~ msgstr "erreur de lecture I"
+
+#~ msgid "a R read error occurred"
+#~ msgstr "erreur de lecture R"
+
+#~ msgid "a C read error occurred"
+#~ msgstr "erreur de lecture C"
+
+#~ msgid "a S read error occurred"
+#~ msgstr "erreur de lecture S"
+
+#~ msgid "a read error occurred"
+#~ msgstr "erreur de lecture"
+
+#~ msgid "unresolved node during restore"
+#~ msgstr "noeud non résolu pendant la restauration"
+
+#, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "erreur de compatibilité de restauration - absence de compatibilité avec la version %d"
+
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "mauvais type SEXP dans le fichier de données"
+
+#~ msgid "mismatch on types"
+#~ msgstr "incohérence de types"
+
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "impossible de sauvegarder la position dans le fichier lors de la restauration des données"
+
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "impossible de restaurer la position dans le fichier lors de la restauration des données"
+
+#~ msgid "base namespace is not preserved in version 1 workspaces"
+#~ msgstr "espace de noms de base perdu dans la version 1 des environnements de travail"
+
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "sauvegarde impossible des espaces de nom dans la version 1 des environnements de travail"
+
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "sauvegarde impossible de l'environnement avec des liens verrouillés / actifs dans la version 1 des environnements de travail"
+
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "sauvegarde impossible des références légères dans la version 1 des environnements de travail"
+
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "NewWriteVec appelé avec un type non vectoriel"
+
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "impossible de sauvegarder les objets en pseudo-code dans la version 1 des environnements de travail"
+
+#, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "NewWriteItem : type %i inconnu"
+
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "NewReadVec appelé avec un type non vectoriel"
+
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "lecture d'objets en pseudo-code impossible depuis la version 1 des environnements de travail"
+
+#, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem : type %i inconnu"
+
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "mémoire saturée en lisant une chaîne ascii"
+
+#~ msgid "a binary read error occurred"
+#~ msgstr "erreur de lecture binaire"
+
+#~ msgid "out of memory reading binary string"
+#~ msgstr "mémoire saturée en lisant une chaîne binaire"
+
+#~ msgid "a binary string read error occurred"
+#~ msgstr "erreur de lecture d'une chaîne binaire"
+
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "erreur xdr d'écriture de données d'entiers"
+
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "erreur xdr de lecture de données d'entiers"
+
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "erreur xdr d'écriture de données chaînes de caractères"
+
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "erreur xdr d'écriture de données de réels"
+
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "erreur xdr de lecture de données de réels"
+
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "erreur xdr d'écriture de données de complexes"
+
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "erreur xdr de lecture de données de complexes"
+
+#~ msgid "first argument must be a file name"
+#~ msgstr "le premier argument doit être un nom de fichier"
+
+#~ msgid "XDR write failed"
+#~ msgstr "Échec d'écriture XDR"
+
+#~ msgid "XDR read failed"
+#~ msgstr "Échec de lecture XDR"
+
+#, c-format
+#~ msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#~ msgstr "besselJ(x, nu) : nu=%g est trop grand pour l’algorithme bessel_j()"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "vecteur dimension de longueur nulle incorrect"

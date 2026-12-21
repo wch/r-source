@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2026-04-14 15:39+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: RjpWiki Message Translation Team <mokada@md.tsukuba.ac.jp>\n"
@@ -48,6 +48,10 @@ msgstr "'%s' に対する総称的関数は定義されていません"
 #, c-format
 msgid "no generic function definition found for '%s' in the supplied environment"
 msgstr "与えられた環境中では '%s' に対する総称的関数は定義されていません"
+
+#, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "プリミティブな \"%s\" に対する総称 (generic) を得るのに失敗しました"
 
 #, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
@@ -117,10 +121,6 @@ msgstr "'%s' は単一の文字列でなければなりません (クラス \"%s
 
 msgid "class should be either a character-string name or a class definition"
 msgstr "クラスは文字列の名前かクラス定義のどちらかでなければなりません"
-
-#, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "プリミティブな \"%s\" に対する総称 (generic) を得るのに失敗しました"
 
 #, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

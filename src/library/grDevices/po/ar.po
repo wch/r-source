@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-23 12:08+0000\n"
 "Last-Translator: Worood Alswaji <woroodalswaji@gmail.com>\n"
 "Language-Team: none\n"
@@ -644,11 +644,15 @@ msgstr "'width' أو 'height' غير صالح"
 msgid "argument must have positive length"
 msgstr ""
 
-msgid "invalid argument"
-msgstr "وسيط غير صالح"
-
 msgid "NA argument is invalid"
 msgstr "NA وسيط هو غير صالح"
+
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "الوسيطة '%s' غير صالحة"
+
+msgid "invalid argument"
+msgstr "وسيط غير صالح"
 
 msgid "Killing locked device"
 msgstr ""
@@ -671,10 +675,6 @@ msgstr ""
 
 msgid "not a supported scheme, no image data written"
 msgstr ""
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "الوسيطة '%s' غير صالحة"
 
 msgid "unimplemented cairo-based device"
 msgstr ""

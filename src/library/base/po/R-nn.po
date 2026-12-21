@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.15.1\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-03 23:24\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2012-09-28 22:18+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
@@ -989,6 +989,9 @@ msgstr "tom innfil (0 byte)"
 msgid "input has been corrupted, with LF replaced by CR"
 msgstr "ugyldig inndata, men LF erstatta med CR"
 
+msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
+msgstr ""
+
 msgid "bad 'file' argument"
 msgstr "ugyldig «file»-argument"
 
@@ -1330,6 +1333,13 @@ msgid "undefined exports: %s"
 msgstr "udefinerte eksportar:"
 
 #, fuzzy
+msgid "invalid native routine specification %s in useDynLib(\"%s\"): %s"
+msgstr "ugyldig versjonsspesifikasjon"
+
+msgid "invalid argument type(s) %s, allowed are %s"
+msgstr ""
+
+#, fuzzy
 msgid "unable to re-encode some lines in NAMESPACE file"
 msgstr "tomt namn i direktivet «%s» i NAMESPACE-fila"
 
@@ -1344,6 +1354,12 @@ msgstr "tomt namn i direktivet «%s» i NAMESPACE-fila"
 #, fuzzy
 msgid "duplicate symbol names %s in useDynLib(\"%s\")"
 msgstr "dupliserte symbolnamn %s i useDynlib(\"%s\")"
+
+msgid "native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine(s) %s specified more than once in useDynLib(\"%s\")"
+msgstr ""
 
 msgid "bad 'S3method' directive: %s"
 msgstr "ugyldig «S3method»-direktiv: %s"

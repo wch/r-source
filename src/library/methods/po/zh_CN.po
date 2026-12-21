@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-12-20 13:03+0000\n"
 "Last-Translator: Shun Wang <shuonwang@gmail.com>\n"
 "Language-Team: Chinese\n"
@@ -52,6 +52,10 @@ msgstr "没有为'%s'找到适用的泛型函数"
 #, c-format
 msgid "no generic function definition found for '%s' in the supplied environment"
 msgstr "在提供的环境里'%s'没有同属函数定义"
+
+#, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "没有能够为原始\"%s\"找到同属函数"
 
 #, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
@@ -121,10 +125,6 @@ msgstr "'%s'必需是单一字符串(现在它是类别为\"%s\"的对象)"
 
 msgid "class should be either a character-string name or a class definition"
 msgstr "类别必需是字符串名称或类别定义"
-
-#, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "没有能够为原始\"%s\"找到同属函数"
 
 #, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

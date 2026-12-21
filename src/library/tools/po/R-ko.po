@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2018-04-09 12:11-0600\n"
 "Last-Translator: Chel Hee Lee <gnustats@gmail.com>\n"
 "Language-Team: \n"
@@ -350,12 +350,6 @@ msgstr "다큐멘테이션 객체 '%s'내에서 빠져있는 링크(들)은 다�
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "매뉴얼 'Writing R Extensions'에 있는 섹션 'Cross-references'을 살펴보시길 바랍니다."
 
-msgid "Call sequence:"
-msgstr "호출 시퀀스:"
-
-msgid "..."
-msgstr ""
-
 msgid "No dataset created in 'envir'"
 msgstr ""
 
@@ -400,84 +394,6 @@ msgstr "코드 파일들을 기록할 수 없습니다"
 
 msgid "package 'methods' is used but not declared"
 msgstr "패키지 'methods'가 사용되었으나 선언되지 않았습니다"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "다음으로부터 선언되지 않은 '::' 또는 ':::' 임포트입니다:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "다음으로부터 선언되지 않은 '::' 또는 ':::' 임포트입니다: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "'library' 또는 'require'은 다음으로부터 선언되지 않은 호출입니다:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "'library' 또는 'require'은 다음으로부터 선언되지 않은 호출입니다: %s"
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "'loadNamespace' 또는 'requireNamespace'은 다음으로부터 선언되지 않은 호출입니다:"
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "'loadNamespace' 또는 'requireNamespace'는 다음으로부터 선언되지 않은 호출입니다: %s"
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "다음은 Depends에 의하여 이미 부착된 패키지로의 'library' 또는 'require' 호출입니다 :"
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "Depends에 의하여 이미 부착된 %s로의 'library' 또는 'require' 호출입니다."
-
-msgid "'library' or 'require' calls in package code:"
-msgstr "다음의 패키지 코드(package code)내 'library' 또는 'require' 호출입니다:"
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr "패키지 코드(package code)내 %s로의 'library' 또는 'require' 호출입니다."
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr "Imports 항목 내에 있는 네임스페이스들은 다음으로부터 불러온 것이 아닙니다:"
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "Imports 항목 내에 있는 네임스페이스들은 다음으로부터 불러온 것이 아닙니다: %s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr "Depends 항목에 있는 패키지들은 다음으로부터 불러온 것이 아닙니다:"
-
-msgid "Package in Depends field not imported from: %s"
-msgstr "Depends 항목에 있는 패키지들은 다음으로부터 불러온 것이 아닙니다: %s"
-
-msgid "Missing or unexported objects:"
-msgstr "다음은 누락되거나 예상하지 못한 객체들입니다:"
-
-msgid "Missing or unexported object: %s"
-msgstr "다음은 누락되거나 예상하지 못한 객체입니다: %s"
-
-msgid "':::' calls which should be '::':"
-msgstr "다음은 '::'을 이용해야 하는데 ':::'을 이용한 호출입니다:"
-
-msgid "':::' call which should be '::': %s"
-msgstr "다음은 '::'을 이용해야 하는데 ':::'를 이용한 호출입니다: %s"
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr "다음은 ':::'을 이용한 호출에 의하여 임포트된 누락된 객체들입니다:"
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "다음은 ':::'을 이용한 호출에 의하여 임포트된 누락된 객체입니다: %s"
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "다음은 ':::'을 이용한 호출에 의하여 임포트된 예상하지 못한 객체들입니다:"
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "다음은 ':::'을 이용한 호출에 의하여 임포트된 예상하지 못한 객체입니다: %s"
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "':::'을 이용한 호출에 의하여 다음으로부터 임포트된 이용불가능한 네임스페이스들입니다:"
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "':::'을 이용한 호출에 의하여 다음으로부터 임포트된 이용불가능한 네임스페이스입니다: %s"
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "다음으로부터 선언되지 않은 'data(package=)' 호출입니다:"
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "다음으로부터 선언되지 않은 'data(package=)' 호출입니다: %s"
 
 msgid "Package has no 'Version' field"
 msgstr "패키지가 'Version' 항목을 가지고 있지 않습니다"
@@ -806,18 +722,6 @@ msgstr ""
 msgid "The default JSS style may not be modified."
 msgstr "기본 JSS 스타일은 아마도 변경되지 않을 것입니다."
 
-msgid "inst/doc"
-msgstr ""
-
-msgid ","
-msgstr ","
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr ""
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr ""
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "'--compact-vignettes'의 값이 잘못되었고, %s로 가정합니다"
 
@@ -881,12 +785,6 @@ msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org
 msgstr ""
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
-msgstr ""
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr ""
-
-msgid "="
 msgstr ""
 
 msgid "No files in this directory"
@@ -1028,6 +926,9 @@ msgstr ""
 
 msgid "cannot create unique directory for build"
 msgstr "build를 위한 고유의 디렉토리를 생성할 수 없습니다."
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "임시 디렉토리를 생성할 수 없습니다"
@@ -1410,6 +1311,9 @@ msgstr "비어있는 라인을 포함하고 있습니다"
 msgid "cannot source package code:"
 msgstr "패키지 코드를 읽어들일 수 없습니다:"
 
+msgid "Call sequence:"
+msgstr "호출 시퀀스:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1423,6 +1327,13 @@ msgstr ""
 
 msgid "'text' must be a character vector"
 msgstr "'text'는 반드시 문자형 벡터이어야 합니다."
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "'x'는 반드시 한개의 문자열이어야 합니다"
 
 msgid "parsing '%s'"
 msgstr "'%s'을 파싱(parsing)합니다"
@@ -1531,10 +1442,6 @@ msgid "unable to re-encode %s line %s"
 msgid_plural "unable to re-encode %s lines %s"
 msgstr[0] ""
 
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] ""
-
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "필요한 항목이 누락되거나 비어있습니다:"
@@ -1554,6 +1461,87 @@ msgstr[0] ""
 msgid "Corresponding BibTeX entry:"
 msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] ""
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "다음으로부터 선언되지 않은 '::' 또는 ':::' 임포트입니다:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "다음으로부터 선언되지 않은 '::' 또는 ':::' 임포트입니다: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "'library' 또는 'require'은 다음으로부터 선언되지 않은 호출입니다:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "'library' 또는 'require'은 다음으로부터 선언되지 않은 호출입니다: %s"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "'loadNamespace' 또는 'requireNamespace'은 다음으로부터 선언되지 않은 호출입니다:"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "'loadNamespace' 또는 'requireNamespace'는 다음으로부터 선언되지 않은 호출입니다: %s"
+
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "다음은 Depends에 의하여 이미 부착된 패키지로의 'library' 또는 'require' 호출입니다 :"
+
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "Depends에 의하여 이미 부착된 %s로의 'library' 또는 'require' 호출입니다."
+
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "다음의 패키지 코드(package code)내 'library' 또는 'require' 호출입니다:"
+
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "패키지 코드(package code)내 %s로의 'library' 또는 'require' 호출입니다."
+
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "Imports 항목 내에 있는 네임스페이스들은 다음으로부터 불러온 것이 아닙니다:"
+
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "Imports 항목 내에 있는 네임스페이스들은 다음으로부터 불러온 것이 아닙니다: %s"
+
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "Depends 항목에 있는 패키지들은 다음으로부터 불러온 것이 아닙니다:"
+
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "Depends 항목에 있는 패키지들은 다음으로부터 불러온 것이 아닙니다: %s"
+
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "다음은 누락되거나 예상하지 못한 객체들입니다:"
+
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "다음은 누락되거나 예상하지 못한 객체입니다: %s"
+
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "다음은 '::'을 이용해야 하는데 ':::'을 이용한 호출입니다:"
+
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "다음은 '::'을 이용해야 하는데 ':::'를 이용한 호출입니다: %s"
+
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "다음은 ':::'을 이용한 호출에 의하여 임포트된 누락된 객체들입니다:"
+
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "다음은 ':::'을 이용한 호출에 의하여 임포트된 누락된 객체입니다: %s"
+
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "다음은 ':::'을 이용한 호출에 의하여 임포트된 예상하지 못한 객체들입니다:"
+
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "다음은 ':::'을 이용한 호출에 의하여 임포트된 예상하지 못한 객체입니다: %s"
+
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "':::'을 이용한 호출에 의하여 다음으로부터 임포트된 이용불가능한 네임스페이스들입니다:"
+
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "':::'을 이용한 호출에 의하여 다음으로부터 임포트된 이용불가능한 네임스페이스입니다: %s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "다음으로부터 선언되지 않은 'data(package=)' 호출입니다:"
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "다음으로부터 선언되지 않은 'data(package=)' 호출입니다: %s"
+
+#~ msgid ","
+#~ msgstr ","
 
 #~ msgid "Unknown encoding with non-ASCII data: converting to ASCII"
 #~ msgstr "ASCII가 아닌 데이터에 대한 인코딩을 알 수 없으므로 ASCII로의 변환을 시도합니다."

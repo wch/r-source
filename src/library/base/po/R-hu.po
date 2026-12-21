@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-03 23:24\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2023-09-01 11:37+0000\n"
 "Last-Translator: Norbert Solymosi <solymosi.norbert@gmail.com>\n"
 "Language-Team: none\n"
@@ -920,6 +920,9 @@ msgstr "üres (nulla bájt) bemeneti fájl"
 msgid "input has been corrupted, with LF replaced by CR"
 msgstr "a bemeneti fájl sérült, az LF-ek helyett CR-ek vannak"
 
+msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
+msgstr ""
+
 msgid "bad 'file' argument"
 msgstr "hibás 'file' argumentum"
 
@@ -1234,6 +1237,12 @@ msgstr "zárt névtér exportokhoz nem lehet hozzáadni"
 msgid "undefined exports: %s"
 msgstr ""
 
+msgid "invalid native routine specification %s in useDynLib(\"%s\"): %s"
+msgstr ""
+
+msgid "invalid argument type(s) %s, allowed are %s"
+msgstr ""
+
 msgid "unable to re-encode some lines in NAMESPACE file"
 msgstr ""
 
@@ -1244,6 +1253,12 @@ msgid "empty name in directive '%s' in 'NAMESPACE' file"
 msgstr ""
 
 msgid "duplicate symbol names %s in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine(s) %s specified more than once in useDynLib(\"%s\")"
 msgstr ""
 
 msgid "bad 'S3method' directive: %s"

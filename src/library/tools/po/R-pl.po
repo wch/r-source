@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
 "Language-Team: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
@@ -327,12 +327,6 @@ msgstr "Linki zakotwiczone w pakiecie nie będące tematami w pliku Rd '%s':"
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "Zobacz informację w sekcji 'Cross-references' podręcznika 'Writing R Extensions'."
 
-msgid "Call sequence:"
-msgstr "Sekwencja wywołania:"
-
-msgid "..."
-msgstr "..."
-
 msgid "No dataset created in 'envir'"
 msgstr "Brak zbioru danych utworzonego w 'envir'"
 
@@ -377,84 +371,6 @@ msgstr "nie można zapisać plików kodu"
 
 msgid "package 'methods' is used but not declared"
 msgstr "pakiet 'methods' został użyty, ale nie jest zadeklarowany"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "importy '::' lub ':::' nie są zadeklarowane z:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "import '::' lub ':::' nie jest zadeklarowany z: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "wywołania 'library' lub 'require' nie są zadeklarowane z:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "wywołanie 'library' lub 'require' nie jest zadeklarowane z: %s"
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "wywołania 'loadNamespace()' lub 'requireNamespace()' nie są zadeklarowane z:"
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "wywołanie 'loadNamespace()' lub 'requireNamespace()' nie jest zadeklarowane z: %s"
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "wywołania 'library' lub 'require' do pakietów, które były już dołączone przez 'Depends':"
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "wywołanie 'library' lub 'require' do pakietu %s, który był już dołączony przez 'Depends'."
-
-msgid "'library' or 'require' calls in package code:"
-msgstr "wywołania 'library' lub 'require' w kodzie pakietu:"
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr "wywołania 'library' lub 'require' do %s w kodzie pakietu."
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr "Przestrzenie nazw w polu 'Imports' nie zostały zaimportowane z pakietu:"
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "Przestrzeń nazw w polu 'Imports' nie została zaimportowana z pakietu: %s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr "Pakiety z pola 'Depends' nie zostały zaimportowany z pakietu:"
-
-msgid "Package in Depends field not imported from: %s"
-msgstr "Pakiet z pola 'Depends' nie został zaimportowany z pakietu: %s"
-
-msgid "Missing or unexported objects:"
-msgstr "Brakujące lub niewyeksportowane obiekty:"
-
-msgid "Missing or unexported object: %s"
-msgstr "Brakujący lub niewyeksportowany obiekt: %s"
-
-msgid "':::' calls which should be '::':"
-msgstr "wywołania ':::' które powinny być '::':"
-
-msgid "':::' call which should be '::': %s"
-msgstr "wywołanie ':::' które powinno być '::': %s"
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr "Brakujące obiekty zaimportowane przez wywołania ':::':"
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "Brakujący obiekt zaimportowany przez wywołanie ':::': %s"
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "Brakujące obiekty zaimportowane przez wywołania ':::':"
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "Brakujący obiekt zaimportowany przez wywołanie ':::': %s"
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "Niedostępne przestrzenie nazw zaimportowane przez wywołania ':::':"
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "Niedostępna przestrzeń nazw zaimportowana przez wywołanie ':::': %s"
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "wywołania 'data(package=)' nie zostały zadeklarowane z:"
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "wywołanie 'data(package=)' nie zostało zadeklarowane z: %s"
 
 msgid "Package has no 'Version' field"
 msgstr "Pakiet nie posiada pola 'Version'"
@@ -780,18 +696,6 @@ msgstr "Zmiany wymagają określonego 'style'"
 msgid "The default JSS style may not be modified."
 msgstr "Domyślny styl JSS nie może być zmieniony."
 
-msgid "inst/doc"
-msgstr "inst/doc"
-
-msgid ","
-msgstr ","
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr "zostały zignorowane ponieważ ilustracje zostały odtworzone."
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr "Uruchom 'R CMD build' z opcją '--no-build-vignettes' aby wyłączyć odtwarzanie ilustracji."
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "Niepoprawna wartość '--compact-vignettes', zakładanie %s"
 
@@ -859,12 +763,6 @@ msgstr ""
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
 msgstr ""
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr "HTTPD-REQUEST %s%s"
-
-msgid "="
-msgstr "="
 
 msgid "No files in this directory"
 msgstr "Brak plików w tym katalogu"
@@ -1004,6 +902,9 @@ msgstr "OSTRZEŻENIE: przeniesienie pakietu do docelowej lokalizacji nie powiod�
 
 msgid "cannot create unique directory for build"
 msgstr "nie można utworzyć unikalnego katalogu dla kompilacji"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "nie można utworzyć katalogu tymczasowego"
@@ -1404,6 +1305,9 @@ msgstr "zawiera pustą linię"
 msgid "cannot source package code:"
 msgstr "nie można wykonać kodu pakietu:"
 
+msgid "Call sequence:"
+msgstr "Sekwencja wywołania:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1417,6 +1321,14 @@ msgstr "gorsze połączenie nie powiodło się"
 
 msgid "'text' must be a character vector"
 msgstr "argument 'text' musi być wektorem tekstowym"
+
+#, fuzzy
+msgid "'file' and 'x' are mutually exclusive"
+msgstr "argumenty 'files' i 'bytes' wzajemnie się wykluczają"
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "argument '%s' musi być ciągiem znaków"
 
 msgid "parsing '%s'"
 msgstr "przetwarzanie pliku %s"
@@ -1575,12 +1487,6 @@ msgstr[0] "nie można przekodować %s linia %s"
 msgstr[1] "nie można przekodować %s linie %s"
 msgstr[2] "nie można przekodować %s linie %s"
 
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "%s plik\n"
-msgstr[1] "%s pliki\n"
-msgstr[2] "%s pliki\n"
-
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "Brakuje wymaganego pola lub jest puste:"
@@ -1610,6 +1516,111 @@ msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] "Odpowiedni wpis BibTeX:"
 msgstr[1] "Odpowiednie wpisy BibTeX:"
 msgstr[2] "Odpowiednie wpisy BibTeX:"
+
+#~ msgid "..."
+#~ msgstr "..."
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "importy '::' lub ':::' nie są zadeklarowane z:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "import '::' lub ':::' nie jest zadeklarowany z: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "wywołania 'library' lub 'require' nie są zadeklarowane z:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "wywołanie 'library' lub 'require' nie jest zadeklarowane z: %s"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "wywołania 'loadNamespace()' lub 'requireNamespace()' nie są zadeklarowane z:"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "wywołanie 'loadNamespace()' lub 'requireNamespace()' nie jest zadeklarowane z: %s"
+
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "wywołania 'library' lub 'require' do pakietów, które były już dołączone przez 'Depends':"
+
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "wywołanie 'library' lub 'require' do pakietu %s, który był już dołączony przez 'Depends'."
+
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "wywołania 'library' lub 'require' w kodzie pakietu:"
+
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "wywołania 'library' lub 'require' do %s w kodzie pakietu."
+
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "Przestrzenie nazw w polu 'Imports' nie zostały zaimportowane z pakietu:"
+
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "Przestrzeń nazw w polu 'Imports' nie została zaimportowana z pakietu: %s"
+
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "Pakiety z pola 'Depends' nie zostały zaimportowany z pakietu:"
+
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "Pakiet z pola 'Depends' nie został zaimportowany z pakietu: %s"
+
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "Brakujące lub niewyeksportowane obiekty:"
+
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "Brakujący lub niewyeksportowany obiekt: %s"
+
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "wywołania ':::' które powinny być '::':"
+
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "wywołanie ':::' które powinno być '::': %s"
+
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "Brakujące obiekty zaimportowane przez wywołania ':::':"
+
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "Brakujący obiekt zaimportowany przez wywołanie ':::': %s"
+
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "Brakujące obiekty zaimportowane przez wywołania ':::':"
+
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "Brakujący obiekt zaimportowany przez wywołanie ':::': %s"
+
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "Niedostępne przestrzenie nazw zaimportowane przez wywołania ':::':"
+
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "Niedostępna przestrzeń nazw zaimportowana przez wywołanie ':::': %s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "wywołania 'data(package=)' nie zostały zadeklarowane z:"
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "wywołanie 'data(package=)' nie zostało zadeklarowane z: %s"
+
+#~ msgid "inst/doc"
+#~ msgstr "inst/doc"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "ignored as vignettes have been rebuilt."
+#~ msgstr "zostały zignorowane ponieważ ilustracje zostały odtworzone."
+
+#~ msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
+#~ msgstr "Uruchom 'R CMD build' z opcją '--no-build-vignettes' aby wyłączyć odtwarzanie ilustracji."
+
+#~ msgid "HTTPD-REQUEST %s%s"
+#~ msgstr "HTTPD-REQUEST %s%s"
+
+#~ msgid "="
+#~ msgstr "="
+
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "%s plik\n"
+#~ msgstr[1] "%s pliki\n"
+#~ msgstr[2] "%s pliki\n"
 
 #~ msgid "'cc' is not on the path"
 #~ msgstr "'cc' nie znajduje się na ścieżce"

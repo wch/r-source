@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2021-11-06 22:40+0100\n"
 "Last-Translator: Wei-Lun Chao <bluebat@member.fsf.org>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@linux.org.tw>\n"
@@ -349,12 +349,6 @@ msgstr "使用手冊物件 '%s' 缺少聯結："
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "請參考 '如何寫 R 附加軟體' 說明書中 '交叉參照' 這一段。"
 
-msgid "Call sequence:"
-msgstr "呼叫序列："
-
-msgid "..."
-msgstr ""
-
 msgid "No dataset created in 'envir'"
 msgstr ""
 
@@ -399,84 +393,6 @@ msgstr "無法寫編碼檔案"
 
 msgid "package 'methods' is used but not declared"
 msgstr "用了 'methods' 這個套件卻沒有被宣告"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "'::' 或 ':::' 匯入沒有被宣告："
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "'::' 或 ':::' 匯入沒有被宣告: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "'library' 或 'require' 呼叫沒有被宣告："
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "'library' 或 'require' 呼叫沒有被宣告: %s"
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "'loadNamespace' 或 'requireNamespace' 呼叫沒有被宣告："
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "'loadNamespace' 或 'requireNamespace' 呼叫沒有被宣告: %s"
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "'library' 或 'require' 對於套件的呼叫已照依存性附加："
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "'library' 或 'require' 對於 %s 的呼叫已照依存性附加。"
-
-msgid "'library' or 'require' calls in package code:"
-msgstr "'library' 或 'require' 於套件原始碼中的呼叫："
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr "'library' 或 'require' 於套件原始碼中對於 %s 的呼叫。"
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr "匯入欄位中的命名空間未被匯入自："
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "匯入欄位中的命名空間未被匯入自：%s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr "依存欄位中的套件未被匯入自："
-
-msgid "Package in Depends field not imported from: %s"
-msgstr "依存欄位中的套件未被匯入自：%s"
-
-msgid "Missing or unexported objects:"
-msgstr "缺少或未匯出的物件："
-
-msgid "Missing or unexported object: %s"
-msgstr "缺少或未匯出的物件：%s"
-
-msgid "':::' calls which should be '::':"
-msgstr "':::' 呼叫應該是 '::'："
-
-msgid "':::' call which should be '::': %s"
-msgstr "':::' 呼叫應該是 '::'：%s"
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr "由 ':::' 呼叫匯入的缺少物件："
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "由 ':::' 呼叫匯入的缺少物件：%s"
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "由 ':::' 呼叫匯入的未匯出物件："
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "由 ':::' 呼叫匯入的未匯出物件：%s"
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "由 ':::' 呼叫匯入的不可使用命名空間："
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "由 ':::' 呼叫匯入的不可使用命名空間：%s"
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "'data(package=)' 呼叫沒有被宣告："
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "'data(package=)' 呼叫沒有被宣告: %s"
 
 msgid "Package has no 'Version' field"
 msgstr "套件沒有 'Version' 欄位"
@@ -810,18 +726,6 @@ msgstr "改動需要特別 'style'"
 msgid "The default JSS style may not be modified."
 msgstr "不能對預設 JSS 式樣進行修改"
 
-msgid "inst/doc"
-msgstr "inst/doc"
-
-msgid ","
-msgstr ","
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr "由於簡介已經重新組建因而忽略。"
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr "以 --no-build-vignettes 執行 R 命令組建以避免重新組建。"
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "--compact-vignettes 的值不對，假定用 %s"
 
@@ -888,12 +792,6 @@ msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org
 msgstr ""
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
-msgstr ""
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr ""
-
-msgid "="
 msgstr ""
 
 msgid "No files in this directory"
@@ -1035,6 +933,9 @@ msgstr ""
 
 msgid "cannot create unique directory for build"
 msgstr "無法建立獨一的目錄用以組建"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "無法建立臨時性目錄"
@@ -1440,6 +1341,9 @@ msgstr "帶空列"
 msgid "cannot source package code:"
 msgstr "無法讀取套件來源編碼"
 
+msgid "Call sequence:"
+msgstr "呼叫序列："
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1453,6 +1357,13 @@ msgstr ""
 
 msgid "'text' must be a character vector"
 msgstr "'text' 必須是字元向量"
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "'x' 必須是單字串"
 
 msgid "parsing '%s'"
 msgstr "文名稱分析 '%s'"
@@ -1563,11 +1474,6 @@ msgid "unable to re-encode %s line %s"
 msgid_plural "unable to re-encode %s lines %s"
 msgstr[0] "無法重新編碼 %s 行 %s"
 
-#, fuzzy
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "檔案\n"
-
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "所需要的欄位缺少或為空值:"
@@ -1587,6 +1493,101 @@ msgstr[0] "%d 項套件測試失敗"
 msgid "Corresponding BibTeX entry:"
 msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] "相關的 BibTeX 條目："
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "'::' 或 ':::' 匯入沒有被宣告："
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "'::' 或 ':::' 匯入沒有被宣告: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "'library' 或 'require' 呼叫沒有被宣告："
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "'library' 或 'require' 呼叫沒有被宣告: %s"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "'loadNamespace' 或 'requireNamespace' 呼叫沒有被宣告："
+
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "'loadNamespace' 或 'requireNamespace' 呼叫沒有被宣告: %s"
+
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "'library' 或 'require' 對於套件的呼叫已照依存性附加："
+
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "'library' 或 'require' 對於 %s 的呼叫已照依存性附加。"
+
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "'library' 或 'require' 於套件原始碼中的呼叫："
+
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "'library' 或 'require' 於套件原始碼中對於 %s 的呼叫。"
+
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "匯入欄位中的命名空間未被匯入自："
+
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "匯入欄位中的命名空間未被匯入自：%s"
+
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "依存欄位中的套件未被匯入自："
+
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "依存欄位中的套件未被匯入自：%s"
+
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "缺少或未匯出的物件："
+
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "缺少或未匯出的物件：%s"
+
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "':::' 呼叫應該是 '::'："
+
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "':::' 呼叫應該是 '::'：%s"
+
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "由 ':::' 呼叫匯入的缺少物件："
+
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "由 ':::' 呼叫匯入的缺少物件：%s"
+
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "由 ':::' 呼叫匯入的未匯出物件："
+
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "由 ':::' 呼叫匯入的未匯出物件：%s"
+
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "由 ':::' 呼叫匯入的不可使用命名空間："
+
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "由 ':::' 呼叫匯入的不可使用命名空間：%s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "'data(package=)' 呼叫沒有被宣告："
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "'data(package=)' 呼叫沒有被宣告: %s"
+
+#~ msgid "inst/doc"
+#~ msgstr "inst/doc"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "ignored as vignettes have been rebuilt."
+#~ msgstr "由於簡介已經重新組建因而忽略。"
+
+#~ msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
+#~ msgstr "以 --no-build-vignettes 執行 R 命令組建以避免重新組建。"
+
+#, fuzzy
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "檔案\n"
 
 #~ msgid "Unknown encoding with non-ASCII data: converting to ASCII"
 #~ msgstr "不明帶非 ASCII 資料的編碼: 轉換為 ASCII"

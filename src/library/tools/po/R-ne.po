@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2024-07-13 03:05+0000\n"
 "Last-Translator: Binod Jung Bogati <m1s1ng@outlook.com>\n"
 "Language-Team: none\n"
@@ -320,12 +320,6 @@ msgstr ""
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr ""
 
-msgid "Call sequence:"
-msgstr ""
-
-msgid "..."
-msgstr ""
-
 msgid "No dataset created in 'envir'"
 msgstr ""
 
@@ -369,84 +363,6 @@ msgid "unable to write code files"
 msgstr ""
 
 msgid "package 'methods' is used but not declared"
-msgstr ""
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr ""
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr ""
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr ""
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr ""
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr ""
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr ""
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr ""
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr ""
-
-msgid "'library' or 'require' calls in package code:"
-msgstr ""
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr ""
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr ""
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr ""
-
-msgid "Packages in Depends field not imported from:"
-msgstr ""
-
-msgid "Package in Depends field not imported from: %s"
-msgstr ""
-
-msgid "Missing or unexported objects:"
-msgstr ""
-
-msgid "Missing or unexported object: %s"
-msgstr ""
-
-msgid "':::' calls which should be '::':"
-msgstr ""
-
-msgid "':::' call which should be '::': %s"
-msgstr ""
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr ""
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr ""
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr ""
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr ""
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr ""
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr ""
-
-msgid "'data(package=)' calls not declared from:"
-msgstr ""
-
-msgid "'data(package=)' call not declared from: %s"
 msgstr ""
 
 msgid "Package has no 'Version' field"
@@ -756,18 +672,6 @@ msgstr ""
 msgid "The default JSS style may not be modified."
 msgstr ""
 
-msgid "inst/doc"
-msgstr ""
-
-msgid ","
-msgstr ""
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr ""
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr ""
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr ""
 
@@ -831,12 +735,6 @@ msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org
 msgstr ""
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
-msgstr ""
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr ""
-
-msgid "="
 msgstr ""
 
 msgid "No files in this directory"
@@ -975,6 +873,9 @@ msgid "WARNING: moving package to final location failed, copying instead"
 msgstr ""
 
 msgid "cannot create unique directory for build"
+msgstr ""
+
+msgid "cannot create PKG_BUILD_DIR"
 msgstr ""
 
 msgid "cannot create temporary directory"
@@ -1344,6 +1245,9 @@ msgstr ""
 msgid "cannot source package code:"
 msgstr ""
 
+msgid "Call sequence:"
+msgstr ""
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1356,6 +1260,12 @@ msgid "inferior call failed"
 msgstr ""
 
 msgid "'text' must be a character vector"
+msgstr ""
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+msgid "'x' must be a raw vector or a (scalar) character string"
 msgstr ""
 
 msgid "parsing '%s'"
@@ -1482,11 +1392,6 @@ msgstr[1] ""
 
 msgid "unable to re-encode %s line %s"
 msgid_plural "unable to re-encode %s lines %s"
-msgstr[0] ""
-msgstr[1] ""
-
-msgid "%s file\n"
-msgid_plural "%s files\n"
 msgstr[0] ""
 msgstr[1] ""
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.1\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2018-09-16 23:38+0800\n"
 "Last-Translator: Wei-Lun Chao <bluebat@member.fsf.org>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@linux.org.tw>\n"
@@ -434,6 +434,9 @@ msgstr "'x'，'y' 和 'id.lengths' 必須設定整體長度"
 
 msgid "x and y must be units"
 msgstr "x 和 y 必須為單元值"
+
+msgid "'shape' has length zero"
+msgstr ""
 
 msgid "must have exactly 4 control points"
 msgstr "一定要有 4 個控制點"

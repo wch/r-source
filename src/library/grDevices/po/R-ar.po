@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2026-06-23 16:44+0000\n"
 "Last-Translator: Abdulrahman Alswaji <alswajiab@gmail.com>\n"
 "Language-Team: none\n"
@@ -213,6 +213,9 @@ msgstr "سيتم اقتطاع ملف الخط إذا تجاوز طوله 500"
 
 msgid "Font family longer than 200 will be truncated"
 msgstr "سيتم اقتطاع عائلة الخط إذا تجاوز طولها 200"
+
+msgid "NULL PSname; using NA"
+msgstr ""
 
 msgid "PostScript font name longer than 200 will be truncated"
 msgstr "سيتم اقتطاع اسم خط PostScript إذا تجاوز طوله 200"
@@ -465,14 +468,9 @@ msgstr "يجب تحديد 'res' ما لم تكن 'units = \"px\"'"
 msgid "'filename' must be a non-empty character string"
 msgstr "يجب أن يكون 'filename' سلسلة نصية غير فارغة"
 
-msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
-msgstr "type = \"quartz\" غير متاح. تجري محاولة استخدام \"Xlib\""
-
-msgid "type = \"cairo\" is unavailable. trying \"Xlib\""
+#, fuzzy
+msgid "%s is unavailable; trying %s"
 msgstr "type = \"cairo\" غير متاح. تجري محاولة استخدام \"Xlib\""
-
-msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
-msgstr "type = \"cairo-png\" غير متاح. تجري محاولة استخدام \"Xlib\""
 
 msgid "compression is not supported for type = \"quartz\""
 msgstr "الضغط غير مدعوم عندما type = \"quartz\""
@@ -569,3 +567,9 @@ msgstr[2] "حُذفت قيمتان من %2$s <= 0 من الرسم اللوغار
 msgstr[3] "حُذفت %d قيم من %s <= 0 من الرسم اللوغاريتمي"
 msgstr[4] "حُذفت %d قيمة من %s <= 0 من الرسم اللوغاريتمي"
 msgstr[5] "حُذفت %d قيمة من %s <= 0 من الرسم اللوغاريتمي"
+
+#~ msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
+#~ msgstr "type = \"quartz\" غير متاح. تجري محاولة استخدام \"Xlib\""
+
+#~ msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
+#~ msgstr "type = \"cairo-png\" غير متاح. تجري محاولة استخدام \"Xlib\""

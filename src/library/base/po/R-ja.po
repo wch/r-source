@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-03 23:24\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2024-03-19 03:05+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: RjpWiki Message Translation Team <mokada@md.tsukuba.ac.jp>\n"
@@ -956,6 +956,9 @@ msgstr "空の (0 バイトの) 入力ファイルです"
 msgid "input has been corrupted, with LF replaced by CR"
 msgstr "入力は混乱しています。LF が CR で置き換えられています"
 
+msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
+msgstr ""
+
 msgid "bad 'file' argument"
 msgstr "誤った 'file' 引数です"
 
@@ -1280,6 +1283,13 @@ msgid "undefined exports: %s"
 msgstr "未定義のエクスポートです: %s"
 
 #, fuzzy
+msgid "invalid native routine specification %s in useDynLib(\"%s\"): %s"
+msgstr "無効なバージョンの指定 %s です"
+
+msgid "invalid argument type(s) %s, allowed are %s"
+msgstr ""
+
+#, fuzzy
 msgid "unable to re-encode some lines in NAMESPACE file"
 msgstr "'NAMESPACE' ファイル中のディレクティブ '%s' 中には名前がありません"
 
@@ -1291,6 +1301,12 @@ msgstr "'NAMESPACE' ファイル中のディレクティブ '%s' 中には名前
 
 msgid "duplicate symbol names %s in useDynLib(\"%s\")"
 msgstr "重複したシンボル名 %s が useDynlib(\"%s\") 中に見つかりました"
+
+msgid "native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine(s) %s specified more than once in useDynLib(\"%s\")"
+msgstr ""
 
 msgid "bad 'S3method' directive: %s"
 msgstr "誤った 'S3method' 指令です: %s"

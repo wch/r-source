@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.9.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2020-08-27 19:43+0900\n"
 "Last-Translator: Alexey Shipunov <dactylorhiza@gmail.com>\n"
 "Language-Team: Russian <dactylorhiza at gmail>\n"
@@ -54,6 +54,10 @@ msgstr "не найдено определения общей функции д�
 #, c-format
 msgid "no generic function definition found for '%s' in the supplied environment"
 msgstr "не найдено определения общей функции для '%s' в предоставленном окружении"
+
+#, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "не могу найти общую функцию для примитива \"%s\""
 
 #, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
@@ -123,10 +127,6 @@ msgstr "'%s' должна быть одиночной строкой (получ
 
 msgid "class should be either a character-string name or a class definition"
 msgstr "класс должен быть либо именем-текстовой строкой либо определением класса"
-
-#, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "не могу найти общую функцию для примитива \"%s\""
 
 #, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

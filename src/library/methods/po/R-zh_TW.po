@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.1\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2024-03-19 03:05+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@linux.org.tw>\n"
@@ -104,20 +104,21 @@ msgstr "如果設定了 'def' 引數的話，它要麼是調用 standardGeneric(
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "必須提供函式 %s 的骨架，要麼是明確地提供，要麼透過已存在的函式來提供"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr "%3$s 裡的從 %2$s 為 %1$s 建立新的泛型函式(從儲存的隱含定義)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "為 %2$s 裡的 %1$s 建立新的泛型函式"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr ""
-"程式套件 %2$s 不允許泛型版本的 %1$s；\n"
-"一個新的泛型函式將會同程式套件 %3$s 一起被指派"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "從 %3$s 裡的套件 %2$s 為 %1$s 建立新的泛型函式"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "類別 %s 在程輯封包 %s 裡的定義被鎖住了"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "類別 %s 在程輯封包 %s 裡的定義被鎖住了"
 
 #, fuzzy
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
@@ -140,12 +141,6 @@ msgstr "因為前版本是封閉的命名空間(%3$s) ，所以將泛型函式 %
 
 msgid "no existing definition for function %s"
 msgstr "函式 %s 沒有定義"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "用 %s 裡的函式 %s 來建立新的泛型函式"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "從 %3$s 裡的套件 %2$s 為 %1$s 建立新的泛型函式"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "函式 %s 的方法和 %s 標記都被封閉了，因此無法將之重新定義"
@@ -784,6 +779,9 @@ msgstr "找不到 %s 此一非泛型函式"
 msgid "%s is not one of the element names"
 msgstr "%s 不是單元名稱中的一個"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "沒有可以用來強制轉換 %s 成 %s 的方法或預設函式"
 
@@ -1187,7 +1185,8 @@ msgstr "%s 程式套件沒有被附加，也找不到它的命名空間"
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr "'source' 引數不對：應該是檔案名稱或鏈結，現在卻是類別為 %s 的物件"
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "找不到對應的環境於程式套件 '%s\""
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1306,6 +1305,21 @@ msgstr[0] "從 %2$d 個歧義可能選擇中選 %1$s 方法"
 msgid "no definition of class %s in the specified position, %s, definition on : %s"
 msgid_plural "no definition of class %s in the specified position, %s, definitions on : %s"
 msgstr[0] "在指定的 %2$s 這個位置不存在類別 %1$s 的定義，定義在: %3$s"
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr "%3$s 裡的從 %2$s 為 %1$s 建立新的泛型函式(從儲存的隱含定義)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr ""
+#~ "程式套件 %2$s 不允許泛型版本的 %1$s；\n"
+#~ "一個新的泛型函式將會同程式套件 %3$s 一起被指派"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "用 %s 裡的函式 %s 來建立新的泛型函式"
 
 #~ msgid "Function must be an S4 generic"
 #~ msgstr "函式必須是 S4 泛型"

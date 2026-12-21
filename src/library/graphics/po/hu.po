@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-04-25 10:48-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-09-01 11:37+0000\n"
 "Last-Translator: Norbert Solymosi <solymosi.norbert@gmail.com>\n"
 "Language-Team: none\n"
@@ -256,6 +256,10 @@ msgstr ""
 msgid "Empty raster"
 msgstr ""
 
+#, c-format
+msgid "invalid '%s' argument"
+msgstr ""
+
 msgid "invalid arrow head length"
 msgstr ""
 
@@ -272,10 +276,6 @@ msgid "invalid a=, b= specification"
 msgstr ""
 
 msgid "'a' and 'b' must be finite"
-msgstr ""
-
-#, c-format
-msgid "invalid '%s' argument"
 msgstr ""
 
 #, c-format

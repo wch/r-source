@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-4-3-BRANCH\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2022-10-14 10:32+0200\n"
 "Last-Translator: Daniele Medri <dmedri@gmail.com>\n"
 "Language-Team: Italian https://github.com/dmedri/R-italian-lang\n"
@@ -52,6 +52,10 @@ msgstr "nessuna definizione di funzione generica trovata per '%s'"
 #, c-format
 msgid "no generic function definition found for '%s' in the supplied environment"
 msgstr "nessuna definizione di funzione generica trovata per '%s' nell'ambiente passato"
+
+#, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "ricezione fallita del generic per la primitiva \"%s\""
 
 #, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
@@ -121,10 +125,6 @@ msgstr "'%s' dev'essere una stringa singola (ricevuto un oggetto di classe \"%s\
 
 msgid "class should be either a character-string name or a class definition"
 msgstr "la classe dovrebbe essere o un nome stringa di caratteri o una definizione di classe"
-
-#, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "ricezione fallita del generic per la primitiva \"%s\""
 
 #, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

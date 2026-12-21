@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2023-09-18 03:05+0000\n"
 "Last-Translator: Shun Wang <shuonwang@gmail.com>\n"
 "Language-Team: Chinese\n"
@@ -411,6 +411,9 @@ msgstr "至少要有一个数值变量!"
 
 msgid "cannot hatch with logarithmic scale active"
 msgstr "对数尺度设定时不能进行策劃"
+
+msgid "'shape' has length zero"
+msgstr ""
 
 msgid "Invalid fill rule for graphics path"
 msgstr "图形填充路径规则无效"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.1\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@linux.org.tw>\n"
@@ -657,11 +657,15 @@ msgstr "'width' 或 'height' 的值無效"
 msgid "argument must have positive length"
 msgstr "引數的長度必須是下的"
 
-msgid "invalid argument"
-msgstr "引數無效"
-
 msgid "NA argument is invalid"
 msgstr "NA 引數無效"
+
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "'%s' 引數無效"
+
+msgid "invalid argument"
+msgstr "引數無效"
 
 msgid "Killing locked device"
 msgstr ""
@@ -685,10 +689,6 @@ msgstr "QuartzBitmap_Output - 打不開 '%s' 檔案"
 
 msgid "not a supported scheme, no image data written"
 msgstr "不支援這個規劃，因此沒有寫任何圖像資料"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "'%s' 引數無效"
 
 msgid "unimplemented cairo-based device"
 msgstr ""

@@ -7,22 +7,22 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.0.4\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-04-25 10:48-0700\n"
-"PO-Revision-Date: 2022-08-31 15:04+0000\n"
-"Last-Translator: Marcel Ramos <marcel.ramos@sph.cuny.edu>\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
+"PO-Revision-Date: 2026-12-10 03:24+0000\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <R-core@r-project.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.13.1\n"
+"X-Generator: Weblate 2026.7\n"
 
 msgid "no base graphics system is registered"
 msgstr "aucun système graphique de base n'est enregistré"
 
 msgid "Incompatible graphics state"
-msgstr "État des graphiques incorrect"
+msgstr "État graphique incorrect"
 
 msgid "the base graphics system is not registered"
 msgstr "le système graphique de base n'est pas enregistré"
@@ -32,7 +32,7 @@ msgid "bad units specified in '%s'"
 msgstr "mauvaise unité spécifiée dans '%s'"
 
 msgid "attempt to plot on null device"
-msgstr "tentative de dessin dans un périphérique null"
+msgstr "tentative pour dessiner dans le périphérique 'null'"
 
 msgid "outer margins too large (figure region too small)"
 msgstr "marges externes trop larges (région de figure trop petite)"
@@ -48,7 +48,7 @@ msgstr "zone de graphe trop large"
 
 #, c-format
 msgid "nonfinite axis=%d limits [GScale(%g,%g,..); log=%s] -- corrected now"
-msgstr "axe non fini=%d limites [GScale(%g,%g,..); log=%s] -- corrigé maintenant"
+msgstr "axe infini=%d limites [GScale(%g,%g,..) ; log=%s] -- corrigé maintenant"
 
 #, c-format
 msgid "axis style \"%c\" unimplemented"
@@ -74,7 +74,7 @@ msgstr "un flèche de longueur nulle n'a pas d'angle déterminé et est ignorée
 
 #, c-format
 msgid "invalid par(\"bty\") = '%c'; no box() drawn"
-msgstr "par(\"bty\") = '%c' incorrect ; aucune boîte n'est tracée à l'aide de box()"
+msgstr "par(\"bty\") = '%c' incorrect ; aucune boîte tracée avec box()"
 
 msgid "invalid argument to GBox"
 msgstr "argument incorrect pour GBox"
@@ -87,37 +87,37 @@ msgstr "le paramètre graphique 'family' a une longueur maximale de 200 octets"
 
 #, c-format
 msgid "invalid value specified for graphical parameter \"%s\""
-msgstr "valeur spécifiée pour le paramètre graphique \"%s\" incorrect"
+msgstr "valeur spécifiée incorrecte pour le paramètre graphique \"%s\""
 
 #, c-format
 msgid "graphical parameter \"%s\" has the wrong length"
-msgstr "le paramètre graphique \"%s\" est de la mauvaise longueur"
+msgstr "longueur incorrecte du paramètre graphique \"%s\""
 
 #, c-format
 msgid "graphical parameter \"%s\" cannot be set"
-msgstr "le paramètre graphique \"%s\" ne peut être changé"
+msgstr "le paramètre graphique \"%s\" ne peut être initialisé"
 
 msgid "parameter \"mfg\" has the wrong length"
-msgstr "le paramètre \"mfg\" est de la mauvaise longueur"
+msgstr "longueur incorrecte du paramètre \"mfg\""
 
 msgid "parameter \"i\" in \"mfg\" is out of range"
-msgstr "le paramètre \"i\" dans \"mfg\" est hors échelle"
+msgstr "le paramètre \"i\" dans \"mfg\" est hors de l'intervalle"
 
 msgid "parameter \"j\" in \"mfg\" is out of range"
-msgstr "le paramètre \"j\" dans \"mfg\" est hors échelle"
+msgstr "le paramètre \"j\" de \"mfg\" est hors de l'intervalle"
 
 msgid "value of 'nr' in \"mfg\" is wrong and will be ignored"
-msgstr "la valeur de 'nr' dans \"mfg\" est mauvaise et sera ignorée"
+msgstr "la valeur de 'nr' dans \"mfg\" est incorrecte et sera ignorée"
 
 msgid "value of 'nc' in \"mfg\" is wrong and will be ignored"
-msgstr "la valeur de 'nc' dans \"mfg\" est mauvaise et sera ignorée"
+msgstr "la valeur de 'nc' dans \"mfg\" est incorrecte et sera ignorée"
 
 msgid "calling par(new=TRUE) with no plot"
 msgstr "appel de par(new=TRUE) sans graphe"
 
 #, c-format
 msgid "graphical parameter \"%s\" is obsolete"
-msgstr "paramètre graphique \"%s\" incorrect"
+msgstr "le paramètre graphique \"%s\" est obsolète"
 
 #, c-format
 msgid "\"%s\" is not a graphical parameter"
@@ -125,10 +125,10 @@ msgstr "\"%s\" n'est pas un paramètre graphique"
 
 #, c-format
 msgid "argument %d does not name a graphical parameter"
-msgstr "l'argument %d n'est pas un paramètre graphique"
+msgstr "l'argument %d n'est pas le nom d'un paramètre graphique"
 
 msgid "invalid argument passed to par()"
-msgstr "paramètre passé à par() invalide"
+msgstr "argument incorrect passé à par()"
 
 #, c-format
 msgid "too many rows in layout, limit %d"
@@ -146,13 +146,13 @@ msgid "invalid color specification"
 msgstr "choix de couleur incorrect"
 
 msgid "only NA allowed in logical plotting symbol"
-msgstr "seul NA est permi dans les symboles logiques de graphes"
+msgstr "seul NA est permis dans les symboles logiques des graphes"
 
 msgid "invalid plotting symbol"
-msgstr "symbole graphique incorrect"
+msgstr "symboles graphiques incorrects"
 
 msgid "invalid font specification"
-msgstr "choix de fonte incorrect"
+msgstr "police de caractères choisie incorrecte"
 
 #, c-format
 msgid "invalid '%s' value"
@@ -167,7 +167,7 @@ msgid "invalid 'vfont' value [typeface = %d, fontindex = %d]"
 msgstr "valeur 'vfont' incorrecte [typeface = %d, fontindex = %d]"
 
 msgid "invalid graphics parameter"
-msgstr "paramètres de dessin incorrects"
+msgstr "paramètre de dessin incorrect"
 
 msgid "at least 3 arguments required"
 msgstr "au moins 3 arguments sont nécessaires"
@@ -180,13 +180,13 @@ msgid "invalid \"log=%s\" specification"
 msgstr "spécification \"log=%s\" incorrecte"
 
 msgid "NAs not allowed in 'xlim'"
-msgstr "NAs non autorisés dans 'xlim'"
+msgstr "les NA ne sont pas autorisés dans 'xlim'"
 
 msgid "need finite 'xlim' values"
 msgstr "'xlim' nécessite des valeurs finies"
 
 msgid "NAs not allowed in 'ylim'"
-msgstr "NAs non autorisés dans 'ylim'"
+msgstr "les NA ne sont pas autorisés dans 'ylim'"
 
 msgid "need finite 'ylim' values"
 msgstr "valeurs finies requises pour 'ylim'"
@@ -205,14 +205,14 @@ msgid "invalid axis number %d"
 msgstr "nombre d'axes %d incorrect"
 
 msgid "'hadj' must be of length one"
-msgstr "'hadj' doit être de longueur unitaire"
+msgstr "'hadj' doit être de longueur 1"
 
 #, c-format
 msgid "zero-length '%s' specified"
 msgstr "'%s' choisi de taille nulle"
 
 msgid "'gap.axis' must be of length one"
-msgstr "'gap.axis' doit être de longueur unitaire"
+msgstr "'gap.axis' doit être de longueur 1"
 
 msgid "'gap.axis' must be NA or a finite number"
 msgstr "‘gap.axis’ doit être NA ou un nombre fini"
@@ -222,7 +222,7 @@ msgstr "'labels' est fourni, mais pas 'at'"
 
 #, c-format
 msgid "'at' and 'labels' lengths differ, %d != %d"
-msgstr "les longueurs de 'at' et de 'labels' diffèrent, %d != %d"
+msgstr "les longueurs de 'at' et de 'labels' diffèrent, %d != %d"
 
 msgid "no locations are finite"
 msgstr "aucune localisation n'est finie"
@@ -232,7 +232,7 @@ msgstr "structure de graphique incorrecte"
 
 #, c-format
 msgid "'x' and 'y' lengths differ in %s()"
-msgstr "les longueurs 'x' et 'y' diffèrent dans %s()"
+msgstr "les longueurs de 'x' et de 'y' diffèrent dans %s()"
 
 #, c-format
 msgid "invalid plot type '%c'"
@@ -251,55 +251,55 @@ msgid "invalid fourth argument"
 msgstr "quatrième argument incorrect"
 
 msgid "cannot mix zero-length and non-zero-length coordinates"
-msgstr "impossible de mélanger des coordonnées de longueur nulle avec des autres"
+msgstr "impossible de mélanger des coordonnées de longueur nulle avec d'autres de longueur non nulle"
 
 msgid "Empty raster"
 msgstr "Graphique raster vide"
-
-msgid "invalid arrow head length"
-msgstr "longueur incorrecte pour la pointe de flêche"
-
-msgid "invalid arrow head angle"
-msgstr "angle incorrect pour la pointe de flêche"
-
-msgid "invalid arrow head specification"
-msgstr "choix incorrect de pointe de flêche"
-
-msgid "no coordinates were supplied"
-msgstr "aucunes coordonnées spécifiées"
-
-msgid "invalid a=, b= specification"
-msgstr "choix a=, b= incorrect"
-
-msgid "'a' and 'b' must be finite"
-msgstr "'a' et 'b' doivent être finis"
 
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "argument '%s' incorrect"
 
+msgid "invalid arrow head length"
+msgstr "longueur incorrecte pour la pointe de la flèche"
+
+msgid "invalid arrow head angle"
+msgstr "angle incorrect de la pointe de la flèche"
+
+msgid "invalid arrow head specification"
+msgstr "choix incorrect pour la pointe de la flèche"
+
+msgid "no coordinates were supplied"
+msgstr "aucune coordonnée n'a été fournie"
+
+msgid "invalid a=, b= specification"
+msgstr "spécification incorrecte a=, b="
+
+msgid "'a' and 'b' must be finite"
+msgstr "'a' et 'b' doivent être finis"
+
 #, c-format
 msgid "invalid number of points in %s"
-msgstr "nombre de points incorrect dans %s"
+msgstr "nombre incorrect de points dans %s"
 
 msgid "invalid plot type"
-msgstr "type de graphe incorrect"
+msgstr "type incorrect de graphe"
 
 msgid "incorrect argument type"
-msgstr "type d'argument incorrect"
+msgstr "type incorrect d'argument"
 
 msgid "different argument lengths"
 msgstr "longueurs d'arguments différentes"
 
 msgid "more 'labels' than points"
-msgstr "plus d'étiquettes (labels) que de points"
+msgstr "il y a plus de 'labels' que de points"
 
 #, c-format
 msgid "warning: no point within %.2f inches\n"
-msgstr "avis : aucun point à une distance inférieure ou égale à %.2f pouces\n"
+msgstr "avertissement : aucun point à une distance inférieure ou égale à %.2f pouces\n"
 
 msgid "warning: nearest point already identified\n"
-msgstr "avis : le point le plus proche est déjà identifié\n"
+msgstr "avertissement : le point le plus proche est déjà identifié\n"
 
 msgid "invalid units"
 msgstr "unités incorrectes"
@@ -308,31 +308,31 @@ msgid "invalid dendrogram input"
 msgstr "entrée de dendrogramme incorrecte"
 
 msgid "invalid symbol parameter vector"
-msgstr "vecteur de paramètre symbole incorrect"
+msgstr "vecteur incorrect de paramètres de symbole"
 
 msgid "invalid symbol coordinates"
-msgstr "coordonnées des symboles incorrectes"
+msgstr "coordonnées incorrectes des symboles"
 
 msgid "x/y/parameter length mismatch"
 msgstr "les longueurs des paramètres x et y diffèrent"
 
 msgid "invalid circles data"
-msgstr "données de cercles incorrectes"
+msgstr "données incorrectes des cercles"
 
 msgid "invalid symbol parameter"
-msgstr "paramètre de symbole incorrect"
+msgstr "paramètre incorrect de symbole"
 
 msgid "invalid squares data"
-msgstr "données de carrés incorrectes"
+msgstr "données incorrectes des carrés"
 
 msgid "invalid rectangles data (need 2 columns)"
-msgstr "données de rectangles incorrectes (nécessite 2 colonnes)"
+msgstr "données incorrectes des rectangles (nécessite 2 colonnes)"
 
 msgid "invalid stars data"
-msgstr "données d'étoiles incorrectes"
+msgstr "données incorrectes des étoiles"
 
 msgid "invalid thermometers data (need 3 or 4 columns)"
-msgstr "données de jauges incorrectes (nécessite 3 ou 4 colonnes)"
+msgstr "données incorrectes des jauges (nécessite 3 ou 4 colonnes)"
 
 #, c-format
 msgid "invalid 'thermometers[, %s]'"
@@ -340,7 +340,7 @@ msgstr "'thermometers[, %s]' incorrects"
 
 #, c-format
 msgid "'thermometers[, %s]' not in [0,1] -- may look funny"
-msgstr "'thermometers[, %s]' non compris dans [0,1] -- aspect étrange possible"
+msgstr "'thermometers[, %s]' non dans [0,1] -- aspect étrange possible"
 
 msgid "invalid 'thermometers[, 1:2]'"
 msgstr "'thermometers[, 1:2]' incorrects"
@@ -355,32 +355,32 @@ msgid "invalid 'boxplots[, 1:4]'"
 msgstr "'boxplots[, 1:4]' incorrect"
 
 msgid "invalid symbol type"
-msgstr "type de symbole incorrect"
+msgstr "type incorrect de symbole"
 
 #, c-format
 msgid "incorrect length for '%s' argument"
-msgstr "mauvaise longueur pour l'argument '%s'"
+msgstr "longueur incorrecte de l'argument '%s'"
 
 msgid "insufficient 'x' or 'y' values"
-msgstr "valeurs 'x' ou 'y' insuffisantes"
+msgstr "pas assez de valeurs 'x' ou 'y'"
 
 msgid "dimension mismatch"
-msgstr "dimensions en désaccord"
+msgstr "les dimensions ne correspondent pas"
 
 msgid "no contour values"
 msgstr "aucune valeur de contour"
 
 msgid "invalid x / y values or limits"
-msgstr "valeurs ou limites x / y incorrectes"
+msgstr "valeurs ou limites de x / y incorrectes"
 
 msgid "invalid contour levels: must be strictly increasing"
-msgstr "niveaux de contour incorrects : doivent être strictement croissants"
+msgstr "niveaux de contour incorrects : doivent être strictement croissants"
 
 msgid "Axis orientation not calculated"
 msgstr "Orientation de l'axe non calculée"
 
 msgid "too few parameters"
-msgstr "trop peu de paramètres"
+msgstr "pas assez de paramètres"
 
 msgid "invalid 'x' limits"
 msgstr "limites 'x' incorrectes"
@@ -409,29 +409,29 @@ msgstr "spécification de '%s' incorrecte"
 
 #, c-format
 msgid "contour(): circular/long seglist -- set %s > %d?"
-msgstr "contour() : seglist longue / circulaire -- est-ce que %s > %d ?"
+msgstr "contour() : seglist longue / circulaire -- déclarer %s > %d ?"
 
 msgid "no 'levels'"
-msgstr "Pas de ‘levels'"
+msgstr "pas de ‘levels'"
 
 msgid "missing 'x' values"
 msgstr "valeurs 'x' manquantes"
 
 msgid "increasing 'x' values expected"
-msgstr "des valeurs croissantes sont attendues pour 'x'"
+msgstr "valeurs croissantes attendues pour 'x'"
 
 msgid "missing 'y' values"
 msgstr "valeurs 'y' manquantes"
 
 msgid "increasing 'y' values expected"
-msgstr "des valeurs croissantes sont attendues pour 'y'"
+msgstr "valeurs croissantes attendues pour 'y'"
 
 #, c-format
 msgid "non-finite level values: levels[%d] = %g"
-msgstr "Valeurs de niveaux non finis : levels[%d] = %g"
+msgstr "Valeurs de niveaux non finies : levels[%d] = %g"
 
 msgid "all z values are equal"
-msgstr "toutes les valeurs en z sont égales"
+msgstr "toutes les valeurs de z sont égales"
 
 msgid "all z values are NA"
 msgstr "toutes les valeurs z sont NA"

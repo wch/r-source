@@ -8,24 +8,24 @@ msgstr ""
 "Project-Id-Version: R 4.0.4\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
 "POT-Creation-Date: 2026-09-02 17:54\n"
-"PO-Revision-Date: 2022-08-31 15:04+0000\n"
-"Last-Translator: Marcel Ramos <marcel.ramos@sph.cuny.edu>\n"
+"PO-Revision-Date: 2026-12-04 23:54+0000\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <R-core@r-project.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.13.1\n"
+"X-Generator: Weblate 2026.7\n"
 
 msgid "invalid value of %s"
-msgstr "valeur incorrecte pour '%s'"
+msgstr "valeur incorrecte pour %s"
 
 msgid "need at least one argument"
 msgstr "au moins un argument est requis"
 
 msgid "zero-length inputs cannot be mixed with those of non-zero length"
-msgstr "les entrées de longueur nulle ne peuvent être mélangées à celles de longueur non nulle"
+msgstr "les entrées de longueur zéro ne peuvent pas être mélangées à celles de longueur non nulle"
 
 msgid "dim(X) must have a positive length"
 msgstr "dim(X) doit avoir une longueur positive"
@@ -36,21 +36,20 @@ msgstr "'X' doit avoir des dimnames nommés"
 msgid "not all elements of 'MARGIN' are names of dimensions"
 msgstr "les éléments de 'MARGIN' ne sont pas tous des noms de dimensions"
 
-#, fuzzy
 msgid "incompatible arguments"
-msgstr "argument 'jobs' incorrect"
+msgstr "arguments incompatibles"
 
 msgid "'Sigma' is not positive definite"
-msgstr ""
+msgstr "'Sigma' n'est pas défini positivement"
 
 msgid "no cluster 'cl' supplied and none is registered"
 msgstr "pas de grappe 'cl' fournie et aucune n'est enregistrée"
 
 msgid "not a valid cluster"
-msgstr "groupe de processus invalide"
+msgstr "grappe incorrecte"
 
 msgid "replacing registration for cluster type '%s'"
-msgstr "remplacement de l'enregistrement pour le type de cluster '%s'"
+msgstr "remplacement de l'enregistrement pour le type de grappe '%s'"
 
 msgid "unknown cluster type: '%s'"
 msgstr "type de cluster inconnu : '%s'"
@@ -59,10 +58,10 @@ msgid "numeric 'names' must be >= 1"
 msgstr "'names' numérique doit être >= 1"
 
 msgid "node of a socket cluster on host %s with pid %d"
-msgstr "noeud d'un groupe de processus socket sur l'hôte %s avec le pid %d"
+msgstr "noeud d'une grappe de socket sur l'hôte %s avec le pid %d"
 
 msgid "Connection setup failed or timed out."
-msgstr "L’installation de la connexion a échoué ou a dépassé le délais maximum."
+msgstr "L’établissement de la connexion a échoué ou a dépassé le temps autorisé."
 
 msgid "PORT must be specified"
 msgstr "PORT doit être fourni"
@@ -98,10 +97,10 @@ msgid "%d function calls resulted in an error"
 msgstr "les appels de fonction %d ont produit une erreur"
 
 msgid "'mc.preschedule' must be false if 'affinity.list' is used"
-msgstr "'mc.preschedule' doit être FALSE si 'affinity.list' est employé"
+msgstr "'mc.preschedule' doit valoir false si 'affinity.list' est utilisé"
 
 msgid "all scheduled cores encountered errors in user code"
-msgstr "tous les coeurs qui ont été programmés ont trouvé des erreurs dans le code utilisateur"
+msgstr "tous les cœurs ordonnancés ont déclenché des erreurs dans le code utilisateur"
 
 msgid "Zero-length inputs cannot be mixed with those of non-zero length"
 msgstr "Les entrées de longueur nulle ne peuvent être mélangées à celles de longueur non nulle"
@@ -113,10 +112,10 @@ msgid "'v' must be a vector"
 msgstr "'v' doit être un vecteur"
 
 msgid "some results may be missing, folded or caused an error"
-msgstr "quelques résultats peuvent être manquants, repliés ou ont produit une error"
+msgstr "quelques résultats peuvent être manquants, repliés ou ont produit une erreur"
 
 msgid "fork clusters are not supported on Windows"
-msgstr "la création de nouvelles branches de groupes de processus n'est pas supporté sous Windows"
+msgstr "la création de nouvelles branches de groupes de processus n'est pas supportée sous Windows"
 
 msgid "'mc.cores' > 1 is not supported on Windows"
 msgstr "'mc.cores' > 1 n'est pas supporté sous Windows"
@@ -128,8 +127,8 @@ msgstr[1] "L’initialisation du cluster a échoué. %d (de %d) processus esclav
 
 msgid "socket cluster with %d nodes on host %s"
 msgid_plural "socket cluster with %d nodes on hosts %s"
-msgstr[0] "groupe de processus socket avec %d noeuds sur l'hôte %s"
-msgstr[1] "groupe de processus socket avec %d noeuds sur les hôtes %s"
+msgstr[0] "groupe de socket avec %d noeuds sur l'hôte %s"
+msgstr[1] "groupe de socket avec %d noeuds sur les hôtes %s"
 
 msgid "%d parallel function call did not deliver a result"
 msgid_plural "%d parallel function calls did not deliver results"
@@ -138,13 +137,13 @@ msgstr[1] "%d appels de fonctions en parallèle n’ont pas renvoyé de résulta
 
 msgid "scheduled core %s did not deliver a result, all values of the job will be affected"
 msgid_plural "scheduled cores %s did not deliver results, all values of the jobs will be affected"
-msgstr[0] "le coeur programmé %s n’a pas renvoyé de résultat, toutes les valeurs pour cette tâche seront affectées"
-msgstr[1] "les coeurs programmés %s n’ont pas renvoyé de résultats, toutes les valeurs pour ces tâches seront affectées"
+msgstr[0] "le cœur programmé %s n’a pas renvoyé de résultat, toutes les valeurs pour cette tâche seront affectées"
+msgstr[1] "les cœurs programmés %s n’ont pas renvoyé de résultats, toutes les valeurs pour ces tâches seront affectées"
 
 msgid "scheduled core %s encountered error in user code, all values of the job will be affected"
 msgid_plural "scheduled cores %s encountered errors in user code, all values of the jobs will be affected"
-msgstr[0] "le coeur programmé %s a rencontré une erreur dans le code utilisateur, toutes les valeurs pour cette tâche seront affectées"
-msgstr[1] "les coeurs programmés %s ont rencontré des erreurs dans le code utilisateur, toutes les valeurs pour ces tâches seront affectées"
+msgstr[0] "le cœur programmé %s a rencontré une erreur dans le code utilisateur, toutes les valeurs pour cette tâche seront affectées"
+msgstr[1] "les cœurs programmés %s ont rencontré des erreurs dans le code utilisateur, toutes les valeurs pour ces tâches seront affectées"
 
 msgid "%d parallel job did not deliver a result"
 msgid_plural "%d parallel jobs did not deliver results"

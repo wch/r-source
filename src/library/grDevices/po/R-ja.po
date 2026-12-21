@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2024-03-18 21:25+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: RjpWiki Message Translation Team <mokada@md.tsukuba.ac.jp>\n"
@@ -214,6 +214,9 @@ msgid "Font file longer than 500 will be truncated"
 msgstr ""
 
 msgid "Font family longer than 200 will be truncated"
+msgstr ""
+
+msgid "NULL PSname; using NA"
 msgstr ""
 
 msgid "PostScript font name longer than 200 will be truncated"
@@ -481,13 +484,7 @@ msgstr "'res' は 'units = \"px\"' で無い限り指定される必要があり
 msgid "'filename' must be a non-empty character string"
 msgstr "'file' は空でない文字列でなければなりません"
 
-msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
-msgstr ""
-
-msgid "type = \"cairo\" is unavailable. trying \"Xlib\""
-msgstr ""
-
-msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
+msgid "%s is unavailable; trying %s"
 msgstr ""
 
 msgid "compression is not supported for type = \"quartz\""

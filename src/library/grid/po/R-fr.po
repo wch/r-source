@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.0.4\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-05-25 12:54\n"
-"PO-Revision-Date: 2022-08-31 15:04+0000\n"
-"Last-Translator: Marcel Ramos <marcel.ramos@sph.cuny.edu>\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
+"PO-Revision-Date: 2026-11-23 20:41+0000\n"
+"Last-Translator: Christian Wiat <w9204-rs@yahoo.com>\n"
 "Language-Team: French <R-core@r-project.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.13.1\n"
+"X-Generator: Weblate 2026.7\n"
 
 msgid "invalid 'at' location in 'axis'"
 msgstr "position 'at' incorrecte dans 'axis'"
@@ -40,7 +40,7 @@ msgid "Invalid gTree coordinates"
 msgstr "Coordonnées 'gTree' incorrectes"
 
 msgid "Closed must be length 1 and must not be a missing value"
-msgstr ""
+msgstr "'closed' doit être de longueur 1 et non absent"
 
 msgid "end points must not be identical"
 msgstr "les points extrêmes ne peuvent être identiques"
@@ -376,6 +376,8 @@ msgid ""
 "grob drawing produces more shapes than grob coords\n"
 "(recycling coords)"
 msgstr ""
+"le graphique grob produit davantage de formes que de coordonnées grob\n"
+"(recyclage des coordonnées)"
 
 msgid "Pattern fill applied to object with no inside"
 msgstr "Remplissage du modèle appliqué à un objet sans contenu"
@@ -421,6 +423,9 @@ msgstr "'x', 'y' et 'pathId.lengths' doivent spécifier les mêmes longueurs glo
 
 msgid "x and y must be units"
 msgstr "'x' et 'y' doivent être des unités"
+
+msgid "'shape' has length zero"
+msgstr ""
 
 msgid "must have exactly 4 control points"
 msgstr "il faut exactement 4 points de contrôle"
@@ -488,13 +493,11 @@ msgstr "'x' et 'units' doivent avoir une longueur positive"
 msgid "invalid 'axis' or 'type'"
 msgstr "'axis' ou 'type' incorrect"
 
-#, fuzzy
 msgid "'x' and 'y' must be units and 'device' must be logical"
-msgstr "'x' et 'y' doivent être des objets 'unit' et doivent avoir la même longueur"
+msgstr "'x' et 'y' doivent être des unités et 'device' doit être un booléen"
 
-#, fuzzy
 msgid "'w' and 'h' must be units and 'device' must be logical"
-msgstr "'x' et 'y' doivent être des objets 'unit' et doivent avoir la même longueur"
+msgstr "'w' et 'h' doivent être des unités et 'device' doit être un booléen"
 
 msgid "Not a unit object"
 msgstr "Ce n’est pas un objet 'unit'"

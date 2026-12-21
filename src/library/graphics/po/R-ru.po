@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2024-03-25 14:40+0300\n"
 "Last-Translator: Ivan Krylov <ikrylov@disroot.org>\n"
 "Language-Team: Russian\n"
@@ -409,6 +409,9 @@ msgstr "тут должна быть по крайней мере одна чи�
 
 msgid "cannot hatch with logarithmic scale active"
 msgstr "не могу зачерчивать, когда активна логарифмическая шкала"
+
+msgid "'shape' has length zero"
+msgstr ""
 
 msgid "Invalid fill rule for graphics path"
 msgstr "Неправильное правило заполнения для графического пути"

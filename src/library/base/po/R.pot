@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.7.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-10-23 17:37+0200\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -126,20 +126,21 @@ msgstr ""
 #: src/gnuwin32/extra.c:115 src/gnuwin32/extra.c:163 src/gnuwin32/extra.c:381
 #: src/gnuwin32/extra.c:938 src/gnuwin32/extra.c:963
 #: src/gnuwin32/sys-win32.c:282 src/gnuwin32/sys-win32.c:288
-#: src/main/Rdynload.c:1470 src/main/agrep.c:132 src/main/agrep.c:136
-#: src/main/agrep.c:778 src/main/agrep.c:783 src/main/apply.c:346
+#: src/main/Rdynload.c:1588 src/main/Rdynload.c:1843 src/main/Rdynload.c:1861
+#: src/main/Rdynload.c:1874 src/main/agrep.c:132 src/main/agrep.c:136
+#: src/main/agrep.c:780 src/main/agrep.c:785 src/main/apply.c:346
 #: src/main/apply.c:348 src/main/apply.c:351 src/main/array.c:98
-#: src/main/array.c:1803 src/main/array.c:1960 src/main/array.c:1962
-#: src/main/array.c:1963 src/main/array.c:2422 src/main/array.c:2424
-#: src/main/array.c:2426 src/main/attrib.c:225 src/main/builtin.c:88
+#: src/main/array.c:1804 src/main/array.c:1962 src/main/array.c:1964
+#: src/main/array.c:1965 src/main/array.c:2424 src/main/array.c:2426
+#: src/main/array.c:2428 src/main/attrib.c:225 src/main/builtin.c:88
 #: src/main/builtin.c:97 src/main/builtin.c:116 src/main/builtin.c:118
 #: src/main/builtin.c:154 src/main/builtin.c:160 src/main/builtin.c:588
 #: src/main/builtin.c:606 src/main/builtin.c:792 src/main/builtin.c:794
 #: src/main/builtin.c:796 src/main/character.c:325 src/main/character.c:328
 #: src/main/character.c:333 src/main/character.c:950 src/main/character.c:953
 #: src/main/character.c:1475 src/main/character.c:1479
-#: src/main/character.c:1734 src/main/character.c:1738
-#: src/main/character.c:1805 src/main/character.c:1808
+#: src/main/character.c:1738 src/main/character.c:1742
+#: src/main/character.c:1809 src/main/character.c:1812
 #: src/main/connections.c:1586 src/main/connections.c:1592
 #: src/main/connections.c:1599 src/main/connections.c:1758
 #: src/main/connections.c:1774 src/main/connections.c:1779
@@ -148,52 +149,52 @@ msgstr ""
 #: src/main/connections.c:2760 src/main/connections.c:2765
 #: src/main/connections.c:3448 src/main/connections.c:3453
 #: src/main/connections.c:3456 src/main/connections.c:3459
-#: src/main/connections.c:3874 src/main/connections.c:3879
-#: src/main/connections.c:3885 src/main/connections.c:3888
-#: src/main/connections.c:3892 src/main/connections.c:3907
-#: src/main/connections.c:3958 src/main/connections.c:3963
-#: src/main/connections.c:3967 src/main/connections.c:3979
-#: src/main/connections.c:3983 src/main/connections.c:3989
-#: src/main/connections.c:4044 src/main/connections.c:4050
-#: src/main/connections.c:4054 src/main/connections.c:4101
-#: src/main/connections.c:4104 src/main/connections.c:4108
-#: src/main/connections.c:4432 src/main/connections.c:4435
-#: src/main/connections.c:4438 src/main/connections.c:4444
-#: src/main/connections.c:4559 src/main/connections.c:4565
-#: src/main/connections.c:4568 src/main/connections.c:4723
-#: src/main/connections.c:4726 src/main/connections.c:4730
-#: src/main/connections.c:4733 src/main/connections.c:4849
-#: src/main/connections.c:4973 src/main/connections.c:4976
-#: src/main/connections.c:5314 src/main/connections.c:5345
-#: src/main/connections.c:5380 src/main/connections.c:5395
-#: src/main/connections.c:5403 src/main/connections.c:5426
-#: src/main/connections.c:5611 src/main/connections.c:5615
-#: src/main/connections.c:5745 src/main/connections.c:5747
-#: src/main/connections.c:5749 src/main/connections.c:5779
-#: src/main/connections.c:5930 src/main/connections.c:5979
-#: src/main/connections.c:5984 src/main/connections.c:5989
-#: src/main/connections.c:6013 src/main/connections.c:6927
-#: src/main/connections.c:6954 src/main/connections.c:6961
+#: src/main/connections.c:3882 src/main/connections.c:3887
+#: src/main/connections.c:3893 src/main/connections.c:3896
+#: src/main/connections.c:3900 src/main/connections.c:3918
+#: src/main/connections.c:3969 src/main/connections.c:3974
+#: src/main/connections.c:3978 src/main/connections.c:3990
+#: src/main/connections.c:3994 src/main/connections.c:4000
+#: src/main/connections.c:4055 src/main/connections.c:4061
+#: src/main/connections.c:4065 src/main/connections.c:4112
+#: src/main/connections.c:4115 src/main/connections.c:4119
+#: src/main/connections.c:4456 src/main/connections.c:4459
+#: src/main/connections.c:4462 src/main/connections.c:4468
+#: src/main/connections.c:4593 src/main/connections.c:4599
+#: src/main/connections.c:4602 src/main/connections.c:4757
+#: src/main/connections.c:4760 src/main/connections.c:4764
+#: src/main/connections.c:4767 src/main/connections.c:4883
+#: src/main/connections.c:5007 src/main/connections.c:5010
+#: src/main/connections.c:5353 src/main/connections.c:5384
+#: src/main/connections.c:5419 src/main/connections.c:5434
+#: src/main/connections.c:5442 src/main/connections.c:5465
+#: src/main/connections.c:5650 src/main/connections.c:5654
+#: src/main/connections.c:5784 src/main/connections.c:5786
+#: src/main/connections.c:5788 src/main/connections.c:5818
+#: src/main/connections.c:5969 src/main/connections.c:6018
+#: src/main/connections.c:6023 src/main/connections.c:6028
+#: src/main/connections.c:6052 src/main/connections.c:6969
+#: src/main/connections.c:6996 src/main/connections.c:7003
 #: src/main/context.c:673 src/main/context.c:682 src/main/context.c:686
-#: src/main/datetime.c:1285 src/main/datetime.c:1289 src/main/datetime.c:1503
-#: src/main/datetime.c:1505 src/main/datetime.c:1994 src/main/datetime.c:1997
-#: src/main/debug.c:248 src/main/deparse.c:453 src/main/dotcode.c:496
-#: src/main/dotcode.c:500 src/main/dotcode.c:505 src/main/dounzip.c:439
-#: src/main/dounzip.c:446 src/main/dounzip.c:456 src/main/dounzip.c:461
-#: src/main/dounzip.c:465 src/main/dounzip.c:469 src/main/envir.c:2215
+#: src/main/datetime.c:1292 src/main/datetime.c:1296 src/main/datetime.c:1517
+#: src/main/datetime.c:1519 src/main/datetime.c:2008 src/main/datetime.c:2011
+#: src/main/debug.c:248 src/main/deparse.c:453 src/main/dotcode.c:513
+#: src/main/dotcode.c:517 src/main/dotcode.c:522 src/main/dounzip.c:438
+#: src/main/dounzip.c:445 src/main/dounzip.c:455 src/main/dounzip.c:460
+#: src/main/dounzip.c:464 src/main/dounzip.c:468 src/main/envir.c:2215
 #: src/main/envir.c:2218 src/main/envir.c:2330 src/main/envir.c:2335
 #: src/main/envir.c:2442 src/main/envir.c:2457 src/main/envir.c:2463
 #: src/main/envir.c:2575 src/main/envir.c:2583 src/main/envir.c:2590
 #: src/main/envir.c:2873 src/main/envir.c:2994 src/main/envir.c:3292
 #: src/main/envir.c:3570 src/main/envir.c:3584 src/main/envir.c:3591
-#: src/main/envir.c:3607 src/main/envir.c:4487 src/main/errors.c:1289
+#: src/main/envir.c:3604 src/main/envir.c:4474 src/main/errors.c:1290
 #: src/main/eval.c:863 src/main/eval.c:873 src/main/eval.c:876
 #: src/main/eval.c:879 src/main/eval.c:887 src/main/eval.c:894
-#: src/main/grep.c:1309 src/main/grep.c:1314 src/main/grep.c:1612
-#: src/main/grep.c:1614 src/main/grep.c:1616 src/main/grep.c:2155
-#: src/main/grep.c:2159 src/main/grep.c:2164 src/main/grep.c:3009
-#: src/main/grep.c:3014 src/main/grep.c:3355 src/main/grep.c:3360
-#: src/main/memory.c:4933 src/main/paste.c:136 src/main/paste.c:469
+#: src/main/grep.c:1448 src/main/grep.c:1453 src/main/grep.c:1746
+#: src/main/grep.c:1748 src/main/grep.c:1750 src/main/grep.c:2290
+#: src/main/grep.c:2294 src/main/grep.c:2299 src/main/grep.c:3142
+#: src/main/grep.c:3147 src/main/grep.c:3484 src/main/grep.c:3489
+#: src/main/memory.c:4943 src/main/paste.c:136 src/main/paste.c:469
 #: src/main/paste.c:483 src/main/paste.c:488 src/main/paste.c:493
 #: src/main/paste.c:498 src/main/paste.c:501 src/main/paste.c:510
 #: src/main/paste.c:515 src/main/paste.c:704 src/main/paste.c:709
@@ -208,40 +209,39 @@ msgstr ""
 #: src/main/platform.c:2100 src/main/platform.c:2145 src/main/platform.c:2148
 #: src/main/platform.c:2151 src/main/platform.c:2154 src/main/platform.c:2199
 #: src/main/platform.c:2235 src/main/platform.c:2237 src/main/platform.c:2323
-#: src/main/platform.c:2420 src/main/platform.c:2689 src/main/platform.c:2699
-#: src/main/platform.c:2752 src/main/platform.c:2969 src/main/platform.c:2972
-#: src/main/platform.c:2975 src/main/platform.c:2978 src/main/platform.c:2981
-#: src/main/platform.c:2984 src/main/platform.c:3227 src/main/platform.c:3230
-#: src/main/platform.c:3233 src/main/platform.c:3236 src/main/platform.c:3239
-#: src/main/platform.c:3242 src/main/platform.c:3245 src/main/platform.c:3332
-#: src/main/platform.c:3340 src/main/platform.c:3376 src/main/platform.c:3420
-#: src/main/platform.c:3511 src/main/print.c:250 src/main/print.c:279
-#: src/main/print.c:287 src/main/print.c:301 src/main/random.c:470
-#: src/main/random.c:473 src/main/random.c:477 src/main/random.c:484
-#: src/main/random.c:512 src/main/saveload.c:2012 src/main/saveload.c:2054
-#: src/main/saveload.c:2057 src/main/saveload.c:2060 src/main/saveload.c:2182
-#: src/main/saveload.c:2362 src/main/saveload.c:2367 src/main/saveload.c:2370
-#: src/main/saveload.c:2479 src/main/scan.c:705 src/main/scan.c:882
-#: src/main/scan.c:896 src/main/scan.c:900 src/main/scan.c:902
-#: src/main/scan.c:913 src/main/scan.c:947 src/main/scan.c:950
-#: src/main/scan.c:953 src/main/scan.c:1010 src/main/seq.c:669
-#: src/main/seq.c:676 src/main/seq.c:686 src/main/seq.c:692 src/main/seq.c:737
-#: src/main/seq.c:742 src/main/seq.c:749 src/main/seq.c:756 src/main/seq.c:763
-#: src/main/seq.c:767 src/main/seq.c:773 src/main/sort.c:277
-#: src/main/sysutils.c:628 src/main/sysutils.c:632 src/main/sysutils.c:636
-#: src/main/sysutils.c:642 src/main/sysutils.c:646 src/main/sysutils.c:2980
-#: src/main/sysutils.c:2984 src/main/unique.c:1571 src/main/unique.c:1886
-#: src/main/unique.c:1890 src/main/unique.c:1900 src/main/unique.c:2292
-#: src/main/unique.c:2297 src/main/util.c:716 src/main/util.c:719
-#: src/main/util.c:1735 src/main/util.c:1749 src/main/util.c:2586
-#: src/main/util.c:2844 src/main/util.c:2845 src/main/util.c:2846
-#: src/main/util.c:2862 src/main/util.c:2905 src/main/util.c:2947
-#: src/main/util.c:2949 src/main/util.c:2951 src/main/util.c:2954
-#: src/main/util.c:2957 src/main/util.c:2961 src/main/util.c:2963
-#: src/main/util.c:2965 src/main/util.c:3266 src/main/util.c:3268
-#: src/main/util.c:3308 src/main/util.c:3310 src/modules/X11/devX11.c:3363
-#: src/modules/X11/devX11.c:3366 src/modules/X11/devX11.c:3369
-#: src/modules/X11/devX11.c:3393 src/modules/internet/internet.c:324
+#: src/main/platform.c:2420 src/main/platform.c:2696 src/main/platform.c:2706
+#: src/main/platform.c:2759 src/main/platform.c:2976 src/main/platform.c:2979
+#: src/main/platform.c:2982 src/main/platform.c:2985 src/main/platform.c:2988
+#: src/main/platform.c:2991 src/main/platform.c:3234 src/main/platform.c:3237
+#: src/main/platform.c:3240 src/main/platform.c:3243 src/main/platform.c:3246
+#: src/main/platform.c:3249 src/main/platform.c:3252 src/main/platform.c:3339
+#: src/main/platform.c:3347 src/main/platform.c:3383 src/main/platform.c:3427
+#: src/main/platform.c:3523 src/main/print.c:250 src/main/print.c:279
+#: src/main/print.c:287 src/main/print.c:301 src/main/random.c:466
+#: src/main/random.c:469 src/main/random.c:472 src/main/random.c:481
+#: src/main/random.c:509 src/main/saveload.c:307 src/main/saveload.c:486
+#: src/main/saveload.c:491 src/main/saveload.c:494 src/main/saveload.c:606
+#: src/main/scan.c:705 src/main/scan.c:882 src/main/scan.c:896
+#: src/main/scan.c:900 src/main/scan.c:902 src/main/scan.c:913
+#: src/main/scan.c:947 src/main/scan.c:950 src/main/scan.c:953
+#: src/main/scan.c:1010 src/main/seq.c:669 src/main/seq.c:676
+#: src/main/seq.c:686 src/main/seq.c:692 src/main/seq.c:737 src/main/seq.c:742
+#: src/main/seq.c:749 src/main/seq.c:756 src/main/seq.c:763 src/main/seq.c:767
+#: src/main/seq.c:773 src/main/sort.c:277 src/main/sysutils.c:628
+#: src/main/sysutils.c:632 src/main/sysutils.c:636 src/main/sysutils.c:642
+#: src/main/sysutils.c:646 src/main/sysutils.c:3000 src/main/sysutils.c:3004
+#: src/main/unique.c:1580 src/main/unique.c:1895 src/main/unique.c:1899
+#: src/main/unique.c:1909 src/main/unique.c:2301 src/main/unique.c:2306
+#: src/main/util.c:716 src/main/util.c:719 src/main/util.c:1740
+#: src/main/util.c:1754 src/main/util.c:2579 src/main/util.c:2837
+#: src/main/util.c:2838 src/main/util.c:2839 src/main/util.c:2855
+#: src/main/util.c:2898 src/main/util.c:2940 src/main/util.c:2942
+#: src/main/util.c:2944 src/main/util.c:2947 src/main/util.c:2950
+#: src/main/util.c:2954 src/main/util.c:2956 src/main/util.c:2958
+#: src/main/util.c:3259 src/main/util.c:3261 src/main/util.c:3301
+#: src/main/util.c:3303 src/modules/X11/devX11.c:3565
+#: src/modules/X11/devX11.c:3568 src/modules/X11/devX11.c:3571
+#: src/modules/X11/devX11.c:3595 src/modules/internet/internet.c:324
 #: src/modules/internet/internet.c:330 src/modules/internet/internet.c:336
 #: src/modules/internet/internet.c:339 src/modules/internet/internet.c:343
 #: src/modules/internet/internet.c:347 src/modules/internet/internet.c:351
@@ -251,7 +251,7 @@ msgstr ""
 #: src/modules/lapack/Lapack.c:183 src/modules/lapack/Lapack.c:288
 #: src/modules/lapack/Lapack.c:863 src/modules/lapack/Lapack.c:971
 #: src/modules/lapack/Lapack.c:1033 src/modules/lapack/Lapack.c:1149
-#: src/modules/lapack/Lapack.c:1399 src/unix/sys-std.c:1415
+#: src/modules/lapack/Lapack.c:1400 src/unix/sys-std.c:1415
 #: src/unix/sys-std.c:1438 src/unix/sys-unix.c:909
 #, c-format
 msgid "invalid '%s' argument"
@@ -311,7 +311,7 @@ msgstr ""
 msgid "Insufficient memory (rpipeOpen)"
 msgstr ""
 
-#: src/gnuwin32/run.c:989 src/main/dounzip.c:599
+#: src/gnuwin32/run.c:989 src/main/dounzip.c:598
 msgid "seek not enabled for this connection"
 msgstr ""
 
@@ -320,7 +320,7 @@ msgid "truncate not enabled for this connection"
 msgstr ""
 
 #: src/gnuwin32/run.c:1055 src/main/connections.c:490
-#: src/main/connections.c:509 src/main/connections.c:3724
+#: src/main/connections.c:509 src/main/connections.c:3735
 #: src/main/printutils.c:950 src/main/printutils.c:967
 msgid "printing of extremely long output is truncated"
 msgstr ""
@@ -370,19 +370,19 @@ msgstr ""
 msgid "running command '%s' had status %d"
 msgstr ""
 
-#: src/gnuwin32/system.c:138 src/main/sysutils.c:2938
+#: src/gnuwin32/system.c:138 src/main/sysutils.c:2958
 msgid "reached session elapsed time limit"
 msgstr ""
 
-#: src/gnuwin32/system.c:140 src/main/sysutils.c:2940
+#: src/gnuwin32/system.c:140 src/main/sysutils.c:2960
 msgid "reached elapsed time limit"
 msgstr ""
 
-#: src/gnuwin32/system.c:146 src/main/sysutils.c:2946
+#: src/gnuwin32/system.c:146 src/main/sysutils.c:2966
 msgid "reached session CPU time limit"
 msgstr ""
 
-#: src/gnuwin32/system.c:148 src/main/sysutils.c:2948
+#: src/gnuwin32/system.c:148 src/main/sysutils.c:2968
 msgid "reached CPU time limit"
 msgstr ""
 
@@ -403,9 +403,9 @@ msgstr ""
 
 #: src/gnuwin32/system.c:721 src/gnuwin32/system.c:1277
 #: src/gnuwin32/system.c:1289 src/main/connections.c:887
-#: src/main/connections.c:892 src/main/dounzip.c:273 src/main/saveload.c:2065
-#: src/main/serialize.c:3082 src/main/serialize.c:3087
-#: src/main/serialize.c:3256 src/main/serialize.c:3314 src/unix/system.c:427
+#: src/main/connections.c:892 src/main/dounzip.c:273 src/main/serialize.c:3211
+#: src/main/serialize.c:3216 src/main/serialize.c:3385
+#: src/main/serialize.c:3443 src/unix/system.c:427
 #, c-format
 msgid "cannot open file '%s': %s"
 msgstr ""
@@ -536,93 +536,103 @@ msgstr ""
 msgid "unif_rand: unimplemented RNG kind %d"
 msgstr ""
 
-#: src/main/RNG.c:269
+#: src/main/RNG.c:272
 #, c-format
 msgid "FixupSeeds: unimplemented RNG kind %d"
 msgstr ""
 
-#: src/main/RNG.c:309
+#: src/main/RNG.c:312
 msgid "'user_unif_rand' not in load table"
 msgstr ""
 
-#: src/main/RNG.c:317
+#: src/main/RNG.c:320
 msgid "cannot read seeds unless 'user_unif_nseed' is supplied"
 msgstr ""
 
-#: src/main/RNG.c:322
+#: src/main/RNG.c:325
 msgid "seed length must be in 0...625; ignored"
 msgstr ""
 
-#: src/main/RNG.c:330
+#: src/main/RNG.c:333
 #, c-format
 msgid "RNG_Init: unimplemented RNG kind %d"
 msgstr ""
 
-#: src/main/RNG.c:359
+#: src/main/RNG.c:362
 #, c-format
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr ""
 
 #: src/main/RNG.c:367
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr ""
+
+#: src/main/RNG.c:374
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr ""
 
-#: src/main/RNG.c:375
+#: src/main/RNG.c:382
 msgid ""
 "'.Random.seed[1]' is not a valid Normal | Sample | Binom type, so ignored"
 msgstr ""
 
-#: src/main/RNG.c:389
+#: src/main/RNG.c:396
 #, c-format
 msgid "'.Random.seed[1] %% 100 = 5' but no user-supplied generator, so ignored"
 msgstr ""
 
-#: src/main/RNG.c:394
+#: src/main/RNG.c:401
 #, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr ""
 
-#: src/main/RNG.c:426
+#: src/main/RNG.c:405
+msgid ""
+"'.Random.seed[1]' specifies a user-supplied normal generator but none is "
+"loaded, so ignored"
+msgstr ""
+
+#: src/main/RNG.c:437
 msgid "'.Random.seed' has wrong length"
 msgstr ""
 
-#: src/main/RNG.c:482
+#: src/main/RNG.c:493
 msgid "RNGkind: Marsaglia-Multicarry has poor statistical properties"
 msgstr ""
 
-#: src/main/RNG.c:492
+#: src/main/RNG.c:503
 #, c-format
 msgid "RNGkind: unimplemented RNG kind %d"
 msgstr ""
 
-#: src/main/RNG.c:511
+#: src/main/RNG.c:522
 msgid ""
 "RNGkind: severe deviations from normality for Kinderman-Ramage + Marsaglia-"
 "Multicarry"
 msgstr ""
 
-#: src/main/RNG.c:514
+#: src/main/RNG.c:525
 msgid ""
 "RNGkind: deviations from normality for Ahrens-Dieter + Marsaglia-Multicarry"
 msgstr ""
 
-#: src/main/RNG.c:518
+#: src/main/RNG.c:529
 msgid "invalid Normal type in 'RNGkind'"
 msgstr ""
 
-#: src/main/RNG.c:521
+#: src/main/RNG.c:532
 msgid "'user_norm_rand' not in load table"
 msgstr ""
 
-#: src/main/RNG.c:536
+#: src/main/RNG.c:547
 msgid "invalid sample type in 'RNGkind'"
 msgstr ""
 
-#: src/main/RNG.c:548
+#: src/main/RNG.c:559
 msgid "invalid binom type in 'RNGkind'"
 msgstr ""
 
-#: src/main/RNG.c:595
+#: src/main/RNG.c:606
 msgid "supplied seed is not a valid integer"
 msgstr ""
 
@@ -672,116 +682,137 @@ msgstr ""
 msgid "Component '%s' missing in symbol object."
 msgstr ""
 
-#: src/main/Rdynload.c:464
+#: src/main/Rdynload.c:471
 msgid "Invalid symbol list."
 msgstr ""
 
-#: src/main/Rdynload.c:478
+#: src/main/Rdynload.c:494
+#, c-format
+msgid ""
+"routines in shared object '%s' are already registered by its C code, cannot "
+"also register them from NAMESPACE"
+msgstr ""
+
+#: src/main/Rdynload.c:511 src/main/Rdynload.c:1142
 #, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr ""
 
-#: src/main/Rdynload.c:514
+#: src/main/Rdynload.c:547 src/main/Rdynload.c:1102
 msgid "Invalid symbol name."
 msgstr ""
 
-#: src/main/Rdynload.c:517
+#: src/main/Rdynload.c:550
 #, c-format
 msgid "Cannot register already registered native symbol '%s'."
 msgstr ""
 
-#: src/main/Rdynload.c:519
+#: src/main/Rdynload.c:552
 #, c-format
 msgid "Symbol '%s' does not have a valid native address."
 msgstr ""
 
-#: src/main/Rdynload.c:521
+#: src/main/Rdynload.c:554
 #, c-format
 msgid "Symbol '%s' does not have a valid DllInfo reference."
 msgstr ""
 
-#: src/main/Rdynload.c:526
+#: src/main/Rdynload.c:559 src/main/Rdynload.c:1105
 #, c-format
 msgid "Symbol '%s' comes from a different shared object."
 msgstr ""
 
-#: src/main/Rdynload.c:529
+#: src/main/Rdynload.c:562 src/main/Rdynload.c:1109
 #, c-format
 msgid "Symbol '%s' is missing parameter specification."
 msgstr ""
 
-#: src/main/Rdynload.c:870
+#: src/main/Rdynload.c:908
 msgid "`maximal number of DLLs reached..."
 msgstr ""
 
-#: src/main/Rdynload.c:920
+#: src/main/Rdynload.c:957
 msgid "could not allocate space for 'path'"
 msgstr ""
 
-#: src/main/Rdynload.c:932
+#: src/main/Rdynload.c:969
 #, c-format
 msgid "DLLname '%s' is too long"
 msgstr ""
 
-#: src/main/Rdynload.c:961
+#: src/main/Rdynload.c:992
 msgid "could not allocate space for 'name'"
 msgstr ""
 
-#: src/main/Rdynload.c:971
+#: src/main/Rdynload.c:1002
 msgid "could not allocate space for 'DllInfo'"
 msgstr ""
 
-#: src/main/Rdynload.c:1216 src/main/platform.c:2019 src/main/util.c:922
+#: src/main/Rdynload.c:1148
+#, c-format
+msgid ""
+"routines registered from NAMESPACE for shared object '%s' differ from the "
+"current specification of '%s'"
+msgstr ""
+
+#: src/main/Rdynload.c:1154
+#, c-format
+msgid ""
+"routines registered from NAMESPACE for shared object '%s' differ from the "
+"current specification"
+msgstr ""
+
+#: src/main/Rdynload.c:1334 src/main/platform.c:2019 src/main/util.c:922
 #: src/main/util.c:1030
 msgid "path too long"
 msgstr ""
 
-#: src/main/Rdynload.c:1244 src/main/Rdynload.c:1261 src/main/util.c:848
+#: src/main/Rdynload.c:1362 src/main/Rdynload.c:1379 src/main/util.c:848
 msgid "character argument expected"
 msgstr ""
 
-#: src/main/Rdynload.c:1251 src/main/Rdynload.c:1284 src/main/Rdynload.c:1304
+#: src/main/Rdynload.c:1369 src/main/Rdynload.c:1402 src/main/Rdynload.c:1422
 #, c-format
 msgid ""
 "unable to load shared object '%s':\n"
 "  %s"
 msgstr ""
 
-#: src/main/Rdynload.c:1265
+#: src/main/Rdynload.c:1383
 #, c-format
 msgid "shared object '%s' was not loaded"
 msgstr ""
 
-#: src/main/Rdynload.c:1344
+#: src/main/Rdynload.c:1462
 #, c-format
 msgid "cannot allocate memory for registered native symbol (%d byte)"
 msgid_plural "cannot allocate memory for registered native symbol (%d bytes)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/main/Rdynload.c:1480 src/main/Rdynload.c:1679
+#: src/main/Rdynload.c:1598 src/main/Rdynload.c:1797 src/main/Rdynload.c:1846
 msgid "NULL value passed for DllInfo"
 msgstr ""
 
-#: src/main/Rdynload.c:1484
+#: src/main/Rdynload.c:1602
 msgid "must pass package name or DllInfo reference"
 msgstr ""
 
-#: src/main/Rdynload.c:1594
+#: src/main/Rdynload.c:1712
 #, c-format
 msgid "unimplemented type %d in 'createRSymbolObject'"
 msgstr ""
 
-#: src/main/Rdynload.c:1676
+#: src/main/Rdynload.c:1794
 msgid "R_getRegisteredRoutines() expects a DllInfo reference"
 msgstr ""
 
-#: src/main/Rdynload.c:1765
+#: src/main/Rdynload.c:1922
 #, c-format
 msgid "function '%s' not provided by package '%s'"
 msgstr ""
 
-#: src/main/Rdynload.c:1767
+#: src/main/Rdynload.c:1924
 msgid "table entry must be an external pointer"
 msgstr ""
 
@@ -790,7 +821,7 @@ msgstr ""
 msgid "problem in setting variable '%s' in Renviron"
 msgstr ""
 
-#: src/main/Renviron.c:515 src/main/objects.c:1370 src/main/raw.c:203
+#: src/main/Renviron.c:515 src/main/objects.c:1397 src/main/raw.c:203
 #, c-format
 msgid "argument '%s' must be a character string"
 msgstr ""
@@ -800,77 +831,77 @@ msgstr ""
 msgid "file '%s' cannot be opened for reading"
 msgstr ""
 
-#: src/main/Rstrptime.h:529 src/main/Rstrptime.h:1021
+#: src/main/Rstrptime.h:529 src/main/Rstrptime.h:1025
 #, c-format
 msgid "use of %s for input is not supported"
 msgstr ""
 
-#: src/main/Rstrptime.h:1316
+#: src/main/Rstrptime.h:1324
 msgid "invalid multibyte input string"
 msgstr ""
 
-#: src/main/Rstrptime.h:1317
+#: src/main/Rstrptime.h:1325
 msgid "input string is too long"
 msgstr ""
 
-#: src/main/Rstrptime.h:1321
+#: src/main/Rstrptime.h:1329
 msgid "invalid multibyte format string"
 msgstr ""
 
-#: src/main/Rstrptime.h:1322
+#: src/main/Rstrptime.h:1330
 msgid "format string is too long"
 msgstr ""
 
-#: src/main/agrep.c:134 src/main/agrep.c:780 src/main/character.c:1477
-#: src/main/character.c:1481 src/main/grep.c:1311 src/main/grep.c:2157
-#: src/main/grep.c:2161 src/main/grep.c:3011 src/main/grep.c:3357
+#: src/main/agrep.c:134 src/main/agrep.c:782 src/main/character.c:1477
+#: src/main/character.c:1481 src/main/grep.c:1450 src/main/grep.c:2292
+#: src/main/grep.c:2296 src/main/grep.c:3144 src/main/grep.c:3486
 #, c-format
 msgid "argument '%s' has length > 1 and only the first element will be used"
 msgstr ""
 
-#: src/main/agrep.c:191 src/main/agrep.c:822
+#: src/main/agrep.c:191 src/main/agrep.c:824
 msgid "'pattern' must be a non-empty character string"
 msgstr ""
 
-#: src/main/agrep.c:202 src/main/agrep.c:831 src/main/grep.c:1363
-#: src/main/grep.c:3049 src/main/grep.c:3389
+#: src/main/agrep.c:202 src/main/agrep.c:833 src/main/grep.c:1502
+#: src/main/grep.c:3182 src/main/grep.c:3518
 msgid "regular expression is invalid in this locale"
 msgstr ""
 
-#: src/main/agrep.c:208 src/main/agrep.c:626
+#: src/main/agrep.c:208 src/main/agrep.c:628
 #, c-format
 msgid "regcomp error:  '%s'"
 msgstr ""
 
-#: src/main/agrep.c:240 src/main/agrep.c:877 src/main/grep.c:643
-#: src/main/grep.c:745 src/main/grep.c:861 src/main/grep.c:1072
-#: src/main/grep.c:1416 src/main/grep.c:2273 src/main/grep.c:2563
-#: src/main/grep.c:3169 src/main/grep.c:3258 src/main/grep.c:3421
-#: src/main/grep.c:3428
+#: src/main/agrep.c:240 src/main/agrep.c:879 src/main/grep.c:764
+#: src/main/grep.c:866 src/main/grep.c:992 src/main/grep.c:1211
+#: src/main/grep.c:1565 src/main/grep.c:2418 src/main/grep.c:2694
+#: src/main/grep.c:3313 src/main/grep.c:3402 src/main/grep.c:3556
+#: src/main/grep.c:3563
 #, c-format
 msgid "input string %lld is invalid in this locale"
 msgstr ""
 
-#: src/main/agrep.c:528 src/main/agrep.c:768 src/main/connections.c:2863
-#: src/main/grep.c:579 src/main/grep.c:1302 src/main/grep.c:1304
-#: src/main/grep.c:1598 src/main/grep.c:1606 src/main/grep.c:2148
-#: src/main/grep.c:2150 src/main/grep.c:3001 src/main/grep.c:3003
-#: src/main/grep.c:3345
+#: src/main/agrep.c:530 src/main/agrep.c:770 src/main/connections.c:2863
+#: src/main/grep.c:700 src/main/grep.c:1441 src/main/grep.c:1443
+#: src/main/grep.c:1732 src/main/grep.c:1740 src/main/grep.c:2283
+#: src/main/grep.c:2285 src/main/grep.c:3134 src/main/grep.c:3136
+#: src/main/grep.c:3474
 #, c-format
 msgid "argument '%s' will be ignored"
 msgstr ""
 
-#: src/main/agrep.c:617
+#: src/main/agrep.c:619
 #, c-format
 msgid "input string x[%d] is invalid in this locale"
 msgstr ""
 
-#: src/main/agrep.c:664
+#: src/main/agrep.c:666
 #, c-format
 msgid "input string y[%d] is invalid in this locale"
 msgstr ""
 
-#: src/main/agrep.c:837 src/main/grep.c:3395
+#: src/main/agrep.c:839 src/main/grep.c:3524
 #, c-format
 msgid "regcomp error: '%s'"
 msgstr ""
@@ -880,28 +911,28 @@ msgid "'FUN.VALUE' must be a vector"
 msgstr ""
 
 #: src/main/apply.c:115 src/main/array.c:571 src/main/character.c:1009
-#: src/main/character.c:1868 src/main/connections.c:4440 src/main/context.c:724
-#: src/main/context.c:738 src/main/datetime.c:986 src/main/datetime.c:1635
-#: src/main/dotcode.c:222 src/main/errors.c:1183 src/main/errors.c:1205
-#: src/main/errors.c:1323 src/main/errors.c:1330 src/main/errors.c:1594
-#: src/main/identical.c:45 src/main/platform.c:3941 src/main/seq.c:249
+#: src/main/character.c:1872 src/main/connections.c:4464 src/main/context.c:724
+#: src/main/context.c:738 src/main/datetime.c:993 src/main/datetime.c:1649
+#: src/main/dotcode.c:239 src/main/errors.c:1184 src/main/errors.c:1206
+#: src/main/errors.c:1324 src/main/errors.c:1331 src/main/errors.c:1595
+#: src/main/identical.c:45 src/main/platform.c:3953 src/main/seq.c:249
 #: src/main/seq.c:256 src/main/seq.c:260 src/main/seq.c:366 src/main/seq.c:373
 #: src/main/seq.c:376 src/main/seq.c:378 src/main/seq.c:435 src/main/seq.c:439
 #: src/main/seq.c:443 src/main/sort.c:1431 src/main/sort.c:1517
-#: src/main/sort.c:1521 src/main/sort.c:1528 src/main/source.c:222
+#: src/main/sort.c:1521 src/main/sort.c:1528 src/main/source.c:227
 #: src/main/summary.c:1204 src/main/sysutils.c:269 src/main/util.c:1205
 #: src/main/util.c:1209 src/main/util.c:1216 src/main/util.c:1219
-#: src/main/util.c:2655 src/modules/X11/devX11.c:3256
-#: src/modules/X11/devX11.c:3283 src/modules/X11/devX11.c:3288
-#: src/modules/X11/devX11.c:3293 src/modules/X11/devX11.c:3303
-#: src/modules/X11/devX11.c:3308 src/modules/X11/devX11.c:3312
-#: src/modules/X11/devX11.c:3316 src/modules/X11/devX11.c:3321
+#: src/main/util.c:2648 src/modules/X11/devX11.c:3458
+#: src/modules/X11/devX11.c:3485 src/modules/X11/devX11.c:3490
+#: src/modules/X11/devX11.c:3495 src/modules/X11/devX11.c:3505
+#: src/modules/X11/devX11.c:3510 src/modules/X11/devX11.c:3514
+#: src/modules/X11/devX11.c:3518 src/modules/X11/devX11.c:3523
 #, c-format
 msgid "invalid '%s' value"
 msgstr ""
 
-#: src/main/apply.c:118 src/main/complex.c:766 src/main/serialize.c:2013
-#: src/main/serialize.c:2030
+#: src/main/apply.c:118 src/main/complex.c:773 src/main/serialize.c:2137
+#: src/main/serialize.c:2154
 msgid "invalid length"
 msgstr ""
 
@@ -938,7 +969,7 @@ msgstr ""
 msgid "'%s' must be a list or expression"
 msgstr ""
 
-#: src/main/arithmetic.c:50 src/main/eval.c:5115
+#: src/main/arithmetic.c:50 src/main/eval.c:5240
 msgid "NaNs produced"
 msgstr ""
 
@@ -995,25 +1026,25 @@ msgstr ""
 msgid "unimplemented real function of 1 argument"
 msgstr ""
 
-#: src/main/arithmetic.c:1458 src/main/complex.c:650 src/main/complex.c:715
+#: src/main/arithmetic.c:1458 src/main/complex.c:657 src/main/complex.c:722
 msgid "unimplemented complex function"
 msgstr ""
 
-#: src/main/arithmetic.c:1715 src/main/arithmetic.c:2170
-#: src/main/arithmetic.c:2341 src/main/arithmetic.c:2446
+#: src/main/arithmetic.c:1713 src/main/arithmetic.c:2167
+#: src/main/arithmetic.c:2338 src/main/arithmetic.c:2443
 #, c-format
 msgid "unimplemented real function of %d numeric arguments"
 msgstr ""
 
-#: src/main/arithmetic.c:1822
+#: src/main/arithmetic.c:1820
 msgid "invalid second argument of length 0"
 msgstr ""
 
-#: src/main/arithmetic.c:1942
+#: src/main/arithmetic.c:1940
 msgid "invalid argument 'base' of length 0"
 msgstr ""
 
-#: src/main/array.c:91 src/main/array.c:2219
+#: src/main/array.c:91 src/main/array.c:2221
 #, c-format
 msgid "'data' must be of a vector type, was '%s'"
 msgstr ""
@@ -1022,19 +1053,19 @@ msgstr ""
 msgid "non-numeric matrix extent"
 msgstr ""
 
-#: src/main/array.c:114 src/main/array.c:2321
+#: src/main/array.c:114 src/main/array.c:2323
 msgid "invalid 'nrow' value (too large or NA)"
 msgstr ""
 
-#: src/main/array.c:116 src/main/array.c:2323
+#: src/main/array.c:116 src/main/array.c:2325
 msgid "invalid 'nrow' value (< 0)"
 msgstr ""
 
-#: src/main/array.c:122 src/main/array.c:2326
+#: src/main/array.c:122 src/main/array.c:2328
 msgid "invalid 'ncol' value (too large or NA)"
 msgstr ""
 
-#: src/main/array.c:124 src/main/array.c:2328
+#: src/main/array.c:124 src/main/array.c:2330
 msgid "invalid 'ncol' value (< 0)"
 msgstr ""
 
@@ -1061,8 +1092,8 @@ msgstr ""
 msgid "non-empty data for zero-extent matrix"
 msgstr ""
 
-#: src/main/array.c:169 src/main/array.c:172 src/main/array.c:2228
-#: src/main/array.c:2335 src/main/array.c:2338 src/main/attrib.c:1258
+#: src/main/array.c:169 src/main/array.c:172 src/main/array.c:2230
+#: src/main/array.c:2337 src/main/array.c:2340 src/main/attrib.c:1258
 msgid "too many elements specified"
 msgstr ""
 
@@ -1128,50 +1159,50 @@ msgstr ""
 msgid "non-conformable arguments"
 msgstr ""
 
-#: src/main/array.c:1728
+#: src/main/array.c:1729
 msgid "argument is not a matrix"
 msgstr ""
 
-#: src/main/array.c:1748 src/main/attrib.c:1249
+#: src/main/array.c:1749 src/main/attrib.c:1249
 #, c-format
 msgid "invalid first argument, must be %s"
 msgstr ""
 
-#: src/main/array.c:1763
+#: src/main/array.c:1764
 #, c-format
 msgid "'perm' is of wrong length %d (!= %d)"
 msgstr ""
 
-#: src/main/array.c:1768 src/main/array.c:1771
+#: src/main/array.c:1769 src/main/array.c:1772
 msgid "'a' does not have named dimnames"
 msgstr ""
 
-#: src/main/array.c:1779
+#: src/main/array.c:1780
 #, c-format
 msgid "'perm[%d]' does not match a dimension name"
 msgstr ""
 
-#: src/main/array.c:1790
+#: src/main/array.c:1791
 msgid "'resize' must be TRUE or FALSE"
 msgstr ""
 
-#: src/main/array.c:1801
+#: src/main/array.c:1802
 msgid "value out of range in 'perm'"
 msgstr ""
 
-#: src/main/array.c:1973
+#: src/main/array.c:1975
 msgid "'x' must be numeric or complex"
 msgstr ""
 
-#: src/main/array.c:1976
+#: src/main/array.c:1978
 msgid "'x' is too short"
 msgstr ""
 
-#: src/main/array.c:2331
+#: src/main/array.c:2333
 msgid "'x' must have positive length"
 msgstr ""
 
-#: src/main/array.c:2435
+#: src/main/array.c:2437
 #, c-format
 msgid "singular matrix in 'backsolve'. First zero in diagonal [%d]"
 msgstr ""
@@ -1377,40 +1408,34 @@ msgstr ""
 msgid "type '%s' is unimplemented in '%s'"
 msgstr ""
 
-#: src/main/bind.c:738
+#: src/main/bind.c:739
 msgid "repeated formal argument 'recursive'"
 msgstr ""
 
-#: src/main/bind.c:749
+#: src/main/bind.c:750
 msgid "repeated formal argument 'use.names'"
 msgstr ""
 
-#: src/main/bind.c:952
+#: src/main/bind.c:953
 msgid "argument not a list"
 msgstr ""
 
-#: src/main/bind.c:1102 src/main/names.c:1348 src/main/names.c:1353
-#: src/main/names.c:1358 src/main/names.c:1363
-#, c-format
-msgid "class name too long in '%s'"
-msgstr ""
-
-#: src/main/bind.c:1174
+#: src/main/bind.c:1133
 #, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr ""
 
-#: src/main/bind.c:1244
+#: src/main/bind.c:1203
 #, c-format
 msgid "number of rows of matrices must match (see arg %d)"
 msgstr ""
 
-#: src/main/bind.c:1417
+#: src/main/bind.c:1376
 #, c-format
 msgid "cannot create a matrix of type '%s'"
 msgstr ""
 
-#: src/main/bind.c:1518
+#: src/main/bind.c:1477
 #, c-format
 msgid "number of columns of matrices must match (see arg %d)"
 msgstr ""
@@ -1434,23 +1459,23 @@ msgstr ""
 
 #: src/main/builtin.c:75 src/main/builtin.c:112 src/main/envir.c:2203
 #: src/main/envir.c:2322 src/main/envir.c:2427 src/main/envir.c:2561
-#: src/main/paste.c:105 src/main/paste.c:347 src/main/random.c:482
-#: src/main/random.c:511 src/main/unique.c:2296
+#: src/main/paste.c:105 src/main/paste.c:347 src/main/random.c:479
+#: src/main/random.c:508 src/main/unique.c:2305
 msgid "invalid first argument"
 msgstr ""
 
 #: src/main/builtin.c:84 src/main/builtin.c:93 src/main/builtin.c:317
 #: src/main/builtin.c:356 src/main/builtin.c:409 src/main/builtin.c:423
-#: src/main/coerce.c:1616 src/main/connections.c:3883 src/main/engine.c:3245
+#: src/main/coerce.c:1616 src/main/connections.c:3891 src/main/engine.c:3245
 #: src/main/envir.c:1153 src/main/envir.c:1207 src/main/envir.c:1377
 #: src/main/envir.c:1415 src/main/envir.c:2212 src/main/envir.c:2327
 #: src/main/envir.c:2362 src/main/envir.c:2438 src/main/envir.c:2568
-#: src/main/envir.c:3342 src/main/envir.c:3429 src/main/envir.c:3732
-#: src/main/envir.c:3761 src/main/envir.c:3782 src/main/envir.c:3831
-#: src/main/envir.c:3866 src/main/envir.c:3887 src/main/envir.c:4006
-#: src/main/envir.c:4477 src/main/envir.c:4482 src/main/eval.c:9080
-#: src/main/objects.c:242 src/main/objects.c:250 src/main/saveload.c:2180
-#: src/main/saveload.c:2477 src/main/serialize.c:3337
+#: src/main/envir.c:3342 src/main/envir.c:3429 src/main/envir.c:3719
+#: src/main/envir.c:3748 src/main/envir.c:3769 src/main/envir.c:3818
+#: src/main/envir.c:3853 src/main/envir.c:3874 src/main/envir.c:3993
+#: src/main/envir.c:4464 src/main/envir.c:4469 src/main/eval.c:9209
+#: src/main/objects.c:242 src/main/objects.c:250 src/main/saveload.c:604
+#: src/main/serialize.c:3466
 msgid "use of NULL environment is defunct"
 msgstr ""
 
@@ -1492,16 +1517,16 @@ msgstr ""
 msgid "can not set the parent environment of package imports"
 msgstr ""
 
-#: src/main/builtin.c:428 src/main/memory.c:4707
+#: src/main/builtin.c:428 src/main/memory.c:4717
 msgid "'parent' is not an environment"
 msgstr ""
 
-#: src/main/builtin.c:575 src/main/connections.c:4584
-#: src/main/connections.c:4967 src/main/connections.c:5004
-#: src/main/connections.c:5386 src/main/connections.c:5482
-#: src/main/connections.c:5703 src/main/connections.c:5707
-#: src/main/connections.c:6180 src/main/deparse.c:418 src/main/deparse.c:504
-#: src/main/serialize.c:2505
+#: src/main/builtin.c:575 src/main/connections.c:4618
+#: src/main/connections.c:5001 src/main/connections.c:5038
+#: src/main/connections.c:5425 src/main/connections.c:5521
+#: src/main/connections.c:5742 src/main/connections.c:5746
+#: src/main/connections.c:6219 src/main/deparse.c:418 src/main/deparse.c:504
+#: src/main/serialize.c:2634
 msgid "cannot write to this connection"
 msgstr ""
 
@@ -1542,9 +1567,9 @@ msgid "wrong length for '%s' argument"
 msgstr ""
 
 #: src/main/builtin.c:985 src/main/coerce.c:2826 src/main/coerce.c:2869
-#: src/main/eval.c:1171 src/main/eval.c:1286 src/main/eval.c:3660
-#: src/main/eval.c:3749 src/main/eval.c:3820 src/main/eval.c:4168
-#: src/main/eval.c:8055 src/main/eval.c:8224 src/main/eval.c:9507
+#: src/main/eval.c:1171 src/main/eval.c:1286 src/main/eval.c:3658
+#: src/main/eval.c:3747 src/main/eval.c:3818 src/main/eval.c:4293
+#: src/main/eval.c:8183 src/main/eval.c:8352 src/main/eval.c:9636
 msgid "'...' used in an incorrect context"
 msgstr ""
 
@@ -1557,18 +1582,18 @@ msgstr ""
 msgid "'EXPR' is missing"
 msgstr ""
 
-#: src/main/builtin.c:1044 src/main/eval.c:8637
+#: src/main/builtin.c:1044 src/main/eval.c:8766
 msgid "EXPR must be a length 1 vector"
 msgstr ""
 
-#: src/main/builtin.c:1047 src/main/eval.c:8640
+#: src/main/builtin.c:1047 src/main/eval.c:8769
 #, c-format
 msgid ""
 "EXPR is a \"factor\", treated as integer.\n"
 " Consider using '%s' instead."
 msgstr ""
 
-#: src/main/builtin.c:1104 src/main/eval.c:8650 src/main/eval.c:8679
+#: src/main/builtin.c:1104 src/main/eval.c:8779 src/main/eval.c:8808
 msgid "'switch' with no alternatives"
 msgstr ""
 
@@ -1651,7 +1676,7 @@ msgstr ""
 msgid "invalid multibyte string %lld"
 msgstr ""
 
-#: src/main/character.c:1100 src/main/grep.c:583
+#: src/main/character.c:1100 src/main/grep.c:704
 msgid "non-character argument"
 msgstr ""
 
@@ -1681,24 +1706,28 @@ msgstr ""
 msgid "invalid multibyte string 'new'"
 msgstr ""
 
-#: src/main/character.c:1584 src/main/character.c:1678
+#: src/main/character.c:1575
+msgid "'old' expands to too many characters"
+msgstr ""
+
+#: src/main/character.c:1588 src/main/character.c:1682
 msgid "'old' is longer than 'new'"
 msgstr ""
 
-#: src/main/character.c:1616
+#: src/main/character.c:1620
 #, c-format
 msgid "invalid input multibyte string %lld"
 msgstr ""
 
-#: src/main/character.c:1635
+#: src/main/character.c:1639
 msgid "translated string is not representable in the current locale"
 msgstr ""
 
-#: src/main/character.c:1637
+#: src/main/character.c:1641
 msgid "R character strings are limited to 2^31-1 bytes"
 msgstr ""
 
-#: src/main/character.c:1727
+#: src/main/character.c:1731
 msgid "strtrim() requires a character vector"
 msgstr ""
 
@@ -1710,7 +1739,7 @@ msgstr ""
 msgid "applies only to lists and vectors"
 msgstr ""
 
-#: src/main/coerce.c:82 src/main/errors.c:1445
+#: src/main/coerce.c:82 src/main/errors.c:1446
 msgid "NAs introduced by coercion"
 msgstr ""
 
@@ -1718,7 +1747,7 @@ msgstr ""
 msgid "NAs introduced by coercion to integer range"
 msgstr ""
 
-#: src/main/coerce.c:86 src/main/errors.c:1447
+#: src/main/coerce.c:86 src/main/errors.c:1448
 msgid "imaginary parts discarded in coercion"
 msgstr ""
 
@@ -1756,7 +1785,7 @@ msgstr ""
 msgid "list argument expected"
 msgstr ""
 
-#: src/main/coerce.c:1619 src/main/dstruct.c:120 src/main/eval.c:9084
+#: src/main/coerce.c:1619 src/main/dstruct.c:120 src/main/eval.c:9213
 msgid "invalid environment"
 msgstr ""
 
@@ -1833,7 +1862,7 @@ msgstr ""
 msgid "'what' must be a function or character string"
 msgstr ""
 
-#: src/main/coerce.c:2761 src/main/unique.c:1894
+#: src/main/coerce.c:2761 src/main/unique.c:1903
 msgid "'envir' must be an environment"
 msgstr ""
 
@@ -1901,11 +1930,11 @@ msgstr ""
 msgid "non-numeric argument to function"
 msgstr ""
 
-#: src/main/complex.c:844
+#: src/main/complex.c:851
 msgid "invalid polynomial coefficient"
 msgstr ""
 
-#: src/main/complex.c:850
+#: src/main/complex.c:857
 msgid "root finding code failed"
 msgstr ""
 
@@ -1918,7 +1947,7 @@ msgstr ""
 msgid "connection not found"
 msgstr ""
 
-#: src/main/connections.c:215 src/main/connections.c:6194
+#: src/main/connections.c:215 src/main/connections.c:6233
 msgid "invalid connection"
 msgstr ""
 
@@ -1927,11 +1956,11 @@ msgstr ""
 msgid "closing unused connection %d (%s)\n"
 msgstr ""
 
-#: src/main/connections.c:281 src/main/serialize.c:1748
-#: src/main/serialize.c:1769 src/main/sysutils.c:725 src/main/sysutils.c:747
-#: src/main/sysutils.c:768 src/main/sysutils.c:1729 src/main/sysutils.c:1744
-#: src/main/sysutils.c:1958 src/main/sysutils.c:2128 src/main/sysutils.c:2137
-#: src/main/sysutils.c:2149 src/main/sysutils.c:2563
+#: src/main/connections.c:281 src/main/serialize.c:1830
+#: src/main/serialize.c:1851 src/main/sysutils.c:725 src/main/sysutils.c:747
+#: src/main/sysutils.c:768 src/main/sysutils.c:1752 src/main/sysutils.c:1767
+#: src/main/sysutils.c:1980 src/main/sysutils.c:2147 src/main/sysutils.c:2156
+#: src/main/sysutils.c:2168 src/main/sysutils.c:2583
 #, c-format
 msgid "unsupported conversion from '%s' to '%s'"
 msgstr ""
@@ -2020,8 +2049,8 @@ msgstr ""
 #: src/main/connections.c:1916 src/main/connections.c:1926
 #: src/main/connections.c:2056 src/main/connections.c:2125
 #: src/main/connections.c:3008 src/main/connections.c:3024
-#: src/main/connections.c:3349 src/main/connections.c:6431
-#: src/main/connections.c:6508
+#: src/main/connections.c:3349 src/main/connections.c:6470
+#: src/main/connections.c:6547
 msgid "too large a block specified"
 msgstr ""
 
@@ -2048,20 +2077,20 @@ msgstr ""
 msgid "allocation of fifo connection failed"
 msgstr ""
 
-#: src/main/connections.c:1569 src/main/connections.c:4114
-#: src/main/connections.c:4452 src/main/connections.c:4576
-#: src/main/connections.c:4741 src/main/connections.c:4997
-#: src/main/connections.c:5323 src/main/connections.c:5475
-#: src/main/connections.c:5699 src/main/dcf.c:160 src/main/deparse.c:410
-#: src/main/deparse.c:496 src/main/saveload.c:2377 src/main/saveload.c:2462
-#: src/main/scan.c:969 src/main/serialize.c:2682 src/main/serialize.c:2738
-#: src/main/source.c:291
+#: src/main/connections.c:1569 src/main/connections.c:4125
+#: src/main/connections.c:4483 src/main/connections.c:4610
+#: src/main/connections.c:4775 src/main/connections.c:5031
+#: src/main/connections.c:5362 src/main/connections.c:5514
+#: src/main/connections.c:5738 src/main/dcf.c:160 src/main/deparse.c:410
+#: src/main/deparse.c:496 src/main/saveload.c:501 src/main/saveload.c:589
+#: src/main/scan.c:969 src/main/serialize.c:2811 src/main/serialize.c:2867
+#: src/main/source.c:296
 msgid "cannot open the connection"
 msgstr ""
 
 #: src/main/connections.c:1588 src/main/connections.c:1760
-#: src/main/connections.c:2743 src/main/connections.c:4046
-#: src/main/connections.c:5932
+#: src/main/connections.c:2743 src/main/connections.c:4057
+#: src/main/connections.c:5971
 msgid "only first element of 'description' argument used"
 msgstr ""
 
@@ -2133,7 +2162,7 @@ msgstr ""
 msgid "allocation of bzfile connection failed"
 msgstr ""
 
-#: src/main/connections.c:2219 src/main/connections.c:7407
+#: src/main/connections.c:2219 src/main/connections.c:7450
 #, c-format
 msgid "cannot initialize lzma decoder, error %d"
 msgstr ""
@@ -2166,12 +2195,12 @@ msgstr ""
 msgid "this is a %s-compressed file which this build of R does not support"
 msgstr ""
 
-#: src/main/connections.c:2885 src/modules/X11/devX11.c:3497
+#: src/main/connections.c:2885 src/modules/X11/devX11.c:3699
 msgid "memory allocation to copy clipboard failed"
 msgstr ""
 
-#: src/main/connections.c:2890 src/modules/X11/devX11.c:3476
-#: src/modules/X11/devX11.c:3481
+#: src/main/connections.c:2890 src/modules/X11/devX11.c:3678
+#: src/modules/X11/devX11.c:3683
 msgid "clipboard cannot be opened or contains no text"
 msgstr ""
 
@@ -2263,357 +2292,357 @@ msgstr ""
 
 #: src/main/connections.c:3610 src/main/connections.c:3614
 #: src/main/connections.c:3621 src/main/connections.c:3635
-#: src/main/connections.c:3823 src/main/connections.c:3827
-#: src/main/connections.c:3834 src/main/connections.c:3848
-#: src/main/connections.c:3855
+#: src/main/connections.c:3831 src/main/connections.c:3835
+#: src/main/connections.c:3842 src/main/connections.c:3856
+#: src/main/connections.c:3863
 msgid "allocation of text connection failed"
 msgstr ""
 
-#: src/main/connections.c:3798
+#: src/main/connections.c:3805
 msgid "text connection: appending to a non-existent char vector"
 msgstr ""
 
-#: src/main/connections.c:3910
+#: src/main/connections.c:3921
 msgid "unsupported mode"
 msgstr ""
 
-#: src/main/connections.c:3933
+#: src/main/connections.c:3944
 msgid "'con' is not an output textConnection"
 msgstr ""
 
-#: src/main/connections.c:4091 src/main/connections.c:4143
-#: src/main/connections.c:4154 src/main/connections.c:4237
-#: src/main/connections.c:4267 src/main/connections.c:4290
-#: src/main/connections.c:4302 src/main/connections.c:4428
-#: src/main/connections.c:4561 src/main/connections.c:6550
+#: src/main/connections.c:4102 src/main/connections.c:4154
+#: src/main/connections.c:4165 src/main/connections.c:4248
+#: src/main/connections.c:4278 src/main/connections.c:4301
+#: src/main/connections.c:4313 src/main/connections.c:4452
+#: src/main/connections.c:4595 src/main/connections.c:6589
 msgid "'con' is not a connection"
 msgstr ""
 
-#: src/main/connections.c:4094
+#: src/main/connections.c:4105
 msgid "cannot open standard connections"
 msgstr ""
 
-#: src/main/connections.c:4096
+#: src/main/connections.c:4107
 msgid "connection is already open"
 msgstr ""
 
-#: src/main/connections.c:4132
+#: src/main/connections.c:4143
 msgid "unknown 'rw' value"
 msgstr ""
 
-#: src/main/connections.c:4167
+#: src/main/connections.c:4178
 #, c-format
 msgid "Problem closing connection:  %s"
 msgstr ""
 
-#: src/main/connections.c:4169
+#: src/main/connections.c:4180
 msgid "Problem closing connection"
 msgstr ""
 
-#: src/main/connections.c:4239
+#: src/main/connections.c:4250
 msgid "cannot close standard connections"
 msgstr ""
 
-#: src/main/connections.c:4242
+#: src/main/connections.c:4253
 msgid "cannot close 'output' sink connection"
 msgstr ""
 
-#: src/main/connections.c:4244
+#: src/main/connections.c:4255
 msgid "cannot close 'message' sink connection"
 msgstr ""
 
-#: src/main/connections.c:4269 src/main/connections.c:6179
-#: src/main/connections.c:6187 src/main/serialize.c:2495
-#: src/main/serialize.c:2503
+#: src/main/connections.c:4280 src/main/connections.c:6218
+#: src/main/connections.c:6226 src/main/connections.c:6926
+#: src/main/serialize.c:2624 src/main/serialize.c:2632
 msgid "connection is not open"
 msgstr ""
 
-#: src/main/connections.c:4367 src/main/connections.c:4380
+#: src/main/connections.c:4378 src/main/connections.c:4391
 #, c-format
 msgid "line longer than buffer size %lu"
 msgstr ""
 
-#: src/main/connections.c:4398
+#: src/main/connections.c:4409
 #, c-format
 msgid "Error writing to connection:  %s"
 msgstr ""
 
-#: src/main/connections.c:4400
+#: src/main/connections.c:4411
 msgid "Error writing to connection"
 msgstr ""
 
-#: src/main/connections.c:4459 src/main/connections.c:4461
-#: src/main/connections.c:4749 src/main/connections.c:5306
-#: src/main/connections.c:5331 src/main/connections.c:6188 src/main/dcf.c:169
-#: src/main/scan.c:972 src/main/scan.c:976 src/main/serialize.c:2497
-#: src/main/source.c:294
+#: src/main/connections.c:4486 src/main/connections.c:4488
+#: src/main/connections.c:4783 src/main/connections.c:5345
+#: src/main/connections.c:5370 src/main/connections.c:6227 src/main/dcf.c:169
+#: src/main/scan.c:972 src/main/scan.c:976 src/main/serialize.c:2626
+#: src/main/source.c:299
 msgid "cannot read from this connection"
 msgstr ""
 
-#: src/main/connections.c:4474 src/main/connections.c:4496
+#: src/main/connections.c:4501 src/main/connections.c:4522
 msgid "cannot allocate buffer in readLines"
 msgstr ""
 
-#: src/main/connections.c:4514
+#: src/main/connections.c:4540
 #, c-format
 msgid "line %lld appears to contain an embedded nul"
 msgstr ""
 
-#: src/main/connections.c:4533
+#: src/main/connections.c:4566
 #, c-format
 msgid "incomplete final line found on '%s'"
 msgstr ""
 
-#: src/main/connections.c:4539
+#: src/main/connections.c:4573
 msgid "too few lines read in readLines"
 msgstr ""
 
-#: src/main/connections.c:4646
+#: src/main/connections.c:4680
 msgid "incomplete string at end of file has been discarded"
 msgstr ""
 
-#: src/main/connections.c:4652
+#: src/main/connections.c:4686
 msgid "null terminator not found: breaking string at 10000 bytes"
 msgstr ""
 
-#: src/main/connections.c:4717
+#: src/main/connections.c:4751
 msgid "can only read from a binary connection"
 msgstr ""
 
-#: src/main/connections.c:4765 src/main/connections.c:5066
+#: src/main/connections.c:4799 src/main/connections.c:5100
 msgid "size changing is not supported for complex vectors"
 msgstr ""
 
-#: src/main/connections.c:4810 src/main/connections.c:4844
-#: src/main/connections.c:4888 src/main/connections.c:4919
-#: src/main/connections.c:4939 src/main/connections.c:5060
-#: src/main/connections.c:5118 src/main/connections.c:5149
+#: src/main/connections.c:4844 src/main/connections.c:4878
+#: src/main/connections.c:4922 src/main/connections.c:4953
+#: src/main/connections.c:4973 src/main/connections.c:5094
+#: src/main/connections.c:5152 src/main/connections.c:5183
 #, c-format
 msgid "size %d is unknown on this machine"
 msgstr ""
 
-#: src/main/connections.c:4829
+#: src/main/connections.c:4863
 msgid "raw is always of size 1"
 msgstr ""
 
-#: src/main/connections.c:4852
+#: src/main/connections.c:4886
 msgid "'signed = FALSE' is only valid for integers of sizes 1 and 2"
 msgstr ""
 
-#: src/main/connections.c:4958
+#: src/main/connections.c:4992
 msgid "'x' is not an atomic vector type"
 msgstr ""
 
-#: src/main/connections.c:4965
+#: src/main/connections.c:4999
 msgid "can only write to a binary connection"
 msgstr ""
 
-#: src/main/connections.c:4985
+#: src/main/connections.c:5019
 msgid "only 2^31-1 bytes can be written to a raw vector"
 msgstr ""
 
-#: src/main/connections.c:4987
+#: src/main/connections.c:5021
 msgid "only 2^31-1 bytes can be written in a single writeBin() call"
 msgstr ""
 
-#: src/main/connections.c:5039 src/main/connections.c:5177
-#: src/main/connections.c:5508 src/main/connections.c:5549
+#: src/main/connections.c:5073 src/main/connections.c:5211
+#: src/main/connections.c:5547 src/main/connections.c:5588
 msgid "problem writing to connection"
 msgstr ""
 
-#: src/main/connections.c:5071
+#: src/main/connections.c:5105
 msgid "size changing is not supported for raw vectors"
 msgstr ""
 
-#: src/main/connections.c:5215 src/main/connections.c:5219
-#: src/main/connections.c:5266
+#: src/main/connections.c:5254 src/main/connections.c:5258
+#: src/main/connections.c:5305
 msgid "invalid UTF-8 input in readChar()"
 msgstr ""
 
-#: src/main/connections.c:5222 src/main/connections.c:5235
+#: src/main/connections.c:5261 src/main/connections.c:5274
 msgid "truncating string with embedded nuls"
 msgstr ""
 
-#: src/main/connections.c:5334
+#: src/main/connections.c:5373
 msgid "can only read in bytes in a non-UTF-8 MBCS locale"
 msgstr ""
 
-#: src/main/connections.c:5340 src/main/connections.c:5487
+#: src/main/connections.c:5379 src/main/connections.c:5526
 #, c-format
 msgid "text connection used with %s(), results may be incorrect"
 msgstr ""
 
-#: src/main/connections.c:5412
+#: src/main/connections.c:5451
 msgid "'object' is too short"
 msgstr ""
 
-#: src/main/connections.c:5495
+#: src/main/connections.c:5534
 msgid "writeChar: more bytes requested than are in the string - will zero-pad"
 msgstr ""
 
-#: src/main/connections.c:5522
+#: src/main/connections.c:5561
 msgid ""
 "writeChar: more characters requested than are in the string - will zero-pad"
 msgstr ""
 
-#: src/main/connections.c:5580
+#: src/main/connections.c:5619
 msgid "maximum number of pushback lines exceeded"
 msgstr ""
 
-#: src/main/connections.c:5586 src/main/connections.c:5590
-#: src/main/connections.c:5627 src/main/connections.c:5635
+#: src/main/connections.c:5625 src/main/connections.c:5629
+#: src/main/connections.c:5666 src/main/connections.c:5674
 msgid "could not allocate space for pushback"
 msgstr ""
 
-#: src/main/connections.c:5618
+#: src/main/connections.c:5657
 msgid "can only push back on open readable connections"
 msgstr ""
 
-#: src/main/connections.c:5620
+#: src/main/connections.c:5659
 msgid "can only push back on text-mode connections"
 msgstr ""
 
-#: src/main/connections.c:5684 src/main/connections.c:5754
+#: src/main/connections.c:5723 src/main/connections.c:5793
 msgid "sink stack is full"
 msgstr ""
 
-#: src/main/connections.c:5687
+#: src/main/connections.c:5726
 msgid "cannot switch output to stdin"
 msgstr ""
 
-#: src/main/connections.c:5714
+#: src/main/connections.c:5753
 msgid "no sink to remove"
 msgstr ""
 
-#: src/main/connections.c:5847
+#: src/main/connections.c:5886
 msgid "there is no connection NA"
 msgstr ""
 
-#: src/main/connections.c:5849
+#: src/main/connections.c:5888
 #, c-format
 msgid "there is no connection %d"
 msgstr ""
 
-#: src/main/connections.c:6002
+#: src/main/connections.c:6041
 msgid "method = \"wininet\" is only supported on Windows"
 msgstr ""
 
-#: src/main/connections.c:6069 src/modules/internet/internet.c:225
+#: src/main/connections.c:6108 src/modules/internet/internet.c:225
 msgid "the 'internal' method of url() is defunct for http:// and ftp:// URLs"
 msgstr ""
 
-#: src/main/connections.c:6082
+#: src/main/connections.c:6121
 msgid ""
 "file(\"\") only supports open = \"w+\" and open = \"w+b\": using the former"
 msgstr ""
 
-#: src/main/connections.c:6103
+#: src/main/connections.c:6142
 #, c-format
 msgid "using 'raw = TRUE' because '%s' is a fifo or pipe"
 msgstr ""
 
-#: src/main/connections.c:6110
+#: src/main/connections.c:6149
 #, c-format
 msgid "'raw = FALSE' but '%s' is not a regular file"
 msgstr ""
 
-#: src/main/connections.c:6142
+#: src/main/connections.c:6181
 msgid "URL scheme unsupported by this method"
 msgstr ""
 
-#: src/main/connections.c:6310
+#: src/main/connections.c:6349
 msgid "file stream does not have gzip magic number"
 msgstr ""
 
-#: src/main/connections.c:6316
+#: src/main/connections.c:6355
 msgid "file stream does not have valid gzip header"
 msgstr ""
 
-#: src/main/connections.c:6361
+#: src/main/connections.c:6400
 msgid "writing error whilst flushing 'gzcon' connection"
 msgstr ""
 
-#: src/main/connections.c:6484
+#: src/main/connections.c:6523
 #, c-format
 msgid "crc error %lx %lx\n"
 msgstr ""
 
-#: src/main/connections.c:6490
+#: src/main/connections.c:6529
 msgid ""
 "file stream has trailing content that appears not to be compressed by gzip"
 msgstr ""
 
-#: src/main/connections.c:6519
+#: src/main/connections.c:6558
 msgid "write error on 'gzcon' connection"
 msgstr ""
 
-#: src/main/connections.c:6554
+#: src/main/connections.c:6593
 msgid "'level' must be one of 0 ... 9"
 msgstr ""
 
-#: src/main/connections.c:6557
+#: src/main/connections.c:6596
 msgid "'allowNonCompression' must be TRUE or FALSE"
 msgstr ""
 
-#: src/main/connections.c:6560
+#: src/main/connections.c:6599
 msgid "'text' must be TRUE or FALSE"
 msgstr ""
 
-#: src/main/connections.c:6563
+#: src/main/connections.c:6602
 msgid "this is already a 'gzcon' connection"
 msgstr ""
 
-#: src/main/connections.c:6569
+#: src/main/connections.c:6608
 msgid "can only use read- or write- binary connections"
 msgstr ""
 
-#: src/main/connections.c:6572
+#: src/main/connections.c:6611
 msgid "using a text-mode 'file' connection may not work correctly"
 msgstr ""
 
-#: src/main/connections.c:6575
+#: src/main/connections.c:6614
 msgid ""
 "cannot create a 'gzcon' connection from a writable textConnection; maybe use "
 "rawConnection"
 msgstr ""
 
-#: src/main/connections.c:6578 src/main/connections.c:6582
-#: src/main/connections.c:6590 src/main/connections.c:6606
+#: src/main/connections.c:6617 src/main/connections.c:6621
+#: src/main/connections.c:6629 src/main/connections.c:6645
 msgid "allocation of 'gzcon' connection failed"
 msgstr ""
 
-#: src/main/connections.c:6869
+#: src/main/connections.c:6908
 msgid "not a list of sockets"
 msgstr ""
 
-#: src/main/connections.c:6874
+#: src/main/connections.c:6913
 msgid "bad write indicators"
 msgstr ""
 
-#: src/main/connections.c:6896
+#: src/main/connections.c:6938
 msgid "a server socket connection cannot be writeable"
 msgstr ""
 
-#: src/main/connections.c:6898
+#: src/main/connections.c:6940
 msgid "not a socket connection"
 msgstr ""
 
-#: src/main/connections.c:6901 src/modules/internet/libcurl.c:706
+#: src/main/connections.c:6943 src/modules/internet/libcurl.c:706
 #: src/modules/internet/sockconn.c:62 src/modules/internet/sockconn.c:96
-#: src/modules/internet/sockconn.c:299
+#: src/modules/internet/sockconn.c:303
 msgid "file descriptor is too large for select()"
 msgstr ""
 
-#: src/main/connections.c:6907 src/modules/internet/libcurl.c:887
+#: src/main/connections.c:6949 src/modules/internet/libcurl.c:887
 msgid "too many file descriptors for select()"
 msgstr ""
 
-#: src/main/connections.c:7272
+#: src/main/connections.c:7314
 msgid "unknown compression, assuming none"
 msgstr ""
 
-#: src/main/connections.c:7496 src/main/connections.c:7500
-#: src/main/connections.c:7507
+#: src/main/connections.c:7539 src/main/connections.c:7543
+#: src/main/connections.c:7550
 #, c-format
 msgid "allocation of %s connection failed"
 msgstr ""
@@ -2691,64 +2720,71 @@ msgstr ""
 msgid "unknown cumxxx function"
 msgstr ""
 
-#: src/main/datetime.c:551 src/main/datetime.c:562 src/main/datetime.c:606
-#: src/main/datetime.c:618
+#: src/main/datetime.c:552 src/main/datetime.c:563 src/main/datetime.c:607
+#: src/main/datetime.c:619
 msgid "datetimes before 1902 may not be accurate: warns once per session"
 msgstr ""
 
-#: src/main/datetime.c:834 src/main/datetime.c:837 src/main/datetime.c:840
-#: src/main/datetime.c:893 src/main/datetime.c:895 src/main/datetime.c:897
+#: src/main/datetime.c:835 src/main/datetime.c:838 src/main/datetime.c:841
+#: src/main/datetime.c:894 src/main/datetime.c:896 src/main/datetime.c:898
 msgid "problem with unsetting timezone"
 msgstr ""
 
-#: src/main/datetime.c:847 src/main/datetime.c:859 src/main/datetime.c:882
-#: src/main/datetime.c:887
+#: src/main/datetime.c:848 src/main/datetime.c:860 src/main/datetime.c:883
+#: src/main/datetime.c:888
 msgid "problem with setting timezone"
 msgstr ""
 
-#: src/main/datetime.c:863
+#: src/main/datetime.c:864
 msgid "cannot set timezones on this system"
 msgstr ""
 
-#: src/main/datetime.c:1070
+#: src/main/datetime.c:934
+#, c-format
+msgid ""
+"`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap "
+"year"
+msgstr ""
+
+#: src/main/datetime.c:1077
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr ""
 
-#: src/main/datetime.c:1074
+#: src/main/datetime.c:1081
 msgid "a valid \"POSIXlt\" object has names"
 msgstr ""
 
-#: src/main/datetime.c:1080
+#: src/main/datetime.c:1087
 #, c-format
 msgid ""
 "a valid \"POSIXlt\" object has element %d with name '%s' which should be '%s'"
 msgstr ""
 
-#: src/main/datetime.c:1087 src/main/datetime.c:1103
+#: src/main/datetime.c:1094 src/main/datetime.c:1110
 #, c-format
 msgid "a valid \"POSIXlt\" object has a numeric element %s"
 msgstr ""
 
-#: src/main/datetime.c:1098
+#: src/main/datetime.c:1105
 #, c-format
 msgid "a valid \"POSIXlt\" object has a character element %s"
 msgstr ""
 
-#: src/main/datetime.c:1111 src/main/datetime.c:1293 src/main/datetime.c:1956
+#: src/main/datetime.c:1118 src/main/datetime.c:1300 src/main/datetime.c:1970
 #, c-format
 msgid "invalid '%s'"
 msgstr ""
 
-#: src/main/datetime.c:1114
+#: src/main/datetime.c:1121
 msgid "attr(x, \"tzone\") should have length 1 or 3"
 msgstr ""
 
-#: src/main/datetime.c:1197
+#: src/main/datetime.c:1204
 #, c-format
 msgid "zero-length component [[%d]] in non-empty \"POSIXlt\" structure"
 msgstr ""
 
-#: src/main/datetime.c:1789
+#: src/main/datetime.c:1803
 #, c-format
 msgid "'%s' is not a \"%s\""
 msgstr ""
@@ -2808,7 +2844,7 @@ msgstr ""
 msgid "deparse may be not be source()able in R < 2.7.0"
 msgstr ""
 
-#: src/main/deparse.c:400 src/main/deparse.c:445 src/main/source.c:204
+#: src/main/deparse.c:400 src/main/deparse.c:445 src/main/source.c:209
 msgid "'file' must be a character string or connection"
 msgstr ""
 
@@ -2828,12 +2864,12 @@ msgstr ""
 msgid "'opts' should be small non-negative integer"
 msgstr ""
 
-#: src/main/deparse.c:467 src/main/envir.c:2352 src/main/errors.c:2824
+#: src/main/deparse.c:467 src/main/envir.c:2352 src/main/errors.c:2825
 #, c-format
 msgid "object '%s' not found"
 msgstr ""
 
-#: src/main/deparse.c:1922
+#: src/main/deparse.c:1936
 msgid "badly formed function expression"
 msgstr ""
 
@@ -2845,152 +2881,152 @@ msgstr ""
 msgid "no active device and default getOption(\"device\") is invalid"
 msgstr ""
 
-#: src/main/devices.c:329 src/main/devices.c:341
+#: src/main/devices.c:332 src/main/devices.c:344
 msgid "can't shut down a locked device"
 msgstr ""
 
-#: src/main/devices.c:553 src/main/devices.c:615
+#: src/main/devices.c:556 src/main/devices.c:618
 msgid "too many open devices"
 msgstr ""
 
-#: src/main/devices.c:656
+#: src/main/devices.c:659
 msgid "not enough memory to allocate device (in GEcreateDevDesc)"
 msgstr ""
 
-#: src/main/devices.c:709
+#: src/main/devices.c:712
 msgid "Hit <Return> to see next plot: "
 msgstr ""
 
-#: src/main/dotcode.c:127 src/main/dotcode.c:157
+#: src/main/dotcode.c:129 src/main/dotcode.c:159
 msgid "NULL value passed as symbol address"
 msgstr ""
 
-#: src/main/dotcode.c:148
+#: src/main/dotcode.c:150
 #, c-format
 msgid "Unimplemented type %d in createRSymbolObject"
 msgstr ""
 
-#: src/main/dotcode.c:162 src/main/dotcode.c:260
+#: src/main/dotcode.c:164 src/main/dotcode.c:277
 #, c-format
 msgid "symbol '%s' is too long"
 msgstr ""
 
-#: src/main/dotcode.c:174
+#: src/main/dotcode.c:191
 msgid ""
 "first argument must be a string (of length 1) or native symbol reference"
 msgstr ""
 
-#: src/main/dotcode.c:224 src/main/dotcode.c:1425
+#: src/main/dotcode.c:241 src/main/dotcode.c:1442
 msgid "too many arguments in foreign function call"
 msgstr ""
 
-#: src/main/dotcode.c:236
+#: src/main/dotcode.c:253
 msgid "PACKAGE = \"\" is invalid"
 msgstr ""
 
-#: src/main/dotcode.c:292 src/main/dotcode.c:297 src/main/dotcode.c:302
-#: src/main/dotcode.c:307
+#: src/main/dotcode.c:309 src/main/dotcode.c:314 src/main/dotcode.c:319
+#: src/main/dotcode.c:324
 #, c-format
 msgid "\"%s\" not available for %s() for package \"%s\""
 msgstr ""
 
-#: src/main/dotcode.c:312
+#: src/main/dotcode.c:329
 #, c-format
 msgid "%s symbol name \"%s\" not in DLL for package \"%s\""
 msgstr ""
 
-#: src/main/dotcode.c:317
+#: src/main/dotcode.c:334
 #, c-format
 msgid "%s symbol name \"%s\" not in load table"
 msgstr ""
 
-#: src/main/dotcode.c:368 src/main/dotcode.c:370 src/main/dotcode.c:380
-#: src/main/dotcode.c:445 src/main/dotcode.c:452
+#: src/main/dotcode.c:385 src/main/dotcode.c:387 src/main/dotcode.c:397
+#: src/main/dotcode.c:462 src/main/dotcode.c:469
 #, c-format
 msgid "'%s' used more than once"
 msgstr ""
 
-#: src/main/dotcode.c:376
+#: src/main/dotcode.c:393
 msgid "DLL name is too long"
 msgstr ""
 
-#: src/main/dotcode.c:421
+#: src/main/dotcode.c:438
 msgid "PACKAGE argument must be a single character string"
 msgstr ""
 
-#: src/main/dotcode.c:427
+#: src/main/dotcode.c:444
 msgid "PACKAGE argument is too long"
 msgstr ""
 
-#: src/main/dotcode.c:492
+#: src/main/dotcode.c:509
 msgid "no arguments supplied"
 msgstr ""
 
-#: src/main/dotcode.c:493 src/main/seq.c:1052
+#: src/main/dotcode.c:510 src/main/seq.c:1061
 msgid "too many arguments"
 msgstr ""
 
-#: src/main/dotcode.c:554 src/main/dotcode.c:1417 src/main/dotcode.c:1673
+#: src/main/dotcode.c:571 src/main/dotcode.c:1434 src/main/dotcode.c:1690
 msgid "'.NAME' is missing"
 msgstr ""
 
-#: src/main/dotcode.c:563 src/main/dotcode.c:1432 src/main/dotcode.c:1693
+#: src/main/dotcode.c:580 src/main/dotcode.c:1449 src/main/dotcode.c:1710
 #, c-format
 msgid "Incorrect number of arguments (%d), expecting %d for '%s'"
 msgstr ""
 
-#: src/main/dotcode.c:1400 src/main/dotcode.c:2548
+#: src/main/dotcode.c:1417 src/main/dotcode.c:2565
 msgid "too many arguments, sorry"
 msgstr ""
 
-#: src/main/dotcode.c:1520 src/main/dotcode.c:1551 src/main/engine.c:3281
+#: src/main/dotcode.c:1537 src/main/dotcode.c:1568 src/main/engine.c:3281
 msgid "invalid graphics state"
 msgstr ""
 
-#: src/main/dotcode.c:1633
+#: src/main/dotcode.c:1650
 msgid "NULL value for DLLInfoReference when looking for DLL"
 msgstr ""
 
-#: src/main/dotcode.c:1635
+#: src/main/dotcode.c:1652
 msgid "DLL requires the use of native symbols"
 msgstr ""
 
-#: src/main/dotcode.c:1732
+#: src/main/dotcode.c:1749
 #, c-format
 msgid "wrong type for argument %d in call to %s"
 msgstr ""
 
-#: src/main/dotcode.c:1761
+#: src/main/dotcode.c:1778
 #, c-format
 msgid "long vectors (argument %d) are not supported in %s"
 msgstr ""
 
-#: src/main/dotcode.c:1792
+#: src/main/dotcode.c:1809
 #, c-format
 msgid "NAs in foreign function call (arg %d)"
 msgstr ""
 
-#: src/main/dotcode.c:1815
+#: src/main/dotcode.c:1832
 #, c-format
 msgid "NA/NaN/Inf in foreign function call (arg %d)"
 msgstr ""
 
-#: src/main/dotcode.c:1845
+#: src/main/dotcode.c:1862
 #, c-format
 msgid "complex NA/NaN/Inf in foreign function call (arg %d)"
 msgstr ""
 
-#: src/main/dotcode.c:1912 src/main/dotcode.c:1933 src/main/dotcode.c:1944
+#: src/main/dotcode.c:1929 src/main/dotcode.c:1950 src/main/dotcode.c:1961
 #, c-format
 msgid "invalid mode (%s) to pass to Fortran (arg %d)"
 msgstr ""
 
-#: src/main/dotcode.c:1938
+#: src/main/dotcode.c:1955
 #, c-format
 msgid "invalid mode (%s) to pass to C or Fortran (arg %d)"
 msgstr ""
 
-#: src/main/dotcode.c:1949
+#: src/main/dotcode.c:1966
 msgid "pairlists are passed as SEXP as from R 2.15.0"
 msgstr ""
 
@@ -3019,71 +3055,71 @@ msgstr ""
 msgid "zip file '%s' cannot be opened"
 msgstr ""
 
-#: src/main/dounzip.c:429
+#: src/main/dounzip.c:428
 msgid "invalid zip name argument"
 msgstr ""
 
-#: src/main/dounzip.c:432 src/main/dounzip.c:526
+#: src/main/dounzip.c:431 src/main/dounzip.c:525
 msgid "zip path is too long"
 msgstr ""
 
-#: src/main/dounzip.c:449
+#: src/main/dounzip.c:448
 msgid "'exdir' is too long"
 msgstr ""
 
-#: src/main/dounzip.c:452
+#: src/main/dounzip.c:451
 msgid "'exdir' does not exist"
 msgstr ""
 
-#: src/main/dounzip.c:477
+#: src/main/dounzip.c:476
 msgid "requested file not found in the zip file"
 msgstr ""
 
-#: src/main/dounzip.c:480
+#: src/main/dounzip.c:479
 msgid "zip file is corrupt"
 msgstr ""
 
-#: src/main/dounzip.c:483
+#: src/main/dounzip.c:482
 msgid "CRC error in zip file"
 msgstr ""
 
-#: src/main/dounzip.c:490
+#: src/main/dounzip.c:489
 msgid "write error in extracting from zip file"
 msgstr ""
 
-#: src/main/dounzip.c:495
+#: src/main/dounzip.c:494
 #, c-format
 msgid "error %d in extracting from zip file"
 msgstr ""
 
-#: src/main/dounzip.c:521
+#: src/main/dounzip.c:520
 msgid "unz connections can only be opened for reading"
 msgstr ""
 
-#: src/main/dounzip.c:532
+#: src/main/dounzip.c:531
 msgid "invalid description of 'unz' connection"
 msgstr ""
 
-#: src/main/dounzip.c:538
+#: src/main/dounzip.c:537
 #, c-format
 msgid "cannot open zip file '%s'"
 msgstr ""
 
-#: src/main/dounzip.c:544
+#: src/main/dounzip.c:543
 #, c-format
 msgid "cannot locate file '%s' in zip file '%s'"
 msgstr ""
 
-#: src/main/dounzip.c:588
+#: src/main/dounzip.c:587
 msgid "printing not enabled for this connection"
 msgstr ""
 
-#: src/main/dounzip.c:594
+#: src/main/dounzip.c:593
 msgid "write not enabled for this connection"
 msgstr ""
 
-#: src/main/dounzip.c:612 src/main/dounzip.c:616 src/main/dounzip.c:623
-#: src/main/dounzip.c:641
+#: src/main/dounzip.c:611 src/main/dounzip.c:615 src/main/dounzip.c:622
+#: src/main/dounzip.c:640
 msgid "allocation of 'unz' connection failed"
 msgstr ""
 
@@ -3099,7 +3135,7 @@ msgstr ""
 msgid "invalid argument to edit()"
 msgstr ""
 
-#: src/main/edit.c:122 src/main/saveload.c:2186
+#: src/main/edit.c:122
 msgid "unable to open file"
 msgstr ""
 
@@ -3159,12 +3195,12 @@ msgid "no graphics system to unregister"
 msgstr ""
 
 #: src/main/engine.c:452 src/main/engine.c:457 src/main/engine.c:465
-#: src/main/engine.c:472 src/main/engine.c:486 src/modules/X11/devX11.c:1168
+#: src/main/engine.c:472 src/main/engine.c:486 src/modules/X11/devX11.c:1191
 msgid "invalid line end"
 msgstr ""
 
 #: src/main/engine.c:517 src/main/engine.c:522 src/main/engine.c:530
-#: src/main/engine.c:537 src/main/engine.c:551 src/modules/X11/devX11.c:1186
+#: src/main/engine.c:537 src/main/engine.c:551 src/modules/X11/devX11.c:1209
 msgid "invalid line join"
 msgstr ""
 
@@ -3290,19 +3326,23 @@ msgstr ""
 msgid "invalid line type"
 msgstr ""
 
-#: src/main/engine.c:3801
+#: src/main/engine.c:3802
 msgid "Stroke ignored (device is appending path)"
 msgstr ""
 
-#: src/main/engine.c:3813
+#: src/main/engine.c:3814
 msgid "Fill ignored (device is appending path)"
 msgstr ""
 
-#: src/main/engine.c:3825
+#: src/main/engine.c:3826
 msgid "FillStroke ignored (device is appending path)"
 msgstr ""
 
-#: src/main/engine.c:3928 src/main/engine.c:3946 src/main/engine.c:3963
+#: src/main/engine.c:3909
+msgid "NULL glyphFont PSname"
+msgstr ""
+
+#: src/main/engine.c:3931 src/main/engine.c:3949 src/main/engine.c:3966
 msgid "Index out of bounds"
 msgstr ""
 
@@ -3319,19 +3359,19 @@ msgstr ""
 msgid "cycle detected in promise chain"
 msgstr ""
 
-#: src/main/envir.c:873 src/main/envir.c:2368 src/main/envir.c:3759
-#: src/main/envir.c:3780 src/main/envir.c:3800 src/main/envir.c:3810
-#: src/main/envir.c:3818 src/main/envir.c:3827 src/main/envir.c:3864
-#: src/main/envir.c:3885 src/main/envir.c:4004 src/main/envir.c:4094
-#: src/main/errors.c:2816 src/main/errors.c:2845
+#: src/main/envir.c:873 src/main/envir.c:2368 src/main/envir.c:3746
+#: src/main/envir.c:3767 src/main/envir.c:3787 src/main/envir.c:3797
+#: src/main/envir.c:3805 src/main/envir.c:3814 src/main/envir.c:3851
+#: src/main/envir.c:3872 src/main/envir.c:3991 src/main/envir.c:4081
+#: src/main/errors.c:2817 src/main/errors.c:2846
 msgid "not a symbol"
 msgstr ""
 
-#: src/main/envir.c:875 src/main/envir.c:3707 src/main/envir.c:3735
-#: src/main/envir.c:3764 src/main/envir.c:3785 src/main/envir.c:3802
-#: src/main/envir.c:3804 src/main/envir.c:3812 src/main/envir.c:3820
-#: src/main/envir.c:3834 src/main/envir.c:3869 src/main/envir.c:3890
-#: src/main/envir.c:4009
+#: src/main/envir.c:875 src/main/envir.c:3694 src/main/envir.c:3722
+#: src/main/envir.c:3751 src/main/envir.c:3772 src/main/envir.c:3789
+#: src/main/envir.c:3791 src/main/envir.c:3799 src/main/envir.c:3807
+#: src/main/envir.c:3821 src/main/envir.c:3856 src/main/envir.c:3877
+#: src/main/envir.c:3996
 msgid "not an environment"
 msgstr ""
 
@@ -3343,7 +3383,7 @@ msgstr ""
 msgid "unbind in the base environment is unimplemented"
 msgstr ""
 
-#: src/main/envir.c:988 src/main/envir.c:2283 src/main/envir.c:4098
+#: src/main/envir.c:988 src/main/envir.c:2283 src/main/envir.c:4085
 msgid "cannot remove bindings from a locked environment"
 msgstr ""
 
@@ -3500,122 +3540,122 @@ msgstr ""
 msgid "no enclosing environment"
 msgstr ""
 
-#: src/main/envir.c:3637
+#: src/main/envir.c:3624
 #, c-format
 msgid "no item called \"%s\" on the search list"
 msgstr ""
 
-#: src/main/envir.c:3663
+#: src/main/envir.c:3650
 msgid "using 'as.environment(NULL)' is defunct"
 msgstr ""
 
-#: src/main/envir.c:3669
+#: src/main/envir.c:3656
 msgid "S4 object does not extend class \"environment\""
 msgstr ""
 
-#: src/main/envir.c:3684
+#: src/main/envir.c:3671
 msgid "invalid object for 'as.environment'"
 msgstr ""
 
-#: src/main/envir.c:3772 src/main/envir.c:3793 src/main/envir.c:3877
-#: src/main/envir.c:3898 src/main/envir.c:4013 src/main/envir.c:4022
+#: src/main/envir.c:3759 src/main/envir.c:3780 src/main/envir.c:3864
+#: src/main/envir.c:3885 src/main/envir.c:4000 src/main/envir.c:4009
 #, c-format
 msgid "no binding for \"%s\""
 msgstr ""
 
-#: src/main/envir.c:3829
+#: src/main/envir.c:3816
 msgid "not a function"
 msgstr ""
 
-#: src/main/envir.c:3837 src/main/envir.c:3853
+#: src/main/envir.c:3824 src/main/envir.c:3840
 msgid "symbol already has a regular binding"
 msgstr ""
 
-#: src/main/envir.c:3839 src/main/envir.c:3855
+#: src/main/envir.c:3826 src/main/envir.c:3842
 msgid "cannot change active binding if binding is locked"
 msgstr ""
 
-#: src/main/envir.c:3952 src/main/envir.c:3987
+#: src/main/envir.c:3939 src/main/envir.c:3974
 msgid "unbound variable"
 msgstr ""
 
-#: src/main/envir.c:3956
+#: src/main/envir.c:3943
 msgid "not a delayed or forced binding"
 msgstr ""
 
-#: src/main/envir.c:3970 src/main/envir.c:3991 src/main/envir.c:3996
+#: src/main/envir.c:3957 src/main/envir.c:3978 src/main/envir.c:3983
 msgid "not a delayed binding"
 msgstr ""
 
-#: src/main/envir.c:3978
+#: src/main/envir.c:3965
 msgid "not a forced binding"
 msgstr ""
 
-#: src/main/envir.c:4015 src/main/envir.c:4024
+#: src/main/envir.c:4002 src/main/envir.c:4011
 #, c-format
 msgid "no active binding for \"%s\""
 msgstr ""
 
-#: src/main/envir.c:4044 src/main/envir.c:4305
+#: src/main/envir.c:4031 src/main/envir.c:4292
 msgid "unknown op"
 msgstr ""
 
-#: src/main/envir.c:4100
+#: src/main/envir.c:4087
 msgid "cannot unbind a locked binding"
 msgstr ""
 
-#: src/main/envir.c:4102
+#: src/main/envir.c:4089
 msgid "cannot unbind an active binding"
 msgstr ""
 
-#: src/main/envir.c:4252
+#: src/main/envir.c:4239
 msgid "bad namespace name"
 msgstr ""
 
-#: src/main/envir.c:4265
+#: src/main/envir.c:4252
 msgid "namespace already registered"
 msgstr ""
 
-#: src/main/envir.c:4278
+#: src/main/envir.c:4265
 msgid "namespace not registered"
 msgstr ""
 
-#: src/main/envir.c:4351
+#: src/main/envir.c:4338
 msgid "bad variable name"
 msgstr ""
 
-#: src/main/envir.c:4393
+#: src/main/envir.c:4380
 msgid "bad namespace"
 msgstr ""
 
-#: src/main/envir.c:4429
+#: src/main/envir.c:4416
 #, c-format
 msgid "'%s' is not an exported object from 'namespace:%s'"
 msgstr ""
 
-#: src/main/envir.c:4480
+#: src/main/envir.c:4467
 msgid "bad import environment argument"
 msgstr ""
 
-#: src/main/envir.c:4485
+#: src/main/envir.c:4472
 msgid "bad export environment argument"
 msgstr ""
 
-#: src/main/envir.c:4489
+#: src/main/envir.c:4476
 msgid "length of import and export names must match"
 msgstr ""
 
-#: src/main/envir.c:4512
+#: src/main/envir.c:4499
 #, c-format
 msgid "exported symbol '%s' has no value"
 msgstr ""
 
-#: src/main/envir.c:4761
+#: src/main/envir.c:4748
 #, c-format
 msgid "unknown encoding: %d"
 msgstr ""
 
-#: src/main/envir.c:4783
+#: src/main/envir.c:4770
 #, c-format
 msgid "embedded nul in string: '%s'"
 msgstr ""
@@ -3705,16 +3745,16 @@ msgstr ""
 msgid "Error: "
 msgstr ""
 
-#: src/main/errors.c:893 src/main/errors.c:1505
+#: src/main/errors.c:893 src/main/errors.c:1506
 msgid "In addition: "
 msgstr ""
 
-#: src/main/errors.c:1019
+#: src/main/errors.c:1020
 msgid "invalid option \"error\"\n"
 msgstr ""
 
-#: src/main/errors.c:1291 src/main/errors.c:1293 src/main/options.c:469
-#: src/main/unique.c:2194 src/modules/lapack/Lapack.c:112
+#: src/main/errors.c:1292 src/main/errors.c:1294 src/main/options.c:469
+#: src/main/unique.c:2203 src/modules/lapack/Lapack.c:112
 #: src/modules/lapack/Lapack.c:353 src/modules/lapack/Lapack.c:382
 #: src/modules/lapack/Lapack.c:433 src/modules/lapack/Lapack.c:434
 #: src/modules/lapack/Lapack.c:470 src/modules/lapack/Lapack.c:508
@@ -3725,131 +3765,131 @@ msgstr ""
 msgid "'%s' must be a character string"
 msgstr ""
 
-#: src/main/errors.c:1367
+#: src/main/errors.c:1368
 msgid " [invalid string in stop(.)]"
 msgstr ""
 
-#: src/main/errors.c:1399
+#: src/main/errors.c:1400
 msgid " [invalid string in warning(.)]"
 msgstr ""
 
-#: src/main/errors.c:1415
+#: src/main/errors.c:1416
 #, c-format
 msgid "incorrect number of arguments to \"%s\""
 msgstr ""
 
-#: src/main/errors.c:1421 src/main/errors.c:1436
+#: src/main/errors.c:1422 src/main/errors.c:1437
 #, c-format
 msgid "unimplemented feature in %s"
 msgstr ""
 
-#: src/main/errors.c:1430
+#: src/main/errors.c:1431
 msgid "invalid number of arguments"
 msgstr ""
 
-#: src/main/errors.c:1431 src/main/logic.c:190
+#: src/main/errors.c:1432 src/main/logic.c:190
 msgid "invalid argument type"
 msgstr ""
 
-#: src/main/errors.c:1433
+#: src/main/errors.c:1434
 msgid "time-series/vector length mismatch"
 msgstr ""
 
-#: src/main/errors.c:1434
+#: src/main/errors.c:1435
 msgid "incompatible arguments"
 msgstr ""
 
-#: src/main/errors.c:1437
+#: src/main/errors.c:1438
 msgid "unknown error (report this!)"
 msgstr ""
 
-#: src/main/errors.c:1446
+#: src/main/errors.c:1447
 msgid "inaccurate integer conversion in coercion"
 msgstr ""
 
-#: src/main/errors.c:1449
+#: src/main/errors.c:1450
 msgid "unknown warning (report this!)"
 msgstr ""
 
-#: src/main/errors.c:1756
+#: src/main/errors.c:1757
 msgid "bad handler data"
 msgstr ""
 
-#: src/main/errors.c:1914
+#: src/main/errors.c:1915
 msgid "error message not a string"
 msgstr ""
 
-#: src/main/errors.c:1994
+#: src/main/errors.c:1995
 msgid "handler or restart stack mismatch in old restart"
 msgstr ""
 
-#: src/main/errors.c:2036 src/main/errors.c:2049
+#: src/main/errors.c:2037 src/main/errors.c:2050
 msgid "bad error message"
 msgstr ""
 
-#: src/main/errors.c:2090
+#: src/main/errors.c:2091
 msgid "bad restart"
 msgstr ""
 
-#: src/main/errors.c:2122
+#: src/main/errors.c:2123
 msgid "restart not on stack"
 msgstr ""
 
-#: src/main/errors.c:2139
+#: src/main/errors.c:2140
 msgid "not in a try context"
 msgstr ""
 
-#: src/main/errors.c:2152
+#: src/main/errors.c:2153
 msgid "error message must be a character string"
 msgstr ""
 
-#: src/main/errors.c:2695
+#: src/main/errors.c:2696
 msgid "condition object must be a VECSXP of length at least one"
 msgstr ""
 
-#: src/main/errors.c:2698
+#: src/main/errors.c:2699
 msgid "first element of condition object must be a scalar string"
 msgstr ""
 
-#: src/main/errors.c:2794
+#: src/main/errors.c:2795
 #, c-format
 msgid "argument \"%s\" is missing, with no default"
 msgstr ""
 
-#: src/main/errors.c:2797
+#: src/main/errors.c:2798
 msgid "argument is missing, with no default"
 msgstr ""
 
-#: src/main/errors.c:2831
+#: src/main/errors.c:2832
 #, c-format
 msgid "object '%s' of mode '%s' was not found"
 msgstr ""
 
-#: src/main/errors.c:2853
+#: src/main/errors.c:2854
 #, c-format
 msgid "could not find function \"%s\""
 msgstr ""
 
-#: src/main/errors.c:3032 src/main/subscript.c:298 src/main/subscript.c:302
+#: src/main/errors.c:3033 src/main/subscript.c:315 src/main/subscript.c:319
 #, c-format
 msgid "partial match of '%s' to '%s'"
 msgstr ""
 
-#: src/main/errors.c:3056
+#: src/main/errors.c:3057
 #, c-format
 msgid "partial argument match of '%s' to '%s'"
 msgstr ""
 
-#: src/main/errors.c:3067
+#: src/main/errors.c:3068
 msgid "protect(): protection stack overflow"
 msgstr ""
 
-#: src/main/errors.c:3068
+#: src/main/errors.c:3069
 msgid ""
 "evaluation nested too deeply: infinite recursion / options(expressions=)?"
 msgstr ""
 
-#: src/main/errors.c:3069
+#: src/main/errors.c:3070
 msgid "node stack overflow"
 msgstr ""
 
@@ -3891,7 +3931,7 @@ msgstr ""
 msgid "restarting interrupted promise evaluation"
 msgstr ""
 
-#: src/main/eval.c:1282 src/main/eval.c:2470 src/main/eval.c:7994
+#: src/main/eval.c:1282 src/main/eval.c:2472 src/main/eval.c:8122
 msgid "attempt to apply non-function"
 msgstr ""
 
@@ -3900,218 +3940,218 @@ msgstr ""
 msgid "%s at %s#%d: "
 msgstr ""
 
-#: src/main/eval.c:2461 src/main/eval.c:3665
+#: src/main/eval.c:2463 src/main/eval.c:3663
 #, c-format
 msgid "argument %d is empty"
 msgstr ""
 
-#: src/main/eval.c:2511
+#: src/main/eval.c:2513
 #, c-format
 msgid "could not find symbol \"%s\" in environment of the generic function"
 msgstr ""
 
-#: src/main/eval.c:2529
+#: src/main/eval.c:2531
 #, c-format
 msgid "symbol \"%s\" not in environment of method"
 msgstr ""
 
-#: src/main/eval.c:2663
+#: src/main/eval.c:2661
 msgid "the condition has length > 1"
 msgstr ""
 
-#: src/main/eval.c:2680
+#: src/main/eval.c:2678
 msgid "missing value where TRUE/FALSE needed"
 msgstr ""
 
-#: src/main/eval.c:2681
+#: src/main/eval.c:2679
 msgid "argument is not interpretable as logical"
 msgstr ""
 
-#: src/main/eval.c:2682
+#: src/main/eval.c:2680
 msgid "argument is of length zero"
 msgstr ""
 
-#: src/main/eval.c:2780
+#: src/main/eval.c:2778
 msgid "non-symbol loop variable"
 msgstr ""
 
-#: src/main/eval.c:2873 src/main/eval.c:7694
+#: src/main/eval.c:2871 src/main/eval.c:7822
 msgid "invalid for() loop sequence"
 msgstr ""
 
-#: src/main/eval.c:3022
+#: src/main/eval.c:3020
 msgid "multi-argument returns are not permitted"
 msgstr ""
 
-#: src/main/eval.c:3072
+#: src/main/eval.c:3070
 msgid "\"expr\" must be a call expression"
 msgstr ""
 
-#: src/main/eval.c:3178
+#: src/main/eval.c:3176
 msgid "invalid (NULL) left side of assignment"
 msgstr ""
 
-#: src/main/eval.c:3219
+#: src/main/eval.c:3217
 msgid "target of assignment expands to non-language object"
 msgstr ""
 
-#: src/main/eval.c:3309
+#: src/main/eval.c:3307
 #, c-format
 msgid "overlong name in '%s'"
 msgstr ""
 
-#: src/main/eval.c:3436
+#: src/main/eval.c:3434
 msgid "cannot do complex assignments in base namespace"
 msgstr ""
 
-#: src/main/eval.c:3438
+#: src/main/eval.c:3436
 msgid "cannot do complex assignments in base environment"
 msgstr ""
 
-#: src/main/eval.c:3451
+#: src/main/eval.c:3449
 msgid "existing `*tmp*` binding is locked"
 msgstr ""
 
-#: src/main/eval.c:3453
+#: src/main/eval.c:3451
 msgid "existing `*tmp*` binding is an active binding"
 msgstr ""
 
-#: src/main/eval.c:3494 src/main/eval.c:3523
+#: src/main/eval.c:3492 src/main/eval.c:3521
 msgid "invalid function in complex assignment"
 msgstr ""
 
-#: src/main/eval.c:3597
+#: src/main/eval.c:3595
 msgid "invalid (do_set) left-hand side to assignment"
 msgstr ""
 
-#: src/main/eval.c:3679
+#: src/main/eval.c:3677
 #, c-format
 msgid "'%s' is missing"
 msgstr ""
 
-#: src/main/eval.c:3870
+#: src/main/eval.c:3868
 #, c-format
 msgid "invalid formal argument list for \"%s\""
 msgstr ""
 
-#: src/main/eval.c:3927 src/main/eval.c:3958 src/main/eval.c:3963
+#: src/main/eval.c:3925 src/main/eval.c:3956 src/main/eval.c:3961
 #, c-format
 msgid "invalid '%s' argument of type '%s'"
 msgstr ""
 
-#: src/main/eval.c:3955
+#: src/main/eval.c:3953
 msgid "numeric 'envir' arg not of length one"
 msgstr ""
 
-#: src/main/eval.c:4054 src/main/eval.c:4067
+#: src/main/eval.c:4052 src/main/eval.c:4065
 msgid "'Recall' called from outside a closure"
 msgstr ""
 
-#: src/main/eval.c:4161
+#: src/main/eval.c:4286
 msgid "value in '...' is not a promise"
 msgstr ""
 
-#: src/main/eval.c:4475
+#: src/main/eval.c:4600
 #, c-format
 msgid "Incompatible methods (\"%s\", \"%s\") for \"%s\""
 msgstr ""
 
-#: src/main/eval.c:4527
+#: src/main/eval.c:4652
 msgid "dispatch error in group dispatch"
 msgstr ""
 
-#: src/main/eval.c:5014
+#: src/main/eval.c:5139
 #, c-format
 msgid "\"%s\" is not a %s function"
 msgstr ""
 
-#: src/main/eval.c:5658
+#: src/main/eval.c:5783
 msgid "bad opcode"
 msgstr ""
 
-#: src/main/eval.c:6803
+#: src/main/eval.c:6928
 #, c-format
 msgid "invalid %s type in 'x %s y'"
 msgstr ""
 
-#: src/main/eval.c:7560
+#: src/main/eval.c:7687
 msgid "byte code version mismatch"
 msgstr ""
 
-#: src/main/eval.c:7827
+#: src/main/eval.c:7955
 msgid "invalid sequence argument in for loop"
 msgstr ""
 
-#: src/main/eval.c:7983 src/main/names.c:1387
+#: src/main/eval.c:8111 src/main/names.c:1391
 #, c-format
 msgid "there is no .Internal function '%s'"
 msgstr ""
 
-#: src/main/eval.c:8123 src/main/eval.c:8545 src/main/eval.c:8586
+#: src/main/eval.c:8251 src/main/eval.c:8674 src/main/eval.c:8715
 msgid "bad function"
 msgstr ""
 
-#: src/main/eval.c:8136
+#: src/main/eval.c:8264
 msgid "not a BUILTIN function"
 msgstr ""
 
-#: src/main/eval.c:8647
+#: src/main/eval.c:8776
 msgid "bad numeric 'switch' offsets"
 msgstr ""
 
-#: src/main/eval.c:8653
+#: src/main/eval.c:8782
 msgid "numeric EXPR required for 'switch' without named alternatives"
 msgstr ""
 
-#: src/main/eval.c:8657
+#: src/main/eval.c:8786
 msgid "bad character 'switch' offsets"
 msgstr ""
 
-#: src/main/eval.c:8802
+#: src/main/eval.c:8931
 msgid "cannot find index for threaded code address"
 msgstr ""
 
-#: src/main/eval.c:9077
+#: src/main/eval.c:9206
 msgid "invalid body"
 msgstr ""
 
-#: src/main/eval.c:9097
+#: src/main/eval.c:9226
 msgid "invalid symbol"
 msgstr ""
 
-#: src/main/eval.c:9141
+#: src/main/eval.c:9270
 msgid "argument is not a byte code object"
 msgstr ""
 
-#: src/main/eval.c:9212 src/main/eval.c:9231 src/main/eval.c:9265
+#: src/main/eval.c:9341 src/main/eval.c:9360 src/main/eval.c:9394
 msgid "constant buffer must be a generic vector"
 msgstr ""
 
-#: src/main/eval.c:9267
+#: src/main/eval.c:9396
 msgid "bad constant count"
 msgstr ""
 
-#: src/main/eval.c:9307
+#: src/main/eval.c:9436
 msgid "profile timer in use"
 msgstr ""
 
-#: src/main/eval.c:9309
+#: src/main/eval.c:9438
 msgid "already byte code profiling"
 msgstr ""
 
-#: src/main/eval.c:9329
+#: src/main/eval.c:9458
 msgid "setting profile timer failed"
 msgstr ""
 
-#: src/main/eval.c:9348
+#: src/main/eval.c:9477
 msgid "not byte code profiling"
 msgstr ""
 
-#: src/main/eval.c:9365 src/main/eval.c:9370 src/main/eval.c:9375
+#: src/main/eval.c:9494 src/main/eval.c:9499 src/main/eval.c:9504
 msgid "byte code profiling is not supported in this build"
 msgstr ""
 
-#: src/main/eval.c:9452
+#: src/main/eval.c:9581
 #, c-format
 msgid "'%s' is not of type %s"
 msgstr ""
@@ -4212,8 +4252,8 @@ msgstr ""
 msgid "out of memory while parsing"
 msgstr ""
 
-#: src/main/gram.y:2144 src/main/gram.y:4004 src/main/gram.y:4012
-#: src/main/gram.y:4019 src/main/gram.y:4027
+#: src/main/gram.y:2144 src/main/gram.y:4010 src/main/gram.y:4018
+#: src/main/gram.y:4025 src/main/gram.y:4033
 #, c-format
 msgid "contextstack overflow (%s:%d:%d)"
 msgstr ""
@@ -4283,91 +4323,91 @@ msgstr ""
 msgid "invalid multibyte character (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:2890
+#: src/main/gram.y:2896
 #, c-format
 msgid "bidi formatting not allowed, use escapes instead (\\u%04x) (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:2942 src/main/gram.y:2973 src/main/gram.y:3020
-#: src/main/gram.y:3067
+#: src/main/gram.y:2948 src/main/gram.y:2979 src/main/gram.y:3026
+#: src/main/gram.y:3073
 #, c-format
 msgid "nul character not allowed (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:2945
+#: src/main/gram.y:2951
 #, c-format
 msgid "\\%o exceeds maximum allowed octal value \\377 (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:2964
+#: src/main/gram.y:2970
 #, c-format
 msgid "'\\x' used without hex digits in character string (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:2983
+#: src/main/gram.y:2989
 #, c-format
 msgid "\\uxxxx sequences not supported inside backticks (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3003
+#: src/main/gram.y:3009
 #, c-format
 msgid "'\\u' used without hex digits in character string (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3015
+#: src/main/gram.y:3021
 #, c-format
 msgid "invalid \\u{xxxx} sequence (line %d)"
 msgstr ""
 
-#: src/main/gram.y:3030
+#: src/main/gram.y:3036
 #, c-format
 msgid "\\Uxxxxxxxx sequences not supported inside backticks (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3050
+#: src/main/gram.y:3056
 #, c-format
 msgid "'\\U' used without hex digits in character string (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3062
+#: src/main/gram.y:3068
 #, c-format
 msgid "invalid \\U{xxxxxxxx} sequence (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3071
+#: src/main/gram.y:3077
 #, c-format
 msgid "invalid \\U{xxxxxxxx} value %6x (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3074
+#: src/main/gram.y:3080
 #, c-format
 msgid "invalid \\Uxxxxxxxx value %6x (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3122
+#: src/main/gram.y:3128
 #, c-format
 msgid "'\\%s' is an unrecognized escape in character string (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3203 src/main/gram.y:3343
+#: src/main/gram.y:3209 src/main/gram.y:3349
 #, c-format
 msgid ""
 "mixing Unicode and octal/hex escapes in a string is not allowed (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3208 src/main/gram.y:3348
+#: src/main/gram.y:3214 src/main/gram.y:3354
 #, c-format
 msgid ""
 "string containing Unicode escapes not in this locale\n"
 "is too long (max 10000 chars) (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:3246
+#: src/main/gram.y:3252
 #, c-format
 msgid "malformed raw string literal (%s:%d:%d)"
 msgstr ""
 
-#: src/main/gram.y:4118
+#: src/main/gram.y:4124
 #, c-format
 msgid "internal parser error (%s:%d:%d)"
 msgstr ""
@@ -4379,22 +4419,27 @@ msgid ""
 "pretty()"
 msgstr ""
 
-#: src/main/grep.c:155
+#: src/main/grep.c:156
 #, c-format
 msgid "TRE pattern compilation error '%s'"
 msgstr ""
 
-#: src/main/grep.c:156
+#: src/main/grep.c:157
 #, c-format
 msgid "invalid regular expression '%s', reason '%s'"
 msgstr ""
 
-#: src/main/grep.c:158
+#: src/main/grep.c:159
 #, c-format
 msgid "invalid regular expression, reason '%s'"
 msgstr ""
 
-#: src/main/grep.c:261
+#: src/main/grep.c:259
+#, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#: src/main/grep.c:265
 #, c-format
 msgid ""
 "PCRE error\n"
@@ -4402,7 +4447,11 @@ msgid ""
 "\tfor element %d"
 msgstr ""
 
-#: src/main/grep.c:448 src/main/grep.c:524
+#: src/main/grep.c:430
+msgid "allocation of PCRE compile context failed"
+msgstr ""
+
+#: src/main/grep.c:454 src/main/grep.c:559
 #, c-format
 msgid ""
 "PCRE pattern compilation error\n"
@@ -4410,103 +4459,118 @@ msgid ""
 "\tat '%s'\n"
 msgstr ""
 
-#: src/main/grep.c:450 src/main/grep.c:527
+#: src/main/grep.c:456 src/main/grep.c:562
 #, c-format
 msgid "invalid regular expression '%s'"
 msgstr ""
 
-#: src/main/grep.c:462
+#: src/main/grep.c:468
+msgid "allocation of PCRE match context failed"
+msgstr ""
+
+#: src/main/grep.c:477
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
 "\t'%s'"
 msgstr ""
 
-#: src/main/grep.c:535
+#: src/main/grep.c:508
+msgid "allocation of PCRE match data failed"
+msgstr ""
+
+#: src/main/grep.c:570
 #, c-format
 msgid ""
 "PCRE pattern study error\n"
 "\t'%s'\n"
 msgstr ""
 
-#: src/main/grep.c:634 src/main/grep.c:736 src/main/grep.c:852
-#: src/main/grep.c:1408 src/main/grep.c:2268 src/main/grep.c:3160
-#: src/main/grep.c:3250
+#: src/main/grep.c:755 src/main/grep.c:857 src/main/grep.c:983
+#: src/main/grep.c:1557 src/main/grep.c:2413 src/main/grep.c:3304
+#: src/main/grep.c:3394
 #, c-format
 msgid "input string %lld is invalid UTF-8"
 msgstr ""
 
-#: src/main/grep.c:712 src/main/grep.c:812
+#: src/main/grep.c:833 src/main/grep.c:933
 #, c-format
 msgid "'split' string %lld is invalid UTF-8"
 msgstr ""
 
-#: src/main/grep.c:717 src/main/grep.c:817 src/main/grep.c:1048
+#: src/main/grep.c:838 src/main/grep.c:938 src/main/grep.c:1182
 #, c-format
 msgid "'split' string %lld is invalid in this locale"
 msgstr ""
 
-#: src/main/grep.c:966
+#: src/main/grep.c:1096
 #, c-format
 msgid "'split' string %lld is invalid"
 msgstr ""
 
-#: src/main/grep.c:982 src/main/grep.c:1400 src/main/grep.c:2264
-#: src/main/grep.c:2572 src/main/grep.c:3151
+#: src/main/grep.c:1116 src/main/grep.c:1549 src/main/grep.c:2409
+#: src/main/grep.c:2704 src/main/grep.c:3295
 #, c-format
 msgid "input string %lld is invalid"
 msgstr ""
 
-#: src/main/grep.c:1356 src/main/grep.c:3042 src/main/grep.c:3384
+#: src/main/grep.c:1241 src/main/grep.c:1256 src/main/grep.c:1597
+#: src/main/grep.c:2582 src/main/grep.c:2756 src/main/grep.c:3372
+#: src/main/grep.c:3590
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
+
+#: src/main/grep.c:1495 src/main/grep.c:3175 src/main/grep.c:3513
 msgid "regular expression is invalid"
 msgstr ""
 
-#: src/main/grep.c:1359 src/main/grep.c:3045
+#: src/main/grep.c:1498 src/main/grep.c:3178
 msgid "regular expression is invalid UTF-8"
 msgstr ""
 
-#: src/main/grep.c:1817
+#: src/main/grep.c:1951
 msgid "pattern matches an empty string infinitely, returning first match only"
 msgstr ""
 
-#: src/main/grep.c:2044
+#: src/main/grep.c:2177
 msgid "result string is too long"
 msgstr ""
 
-#: src/main/grep.c:2202
+#: src/main/grep.c:2337
 msgid "'pattern' is invalid"
 msgstr ""
 
-#: src/main/grep.c:2204
+#: src/main/grep.c:2339
 msgid "'replacement' is invalid"
 msgstr ""
 
-#: src/main/grep.c:2209
+#: src/main/grep.c:2344
 msgid "'pattern' is invalid UTF-8"
 msgstr ""
 
-#: src/main/grep.c:2211
+#: src/main/grep.c:2346
 msgid "'replacement' is invalid UTF-8"
 msgstr ""
 
-#: src/main/grep.c:2215
+#: src/main/grep.c:2350
 msgid "'pattern' is invalid in this locale"
 msgstr ""
 
-#: src/main/grep.c:2218
+#: src/main/grep.c:2353
 msgid "'replacement' is invalid in this locale"
 msgstr ""
 
-#: src/main/grep.c:2223
+#: src/main/grep.c:2358
 msgid "zero-length pattern"
 msgstr ""
 
-#: src/main/grep.c:3066
+#: src/main/grep.c:3199
 #, c-format
 msgid "'pcre2_patterninfo' returned '%d' "
 msgstr ""
 
-#: src/main/grep.c:3083
+#: src/main/grep.c:3217
 #, c-format
 msgid "'pcre_fullinfo' returned '%d' "
 msgstr ""
@@ -4666,18 +4730,18 @@ msgstr ""
 msgid "invalid partial string match"
 msgstr ""
 
-#: src/main/match.c:232 src/main/match.c:275 src/main/objects.c:49
+#: src/main/match.c:202 src/main/match.c:244 src/main/objects.c:49
 #: src/main/objects.c:60 src/main/summary.c:418
 #, c-format
 msgid "formal argument \"%s\" matched by multiple actual arguments"
 msgstr ""
 
-#: src/main/match.c:236 src/main/match.c:272
+#: src/main/match.c:206 src/main/match.c:241
 #, c-format
 msgid "argument %d matches multiple formal arguments"
 msgstr ""
 
-#: src/main/match.c:381
+#: src/main/match.c:350
 #, c-format
 msgid "unused argument %s"
 msgid_plural "unused arguments %s"
@@ -4688,246 +4752,252 @@ msgstr[1] ""
 msgid "a limit lower than current usage, so ignored"
 msgstr ""
 
-#: src/main/memory.c:1398
+#: src/main/memory.c:1407
 msgid "can only weakly reference/finalize reference objects"
 msgstr ""
 
-#: src/main/memory.c:1434
+#: src/main/memory.c:1443
 msgid "finalizer must be a function or NULL"
 msgstr ""
 
-#: src/main/memory.c:1490 src/main/memory.c:1498 src/main/memory.c:1509
+#: src/main/memory.c:1499 src/main/memory.c:1507 src/main/memory.c:1518
 msgid "not a weak reference"
 msgstr ""
 
-#: src/main/memory.c:1659
+#: src/main/memory.c:1668
 msgid "first argument must be environment or external pointer"
 msgstr ""
 
-#: src/main/memory.c:1661
+#: src/main/memory.c:1670
 msgid "second argument must be a function"
 msgstr ""
 
-#: src/main/memory.c:1665
+#: src/main/memory.c:1674
 msgid "third argument must be 'TRUE' or 'FALSE'"
 msgstr ""
 
-#: src/main/memory.c:2168
+#: src/main/memory.c:2178
 msgid "vector memory exhausted"
 msgstr ""
 
-#: src/main/memory.c:2181
+#: src/main/memory.c:2191
 #, c-format
 msgid "vector memory limit of %0.1f %s reached, see mem.maxVSize()"
 msgstr ""
 
-#: src/main/memory.c:2189
+#: src/main/memory.c:2199
 msgid "cons memory exhausted"
 msgstr ""
 
-#: src/main/memory.c:2192
+#: src/main/memory.c:2202
 #, c-format
 msgid "cons memory limit of %llu nodes reached, see mem.maxNSize()"
 msgstr ""
 
-#: src/main/memory.c:2198
+#: src/main/memory.c:2208
 msgid "memory exhausted"
 msgstr ""
 
-#: src/main/memory.c:2333
+#: src/main/memory.c:2343
 #, c-format
 msgid "cannot allocate memory block of size %0.f %s"
 msgstr ""
 
-#: src/main/memory.c:2338
+#: src/main/memory.c:2348
 #, c-format
 msgid "cannot allocate memory block of size %0.1f %s"
 msgstr ""
 
-#: src/main/memory.c:2745 src/main/memory.c:2773 src/main/memory.c:2786
-#: src/main/memory.c:2799 src/main/memory.c:2814
+#: src/main/memory.c:2755 src/main/memory.c:2783 src/main/memory.c:2796
+#: src/main/memory.c:2809 src/main/memory.c:2824
 #, c-format
 msgid "cannot allocate vector of length %lld"
 msgstr ""
 
-#: src/main/memory.c:2747
+#: src/main/memory.c:2757
 msgid "negative length vectors are not allowed"
 msgstr ""
 
-#: src/main/memory.c:2836
+#: src/main/memory.c:2846
 #, c-format
 msgid "invalid type/length (%s/%lld) in vector allocation"
 msgstr ""
 
-#: src/main/memory.c:2923 src/main/memory.c:2927
+#: src/main/memory.c:2933 src/main/memory.c:2937
 #, c-format
 msgid "cannot allocate vector of size %0.1f %s"
 msgstr ""
 
-#: src/main/memory.c:2931
+#: src/main/memory.c:2941
 #, c-format
 msgid "cannot allocate vector of size %0.f %s"
 msgstr ""
 
-#: src/main/memory.c:3423
+#: src/main/memory.c:3433
 #, c-format
 msgid "unprotect(): only %d protected item"
 msgid_plural "unprotect(): only %d protected items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/main/memory.c:3461
+#: src/main/memory.c:3471
 msgid "unprotect_ptr: pointer not found"
 msgstr ""
 
-#: src/main/memory.c:3500
+#: src/main/memory.c:3510
 #, c-format
 msgid "R_Reprotect: only %d protected item, can't reprotect index %d"
 msgid_plural "R_Reprotect: only %d protected items, can't reprotect index %d"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/main/memory.c:3554
+#: src/main/memory.c:3564
 #, c-format
 msgid "'R_Calloc' could not allocate memory (%llu of %llu bytes)"
 msgstr ""
 
-#: src/main/memory.c:3565
+#: src/main/memory.c:3575
 #, c-format
 msgid "'R_Realloc' could not re-allocate memory (%llu bytes)"
 msgstr ""
 
-#: src/main/memory.c:3581 src/main/memory.c:3588
+#: src/main/memory.c:3591 src/main/memory.c:3598
 #, c-format
 msgid "object is too large (%llu bytes)"
 msgstr ""
 
-#: src/main/memory.c:3821
+#: src/main/memory.c:3831
 #, c-format
 msgid "%s: argument of type %s is not an external pointer"
 msgstr ""
 
-#: src/main/memory.c:3984
+#: src/main/memory.c:3994
 #, c-format
 msgid "can't change type from %s to %s"
 msgstr ""
 
-#: src/main/memory.c:3991
+#: src/main/memory.c:4001
 #, c-format
 msgid "can't change the type of an ALTREP object from %s to %s"
 msgstr ""
 
-#: src/main/memory.c:3998
+#: src/main/memory.c:4008
 msgid "can't change the type of a binding cell"
 msgstr ""
 
-#: src/main/memory.c:4097
+#: src/main/memory.c:4107
 #, c-format
 msgid "SETLENGTH() can only be applied to a standard vector, not a '%s'"
 msgstr ""
 
-#: src/main/memory.c:4128
+#: src/main/memory.c:4138
 #, c-format
 msgid "attempt access index %lld/%lld in STRING_ELT"
 msgstr ""
 
-#: src/main/memory.c:4146
+#: src/main/memory.c:4156
 #, c-format
 msgid "attempt access index %lld/%lld in VECTOR_ELT"
 msgstr ""
 
-#: src/main/memory.c:4303
+#: src/main/memory.c:4313
 #, c-format
 msgid "attempt to set index %lld/%lld in SET_STRING_ELT"
 msgstr ""
 
-#: src/main/memory.c:4324
+#: src/main/memory.c:4334
 #, c-format
 msgid "attempt to set index %lld/%lld in SET_VECTOR_ELT"
 msgstr ""
 
-#: src/main/memory.c:4507 src/main/memory.c:4516 src/main/memory.c:4529
-#: src/main/memory.c:4546 src/main/memory.c:4561 src/main/memory.c:4577
-#: src/main/memory.c:4596
+#: src/main/memory.c:4517 src/main/memory.c:4526 src/main/memory.c:4539
+#: src/main/memory.c:4556 src/main/memory.c:4571 src/main/memory.c:4587
+#: src/main/memory.c:4606
 msgid "bad value"
 msgstr ""
 
-#: src/main/memory.c:4619
+#: src/main/memory.c:4629
 #, c-format
 msgid "%s: argument of type %s is not a closure"
 msgstr ""
 
-#: src/main/memory.c:4653
+#: src/main/memory.c:4663
 #, c-format
 msgid "%s: argument of type %s is not a symbol or NULL"
 msgstr ""
 
-#: src/main/memory.c:4685
+#: src/main/memory.c:4695
 #, c-format
 msgid "%s: argument of type %s is not an environment or NULL"
 msgstr ""
 
-#: src/main/memory.c:4710
+#: src/main/memory.c:4720
 msgid "cycles in parent chains are not allowed"
 msgstr ""
 
-#: src/main/memory.c:4856
+#: src/main/memory.c:4866
 msgid "memory profiling is not available on this system"
 msgstr ""
 
-#: src/main/memory.c:4919
+#: src/main/memory.c:4929
 #, c-format
 msgid "Rprofmem: cannot open output file '%s'"
 msgstr ""
 
-#: src/main/memory.c:5038
+#: src/main/memory.c:5048
 #, c-format
 msgid "long vectors not supported yet: %s:%d"
 msgstr ""
 
-#: src/main/memory.c:5072
+#: src/main/memory.c:5082
 #, c-format
 msgid "cannot make a resizable vector of type '%s'"
 msgstr ""
 
-#: src/main/memory.c:5084
+#: src/main/memory.c:5094
 msgid "ALTREP objects cannot be made resizable"
 msgstr ""
 
-#: src/main/memory.c:5086
+#: src/main/memory.c:5096
 msgid "cannot make non-vector objects resizable"
 msgstr ""
 
-#: src/main/memory.c:5111
+#: src/main/memory.c:5121
 msgid "invalid negative 'newlen'"
 msgstr ""
 
-#: src/main/memory.c:5114
+#: src/main/memory.c:5124
 msgid "not a resizable vector"
 msgstr ""
 
-#: src/main/memory.c:5116
+#: src/main/memory.c:5126
 msgid "'newlen' is too large"
 msgstr ""
 
-#: src/main/names.c:1084
+#: src/main/names.c:1089
 msgid "string argument required"
 msgstr ""
 
-#: src/main/names.c:1087
+#: src/main/names.c:1092
 msgid "no such primitive function"
 msgstr ""
 
-#: src/main/names.c:1283 src/main/names.c:1317
+#: src/main/names.c:1287 src/main/names.c:1321
 msgid "attempt to use zero-length variable name"
 msgstr ""
 
-#: src/main/names.c:1285 src/main/names.c:1319
+#: src/main/names.c:1289 src/main/names.c:1323
 #, c-format
 msgid "variable names are limited to %d bytes"
 msgstr ""
 
-#: src/main/names.c:1382 src/main/names.c:1385
+#: src/main/names.c:1352 src/main/names.c:1357 src/main/names.c:1362
+#: src/main/names.c:1367
+#, c-format
+msgid "class name too long in '%s'"
+msgstr ""
+
+#: src/main/names.c:1386 src/main/names.c:1389
 msgid "invalid .Internal() argument"
 msgstr ""
 
@@ -4949,183 +5019,183 @@ msgid ""
 "package not attached?)"
 msgstr ""
 
-#: src/main/objects.c:549
+#: src/main/objects.c:576
 msgid "there must be a 'generic' argument"
 msgstr ""
 
-#: src/main/objects.c:553
+#: src/main/objects.c:580
 msgid "'generic' argument must be a character string"
 msgstr ""
 
-#: src/main/objects.c:560
+#: src/main/objects.c:587
 msgid "'UseMethod' used in an inappropriate fashion"
-msgstr ""
-
-#: src/main/objects.c:590
-#, c-format
-msgid "illegal class of length 0 when using method for '%s'"
 msgstr ""
 
 #: src/main/objects.c:617
 #, c-format
+msgid "illegal class of length 0 when using method for '%s'"
+msgstr ""
+
+#: src/main/objects.c:644
+#, c-format
 msgid "no applicable method for '%s' applied to an object of class \"%s\""
 msgstr ""
 
-#: src/main/objects.c:726
+#: src/main/objects.c:753
 msgid "'NextMethod' called from outside a function"
 msgstr ""
 
-#: src/main/objects.c:732
+#: src/main/objects.c:759
 msgid "'NextMethod' called from an anonymous function"
 msgstr ""
 
-#: src/main/objects.c:753
+#: src/main/objects.c:780
 msgid "no calling generic was found: was a method called directly?"
 msgstr ""
 
-#: src/main/objects.c:756
+#: src/main/objects.c:783
 #, c-format
 msgid "'function' is not a function, but of type %d"
 msgstr ""
 
-#: src/main/objects.c:783
+#: src/main/objects.c:810
 msgid "wrong argument ..."
 msgstr ""
 
-#: src/main/objects.c:795
+#: src/main/objects.c:822
 msgid "object not specified"
 msgstr ""
 
-#: src/main/objects.c:803 src/main/objects.c:810
+#: src/main/objects.c:830 src/main/objects.c:837
 msgid "generic function not specified"
 msgstr ""
 
-#: src/main/objects.c:807
+#: src/main/objects.c:834
 msgid "invalid generic argument to 'NextMethod'"
 msgstr ""
 
-#: src/main/objects.c:819
+#: src/main/objects.c:846
 msgid "invalid 'group' argument found in 'NextMethod'"
 msgstr ""
 
-#: src/main/objects.c:836
+#: src/main/objects.c:863
 msgid "wrong value for .Method"
 msgstr ""
 
-#: src/main/objects.c:846
+#: src/main/objects.c:873
 msgid "Incompatible methods ignored"
 msgstr ""
 
-#: src/main/objects.c:903 src/main/objects.c:910
+#: src/main/objects.c:930 src/main/objects.c:937
 msgid "no method to invoke"
 msgstr ""
 
-#: src/main/objects.c:961
+#: src/main/objects.c:988
 msgid "cannot unclass an environment"
 msgstr ""
 
-#: src/main/objects.c:964
+#: src/main/objects.c:991
 msgid "cannot unclass an external pointer"
 msgstr ""
 
-#: src/main/objects.c:1025
+#: src/main/objects.c:1052
 msgid ""
 "'what' must be a character vector or an object with a nameOfClass() method"
 msgstr ""
 
-#: src/main/objects.c:1030
+#: src/main/objects.c:1057
 msgid "'which' must be a length 1 logical vector"
 msgstr ""
 
-#: src/main/objects.c:1145
+#: src/main/objects.c:1172
 msgid "could not find correct environment; please report!"
 msgstr ""
 
-#: src/main/objects.c:1236
+#: src/main/objects.c:1263
 msgid "'onOff' must be TRUE or FALSE"
 msgstr ""
 
-#: src/main/objects.c:1301
+#: src/main/objects.c:1328
 #, c-format
 msgid "unable to find a non-generic version of function \"%s\""
 msgstr ""
 
-#: src/main/objects.c:1333
+#: src/main/objects.c:1360
 msgid ""
 "'standardGeneric' called without 'methods' dispatch enabled (will be ignored)"
 msgstr ""
 
-#: src/main/objects.c:1341
+#: src/main/objects.c:1368
 msgid "argument to 'standardGeneric' must be a non-empty character string"
 msgstr ""
 
-#: src/main/objects.c:1346
+#: src/main/objects.c:1373
 #, c-format
 msgid ""
 "call to standardGeneric(\"%s\") apparently not from the body of that generic "
 "function"
 msgstr ""
 
-#: src/main/objects.c:1445
+#: src/main/objects.c:1472
 #, c-format
 msgid ""
 "invalid primitive methods code (\"%s\"): should be \"clear\", \"reset\", "
 "\"set\", or \"suppress\""
 msgstr ""
 
-#: src/main/objects.c:1453
+#: src/main/objects.c:1480
 msgid "invalid object: must be a primitive function"
 msgstr ""
 
-#: src/main/objects.c:1500
+#: src/main/objects.c:1527
 #, c-format
 msgid ""
 "the formal definition of a primitive generic must be a function object (got "
 "type '%s')"
 msgstr ""
 
-#: src/main/objects.c:1530
+#: src/main/objects.c:1557
 #, c-format
 msgid "object returned as generic function \"%s\" does not appear to be one"
 msgstr ""
 
-#: src/main/objects.c:1619
+#: src/main/objects.c:1646
 msgid "invalid primitive operation given for dispatch"
 msgstr ""
 
-#: src/main/objects.c:1650 src/main/objects.c:1678
-msgid "dispatch error"
-msgstr ""
-
-#: src/main/objects.c:1672
+#: src/main/objects.c:1665
 #, c-format
 msgid ""
 "primitive function \"%s\" has been set for methods but no generic function "
 "supplied"
 msgstr ""
 
-#: src/main/objects.c:1703
+#: src/main/objects.c:1678 src/main/objects.c:1701
+msgid "dispatch error"
+msgstr ""
+
+#: src/main/objects.c:1726
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr ""
 
-#: src/main/objects.c:1719
+#: src/main/objects.c:1742
 msgid "'methods' package not yet loaded"
 msgstr ""
 
-#: src/main/objects.c:1729
+#: src/main/objects.c:1752
 msgid "R_getClassDef(.) called with NULL string pointer"
 msgstr ""
 
-#: src/main/objects.c:1776
+#: src/main/objects.c:1799
 msgid "C level NEW macro called with null class definition pointer"
 msgstr ""
 
-#: src/main/objects.c:1780
+#: src/main/objects.c:1803
 #, c-format
 msgid "trying to generate an object from a virtual class (\"%s\")"
 msgstr ""
 
-#: src/main/objects.c:1874
+#: src/main/objects.c:1912
 #, c-format
 msgid "object of class \"%s\" does not correspond to a valid S3 object"
 msgstr ""
@@ -5401,8 +5471,8 @@ msgstr ""
 msgid "error while listing a directory: '%s'"
 msgstr ""
 
-#: src/main/platform.c:1442 src/main/platform.c:3101 src/main/platform.c:3115
-#: src/main/platform.c:3147 src/main/platform.c:3168
+#: src/main/platform.c:1442 src/main/platform.c:3108 src/main/platform.c:3122
+#: src/main/platform.c:3154 src/main/platform.c:3175
 msgid "over-long path"
 msgstr ""
 
@@ -5418,12 +5488,12 @@ msgstr ""
 msgid "file name too long"
 msgstr ""
 
-#: src/main/platform.c:2111 src/main/platform.c:2175 src/main/sysutils.c:2999
-#: src/main/sysutils.c:3013
+#: src/main/platform.c:2111 src/main/platform.c:2175 src/main/sysutils.c:3019
+#: src/main/sysutils.c:3033
 msgid "internal out-of-memory condition"
 msgstr ""
 
-#: src/main/platform.c:2171 src/main/sysutils.c:3009
+#: src/main/platform.c:2171 src/main/sysutils.c:3029
 #, c-format
 msgid "read error on '%s'"
 msgstr ""
@@ -5447,83 +5517,83 @@ msgstr ""
 msgid "using locale code page other than %d%s may cause problems"
 msgstr ""
 
-#: src/main/platform.c:2701 src/main/platform.c:2759
+#: src/main/platform.c:2708 src/main/platform.c:2766
 msgid "zero-length 'path' argument"
 msgstr ""
 
-#: src/main/platform.c:2735
+#: src/main/platform.c:2742
 #, c-format
 msgid "'%s' already exists"
 msgstr ""
 
-#: src/main/platform.c:2738
+#: src/main/platform.c:2745
 #, c-format
 msgid "cannot create dir '%s', reason '%s'"
 msgstr ""
 
-#: src/main/platform.c:2791
+#: src/main/platform.c:2798
 #, c-format
 msgid "'%ls' already exists"
 msgstr ""
 
-#: src/main/platform.c:2793 src/main/platform.c:2799
+#: src/main/platform.c:2800 src/main/platform.c:2806
 #, c-format
 msgid "cannot create dir '%ls', reason '%s'"
 msgstr ""
 
-#: src/main/platform.c:2840 src/main/platform.c:3081
+#: src/main/platform.c:2847 src/main/platform.c:3088
 msgid "too deep nesting"
 msgstr ""
 
-#: src/main/platform.c:2873
+#: src/main/platform.c:2880
 #, c-format
 msgid "cannot overwrite non-directory %ls with directory %ls"
 msgstr ""
 
-#: src/main/platform.c:2879
+#: src/main/platform.c:2886
 #, c-format
 msgid "problem creating directory %ls: %s"
 msgstr ""
 
-#: src/main/platform.c:2901
+#: src/main/platform.c:2908
 #, c-format
 msgid "problem reading directory %ls: %s"
 msgstr ""
 
-#: src/main/platform.c:2918
+#: src/main/platform.c:2925
 #, c-format
 msgid "problem copying %ls to %ls: %s"
 msgstr ""
 
-#: src/main/platform.c:3129
+#: src/main/platform.c:3136
 #, c-format
 msgid "cannot overwrite non-directory %s with directory %s"
 msgstr ""
 
-#: src/main/platform.c:3134
+#: src/main/platform.c:3141
 #, c-format
 msgid "problem creating directory %s: %s"
 msgstr ""
 
-#: src/main/platform.c:3157
+#: src/main/platform.c:3164
 #, c-format
 msgid "problem reading directory %s: %s"
 msgstr ""
 
-#: src/main/platform.c:3177
+#: src/main/platform.c:3184
 #, c-format
 msgid "problem copying %s to %s: %s"
 msgstr ""
 
-#: src/main/platform.c:3337
+#: src/main/platform.c:3344
 msgid "'mode' must be of length at least one"
 msgstr ""
 
-#: src/main/platform.c:3405
+#: src/main/platform.c:3412
 msgid "insufficient OS support on this platform"
 msgstr ""
 
-#: src/main/platform.c:3515
+#: src/main/platform.c:3527
 #, c-format
 msgid "'%s' must be of length at least one"
 msgstr ""
@@ -5545,27 +5615,27 @@ msgstr ""
 msgid "invalid math style encountered"
 msgstr ""
 
-#: src/main/plotmath.c:1265 src/main/plotmath.c:1371 src/main/plotmath.c:2664
+#: src/main/plotmath.c:1267 src/main/plotmath.c:1373 src/main/plotmath.c:2666
 msgid "invalid mathematical annotation"
 msgstr ""
 
-#: src/main/plotmath.c:1675
+#: src/main/plotmath.c:1677
 msgid "invalid accent"
 msgstr ""
 
-#: src/main/plotmath.c:1973
+#: src/main/plotmath.c:1975
 msgid "invalid group delimiter"
 msgstr ""
 
-#: src/main/plotmath.c:2000 src/main/plotmath.c:2137
+#: src/main/plotmath.c:2002 src/main/plotmath.c:2139
 msgid "invalid group specification"
 msgstr ""
 
-#: src/main/plotmath.c:2062
+#: src/main/plotmath.c:2064
 msgid "group is incomplete"
 msgstr ""
 
-#: src/main/plotmath.c:3190
+#: src/main/plotmath.c:3192
 msgid "Metric information not available for this family/device"
 msgstr ""
 
@@ -5701,27 +5771,27 @@ msgstr ""
 msgid "NAs produced"
 msgstr ""
 
-#: src/main/random.c:446
+#: src/main/random.c:444
 msgid "NA in probability vector"
 msgstr ""
 
-#: src/main/random.c:448
+#: src/main/random.c:446
 msgid "negative probability"
 msgstr ""
 
-#: src/main/random.c:455
+#: src/main/random.c:453
 msgid "too few positive probabilities"
 msgstr ""
 
-#: src/main/random.c:486 src/main/random.c:514
+#: src/main/random.c:483 src/main/random.c:511
 msgid "cannot take a sample larger than the population when 'replace = FALSE'"
 msgstr ""
 
-#: src/main/random.c:493
+#: src/main/random.c:490
 msgid "incorrect number of probabilities"
 msgstr ""
 
-#: src/main/random.c:532
+#: src/main/random.c:529
 msgid "n >= 2^31, replace = FALSE is only supported on 64-bit platforms"
 msgstr ""
 
@@ -5764,7 +5834,7 @@ msgstr ""
 msgid "argument 'x' must not contain NAs"
 msgstr ""
 
-#: src/main/raw.c:341 src/main/util.c:2075
+#: src/main/raw.c:341 src/main/util.c:2080
 msgid "invalid UTF-8 string"
 msgstr ""
 
@@ -5811,256 +5881,103 @@ msgstr ""
 msgid "'a' and 'b' must have the same type"
 msgstr ""
 
-#: src/main/saveload.c:205 src/main/saveload.c:210 src/main/saveload.c:219
-#: src/main/saveload.c:228 src/main/saveload.c:237 src/main/saveload.c:246
-#: src/main/saveload.c:250 src/main/saveload.c:259 src/main/saveload.c:1394
-#: src/main/saveload.c:1399 src/main/saveload.c:1443 src/main/saveload.c:1511
-#: src/main/saveload.c:1520 src/main/serialize.c:385 src/main/serialize.c:392
-#: src/main/serialize.c:405 src/main/serialize.c:409 src/main/serialize.c:436
-#: src/main/serialize.c:452 src/main/serialize.c:521 src/main/serialize.c:524
-#: src/main/serialize.c:2095 src/main/serialize.c:2907
-#: src/main/serialize.c:2915
-msgid "read error"
-msgstr ""
-
-#: src/main/saveload.c:337
-msgid "a I read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:347
-msgid "a R read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:357
-msgid "a C read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:367
-msgid "a S read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:392 src/main/saveload.c:400 src/main/saveload.c:408
-#: src/main/saveload.c:1607 src/main/saveload.c:1615
-msgid "a read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:472
-msgid "unresolved node during restore"
-msgstr ""
-
-#: src/main/saveload.c:493
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr ""
-
-#: src/main/saveload.c:577 src/main/saveload.c:650
-msgid "bad SEXP type in data file"
-msgstr ""
-
-#: src/main/saveload.c:591
-msgid "mismatch on types"
-msgstr ""
-
-#: src/main/saveload.c:612 src/main/saveload.c:1283 src/main/serialize.c:2020
-#, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr ""
-
-#: src/main/saveload.c:714
-msgid "cannot save file position while restoring data"
-msgstr ""
-
-#: src/main/saveload.c:727
-msgid "cannot restore file position while restoring data"
-msgstr ""
-
-#: src/main/saveload.c:920
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr ""
-
-#: src/main/saveload.c:922
-msgid "cannot save namespace in version 1 workspaces"
-msgstr ""
-
-#: src/main/saveload.c:924
-msgid ""
-"cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr ""
-
-#: src/main/saveload.c:952
-msgid "cannot save weak references in version 1 workspaces"
-msgstr ""
-
-#: src/main/saveload.c:1030
-msgid "NewWriteVec called with non-vector type"
-msgstr ""
-
-#: src/main/saveload.c:1097
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr ""
-
-#: src/main/saveload.c:1099
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr ""
-
-#: src/main/saveload.c:1229
-msgid "NewReadVec called with non-vector type"
-msgstr ""
-
-#: src/main/saveload.c:1299
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr ""
-
-#: src/main/saveload.c:1301
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr ""
-
-#: src/main/saveload.c:1453
-msgid "out of memory reading ascii string"
-msgstr ""
-
-#: src/main/saveload.c:1578
-msgid "a binary read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1593 src/main/saveload.c:1694
-msgid "out of memory reading binary string"
-msgstr ""
-
-#: src/main/saveload.c:1598
-msgid "a binary string read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1658
-msgid "an xdr integer data write error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1665
-msgid "an xdr integer data read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1680 src/main/saveload.c:1699
-msgid "an xdr string data write error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1707
-msgid "an xdr real data write error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1714
-msgid "an xdr real data read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1721
-msgid "an xdr complex data write error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1728
-msgid "an xdr complex data read error occurred"
-msgstr ""
-
-#: src/main/saveload.c:1805 src/main/serialize.c:2457 src/main/serialize.c:3101
+#: src/main/saveload.c:129 src/main/serialize.c:2586 src/main/serialize.c:3230
 #: src/modules/internet/internet.c:390 src/modules/internet/internet.c:463
 msgid "write failed"
 msgstr ""
 
-#: src/main/saveload.c:1964
+#: src/main/saveload.c:258
+msgid ""
+"restore file uses a format from before R 1.4.0, which is defunct -- no data "
+"loaded"
+msgstr ""
+
+#: src/main/saveload.c:260
 msgid "restore file may be empty -- no data loaded"
 msgstr ""
 
-#: src/main/saveload.c:1966
+#: src/main/saveload.c:262
 msgid "restore file may be from a newer version of R -- no data loaded"
 msgstr ""
 
-#: src/main/saveload.c:1968
+#: src/main/saveload.c:264
 msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
 msgstr ""
 
-#: src/main/saveload.c:1984
+#: src/main/saveload.c:279
 msgid "bad file name"
 msgstr ""
 
-#: src/main/saveload.c:1988 src/main/saveload.c:2016
+#: src/main/saveload.c:283 src/main/saveload.c:314
 msgid "unable to open 'file'"
 msgstr ""
 
-#: src/main/saveload.c:2004 src/main/saveload.c:2046
+#: src/main/saveload.c:299
 msgid "'file' must be non-empty string"
 msgstr ""
 
-#: src/main/saveload.c:2006 src/main/saveload.c:2048
+#: src/main/saveload.c:301
 msgid "'ascii' must be logical"
 msgstr ""
 
-#: src/main/saveload.c:2044 src/main/saveload.c:2348
-msgid "first argument must be a character vector"
+#: src/main/saveload.c:310 src/main/serialize.c:1558
+#, c-format
+msgid "version %d not supported"
 msgstr ""
 
-#: src/main/saveload.c:2116
+#: src/main/saveload.c:337
 msgid "not a valid named list"
 msgstr ""
 
-#: src/main/saveload.c:2123 src/main/saveload.c:2150
+#: src/main/saveload.c:344 src/main/saveload.c:371
 #, c-format
 msgid "'%s' looks like a pre-2.4.0 S4 object: please recreate it"
 msgstr ""
 
-#: src/main/saveload.c:2131 src/main/saveload.c:2138
+#: src/main/saveload.c:352 src/main/saveload.c:359
 msgid "loaded data is not in pair list form"
 msgstr ""
 
-#: src/main/saveload.c:2173
-msgid "first argument must be a file name"
-msgstr ""
-
-#: src/main/saveload.c:2218 src/main/saveload.c:2244 src/main/serialize.c:934
-#: src/main/serialize.c:976 src/main/serialize.c:1019
-msgid "XDR write failed"
-msgstr ""
-
-#: src/main/saveload.c:2231 src/main/saveload.c:2256 src/main/serialize.c:1546
-#: src/main/serialize.c:1582 src/main/serialize.c:1620
-msgid "XDR read failed"
-msgstr ""
-
-#: src/main/saveload.c:2267
+#: src/main/saveload.c:391
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr ""
 
-#: src/main/saveload.c:2364 src/main/serialize.c:2668
+#: src/main/saveload.c:472
+msgid "first argument must be a character vector"
+msgstr ""
+
+#: src/main/saveload.c:488 src/main/serialize.c:2797
 #, c-format
 msgid "cannot save to connections in version %d format"
 msgstr ""
 
-#: src/main/saveload.c:2387 src/main/serialize.c:2693
+#: src/main/saveload.c:511 src/main/serialize.c:2822
 msgid "connection not open for writing"
 msgstr ""
 
-#: src/main/saveload.c:2397
+#: src/main/saveload.c:521
 msgid "cannot save XDR format to a text-mode connection"
 msgstr ""
 
-#: src/main/saveload.c:2409 src/main/serialize.c:2568 src/main/serialize.c:2582
-#: src/main/serialize.c:2779 src/main/serialize.c:2802
+#: src/main/saveload.c:533 src/main/serialize.c:2697 src/main/serialize.c:2711
+#: src/main/serialize.c:2908 src/main/serialize.c:2931
 msgid "error writing to connection"
 msgstr ""
 
-#: src/main/saveload.c:2471 src/main/serialize.c:2746
+#: src/main/saveload.c:598 src/main/serialize.c:2875
 msgid "connection not open for reading"
 msgstr ""
 
-#: src/main/saveload.c:2472
+#: src/main/saveload.c:599
 msgid "can only load() from a binary connection"
 msgstr ""
 
-#: src/main/saveload.c:2485
+#: src/main/saveload.c:612
 msgid "no input is available"
 msgstr ""
 
-#: src/main/saveload.c:2510
+#: src/main/saveload.c:637
 msgid ""
 "the input does not start with a magic number compatible with loading from a "
 "connection"
@@ -6120,7 +6037,7 @@ msgstr ""
 msgid "unequal factor lengths"
 msgstr ""
 
-#: src/main/seq.c:102 src/main/seq.c:862 src/main/seq.c:1110
+#: src/main/seq.c:102 src/main/seq.c:858 src/main/seq.c:1119
 msgid "result would be too long a vector"
 msgstr ""
 
@@ -6159,7 +6076,7 @@ msgstr ""
 msgid "cannot replicate NULL to a non-zero length"
 msgstr ""
 
-#: src/main/seq.c:679 src/main/seq.c:695 src/main/seq.c:858 src/main/seq.c:1102
+#: src/main/seq.c:679 src/main/seq.c:695 src/main/seq.c:854 src/main/seq.c:1111
 #, c-format
 msgid "first element used of '%s' argument"
 msgstr ""
@@ -6174,280 +6091,304 @@ msgstr ""
 msgid "invalid '%s' argument, given the value of '%s'"
 msgstr ""
 
-#: src/main/seq.c:836 src/main/seq.c:854 src/main/seq.c:873 src/main/seq.c:880
-#: src/main/seq.c:966 src/main/seq.c:967 src/main/seq.c:1012
-#: src/main/seq.c:1013 src/main/seq.c:1034 src/main/seq.c:1035
+#: src/main/seq.c:836 src/main/seq.c:850 src/main/seq.c:869 src/main/seq.c:876
+#: src/main/seq.c:962 src/main/seq.c:963 src/main/seq.c:1013
+#: src/main/seq.c:1014 src/main/seq.c:1038 src/main/seq.c:1039
 #, c-format
 msgid "'%s' must be a finite number"
 msgstr ""
 
-#: src/main/seq.c:856
+#: src/main/seq.c:852
 msgid "'length.out' must be a non-negative number"
 msgstr ""
 
-#: src/main/seq.c:870 src/main/seq.c:877 src/main/seq.c:885
+#: src/main/seq.c:866 src/main/seq.c:873 src/main/seq.c:881
 #, c-format
 msgid "'%s' must be of length 1"
 msgstr ""
 
-#: src/main/seq.c:906
+#: src/main/seq.c:902
 msgid "invalid '(to - from)/by'"
 msgstr ""
 
-#: src/main/seq.c:918
+#: src/main/seq.c:914
 msgid "'by' argument is much too small"
 msgstr ""
 
-#: src/main/seq.c:920
+#: src/main/seq.c:916
 msgid "wrong sign in 'by' argument"
 msgstr ""
 
-#: src/main/seq.c:1108 src/main/seq.c:1115
+#: src/main/seq.c:1117 src/main/seq.c:1124
 msgid "argument must be coercible to non-negative integer"
 msgstr ""
 
-#: src/main/seq.c:1130
+#: src/main/seq.c:1139
 msgid "'nvec' is not of mode integer"
 msgstr ""
 
-#: src/main/seq.c:1133
+#: src/main/seq.c:1142
 msgid "'from' is not of mode integer"
 msgstr ""
 
-#: src/main/seq.c:1136
+#: src/main/seq.c:1145
 msgid "'by' is not of mode integer"
 msgstr ""
 
-#: src/main/seq.c:1150 src/main/seq.c:1152
+#: src/main/seq.c:1159 src/main/seq.c:1161
 #, c-format
 msgid "'%s' has length 0, but not 'nvec'; 'recycle = TRUE' returns empty here"
 msgstr ""
 
-#: src/main/seq.c:1169
+#: src/main/seq.c:1178
 #, c-format
 msgid "%s -- future R's default 'recycle = TRUE' will recycle 'nvec'"
 msgstr ""
 
-#: src/main/seq.c:1181
+#: src/main/seq.c:1190
 msgid "'nvec' must be a vector of non-negative integers"
 msgstr ""
 
-#: src/main/seq.c:1198
+#: src/main/seq.c:1207
 msgid "'from' contains NAs"
 msgstr ""
 
-#: src/main/seq.c:1201
+#: src/main/seq.c:1210
 msgid "'by' contains NAs"
 msgstr ""
 
-#: src/main/serialize.c:259 src/main/serialize.c:306 src/main/serialize.c:330
+#: src/main/serialize.c:314 src/main/serialize.c:361 src/main/serialize.c:385
 msgid "unknown or inappropriate output format"
 msgstr ""
 
-#: src/main/serialize.c:582
+#: src/main/serialize.c:501 src/main/serialize.c:508 src/main/serialize.c:521
+#: src/main/serialize.c:525 src/main/serialize.c:552 src/main/serialize.c:568
+#: src/main/serialize.c:637 src/main/serialize.c:640 src/main/serialize.c:2219
+#: src/main/serialize.c:3036 src/main/serialize.c:3044
+msgid "read error"
+msgstr ""
+
+#: src/main/serialize.c:698
 msgid "must specify ascii, binary, or xdr format"
 msgstr ""
 
-#: src/main/serialize.c:583
+#: src/main/serialize.c:699
 msgid "unknown output format"
 msgstr ""
 
-#: src/main/serialize.c:614 src/main/serialize.c:2379
+#: src/main/serialize.c:730 src/main/serialize.c:2506
 msgid "unknown input format"
 msgstr ""
 
-#: src/main/serialize.c:619
+#: src/main/serialize.c:735
 msgid "input format does not match specified format"
 msgstr ""
 
-#: src/main/serialize.c:849
+#: src/main/serialize.c:965
 msgid "no restore method available"
 msgstr ""
 
-#: src/main/serialize.c:897
+#: src/main/serialize.c:1013
 msgid "names in persistent strings are currently ignored"
 msgstr ""
 
-#: src/main/serialize.c:1116
+#: src/main/serialize.c:1215
 #, c-format
 msgid "'%s' may not be available when loading"
 msgstr ""
 
-#: src/main/serialize.c:1124
+#: src/main/serialize.c:1223
 msgid "namespaces may not be available when loading"
 msgstr ""
 
-#: src/main/serialize.c:1272
+#: src/main/serialize.c:1372
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr ""
 
-#: src/main/serialize.c:1458
-#, c-format
-msgid "version %d not supported"
-msgstr ""
-
-#: src/main/serialize.c:1491
+#: src/main/serialize.c:1591
 msgid "reference index out of range"
 msgstr ""
 
-#: src/main/serialize.c:1519
+#: src/main/serialize.c:1619
 msgid "names in persistent strings are not supported yet"
 msgstr ""
 
-#: src/main/serialize.c:1701
+#: src/main/serialize.c:1782
 #, c-format
 msgid ""
 "input string '%s' cannot be translated from '%s' to UTF-8, but is valid UTF-8"
 msgstr ""
 
-#: src/main/serialize.c:1705
+#: src/main/serialize.c:1787
 #, c-format
 msgid "input string '%s' cannot be translated to UTF-8, is it valid in '%s'?"
 msgstr ""
 
-#: src/main/serialize.c:1741
+#: src/main/serialize.c:1823
 #, c-format
 msgid "deserializing invalid UTF-8 string '%s'"
 msgstr ""
 
-#: src/main/serialize.c:1771
+#: src/main/serialize.c:1853
 msgid "strings not representable in native encoding will not be translated"
 msgstr ""
 
-#: src/main/serialize.c:1773
+#: src/main/serialize.c:1855
 msgid ""
 "strings not representable in native encoding will be translated to UTF-8"
 msgstr ""
 
-#: src/main/serialize.c:1790
+#: src/main/serialize.c:1872
 msgid "negative serialized length for vector"
 msgstr ""
 
-#: src/main/serialize.c:1798
+#: src/main/serialize.c:1880
 msgid "invalid upper part of serialized vector length"
 msgstr ""
 
-#: src/main/serialize.c:1803
+#: src/main/serialize.c:1885
 msgid ""
 "negative serialized vector length:\n"
 "perhaps long vector from 64-bit version of R?"
 msgstr ""
 
-#: src/main/serialize.c:2083
+#: src/main/serialize.c:1912
+msgid "invalid attribute list"
+msgstr ""
+
+#: src/main/serialize.c:1927 src/main/serialize.c:1930
+#: src/main/serialize.c:1934
+msgid "invalid 'dim' attribute"
+msgstr ""
+
+#: src/main/serialize.c:2006
+msgid "invalid call or '...' list"
+msgstr ""
+
+#: src/main/serialize.c:2144
+#, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr ""
+
+#: src/main/serialize.c:2207
 msgid "this version of R cannot read class references"
 msgstr ""
 
-#: src/main/serialize.c:2085
+#: src/main/serialize.c:2209
 msgid "this version of R cannot read generic function references"
 msgstr ""
 
-#: src/main/serialize.c:2114
+#: src/main/serialize.c:2238
 #, c-format
 msgid "ReadItem: unknown type %i, perhaps written by later version of R"
 msgstr ""
 
-#: src/main/serialize.c:2295 src/main/serialize.c:2385
+#: src/main/serialize.c:2420 src/main/serialize.c:2512
 msgid "invalid length of encoding name"
 msgstr ""
 
-#: src/main/serialize.c:2305
+#: src/main/serialize.c:2424 src/main/serialize.c:2517
+msgid "embedded nul in encoding name"
+msgstr ""
+
+#: src/main/serialize.c:2432
 #, c-format
 msgid ""
 "cannot read unreleased workspace version %d written by experimental R %d.%d."
 "%d"
 msgstr ""
 
-#: src/main/serialize.c:2309
+#: src/main/serialize.c:2436
 #, c-format
 msgid ""
 "cannot read workspace version %d written by R %d.%d.%d; need R %d.%d.%d or "
 "newer"
 msgstr ""
 
-#: src/main/serialize.c:2464
+#: src/main/serialize.c:2593
 msgid "read failed"
 msgstr ""
 
-#: src/main/serialize.c:2527
+#: src/main/serialize.c:2656
 msgid "error reading from ascii connection"
 msgstr ""
 
-#: src/main/serialize.c:2529
+#: src/main/serialize.c:2658
 #, c-format
 msgid "unexpected format in ascii connection '%s'"
 msgstr ""
 
-#: src/main/serialize.c:2535 src/main/serialize.c:2550
+#: src/main/serialize.c:2664 src/main/serialize.c:2679
 #, c-format
 msgid "error reading from connection '%s'"
 msgstr ""
 
-#: src/main/serialize.c:2594
+#: src/main/serialize.c:2723
 msgid "only ascii format can be written to text mode connections"
 msgstr ""
 
-#: src/main/serialize.c:2609
+#: src/main/serialize.c:2738
 msgid "only ascii format can be read from text mode connections"
 msgstr ""
 
-#: src/main/serialize.c:2666 src/main/serialize.c:2830
-#: src/main/serialize.c:2982
+#: src/main/serialize.c:2795 src/main/serialize.c:2959
+#: src/main/serialize.c:3111
 msgid "bad version value"
 msgstr ""
 
-#: src/main/serialize.c:2691
-msgid "binary-mode connection required for ascii=false"
+#: src/main/serialize.c:2820
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr ""
 
-#: src/main/serialize.c:2705
+#: src/main/serialize.c:2834
 msgid "cannot return a promise (PROMSXP) object"
 msgstr ""
 
-#: src/main/serialize.c:2858 src/main/serialize.c:2895
-#: src/main/serialize.c:2960
+#: src/main/serialize.c:2987 src/main/serialize.c:3024
+#: src/main/serialize.c:3089
 msgid "serialization is too large to store in a raw vector"
 msgstr ""
 
-#: src/main/serialize.c:2875
+#: src/main/serialize.c:3004
 msgid "cannot allocate buffer"
 msgstr ""
 
-#: src/main/serialize.c:3074 src/main/serialize.c:3203
+#: src/main/serialize.c:3203 src/main/serialize.c:3332
 msgid "not a proper file name"
 msgstr ""
 
-#: src/main/serialize.c:3078
+#: src/main/serialize.c:3207
 msgid "not a proper raw vector"
 msgstr ""
 
-#: src/main/serialize.c:3092 src/main/serialize.c:3259
-#: src/main/serialize.c:3276 src/main/serialize.c:3292
-#: src/main/serialize.c:3303 src/main/serialize.c:3317
+#: src/main/serialize.c:3221 src/main/serialize.c:3388
+#: src/main/serialize.c:3405 src/main/serialize.c:3421
+#: src/main/serialize.c:3432 src/main/serialize.c:3446
 #, c-format
 msgid "seek failed on %s"
 msgstr ""
 
-#: src/main/serialize.c:3102
+#: src/main/serialize.c:3231
 msgid "could not determine file position"
 msgstr ""
 
-#: src/main/serialize.c:3207 src/main/serialize.c:3234
-#: src/main/serialize.c:3282
+#: src/main/serialize.c:3336 src/main/serialize.c:3363
+#: src/main/serialize.c:3411
 msgid "bad offset/length argument"
 msgstr ""
 
-#: src/main/serialize.c:3280 src/main/serialize.c:3296
-#: src/main/serialize.c:3307 src/main/serialize.c:3321
+#: src/main/serialize.c:3409 src/main/serialize.c:3425
+#: src/main/serialize.c:3436 src/main/serialize.c:3450
 #, c-format
 msgid "read failed on %s"
 msgstr ""
 
-#: src/main/serialize.c:3341
+#: src/main/serialize.c:3470
 msgid "bad environment"
 msgstr ""
 
-#: src/main/serialize.c:3343
+#: src/main/serialize.c:3472
 msgid "bad variable names"
 msgstr ""
 
@@ -6489,12 +6430,12 @@ msgstr ""
 msgid "invalid ties.method for rank() [should never happen]"
 msgstr ""
 
-#: src/main/source.c:164
+#: src/main/source.c:169
 #, c-format
 msgid "%s in \"%s\""
 msgstr ""
 
-#: src/main/source.c:168
+#: src/main/source.c:173
 #, c-format
 msgid ""
 "%s in:\n"
@@ -6502,19 +6443,19 @@ msgid ""
 "%s\""
 msgstr ""
 
-#: src/main/source.c:217
+#: src/main/source.c:222
 msgid "coercion of 'text' to character was unsuccessful"
 msgstr ""
 
-#: src/main/source.c:245
+#: src/main/source.c:250
 msgid "argument encoding=\"latin1\" is ignored in MBCS locales"
 msgstr ""
 
-#: src/main/source.c:253
+#: src/main/source.c:258
 msgid "argument encoding=\"UTF-8\" is ignored in MBCS locales"
 msgstr ""
 
-#: src/main/source.c:255
+#: src/main/source.c:260
 #, c-format
 msgid "argument '%s = \"%s\"' will be ignored"
 msgstr ""
@@ -6656,189 +6597,193 @@ msgstr ""
 msgid "attempt to enlarge non-vector"
 msgstr ""
 
-#: src/main/subassign.c:156
+#: src/main/subassign.c:159
 #, c-format
 msgid "assignment outside vector/list limits (extending from %lld to %lld)"
 msgstr ""
 
-#: src/main/subassign.c:280
+#: src/main/subassign.c:283
 msgid "bad names attribute"
 msgstr ""
 
-#: src/main/subassign.c:500
+#: src/main/subassign.c:503
 #, c-format
 msgid "incompatible types (from %s to %s) in subassignment type fix"
 msgstr ""
 
-#: src/main/subassign.c:675 src/main/subassign.c:985 src/main/subassign.c:1228
+#: src/main/subassign.c:678 src/main/subassign.c:988 src/main/subassign.c:1231
 msgid "NAs are not allowed in subscripted assignments"
 msgstr ""
 
-#: src/main/subassign.c:696 src/main/subassign.c:995 src/main/subassign.c:1220
-#: src/main/subassign.c:1862
+#: src/main/subassign.c:699 src/main/subassign.c:998 src/main/subassign.c:1223
+#: src/main/subassign.c:1865
 msgid "replacement has length zero"
 msgstr ""
 
-#: src/main/subassign.c:698 src/main/subassign.c:997 src/main/subassign.c:1222
+#: src/main/subassign.c:701 src/main/subassign.c:1000 src/main/subassign.c:1225
 msgid "number of items to replace is not a multiple of replacement length"
 msgstr ""
 
-#: src/main/subassign.c:957
+#: src/main/subassign.c:960
 msgid "incorrect number of subscripts on matrix"
 msgstr ""
 
-#: src/main/subassign.c:1149
+#: src/main/subassign.c:1152
 #, c-format
 msgid "incompatible types (from %s to %s) in matrix subset assignment"
 msgstr ""
 
-#: src/main/subassign.c:1190 src/main/subset.c:992
+#: src/main/subassign.c:1193 src/main/subset.c:1036
 msgid "incorrect number of subscripts"
 msgstr ""
 
-#: src/main/subassign.c:1383
+#: src/main/subassign.c:1386
 #, c-format
 msgid "incompatible types (from %s to %s) in array subset assignment"
 msgstr ""
 
-#: src/main/subassign.c:1409 src/main/subassign.c:1431
+#: src/main/subassign.c:1412 src/main/subassign.c:1434
 msgid "invalid subscript in list assign"
 msgstr ""
 
-#: src/main/subassign.c:1424
+#: src/main/subassign.c:1427
 msgid "invalid number of subscripts to list assign"
 msgstr ""
 
-#: src/main/subassign.c:1526
+#: src/main/subassign.c:1529
 msgid "SubAssignArgs: invalid number of arguments"
 msgstr ""
 
-#: src/main/subassign.c:1700
+#: src/main/subassign.c:1703
 msgid "result is zero-length and so cannot be a language object"
 msgstr ""
 
-#: src/main/subassign.c:1813
+#: src/main/subassign.c:1816
 msgid ""
 "[[<- defined for objects of type \"S4\" only for subclasses of environment"
 msgstr ""
 
-#: src/main/subassign.c:1827
+#: src/main/subassign.c:1830
 msgid "improper dimensions"
 msgstr ""
 
-#: src/main/subassign.c:1833
+#: src/main/subassign.c:1836
 msgid "wrong args for environment subassignment"
 msgstr ""
 
-#: src/main/subassign.c:1864
+#: src/main/subassign.c:1867
 msgid "more elements supplied than there are to replace"
 msgstr ""
 
-#: src/main/subassign.c:1896 src/main/subassign.c:2084
+#: src/main/subassign.c:1899 src/main/subassign.c:2089
 msgid "[[ ]] improper number of subscripts"
 msgstr ""
 
-#: src/main/subassign.c:2047
+#: src/main/subassign.c:2050
 #, c-format
 msgid "incompatible types (from %s to %s) in [[ assignment"
 msgstr ""
 
-#: src/main/subassign.c:2179
+#: src/main/subassign.c:2184
 msgid "no method for assigning subsets of this S4 class"
 msgstr ""
 
-#: src/main/subassign.c:2248
+#: src/main/subassign.c:2253
 msgid "Coercing LHS to a list"
 msgstr ""
 
 #: src/main/subscript.c:97 src/main/subscript.c:119 src/main/subscript.c:138
-#: src/main/subscript.c:232 src/main/subscript.c:258
+#: src/main/subscript.c:246 src/main/subscript.c:272
 #, c-format
 msgid "attempt to select less than one element in %s"
 msgstr ""
 
 #: src/main/subscript.c:101 src/main/subscript.c:116 src/main/subscript.c:142
-#: src/main/subscript.c:230 src/main/subscript.c:265 src/main/subscript.c:358
+#: src/main/subscript.c:244 src/main/subscript.c:279 src/main/subscript.c:376
 #, c-format
 msgid "attempt to select more than one element in %s"
 msgstr ""
 
-#: src/main/subscript.c:201 src/main/subscript.c:335 src/main/subscript.c:1032
-#: src/main/subscript.c:1115 src/main/subset.c:1229
+#: src/main/subscript.c:201 src/main/subscript.c:353 src/main/subscript.c:1055
+#: src/main/subscript.c:1138 src/main/subset.c:1299
 #, c-format
 msgid "invalid subscript type '%s'"
 msgstr ""
 
-#: src/main/subscript.c:235
+#: src/main/subscript.c:249
 msgid "internal error in use of recursive indexing"
 msgstr ""
 
-#: src/main/subscript.c:257 src/main/subscript.c:264
+#: src/main/subscript.c:271 src/main/subscript.c:278
 #, c-format
 msgid "invalid negative subscript in %s"
 msgstr ""
 
-#: src/main/subscript.c:310
+#: src/main/subscript.c:327
 #, c-format
 msgid "further partial match of '%s' to '%s'"
 msgstr ""
 
-#: src/main/subscript.c:356
+#: src/main/subscript.c:374
 #, c-format
 msgid "recursive indexing failed at level %d\n"
 msgstr ""
 
-#: src/main/subscript.c:365
+#: src/main/subscript.c:383
 #, c-format
 msgid "no such index at level %d\n"
 msgstr ""
 
-#: src/main/subscript.c:421
+#: src/main/subscript.c:439
 msgid "incorrect number of columns in matrix subscript"
 msgstr ""
 
-#: src/main/subscript.c:442 src/main/subscript.c:461 src/main/subscript.c:486
+#: src/main/subscript.c:460 src/main/subscript.c:479 src/main/subscript.c:504
 msgid "negative values are not allowed in a matrix subscript"
 msgstr ""
 
-#: src/main/subscript.c:523 src/main/subscript.c:1024
+#: src/main/subscript.c:541 src/main/subscript.c:1047
 msgid "no 'dimnames' attribute for array"
 msgstr ""
 
-#: src/main/subscript.c:526
+#: src/main/subscript.c:544
 #, c-format
 msgid "%d x %d character matrix subscript illegal for NULL dimnames"
 msgstr ""
 
-#: src/main/subscript.c:533
+#: src/main/subscript.c:551
 #, c-format
 msgid ""
 "subscripting by character matrix of %d columns does not match "
 "length(dimnames(x)) == %d"
 msgstr ""
 
-#: src/main/subscript.c:592
+#: src/main/subscript.c:610
 msgid "(subscript) logical subscript too long"
 msgstr ""
 
-#: src/main/subscript.c:602
+#: src/main/subscript.c:620
 msgid "object length is not a multiple of subscript length"
 msgstr ""
 
-#: src/main/subscript.c:605
+#: src/main/subscript.c:623
 #, c-format
 msgid "length of dimension %d is not a multiple of logical subscript length"
 msgstr ""
 
-#: src/main/subscript.c:786 src/main/subscript.c:837
+#: src/main/subscript.c:804 src/main/subscript.c:860
 msgid "only 0's may be mixed with negative subscripts"
 msgstr ""
 
-#: src/main/subscript.c:812
+#: src/main/subscript.c:831
+msgid "subscript too large"
+msgstr ""
+
+#: src/main/subscript.c:835
 msgid "subscript too large for 32-bit R"
 msgstr ""
 
-#: src/main/subscript.c:1060
+#: src/main/subscript.c:1083
 msgid "subscripting on non-vector"
 msgstr ""
 
@@ -6858,20 +6803,20 @@ msgstr ""
 msgid "incorrect number of dimensions"
 msgstr ""
 
-#: src/main/subset.c:977
+#: src/main/subset.c:1021
 msgid "no index specified"
 msgstr ""
 
-#: src/main/subset.c:999
+#: src/main/subset.c:1043
 #, c-format
 msgid "this %s class is not subsettable"
 msgstr ""
 
-#: src/main/subset.c:1007
+#: src/main/subset.c:1051
 msgid "wrong arguments for subsetting an environment"
 msgstr ""
 
-#: src/main/subset.c:1225
+#: src/main/subset.c:1295
 msgid "invalid subscript length"
 msgstr ""
 
@@ -6930,8 +6875,8 @@ msgstr ""
 msgid "encoding of a filename cannot be 'bytes'"
 msgstr ""
 
-#: src/main/sysutils.c:183 src/main/sysutils.c:1726 src/main/sysutils.c:1741
-#: src/main/sysutils.c:1955
+#: src/main/sysutils.c:183 src/main/sysutils.c:1749 src/main/sysutils.c:1764
+#: src/main/sysutils.c:1977
 #, c-format
 msgid "unsupported conversion from '%s' in codepage %d"
 msgstr ""
@@ -7004,136 +6949,136 @@ msgstr ""
 msgid "'%s' must be called on a CHARSXP, but got '%s'"
 msgstr ""
 
-#: src/main/sysutils.c:1694 src/main/sysutils.c:1925 src/main/sysutils.c:2065
+#: src/main/sysutils.c:1694 src/main/sysutils.c:1947 src/main/sysutils.c:2082
 msgid "translating strings with \"bytes\" encoding is not allowed"
 msgstr ""
 
-#: src/main/sysutils.c:1707 src/main/sysutils.c:1937
+#: src/main/sysutils.c:1730 src/main/sysutils.c:1959
 msgid "internal error: no translation needed"
 msgstr ""
 
-#: src/main/sysutils.c:1817 src/main/sysutils.c:1822
+#: src/main/sysutils.c:1835 src/main/sysutils.c:1839 src/main/sysutils.c:1917
 #, c-format
 msgid "unable to translate '%s' to native encoding"
 msgstr ""
 
-#: src/main/sysutils.c:2002 src/main/sysutils.c:2008
+#: src/main/sysutils.c:2024 src/main/sysutils.c:2028
 #, c-format
 msgid "unable to translate '%s' to UTF-8"
 msgstr ""
 
-#: src/main/sysutils.c:2146
+#: src/main/sysutils.c:2165
 #, c-format
 msgid "unsupported conversion to '%s' from codepage %d"
 msgstr ""
 
-#: src/main/sysutils.c:2195 src/main/sysutils.c:2201
+#: src/main/sysutils.c:2213 src/main/sysutils.c:2217
 #, c-format
 msgid "unable to translate '%s' to a wide string"
 msgstr ""
 
-#: src/main/sysutils.c:2577
+#: src/main/sysutils.c:2597
 #, c-format
 msgid "invalid Unicode point %u"
 msgstr ""
 
-#: src/main/sysutils.c:2667
+#: src/main/sysutils.c:2687
 msgid "'R_USER' not set"
 msgstr ""
 
-#: src/main/sysutils.c:2688 src/main/sysutils.c:2716
+#: src/main/sysutils.c:2708 src/main/sysutils.c:2736
 msgid "cannot allocate 'R_TempDir'"
 msgstr ""
 
-#: src/main/sysutils.c:2710
+#: src/main/sysutils.c:2730
 msgid "'R_TempDir' contains space"
 msgstr ""
 
-#: src/main/sysutils.c:2722
+#: src/main/sysutils.c:2742
 msgid "cannot create 'R_TempDir'"
 msgstr ""
 
-#: src/main/sysutils.c:2728 src/main/sysutils.c:2739 src/main/sysutils.c:2744
+#: src/main/sysutils.c:2748 src/main/sysutils.c:2759 src/main/sysutils.c:2764
 msgid "unable to set R_SESSION_TMPDIR"
 msgstr ""
 
-#: src/main/sysutils.c:2794
+#: src/main/sysutils.c:2814
 msgid "temporary name too long"
 msgstr ""
 
-#: src/main/sysutils.c:2798
+#: src/main/sysutils.c:2818
 msgid "allocation failed in R_tmpnam2"
 msgstr ""
 
-#: src/main/sysutils.c:2804
+#: src/main/sysutils.c:2824
 msgid "cannot find unused tempfile name"
 msgstr ""
 
-#: src/main/sysutils.c:2987
+#: src/main/sysutils.c:3007
 msgid "'dirmark = TRUE' is not supported on this platform"
 msgstr ""
 
-#: src/main/unique.c:445
+#: src/main/unique.c:454
 #, c-format
 msgid "length %lld is too large for hashing"
 msgstr ""
 
-#: src/main/unique.c:448
+#: src/main/unique.c:457
 #, c-format
 msgid "length %d is too large for hashing"
 msgstr ""
 
-#: src/main/unique.c:646 src/main/unique.c:832 src/main/unique.c:987
-#: src/main/unique.c:1017 src/main/unique.c:1056
+#: src/main/unique.c:655 src/main/unique.c:841 src/main/unique.c:996
+#: src/main/unique.c:1026 src/main/unique.c:1065
 msgid "'duplicated' applies only to vectors"
 msgstr ""
 
-#: src/main/unique.c:1061
+#: src/main/unique.c:1070
 msgid "any_duplicated3(., <0-length incomp>)"
 msgstr ""
 
-#: src/main/unique.c:1107
+#: src/main/unique.c:1116
 msgid "'fromLast' must be length 1"
 msgstr ""
 
-#: src/main/unique.c:1110
+#: src/main/unique.c:1119
 msgid "'fromLast' must be TRUE or FALSE"
 msgstr ""
 
-#: src/main/unique.c:1121
+#: src/main/unique.c:1130
 #, c-format
 msgid "%s() applies only to vectors"
 msgstr ""
 
-#: src/main/unique.c:1129
+#: src/main/unique.c:1138
 msgid "'nmax' must be positive"
 msgstr ""
 
-#: src/main/unique.c:1531
+#: src/main/unique.c:1540
 msgid "'match' requires vector arguments"
 msgstr ""
 
-#: src/main/unique.c:1575 src/main/unique.c:1722
+#: src/main/unique.c:1584 src/main/unique.c:1731
 msgid "argument is not of mode character"
 msgstr ""
 
-#: src/main/unique.c:1845
+#: src/main/unique.c:1854
 msgid "... used in a situation where it does not exist"
 msgstr ""
 
-#: src/main/unique.c:1851
+#: src/main/unique.c:1860
 msgid "... is not a pairlist"
 msgstr ""
 
-#: src/main/unique.c:2084
+#: src/main/unique.c:2093
 msgid "non-numeric data frame in rowsum"
 msgstr ""
 
-#: src/main/unique.c:2119
+#: src/main/unique.c:2128
 msgid "this cannot happen"
 msgstr ""
 
-#: src/main/unique.c:2190
+#: src/main/unique.c:2199
 msgid "'names' must be a character vector"
 msgstr ""
 
@@ -7220,64 +7165,64 @@ msgstr ""
 msgid "'value' must be of positive length"
 msgstr ""
 
-#: src/main/util.c:1481 src/main/util.c:1494
+#: src/main/util.c:1484 src/main/util.c:1499
 #, c-format
 msgid "invalid input '%s' in 'utf8towcs'"
 msgstr ""
 
-#: src/main/util.c:1517 src/main/util.c:1527
+#: src/main/util.c:1522 src/main/util.c:1532
 #, c-format
 msgid "invalid input '%s' in 'utf8towcs32'"
 msgstr ""
 
-#: src/main/util.c:1658
+#: src/main/util.c:1663
 #, c-format
 msgid "invalid multibyte string at '%s'"
 msgstr ""
 
-#: src/main/util.c:1897
+#: src/main/util.c:1902
 msgid "error message truncated to 255 chars"
 msgstr ""
 
-#: src/main/util.c:1915
+#: src/main/util.c:1920
 msgid "warning message truncated to 255 chars"
 msgstr ""
 
-#: src/main/util.c:2087
+#: src/main/util.c:2092
 msgid "Conversion failed"
 msgstr ""
 
-#: src/main/util.c:2232
+#: src/main/util.c:2237
 #, c-format
 msgid "accuracy loss in conversion from \"%s\" to numeric"
 msgstr ""
 
-#: src/main/util.c:2580
+#: src/main/util.c:2573
 msgid "all arguments must be named"
 msgstr ""
 
-#: src/main/util.c:2737
+#: src/main/util.c:2730
 msgid "ICU is not supported on this build"
 msgstr ""
 
-#: src/main/util.c:2804
+#: src/main/util.c:2797
 msgid "'breaks' is not sorted"
 msgstr ""
 
-#: src/main/util.c:2838 src/main/util.c:2902
+#: src/main/util.c:2831 src/main/util.c:2895
 #, c-format
 msgid "long vector '%s' is not supported"
 msgstr ""
 
-#: src/main/util.c:2968
+#: src/main/util.c:2961
 msgid "'eps.correct' must be 0, 1, or 2"
 msgstr ""
 
-#: src/main/util.c:2971
+#: src/main/util.c:2964
 msgid "'bounds' must be TRUE or FALSE"
 msgstr ""
 
-#: src/main/util.c:3011
+#: src/main/util.c:3004
 msgid "'x' must be a vector"
 msgstr ""
 
@@ -7326,219 +7271,219 @@ msgstr ""
 msgid "There must be at least three control points"
 msgstr ""
 
-#: src/modules/X11/dataentry.c:1876 src/modules/X11/devX11.c:1258
+#: src/modules/X11/dataentry.c:1877 src/modules/X11/devX11.c:1281
 #, c-format
 msgid "X11 protocol error: %s"
 msgstr ""
 
-#: src/modules/X11/devX11.c:467
+#: src/modules/X11/devX11.c:474
 msgid "cannot set grayscale: reverting to monochrome"
 msgstr ""
 
-#: src/modules/X11/devX11.c:553
+#: src/modules/X11/devX11.c:560
 msgid ""
 "X11 driver unable to obtain color cube\n"
 "  reverting to monochrome"
 msgstr ""
 
-#: src/modules/X11/devX11.c:601
+#: src/modules/X11/devX11.c:608
 msgid ""
 "Error: X11 cannot allocate additional graphics colors.\n"
 "Consider using X11 with colortype=\"pseudo.cube\" or \"gray\"."
 msgstr ""
 
-#: src/modules/X11/devX11.c:1038
+#: src/modules/X11/devX11.c:1061
 msgid ""
 "could not find any X11 fonts\n"
 "Check that the Font Path is correct."
 msgstr ""
 
-#: src/modules/X11/devX11.c:1098
+#: src/modules/X11/devX11.c:1121
 #, c-format
 msgid "X11 used font size %d when %d was requested"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1132
+#: src/modules/X11/devX11.c:1155
 #, c-format
 msgid "X11 font %s, face %d at size %d could not be loaded"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1141
+#: src/modules/X11/devX11.c:1164
 msgid ""
 "semi-transparency is not supported on this device: reported only once per "
 "page"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1267
+#: src/modules/X11/devX11.c:1290
 #, c-format
 msgid "X11 I/O error while opening X11 connection to '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1284
+#: src/modules/X11/devX11.c:1307
 msgid "X11 fatal IO error: please save work and shut down R"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1339
+#: src/modules/X11/devX11.c:1362
 msgid "locale not supported by Xlib: some X ops will operate in C locale"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1340
+#: src/modules/X11/devX11.c:1363
 msgid "X cannot set locale modifiers"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1344
+#: src/modules/X11/devX11.c:1367
 msgid "no png support in this version of R"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1350
+#: src/modules/X11/devX11.c:1373
 msgid "filename too long in png() call"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1354
+#: src/modules/X11/devX11.c:1377
 #, c-format
 msgid "could not open PNG file '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1366
+#: src/modules/X11/devX11.c:1389
 msgid "no jpeg support in this version of R"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1376
+#: src/modules/X11/devX11.c:1399
 msgid "filename too long in jpeg() call"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1380
+#: src/modules/X11/devX11.c:1403
 #, c-format
 msgid "could not open JPEG file '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1392
+#: src/modules/X11/devX11.c:1415
 msgid "no tiff support in this version of R"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1400
+#: src/modules/X11/devX11.c:1423
 msgid "filename too long in tiff() call"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1412
+#: src/modules/X11/devX11.c:1435
 msgid "filename too long in bmp() call"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1416
+#: src/modules/X11/devX11.c:1439
 #, c-format
 msgid "could not open BMP file '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1446
+#: src/modules/X11/devX11.c:1469
 #, c-format
 msgid "unable to open connection to X11 display '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1456
+#: src/modules/X11/devX11.c:1479
 msgid "ignoring 'display' argument as an X11 device is already open"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1462
+#: src/modules/X11/devX11.c:1485
 msgid "cairo-based types may only work correctly on TrueColor visuals"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1472
+#: src/modules/X11/devX11.c:1495
 msgid "jpeg() does not support transparency: using white bg"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1577
+#: src/modules/X11/devX11.c:1600
 #, c-format
 msgid "unable to obtain information on display '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1595
+#: src/modules/X11/devX11.c:1618
 msgid "unable to create X11 window"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1746
+#: src/modules/X11/devX11.c:1769
 #, c-format
 msgid "'width=%d, height=%d' are unlikely values in pixels"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1751
+#: src/modules/X11/devX11.c:1774
 msgid "unable to create pixmap"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1782
+#: src/modules/X11/devX11.c:1805
 msgid "invalid font specification"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1828
+#: src/modules/X11/devX11.c:1851
 msgid "font family not found in X11 font database"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1867
+#: src/modules/X11/devX11.c:1890
 #, c-format
 msgid "invalid use of %d < 0 in '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:1992
+#: src/modules/X11/devX11.c:2015
 #, c-format
 msgid "could not open file '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:2227
+#: src/modules/X11/devX11.c:2252
 #, c-format
 msgid "%s not available for this device"
 msgstr ""
 
-#: src/modules/X11/devX11.c:2372
+#: src/modules/X11/devX11.c:2397
 msgid "Unable to create XImage"
 msgstr ""
 
-#: src/modules/X11/devX11.c:2571
+#: src/modules/X11/devX11.c:2596
 msgid "attempt to use the locator after dev.hold()"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3220
+#: src/modules/X11/devX11.c:3422
 #, c-format
 msgid "unable to start device %s"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3252
+#: src/modules/X11/devX11.c:3454
 msgid "invalid 'width' or 'height'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3259
+#: src/modules/X11/devX11.c:3461
 msgid "invalid colortype passed to X11 driver"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3273
+#: src/modules/X11/devX11.c:3475
 msgid "unknown X11 color/colour model -- using monochrome"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3371
+#: src/modules/X11/devX11.c:3573
 msgid "no plot on device to save"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3373
+#: src/modules/X11/devX11.c:3575
 msgid "not an open X11cairo device"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3382
+#: src/modules/X11/devX11.c:3584
 #, c-format
 msgid "cannot open file '%s'"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3399
+#: src/modules/X11/devX11.c:3601
 msgid "savePlot() is not supported on this build"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3439
+#: src/modules/X11/devX11.c:3641
 msgid "unable to contact X11 display"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3488
+#: src/modules/X11/devX11.c:3690
 #, c-format
 msgid "clipboard cannot be read (error code %d)"
 msgstr ""
 
-#: src/modules/X11/devX11.c:3524
+#: src/modules/X11/devX11.c:3726
 msgid "cannot allocate memory for X11Routines structure"
 msgstr ""
 
@@ -7710,12 +7655,12 @@ msgstr ""
 msgid "allocation of socket connection failed"
 msgstr ""
 
-#: src/modules/internet/sockconn.c:262 src/modules/internet/sockconn.c:266
-#: src/modules/internet/sockconn.c:273 src/modules/internet/sockconn.c:281
+#: src/modules/internet/sockconn.c:266 src/modules/internet/sockconn.c:270
+#: src/modules/internet/sockconn.c:277 src/modules/internet/sockconn.c:285
 msgid "allocation of server socket connection failed"
 msgstr ""
 
-#: src/modules/internet/sockconn.c:290
+#: src/modules/internet/sockconn.c:294
 #, c-format
 msgid "creation of server socket failed: port %d cannot be opened"
 msgstr ""
@@ -7753,11 +7698,11 @@ msgstr ""
 #: src/modules/lapack/Lapack.c:884 src/modules/lapack/Lapack.c:932
 #: src/modules/lapack/Lapack.c:939 src/modules/lapack/Lapack.c:987
 #: src/modules/lapack/Lapack.c:993 src/modules/lapack/Lapack.c:1048
-#: src/modules/lapack/Lapack.c:1055 src/modules/lapack/Lapack.c:1320
-#: src/modules/lapack/Lapack.c:1326 src/modules/lapack/Lapack.c:1372
-#: src/modules/lapack/Lapack.c:1379 src/modules/lapack/Lapack.c:1384
-#: src/modules/lapack/Lapack.c:1412 src/modules/lapack/Lapack.c:1419
-#: src/modules/lapack/Lapack.c:1439
+#: src/modules/lapack/Lapack.c:1055 src/modules/lapack/Lapack.c:1321
+#: src/modules/lapack/Lapack.c:1327 src/modules/lapack/Lapack.c:1373
+#: src/modules/lapack/Lapack.c:1380 src/modules/lapack/Lapack.c:1385
+#: src/modules/lapack/Lapack.c:1413 src/modules/lapack/Lapack.c:1420
+#: src/modules/lapack/Lapack.c:1440
 #, c-format
 msgid "error code %d from Lapack routine '%s'"
 msgstr ""
@@ -7769,10 +7714,10 @@ msgstr ""
 
 #: src/modules/lapack/Lapack.c:352 src/modules/lapack/Lapack.c:381
 #: src/modules/lapack/Lapack.c:432 src/modules/lapack/Lapack.c:469
-#: src/modules/lapack/Lapack.c:1081 src/modules/lapack/Lapack.c:1164
-#: src/modules/lapack/Lapack.c:1218 src/modules/lapack/Lapack.c:1299
-#: src/modules/lapack/Lapack.c:1355 src/modules/lapack/Lapack.c:1397
-#: src/modules/lapack/Lapack.c:1430
+#: src/modules/lapack/Lapack.c:1081 src/modules/lapack/Lapack.c:1165
+#: src/modules/lapack/Lapack.c:1219 src/modules/lapack/Lapack.c:1300
+#: src/modules/lapack/Lapack.c:1356 src/modules/lapack/Lapack.c:1398
+#: src/modules/lapack/Lapack.c:1431
 #, c-format
 msgid "'%s' must be a numeric matrix"
 msgstr ""
@@ -7815,44 +7760,44 @@ msgstr ""
 msgid "error [%d] from Lapack 'ztrcon()'"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:669 src/modules/lapack/Lapack.c:1221
+#: src/modules/lapack/Lapack.c:669 src/modules/lapack/Lapack.c:1222
 msgid "'a' is 0-diml"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:672 src/modules/lapack/Lapack.c:1224
+#: src/modules/lapack/Lapack.c:672 src/modules/lapack/Lapack.c:1225
 #, c-format
 msgid "'a' (%d x %d) must be square"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:678 src/modules/lapack/Lapack.c:1230
+#: src/modules/lapack/Lapack.c:678 src/modules/lapack/Lapack.c:1231
 msgid "no right-hand side in 'b'"
 msgstr ""
 
 #: src/modules/lapack/Lapack.c:681 src/modules/lapack/Lapack.c:695
-#: src/modules/lapack/Lapack.c:1233 src/modules/lapack/Lapack.c:1249
+#: src/modules/lapack/Lapack.c:1234 src/modules/lapack/Lapack.c:1250
 #, c-format
 msgid "'b' (%d x %d) must be compatible with 'a' (%d x %d)"
 msgstr ""
 
 #: src/modules/lapack/Lapack.c:716 src/modules/lapack/Lapack.c:1103
-#: src/modules/lapack/Lapack.c:1118 src/modules/lapack/Lapack.c:1185
-#: src/modules/lapack/Lapack.c:1271
+#: src/modules/lapack/Lapack.c:1118 src/modules/lapack/Lapack.c:1186
+#: src/modules/lapack/Lapack.c:1272
 #, c-format
 msgid "argument %d of Lapack routine %s had invalid value"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:719 src/modules/lapack/Lapack.c:1274
+#: src/modules/lapack/Lapack.c:719 src/modules/lapack/Lapack.c:1275
 #, c-format
 msgid "Lapack routine %s: system is exactly singular: U[%d,%d] = 0"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:735 src/modules/lapack/Lapack.c:1289
+#: src/modules/lapack/Lapack.c:735 src/modules/lapack/Lapack.c:1290
 #, c-format
 msgid "system is computationally singular: reciprocal condition number = %g"
 msgstr ""
 
 #: src/modules/lapack/Lapack.c:823 src/modules/lapack/Lapack.c:870
-#: src/modules/lapack/Lapack.c:1364 src/modules/lapack/Lapack.c:1405
+#: src/modules/lapack/Lapack.c:1365 src/modules/lapack/Lapack.c:1406
 #, c-format
 msgid "right-hand side should have %d not %d rows"
 msgstr ""
@@ -7865,7 +7810,7 @@ msgstr ""
 msgid "'x' must be a square complex matrix"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:1088 src/modules/lapack/Lapack.c:1435
+#: src/modules/lapack/Lapack.c:1088 src/modules/lapack/Lapack.c:1436
 msgid "'a' must be a square matrix"
 msgstr ""
 
@@ -7886,22 +7831,22 @@ msgstr ""
 msgid "'size' argument must be a positive integer"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:1166
+#: src/modules/lapack/Lapack.c:1167
 #, c-format
 msgid "'size' cannot exceed ncol(x) = %d"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:1167
+#: src/modules/lapack/Lapack.c:1168
 #, c-format
 msgid "'size' cannot exceed nrow(x) = %d"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:1183
+#: src/modules/lapack/Lapack.c:1184
 #, c-format
 msgid "element (%d, %d) is zero, so the inverse cannot be computed"
 msgstr ""
 
-#: src/modules/lapack/Lapack.c:1431
+#: src/modules/lapack/Lapack.c:1432
 msgid "argument 'logarithm' must be logical"
 msgstr ""
 

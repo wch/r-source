@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: RjpWiki Message Translation Team <mokada@md.tsukuba.ac.jp>\n"
@@ -658,11 +658,15 @@ msgstr "不正な幅か高さ"
 msgid "argument must have positive length"
 msgstr "引数は正の長さである必要があります"
 
-msgid "invalid argument"
-msgstr "引数が不正です"
-
 msgid "NA argument is invalid"
 msgstr ""
+
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "引数 '%s' が不正です"
+
+msgid "invalid argument"
+msgstr "引数が不正です"
 
 msgid "Killing locked device"
 msgstr ""
@@ -686,10 +690,6 @@ msgstr "QuartzBitmap_Output - ファイル '%s' を開けません"
 
 msgid "not a supported scheme, no image data written"
 msgstr "サポートされていないスキーム (scheme) なのでイメージデータは書き出されません"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "引数 '%s' が不正です"
 
 #, fuzzy
 msgid "unimplemented cairo-based device"

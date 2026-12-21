@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: utils 4.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Lithuanian\n"
@@ -243,6 +243,9 @@ msgstr "'FUN' turi būti funkcija arba NULL"
 
 msgid "cannot handle S4 methods yet"
 msgstr "dar negalima apdoroti S4 metodų"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 #, fuzzy
 msgid "'package' must be a character vector or NULL"
@@ -764,11 +767,9 @@ msgstr "negali nustatyti saugyklų neinteraktyviai"
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr "netinkamos options(\"pkgType\"); turi būti simbolių eilutė"
 
-msgid "No matching repositories found for"
-msgstr ""
-
-msgid ","
-msgstr ""
+#, fuzzy
+msgid "no matching repositories found for %s"
+msgstr "nerasta %s žinyno"
 
 msgid "--- Please select repositories for use in this session ---"
 msgstr "--- Pasirinkite saugyklas, skirtas naudoti šiame seanse ---"
@@ -1114,18 +1115,6 @@ msgstr "'compressed' turi būti loginė reikšmė arba ženklas"
 msgid "No %s command found"
 msgstr "Komanda %s nerasta"
 
-msgid "gzip"
-msgstr "gzip"
-
-msgid "bzip2"
-msgstr "bzip2"
-
-msgid "xz"
-msgstr "xz"
-
-msgid "zstd"
-msgstr ""
-
 msgid "failed to create directory %s"
 msgstr "nepavyko sukurti katalogo %s"
 
@@ -1146,6 +1135,12 @@ msgid "path contains '..'"
 msgstr "kelias turi '..'"
 
 msgid "cannot extract through symlink"
+msgstr ""
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
@@ -1522,6 +1517,15 @@ msgid_plural "invalid roman numerals: %s"
 msgstr[0] "neteisingas romėniškas skaitmuo: %s"
 msgstr[1] "neteisingi romėniški skaitmenys: %s"
 msgstr[2] "neteisingų romėniškų skaitmenų: %s"
+
+#~ msgid "gzip"
+#~ msgstr "gzip"
+
+#~ msgid "bzip2"
+#~ msgstr "bzip2"
+
+#~ msgid "xz"
+#~ msgstr "xz"
 
 #~ msgid "'tar' returned non-zero exit code %d"
 #~ msgstr "'tar' grąžino ne nulinį išėjimo kodą %d"

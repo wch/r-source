@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2024-09-09 04:02+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: none\n"
@@ -98,17 +98,18 @@ msgstr "ha a \"def\" argumentum meg van adva, akkor annak olyan függvénynek ke
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "meg kell adnia egy függvényvázat a %s számára, explicit módon vagy egy meglévő függvényen keresztül"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr ""
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "Új általános függvény létrehozása %s in %s"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "Általános függvény létrehozása %s számára a %s csomagból %s"
+
+msgid "using implicit definition in package '%s'"
+msgstr ""
+
+msgid "ignoring implicit definition in package '%s'"
 msgstr ""
 
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
@@ -131,12 +132,6 @@ msgstr "A %s általános függvény másolása a %s környezetbe, mert az előz�
 
 msgid "no existing definition for function %s"
 msgstr "nincs létező definíciója a %s függvénynek"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "Általános függvény létrehozása %s függvényből %s-ban"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "Általános függvény létrehozása %s számára a %s csomagból %s"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "A %s függvény és a %s aláírás módszere le van zárva, és nem definiálható újra"
@@ -763,6 +758,9 @@ msgstr ""
 msgid "%s is not one of the element names"
 msgstr ""
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr ""
 
@@ -1148,8 +1146,9 @@ msgstr ""
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr ""
 
-msgid "cannot find an environment corresponding to package name '%s\""
-msgstr ""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
+msgstr "nincs olyan környezet vagy csomag, amely megfelel az argumentumnak ahol=%s"
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
 msgstr ""
@@ -1284,3 +1283,6 @@ msgid "no definition of class %s in the specified position, %s, definition on : 
 msgid_plural "no definition of class %s in the specified position, %s, definitions on : %s"
 msgstr[0] ""
 msgstr[1] ""
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "Általános függvény létrehozása %s függvényből %s-ban"

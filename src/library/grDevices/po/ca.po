@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-19 03:05+0000\n"
 "Last-Translator: Robert Castelo <robert.castelo@upf.edu>\n"
 "Language-Team: none\n"
@@ -772,12 +772,16 @@ msgstr "'amplada' o 'alçada' no són vàlids"
 msgid "argument must have positive length"
 msgstr "l'argument ha de tenir longitud positiva"
 
-msgid "invalid argument"
-msgstr "argument no vàlid"
-
 #, fuzzy
 msgid "NA argument is invalid"
 msgstr "L'argument NA no és vàlid"
+
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "argument «%s» no vàlid"
+
+msgid "invalid argument"
+msgstr "argument no vàlid"
 
 msgid "Killing locked device"
 msgstr ""
@@ -805,10 +809,6 @@ msgstr "QuartzBitmapOutput - no es pot obrir el fitxer '%s'"
 #, fuzzy
 msgid "not a supported scheme, no image data written"
 msgstr "no és un esquema compatible, no s'ha escrit cap dada d'imatge"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "argument «%s» no vàlid"
 
 #, fuzzy
 msgid "unimplemented cairo-based device"

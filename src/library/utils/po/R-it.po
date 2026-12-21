@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-4-3-BRANCH\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Italian https://github.com/dmedri/R-italian-lang\n"
@@ -249,6 +249,9 @@ msgstr "'FUN' dev'essere una funzione o NULL"
 
 msgid "cannot handle S4 methods yet"
 msgstr "non è ancora possibile gestire metodi S4"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 msgid "'package' must be a character vector or NULL"
 msgstr "'package' dev'essere un vettore di caratteri o NULL"
@@ -766,11 +769,9 @@ msgstr "non è possibile impostare repository in maniera non-interattiva"
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr "options(\"pkgType\") non valido; dev'essere una stringa character"
 
-msgid "No matching repositories found for"
-msgstr ""
-
-msgid ","
-msgstr ""
+#, fuzzy
+msgid "no matching repositories found for %s"
+msgstr "nessun aiuto per %s"
 
 msgid "--- Please select repositories for use in this session ---"
 msgstr "--- Per piacere, seleziona i repository per la sessione ---"
@@ -1111,18 +1112,6 @@ msgstr "'compressed' dev'essere logical o character"
 msgid "No %s command found"
 msgstr "Nessun comando %s trovato"
 
-msgid "gzip"
-msgstr "gzip"
-
-msgid "bzip2"
-msgstr "bzip2"
-
-msgid "xz"
-msgstr "xz"
-
-msgid "zstd"
-msgstr ""
-
 msgid "failed to create directory %s"
 msgstr "fallita creazione della directory %s"
 
@@ -1143,6 +1132,12 @@ msgid "path contains '..'"
 msgstr "path contiene '..'"
 
 msgid "cannot extract through symlink"
+msgstr ""
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
@@ -1482,6 +1477,15 @@ msgid "invalid roman numeral: %s"
 msgid_plural "invalid roman numerals: %s"
 msgstr[0] "numero romano non valido: %s"
 msgstr[1] "numeri romani non validi: %s"
+
+#~ msgid "gzip"
+#~ msgstr "gzip"
+
+#~ msgid "bzip2"
+#~ msgstr "bzip2"
+
+#~ msgid "xz"
+#~ msgstr "xz"
 
 #~ msgid "'tar' returned non-zero exit code %d"
 #~ msgstr "'tar' ha restituito un codice di uscita %d diverso da zero"

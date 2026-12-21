@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: methods 4.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2021-11-06 17:41+0100\n"
 "Last-Translator: r.zakauskas@gmail.com;gabriele.dauksaite@gmail.com\n"
 "Language-Team: Lithuanian\n"
@@ -98,22 +98,21 @@ msgstr "jei pateiktas 'def' argumentas, tai turi būti funkcija, kuri iškvieči
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "privalo teikti funkcijos struktūrą %s, aiškiai arba per egzistuojančią funkciją"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr ""
-"Bendrinės funkcijos %s kūrimas iš %s esančios %s\n"
-"(iš išsaugoto neišreikšto apibrėžimo)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "Naujos bendrinės funkcijos kūrimas %s esančios %s"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr ""
-"negalima bendrinės %s versija pakete %s;\n"
-"nauja bendrinė bus priskirta %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "Bendrinės funkcijos kūrimas %s iš paketo %s esančio %s"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "klasė %s turi užrakintą apibrėžimą pakete %s"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "klasė %s turi užrakintą apibrėžimą pakete %s"
 
 #, fuzzy
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
@@ -136,12 +135,6 @@ msgstr "Bendrinė funkcija %s kopijuojama į %s aplinką, nes ankstesnė versija
 
 msgid "no existing definition for function %s"
 msgstr "nėra esamos funkcijos %s apibrėžties"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "Bendrinės funkcijos kūrimas iš funkcijos %s esančios %s"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "Bendrinės funkcijos kūrimas %s iš paketo %s esančio %s"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "metodas funkcijai %s ir prierašas %s yra patvirtinti bei negali būti apibrėžtas iš naujo"
@@ -775,6 +768,9 @@ msgstr "nėra nebendrinės funkcijos %s"
 msgid "%s is not one of the element names"
 msgstr "%s nėra vienas iš elemento vardų"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "nėra metodo ar numatytojo parametro paversti %s į %s"
 
@@ -1177,7 +1173,8 @@ msgstr "paketas %s nepridėtas ir jo vardų erdvė nerasta"
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr "neteisingas 'source' argumentas: turėtų būti failo vardai ar ryšiai, bet yra klasės %s objektas"
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "nepavyko surasti aplinkos atitinkančios paketo vardą '%s'"
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1336,6 +1333,23 @@ msgid_plural "no definition of class %s in the specified position, %s, definitio
 msgstr[0] "klasė %s nurodytoje pozicijoje neturi apibrėžties, %s, apibrėžimas : %s"
 msgstr[1] "klasė %s nurodytoje pozicijoje neturi apibrėžties, %s, apibrėžimai : %s"
 msgstr[2] "klasė %s nurodytoje pozicijoje neturi apibrėžties, %s, apibrėžimų : %s"
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr ""
+#~ "Bendrinės funkcijos %s kūrimas iš %s esančios %s\n"
+#~ "(iš išsaugoto neišreikšto apibrėžimo)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr ""
+#~ "negalima bendrinės %s versija pakete %s;\n"
+#~ "nauja bendrinė bus priskirta %s"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "Bendrinės funkcijos kūrimas iš funkcijos %s esančios %s"
 
 #~ msgid "Function must be an S4 generic"
 #~ msgstr "Funkcija turi būti S4 bendrinė"

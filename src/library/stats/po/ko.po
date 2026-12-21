@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-07-08 08:22-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2018-04-09 12:10-0600\n"
 "Last-Translator: Chel Hee Lee <gnustats@gmail.com>\n"
 "Language-Team: \n"
@@ -196,6 +196,12 @@ msgid ""
 "Increase workspace or consider using 'simulate.p.value=TRUE'"
 msgstr ""
 
+#, c-format
+msgid ""
+"Fexact(): matrix is too large, %lld > INT_MAX\n"
+"Rather set 'simulate.p.value=TRUE'\n"
+msgstr ""
+
 msgid "non-numeric argument"
 msgstr "숫자값을 가지지 않는 인자입니다"
 
@@ -322,6 +328,14 @@ msgstr "변수의 길이들이 다릅니다 ('%s'에서 찾았습니다)"
 msgid "invalid result from na.action"
 msgstr "na.action으로부터 결과가 유효하지 않습니다"
 
+#, fuzzy, c-format
+msgid "variable %d has fewer elements than rows"
+msgstr "변수 %d은 아무런 level을 가지고 있지 않습니다"
+
+#, c-format
+msgid "variable %d has codes outside the rows of its contrast matrix"
+msgstr ""
+
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "유효하지 않은 '%s' 인자입니다"
@@ -409,6 +423,10 @@ msgstr "formula 안에 '.'가 사용되었는데 'data' 인자가 없습니다"
 msgid "n must be at least two"
 msgstr "n은 반드시 최소 2이상이어야 합니다"
 
+#, c-format
+msgid "\"monoH.FC\" version invalid (%d) -- should never happen!"
+msgstr ""
+
 msgid "Argument m must be numeric"
 msgstr "인자 m은 반드시 수치형이어야 합니다"
 
@@ -427,6 +445,10 @@ msgstr "'m'은 반드시 리스트이어야 합니다"
 #, c-format
 msgid "'%s' absent"
 msgstr "'%s'가 빠졌습니다"
+
+#, fuzzy, c-format
+msgid "'%s' evaluated to length %d, not %d"
+msgstr "optim에 사용된 그래디언트가 길이가 %2$d가 아닌 %1$d입니다"
 
 msgid "singular gradient"
 msgstr ""

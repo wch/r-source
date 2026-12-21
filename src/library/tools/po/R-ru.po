@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2024-03-25 14:56+0300\n"
 "Last-Translator: Ivan Krylov <ikrylov@disroot.org>\n"
 "Language-Team: Russian\n"
@@ -336,12 +336,6 @@ msgstr "В Rd файле '%s' есть ссылки на \\alias но не фа�
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "См. раздел 'Cross-references' руководства 'Writing R Extensions'."
 
-msgid "Call sequence:"
-msgstr "Последовательность вызова:"
-
-msgid "..."
-msgstr "..."
-
 msgid "No dataset created in 'envir'"
 msgstr "Не создана база данных в 'envir'"
 
@@ -386,84 +380,6 @@ msgstr "не могу записать файлы кода"
 
 msgid "package 'methods' is used but not declared"
 msgstr "пакет 'methods' используется, но не объявлен"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "не объявлен импорт '::' или ':::' из:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "'::' или ':::' импорт не определен из: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "не объявлены вызовы 'library' или 'require' из:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "не объявлен вызов 'library' или 'require' из %s"
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "вызовы 'loadNamespace' или 'requireNamespace' не определены из:"
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "вызов 'loadNamespace' или 'requireNamespace' не определены из: %s"
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "'library' или 'require' вызывает пакеты, уже присоединенные из Depends:"
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "'library' или 'require' вызывает %s, уже присоединенный из Depends."
-
-msgid "'library' or 'require' calls in package code:"
-msgstr "'library' или 'require' вызовы в коде пакета:"
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr "'library' или 'require' вызывает %s в коде пакета."
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr "Пространства имен в поле imports не включены из:"
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "Пространство имен в поле Imports не включено из: %s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr "Пакеты в поле Depends не включены из:"
-
-msgid "Package in Depends field not imported from: %s"
-msgstr "Пакет в поле Depends не включен из: %s"
-
-msgid "Missing or unexported objects:"
-msgstr "Пропущенные или неэкспортированные объекты:"
-
-msgid "Missing or unexported object: %s"
-msgstr "Пропущенный или неэкспортированный объект: %s"
-
-msgid "':::' calls which should be '::':"
-msgstr "':::' вызовы должны быть '::':"
-
-msgid "':::' call which should be '::': %s"
-msgstr "':::' вызов должен быть '::': %s"
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr "Пропущенные объекты включены вызовами ':::':"
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "Пропущенный объект загружен вызовом ':::': %s"
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "Неэкспортированный объект загружен вызовами ':::':"
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "Неэкспортированный объект загружен вызовом ':::': %s"
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "Недоступные пространства имен загружены вызовами ':::':"
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "Недоступные пространства имен загружены вызовом ':::': %s"
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "'data(package=)' не объявлены в:"
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "вызов 'data(package=)' не объявлен: %s"
 
 msgid "Package has no 'Version' field"
 msgstr "У пакета нет поля 'Version'"
@@ -787,18 +703,6 @@ msgstr "Изменения требуют определенного 'style'"
 msgid "The default JSS style may not be modified."
 msgstr "Исходную библиотеку стиля JSS нельзя изменять."
 
-msgid "inst/doc"
-msgstr "inst/doc"
-
-msgid ","
-msgstr ","
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr "проигнорировано, потому что очерки будут сделаны заново."
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr "Запустите R CMD build с опцией --no-build-vignettes, чтобы предотвратить создание очерков заново."
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "неправильное значение для '--compact-vignettes', предполагаю %s"
 
@@ -866,13 +770,6 @@ msgstr "<p>Чтобы увидеть результат в браузере, у�
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
 msgstr "<p>Чтобы увидеть результат в браузере, установите пакет <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> и задайте переменной окружения <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> значение TRUE.</p>"
-
-# NOTE: comes from message(sprintf(...)) so not actually translated
-msgid "HTTPD-REQUEST %s%s"
-msgstr ""
-
-msgid "="
-msgstr "="
 
 msgid "No files in this directory"
 msgstr "В этой папке нет файлов"
@@ -1012,6 +909,9 @@ msgstr "ПРЕДУПРЕЖДЕНИЕ: перемещение в целевое �
 
 msgid "cannot create unique directory for build"
 msgstr "не могу особую директорию для сборки"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "не могу создать временную директорию"
@@ -1416,6 +1316,9 @@ msgstr "содержит пустую строку"
 msgid "cannot source package code:"
 msgstr "не могу выполнить код пакета:"
 
+msgid "Call sequence:"
+msgstr "Последовательность вызова:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1430,6 +1333,13 @@ msgstr "ошибка во вложенном вызове"
 
 msgid "'text' must be a character vector"
 msgstr "'text' должен быть текстовым вектором"
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "аргумент 'x' должен быть текстовой строкой"
 
 msgid "parsing '%s'"
 msgstr "разбор '%s'"
@@ -1590,12 +1500,6 @@ msgstr[0] "не могу перекодировать %s строку %s"
 msgstr[1] "не могу перекодировать %s строки %s"
 msgstr[2] "не могу перекодировать %s строки %s"
 
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "%s файл\n"
-msgstr[1] "%s файлы\n"
-msgstr[2] "%s файлы\n"
-
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "Требуемое поле пропущено или пусто:"
@@ -1625,6 +1529,108 @@ msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] "Соответствующая запись BibTeX:"
 msgstr[1] "Соответствующие записи BibTeX:"
 msgstr[2] "Соответствующие записи BibTeX:"
+
+#~ msgid "..."
+#~ msgstr "..."
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "не объявлен импорт '::' или ':::' из:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "'::' или ':::' импорт не определен из: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "не объявлены вызовы 'library' или 'require' из:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "не объявлен вызов 'library' или 'require' из %s"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "вызовы 'loadNamespace' или 'requireNamespace' не определены из:"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "вызов 'loadNamespace' или 'requireNamespace' не определены из: %s"
+
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "'library' или 'require' вызывает пакеты, уже присоединенные из Depends:"
+
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "'library' или 'require' вызывает %s, уже присоединенный из Depends."
+
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "'library' или 'require' вызовы в коде пакета:"
+
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "'library' или 'require' вызывает %s в коде пакета."
+
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "Пространства имен в поле imports не включены из:"
+
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "Пространство имен в поле Imports не включено из: %s"
+
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "Пакеты в поле Depends не включены из:"
+
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "Пакет в поле Depends не включен из: %s"
+
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "Пропущенные или неэкспортированные объекты:"
+
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "Пропущенный или неэкспортированный объект: %s"
+
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "':::' вызовы должны быть '::':"
+
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "':::' вызов должен быть '::': %s"
+
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "Пропущенные объекты включены вызовами ':::':"
+
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "Пропущенный объект загружен вызовом ':::': %s"
+
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "Неэкспортированный объект загружен вызовами ':::':"
+
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "Неэкспортированный объект загружен вызовом ':::': %s"
+
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "Недоступные пространства имен загружены вызовами ':::':"
+
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "Недоступные пространства имен загружены вызовом ':::': %s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "'data(package=)' не объявлены в:"
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "вызов 'data(package=)' не объявлен: %s"
+
+#~ msgid "inst/doc"
+#~ msgstr "inst/doc"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "ignored as vignettes have been rebuilt."
+#~ msgstr "проигнорировано, потому что очерки будут сделаны заново."
+
+#~ msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
+#~ msgstr "Запустите R CMD build с опцией --no-build-vignettes, чтобы предотвратить создание очерков заново."
+
+#~ msgid "="
+#~ msgstr "="
+
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "%s файл\n"
+#~ msgstr[1] "%s файлы\n"
+#~ msgstr[2] "%s файлы\n"
 
 #~ msgid "Unknown encoding with non-ASCII data: converting to ASCII"
 #~ msgstr "Неизвестная кодировка с не-ASCII данными: конвертирую в ASCII"

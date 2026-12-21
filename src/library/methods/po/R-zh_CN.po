@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.3.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2024-03-19 03:05+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Chinese\n"
@@ -103,20 +103,21 @@ msgstr "如果设定了`def'参数的话，它要么是調用standardGeneric(\"%
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "必需提供函数%s的骨架，要么是明确地提供，要么通过已存在的函数来提供"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr "%3$s里的从%2$s为%1$s建立新的泛型函数(从保存的隐式定义)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "为%2$s里的%1$s建立新的泛型函数"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr ""
-"程序包%2$s不允许泛型版本的%1$s；\n"
-"一个新的泛型函数将会同程序包%3$s一起被分配"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "从%3$s里的程序包%2$s为%1$s建立新的泛型函数"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "类别%s在程輯包%s里的定义被锁住了"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "类别%s在程輯包%s里的定义被锁住了"
 
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
 msgstr "fdef 似乎是一个通用泛化函数，但通用名称为 %s 而不是 %s"
@@ -138,12 +139,6 @@ msgstr "因为前版本是封閉了的命名空间(%3$s) ，所以将泛型函�
 
 msgid "no existing definition for function %s"
 msgstr "函数%s没有定义"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "用%s里的函数%s来建立新的泛型函数"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "从%3$s里的程序包%2$s为%1$s建立新的泛型函数"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "函数%s的方法和%s标记都被封闭了，因此无法将之重新定义"
@@ -780,6 +775,9 @@ msgstr "找不到%s这一非泛型函数"
 msgid "%s is not one of the element names"
 msgstr "%s不是單元名称中的一个"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "没有可以用来強制转换%s成%s的方法或默认函数"
 
@@ -1187,7 +1185,8 @@ msgstr "%s程序包没有被附加，也找不到它的命名空间"
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr "'source'参数无效：应该是文件名称或链接，现在却是类别为%s的对象"
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "找不到对应的环境于程序包'%s\""
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1306,6 +1305,21 @@ msgstr[0] "从%2$d个歧义可能选择中选%1$s方法"
 msgid "no definition of class %s in the specified position, %s, definition on : %s"
 msgid_plural "no definition of class %s in the specified position, %s, definitions on : %s"
 msgstr[0] "在指定的%2$s这个位置不存在类别%1$s的定义, 定义在: %3$s"
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr "%3$s里的从%2$s为%1$s建立新的泛型函数(从保存的隐式定义)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr ""
+#~ "程序包%2$s不允许泛型版本的%1$s；\n"
+#~ "一个新的泛型函数将会同程序包%3$s一起被分配"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "用%s里的函数%s来建立新的泛型函数"
 
 #, fuzzy
 #~ msgid "Function must be an S4 generic"

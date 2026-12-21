@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2024-01-20 16:20+0000\n"
 "Last-Translator: Heather Turner <ht@heatherturner.net>\n"
 "Language-Team: none\n"
@@ -329,12 +329,6 @@ msgstr "Non-file package-anchored link(s) in Rd file '%s':"
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "See section 'Cross-references' in the 'Writing R Extensions' manual."
 
-msgid "Call sequence:"
-msgstr "Call sequence:"
-
-msgid "..."
-msgstr "..."
-
 msgid "No dataset created in 'envir'"
 msgstr "No dataset created in 'envir'"
 
@@ -379,84 +373,6 @@ msgstr "unable to write code files"
 
 msgid "package 'methods' is used but not declared"
 msgstr "package 'methods' is used but not declared"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "'::' or ':::' imports not declared from:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "'::' or ':::' import not declared from: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "'library' or 'require' calls not declared from:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "'library' or 'require' call not declared from: %s"
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "'loadNamespace' or 'requireNamespace' calls not declared from:"
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "'library' or 'require' calls to packages already attached by Depends:"
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "'library' or 'require' call to %s which was already attached by Depends."
-
-msgid "'library' or 'require' calls in package code:"
-msgstr "'library' or 'require' calls in package code:"
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr "'library' or 'require' call to %s in package code."
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr "Namespaces in Imports field not imported from:"
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "Namespace in Imports field not imported from: %s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr "Packages in Depends field not imported from:"
-
-msgid "Package in Depends field not imported from: %s"
-msgstr "Package in Depends field not imported from: %s"
-
-msgid "Missing or unexported objects:"
-msgstr "Missing or unexported objects:"
-
-msgid "Missing or unexported object: %s"
-msgstr "Missing or unexported object: %s"
-
-msgid "':::' calls which should be '::':"
-msgstr "':::' calls which should be '::':"
-
-msgid "':::' call which should be '::': %s"
-msgstr "':::' call which should be '::': %s"
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr "Missing objects imported by ':::' calls:"
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "Missing object imported by a ':::' call: %s"
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "Unexported objects imported by ':::' calls:"
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "Unexported object imported by a ':::' call: %s"
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "Unavailable namespaces imported from by ':::' calls:"
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "Unavailable namespace imported from by a ':::' call: %s"
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "'data(package=)' calls not declared from:"
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "'data(package=)' call not declared from: %s"
 
 msgid "Package has no 'Version' field"
 msgstr "Package has no 'Version' field"
@@ -779,18 +695,6 @@ msgstr "Changes require specified 'style'"
 msgid "The default JSS style may not be modified."
 msgstr "The default JSS style may not be modified."
 
-msgid "inst/doc"
-msgstr "inst/doc"
-
-msgid ","
-msgstr ","
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr "ignored as vignettes have been rebuilt."
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "invalid value for '--compact-vignettes', assuming %s"
 
@@ -858,12 +762,6 @@ msgstr "<p>To view output in the browser, the <a href='https://CRAN.R-project.or
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
 msgstr "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr "HTTPD-REQUEST %s%s"
-
-msgid "="
-msgstr "="
 
 msgid "No files in this directory"
 msgstr "No files in this directory"
@@ -1003,6 +901,9 @@ msgstr "WARNING: moving package to final location failed, copying instead"
 
 msgid "cannot create unique directory for build"
 msgstr "cannot create unique directory for build"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "cannot create temporary directory"
@@ -1407,6 +1308,9 @@ msgstr "contains a blank line"
 msgid "cannot source package code:"
 msgstr "cannot source package code:"
 
+msgid "Call sequence:"
+msgstr "Call sequence:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1420,6 +1324,13 @@ msgstr "inferior call failed"
 
 msgid "'text' must be a character vector"
 msgstr "'text' must be a character vector"
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "'x' must be a single character string"
 
 msgid "parsing '%s'"
 msgstr "parsing '%s'"
@@ -1554,11 +1465,6 @@ msgid_plural "unable to re-encode %s lines %s"
 msgstr[0] "unable to re-encode %s line %s"
 msgstr[1] "unable to re-encode %s lines %s"
 
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "%s file\n"
-msgstr[1] "%s files\n"
-
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "Required field missing or empty:"
@@ -1583,6 +1489,110 @@ msgid "Corresponding BibTeX entry:"
 msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] "Corresponding BibTeX entry:"
 msgstr[1] "Corresponding BibTeX entries:"
+
+#~ msgid "..."
+#~ msgstr "..."
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "'::' or ':::' imports not declared from:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "'::' or ':::' import not declared from: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "'library' or 'require' calls not declared from:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "'library' or 'require' call not declared from: %s"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "'loadNamespace' or 'requireNamespace' calls not declared from:"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "'library' or 'require' calls to packages already attached by Depends:"
+
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "'library' or 'require' call to %s which was already attached by Depends."
+
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "'library' or 'require' calls in package code:"
+
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "'library' or 'require' call to %s in package code."
+
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "Namespaces in Imports field not imported from:"
+
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "Namespace in Imports field not imported from: %s"
+
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "Packages in Depends field not imported from:"
+
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "Package in Depends field not imported from: %s"
+
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "Missing or unexported objects:"
+
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "Missing or unexported object: %s"
+
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "':::' calls which should be '::':"
+
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "':::' call which should be '::': %s"
+
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "Missing objects imported by ':::' calls:"
+
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "Missing object imported by a ':::' call: %s"
+
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "Unexported objects imported by ':::' calls:"
+
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "Unexported object imported by a ':::' call: %s"
+
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "Unavailable namespaces imported from by ':::' calls:"
+
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "Unavailable namespace imported from by a ':::' call: %s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "'data(package=)' calls not declared from:"
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "'data(package=)' call not declared from: %s"
+
+#~ msgid "inst/doc"
+#~ msgstr "inst/doc"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "ignored as vignettes have been rebuilt."
+#~ msgstr "ignored as vignettes have been rebuilt."
+
+#~ msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
+#~ msgstr "Run R CMD build with --no-build-vignettes to prevent rebuilding."
+
+#~ msgid "HTTPD-REQUEST %s%s"
+#~ msgstr "HTTPD-REQUEST %s%s"
+
+#~ msgid "="
+#~ msgstr "="
+
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "%s file\n"
+#~ msgstr[1] "%s files\n"
 
 #~ msgid "+-+"
 #~ msgstr "+-+"

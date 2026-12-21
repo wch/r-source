@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.1\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-03 23:24\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2021-01-27 10:34+0100\n"
 "Last-Translator: Wei-Lun Chao <bluebat@member.fsf.org>\n"
 "Language-Team: Chinese (traditional) <zh-l10n@linux.org.tw>\n"
@@ -950,6 +950,9 @@ msgstr "空的(零位元組)輸入檔案"
 msgid "input has been corrupted, with LF replaced by CR"
 msgstr "輸入有破損，LF 被 CR 取代"
 
+msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
+msgstr ""
+
 msgid "bad 'file' argument"
 msgstr "'file' 引數無效"
 
@@ -1274,6 +1277,13 @@ msgid "undefined exports: %s"
 msgstr "匯出不存在：%s"
 
 #, fuzzy
+msgid "invalid native routine specification %s in useDynLib(\"%s\"): %s"
+msgstr "版本設定不對 %s"
+
+msgid "invalid argument type(s) %s, allowed are %s"
+msgstr ""
+
+#, fuzzy
 msgid "unable to re-encode some lines in NAMESPACE file"
 msgstr "'NAMESPACE' 檔案裡 '%s' 指示中有空的名稱"
 
@@ -1285,6 +1295,12 @@ msgstr "'NAMESPACE' 檔案裡 '%s' 指示中有空的名稱"
 
 msgid "duplicate symbol names %s in useDynLib(\"%s\")"
 msgstr "useDynlib(\"%1$s\") 裡有重複字元名稱 %2$s"
+
+msgid "native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine(s) %s specified more than once in useDynLib(\"%s\")"
+msgstr ""
 
 msgid "bad 'S3method' directive: %s"
 msgstr "不是 'S3method' 指令：%s"

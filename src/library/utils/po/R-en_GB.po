@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: none\n"
@@ -244,6 +244,9 @@ msgstr "'FUN' must be a function or NULL"
 
 msgid "cannot handle S4 methods yet"
 msgstr "cannot handle S4 methods yet"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 msgid "'package' must be a character vector or NULL"
 msgstr "'package' must be a character vector or NULL"
@@ -759,11 +762,9 @@ msgstr "cannot set repositories non-interactively"
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr "invalid options(\"pkgType\"); must be a character string"
 
-msgid "No matching repositories found for"
+#, fuzzy
+msgid "no matching repositories found for %s"
 msgstr "No matching repositories found for"
-
-msgid ","
-msgstr ","
 
 msgid "--- Please select repositories for use in this session ---"
 msgstr "--- Please select repositories for use in this session ---"
@@ -1103,18 +1104,6 @@ msgstr "'compressed' must be logical or character"
 msgid "No %s command found"
 msgstr "No %s command found"
 
-msgid "gzip"
-msgstr "gzip"
-
-msgid "bzip2"
-msgstr "bzip2"
-
-msgid "xz"
-msgstr "xz"
-
-msgid "zstd"
-msgstr ""
-
 msgid "failed to create directory %s"
 msgstr "failed to create directory %s"
 
@@ -1135,6 +1124,12 @@ msgid "path contains '..'"
 msgstr "path contains '..'"
 
 msgid "cannot extract through symlink"
+msgstr ""
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
@@ -1474,6 +1469,18 @@ msgid "invalid roman numeral: %s"
 msgid_plural "invalid roman numerals: %s"
 msgstr[0] "invalid roman numeral: %s"
 msgstr[1] "invalid roman numerals: %s"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "gzip"
+#~ msgstr "gzip"
+
+#~ msgid "bzip2"
+#~ msgstr "bzip2"
+
+#~ msgid "xz"
+#~ msgstr "xz"
 
 #~ msgid "'tar' returned non-zero exit code %d"
 #~ msgstr "'tar' returned non-zero exit code %d"

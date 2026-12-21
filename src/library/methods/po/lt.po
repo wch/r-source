@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: methods 4.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2020-12-08 13:57+0200\n"
 "Last-Translator: r.zakauskas@gmail.com;gabriele.dauksaite@gmail.com\n"
 "Language-Team: Lithuanian\n"
@@ -53,6 +53,10 @@ msgstr "nėra funkcijos apibrėžties %s"
 #, fuzzy, c-format
 msgid "no generic function definition found for '%s' in the supplied environment"
 msgstr "nėra funkcijos apibrėžties %s"
+
+#, c-format
+msgid "failed to get the generic for the primitive \"%s\""
+msgstr "nepavyko gauti bendrinės funkcijos primityviai funkcijai \"%s\""
 
 #, fuzzy, c-format
 msgid "invalid generic function object for method selection for function '%s': expected a function or a primitive, got an object of class \"%s\""
@@ -124,10 +128,6 @@ msgstr "viena eilutė, gaunamas klasės %s objektas"
 #, fuzzy
 msgid "class should be either a character-string name or a class definition"
 msgstr "'class1' turi būti klasės vardas arba klasės apibrėžimas"
-
-#, c-format
-msgid "failed to get the generic for the primitive \"%s\""
-msgstr "nepavyko gauti bendrinės funkcijos primityviai funkcijai \"%s\""
 
 #, fuzzy, c-format
 msgid "expected a generic function or a primitive for dispatch, got an object of class \"%s\""

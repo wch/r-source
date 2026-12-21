@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-11-23 14:58+0100\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: none\n"
@@ -314,7 +314,7 @@ msgid "Save script"
 msgstr "लिपि सुरक्षित गर्नुहोस्"
 
 #: src/gnuwin32/editor.c:824 src/gnuwin32/pager.c:465
-#: src/library/grDevices/src/devWindows.c:1622
+#: src/library/grDevices/src/devWindows.c:1626
 msgid "Return focus to Console"
 msgstr "कन्सोलमा फोकस फर्काउनुहोस्"
 
@@ -323,13 +323,13 @@ msgid "Print script"
 msgstr "लिपि छाप्नुहोस्"
 
 #: src/gnuwin32/editor.c:829 src/gnuwin32/pager.c:460 src/gnuwin32/rui.c:1192
-#: src/library/grDevices/src/devWindows.c:1616
+#: src/library/grDevices/src/devWindows.c:1620
 msgid "Print"
 msgstr "छाप्नुहोस्"
 
 #: src/gnuwin32/editor.c:847 src/gnuwin32/pager.c:481 src/gnuwin32/rui.c:1210
 #: src/library/utils/src/windows/dataentry.c:1837
-#: src/library/grDevices/src/devWindows.c:1654
+#: src/library/grDevices/src/devWindows.c:1658
 msgid "File"
 msgstr "फाइल"
 
@@ -350,8 +350,8 @@ msgid "Save as..."
 msgstr "यस रूपमा सुरक्षित गर्नुहोस्..."
 
 #: src/gnuwin32/editor.c:857 src/gnuwin32/pager.c:484 src/gnuwin32/rui.c:1226
-#: src/library/grDevices/src/devWindows.c:1675
-#: src/library/grDevices/src/devWindows.c:1717
+#: src/library/grDevices/src/devWindows.c:1679
+#: src/library/grDevices/src/devWindows.c:1721
 msgid "Print..."
 msgstr "छाप्नुहोस्..."
 
@@ -433,7 +433,7 @@ msgstr "कन्सोलमा आदेशहरू टाँस्नुह�
 
 #: src/gnuwin32/pager.c:324 src/gnuwin32/rui.c:946
 #: src/library/utils/src/windows/dataentry.c:1750
-#: src/library/grDevices/src/devWindows.c:1714
+#: src/library/grDevices/src/devWindows.c:1718
 msgid "Stay on top"
 msgstr "माथि रहनुहोस्"
 
@@ -794,27 +794,27 @@ msgstr "बेस मेनु अवस्थित छैन"
 msgid "failed to allocate menu"
 msgstr "मेनु आवंटित गर्न असफल भयो"
 
-#: src/gnuwin32/rui.c:1476 src/gnuwin32/rui.c:1600
+#: src/gnuwin32/rui.c:1476 src/gnuwin32/rui.c:1601
 msgid "menu + item is limited to 1000 bytes"
 msgstr "menu + item 1000 बाइटहरूमा सीमित छ"
 
-#: src/gnuwin32/rui.c:1484 src/gnuwin32/rui.c:1567
+#: src/gnuwin32/rui.c:1484 src/gnuwin32/rui.c:1568
 msgid "menu does not exist"
 msgstr "मेनु अवस्थित छैन"
 
-#: src/gnuwin32/rui.c:1502 src/gnuwin32/rui.c:1525 src/gnuwin32/rui.c:1530
+#: src/gnuwin32/rui.c:1502 src/gnuwin32/rui.c:1526 src/gnuwin32/rui.c:1531
 msgid "failed to allocate char storage"
 msgstr "char भण्डारण आवंटित गर्न असफल भयो"
 
-#: src/gnuwin32/rui.c:1538
+#: src/gnuwin32/rui.c:1539
 msgid "failed to allocate menuitem"
 msgstr "मेनुइटम आवंटन गर्न असफल"
 
-#: src/gnuwin32/rui.c:1590
+#: src/gnuwin32/rui.c:1591
 msgid "menu not found"
 msgstr "मेनु फेला परेन"
 
-#: src/gnuwin32/rui.c:1608
+#: src/gnuwin32/rui.c:1609
 msgid "menu or item does not exist"
 msgstr "मेनु वा वस्तु अवस्थित छैन"
 
@@ -1033,184 +1033,184 @@ msgstr "कक्ष चौडाइहरू ..."
 msgid "Data editor"
 msgstr "डाटा सम्पादक"
 
-#: src/library/grDevices/src/devWindows.c:958
+#: src/library/grDevices/src/devWindows.c:962
 msgid "Portable network graphics file"
 msgstr "पोर्टेबल नेटवर्क ग्राफिक्स फाइल"
 
-#: src/library/grDevices/src/devWindows.c:961
+#: src/library/grDevices/src/devWindows.c:965
 msgid "Windows bitmap file"
 msgstr "विन्डोज बिटम्याप फाइल"
 
-#: src/library/grDevices/src/devWindows.c:964
+#: src/library/grDevices/src/devWindows.c:968
 msgid "TIFF file"
 msgstr "TIFF फाइल"
 
-#: src/library/grDevices/src/devWindows.c:967
+#: src/library/grDevices/src/devWindows.c:971
 msgid "Jpeg file"
 msgstr "Jpeg फाइल"
 
-#: src/library/grDevices/src/devWindows.c:989
+#: src/library/grDevices/src/devWindows.c:993
 msgid "Postscript file"
 msgstr "Postscript फाइल"
 
-#: src/library/grDevices/src/devWindows.c:1001
+#: src/library/grDevices/src/devWindows.c:1005
 msgid "PDF file"
 msgstr "PDF फाइल"
 
-#: src/library/grDevices/src/devWindows.c:1013
+#: src/library/grDevices/src/devWindows.c:1017
 msgid "Enhanced metafiles"
 msgstr "परिष्कृत मेटाफाइलहरू"
 
-#: src/library/grDevices/src/devWindows.c:1016
-#: src/library/grDevices/src/devWindows.c:3572
+#: src/library/grDevices/src/devWindows.c:1020
+#: src/library/grDevices/src/devWindows.c:3576
 msgid "file path selected is too long: only 512 bytes are allowed"
 msgstr "चयन गरिएको फाइल मार्ग धेरै लामो छ: केवल 512 बाइटहरूलाई अनुमति छ"
 
-#: src/library/grDevices/src/devWindows.c:1227
+#: src/library/grDevices/src/devWindows.c:1231
 msgid "No plot to replace!"
 msgstr "बदल्नको लागि कुनै प्लट छैन!"
 
-#: src/library/grDevices/src/devWindows.c:1277
+#: src/library/grDevices/src/devWindows.c:1281
 msgid "Variable name"
 msgstr "चर नाम"
 
-#: src/library/grDevices/src/devWindows.c:1286
+#: src/library/grDevices/src/devWindows.c:1290
 msgid "Variable doesn't contain any plots!"
 msgstr "भेरिएबलले कुनै पनि प्लटहरू समावेश गर्दैन!"
 
-#: src/library/grDevices/src/devWindows.c:1301
+#: src/library/grDevices/src/devWindows.c:1305
 msgid "Name of variable to save to"
 msgstr "बचत गर्न भेरिएबलको नाम"
 
-#: src/library/grDevices/src/devWindows.c:1610
+#: src/library/grDevices/src/devWindows.c:1614
 msgid "Copy to the clipboard as a metafile"
 msgstr "क्लिपबोर्डमा मेटाफाइलको रूपमा प्रतिलिपि गर्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1628
-#: src/library/grDevices/src/devWindows.c:1639
+#: src/library/grDevices/src/devWindows.c:1632
+#: src/library/grDevices/src/devWindows.c:1643
 msgid "Stop locator"
 msgstr "लोकेटर रोक्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1638
 #: src/library/grDevices/src/devWindows.c:1642
+#: src/library/grDevices/src/devWindows.c:1646
 msgid "Stop"
 msgstr "रोक"
 
-#: src/library/grDevices/src/devWindows.c:1644
+#: src/library/grDevices/src/devWindows.c:1648
 msgid "Continue"
 msgstr "जारी राख्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1648
+#: src/library/grDevices/src/devWindows.c:1652
 msgid "Next"
 msgstr "अर्को"
 
-#: src/library/grDevices/src/devWindows.c:1649
+#: src/library/grDevices/src/devWindows.c:1653
 msgid "Next plot"
 msgstr "अर्को प्लट"
 
-#: src/library/grDevices/src/devWindows.c:1655
+#: src/library/grDevices/src/devWindows.c:1659
 msgid "Save as"
 msgstr "यसमा सुरक्षित गर्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1664
-#: src/library/grDevices/src/devWindows.c:1666
 #: src/library/grDevices/src/devWindows.c:1668
+#: src/library/grDevices/src/devWindows.c:1670
+#: src/library/grDevices/src/devWindows.c:1672
 #, c-format
 msgid "%s quality..."
 msgstr "%s गुणस्तर..."
 
-#: src/library/grDevices/src/devWindows.c:1670
+#: src/library/grDevices/src/devWindows.c:1674
 msgid "Copy to the clipboard"
 msgstr "क्लिपबोर्डमा प्रतिलिपि गर्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1671
+#: src/library/grDevices/src/devWindows.c:1675
 msgid "as a Bitmap\tCTRL+C"
 msgstr "बिटमैपको रूपमा CTRL+C"
 
-#: src/library/grDevices/src/devWindows.c:1672
+#: src/library/grDevices/src/devWindows.c:1676
 msgid "as a Metafile\tCTRL+W"
 msgstr "मेटाफाइलको रूपमा CTRL+W"
 
-#: src/library/grDevices/src/devWindows.c:1677
+#: src/library/grDevices/src/devWindows.c:1681
 msgid "close Device"
 msgstr "उपकरण बन्द"
 
-#: src/library/grDevices/src/devWindows.c:1678
+#: src/library/grDevices/src/devWindows.c:1682
 msgid "History"
 msgstr "इतिहास"
 
-#: src/library/grDevices/src/devWindows.c:1679
+#: src/library/grDevices/src/devWindows.c:1683
 msgid "Recording"
 msgstr "रेकर्डिङ"
 
-#: src/library/grDevices/src/devWindows.c:1682
+#: src/library/grDevices/src/devWindows.c:1686
 msgid "Add\tINS"
 msgstr "INS थप्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1683
+#: src/library/grDevices/src/devWindows.c:1687
 msgid "Replace"
 msgstr "बदल्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1685
+#: src/library/grDevices/src/devWindows.c:1689
 msgid "Previous\tPgUp"
 msgstr "अघिल्लो PgUp"
 
-#: src/library/grDevices/src/devWindows.c:1686
+#: src/library/grDevices/src/devWindows.c:1690
 msgid "Next\tPgDown"
 msgstr "अर्को PgDown"
 
-#: src/library/grDevices/src/devWindows.c:1688
+#: src/library/grDevices/src/devWindows.c:1692
 msgid "Save to variable..."
 msgstr "भेरीएबलमा सेभ गर्नुहोस्..."
 
-#: src/library/grDevices/src/devWindows.c:1689
+#: src/library/grDevices/src/devWindows.c:1693
 msgid "Get from variable..."
 msgstr "भेरीएबलबाट प्राप्त गर्नुहोस् ..."
 
-#: src/library/grDevices/src/devWindows.c:1691
+#: src/library/grDevices/src/devWindows.c:1695
 msgid "Clear history"
 msgstr "इतिहास खाली गर्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1692
+#: src/library/grDevices/src/devWindows.c:1696
 msgid "Resize"
 msgstr "रिसाइज गर्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1693
+#: src/library/grDevices/src/devWindows.c:1697
 msgid "R mode"
 msgstr "R मोड"
 
-#: src/library/grDevices/src/devWindows.c:1695
+#: src/library/grDevices/src/devWindows.c:1699
 msgid "Fit to window"
 msgstr "विन्डोमा फिट"
 
-#: src/library/grDevices/src/devWindows.c:1697
+#: src/library/grDevices/src/devWindows.c:1701
 msgid "Fixed size"
 msgstr "निश्चित आकार"
 
-#: src/library/grDevices/src/devWindows.c:1704
+#: src/library/grDevices/src/devWindows.c:1708
 msgid "Copy as metafile"
 msgstr "मेटाफाइलको रूपमा प्रतिलिपि गर्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1706
+#: src/library/grDevices/src/devWindows.c:1710
 msgid "Copy as bitmap"
 msgstr "बिटम्यापको रूपमा प्रतिलिपि गर्नुहोस्"
 
-#: src/library/grDevices/src/devWindows.c:1709
+#: src/library/grDevices/src/devWindows.c:1713
 msgid "Save as metafile..."
 msgstr "मेटाफाइलको रूपमा सेभ गर्नुहोस्..."
 
-#: src/library/grDevices/src/devWindows.c:1711
+#: src/library/grDevices/src/devWindows.c:1715
 msgid "Save as postscript..."
 msgstr "पोस्टस्क्रिप्टको रूपमा सेभ गर्नुहोस्..."
 
-#: src/library/grDevices/src/devWindows.c:3232
+#: src/library/grDevices/src/devWindows.c:3236
 msgid "Locator is active"
 msgstr "लोकेटर सक्रिय छ"
 
-#: src/library/grDevices/src/devWindows.c:3899
+#: src/library/grDevices/src/devWindows.c:3903
 msgid "Waiting to confirm page change..."
 msgstr "पृष्ठ परिवर्तन पुष्टि गर्न पर्खँदै..."
 
-#: src/library/grDevices/src/devWindows.c:3911
+#: src/library/grDevices/src/devWindows.c:3915
 msgid "Click or hit ENTER for next page"
 msgstr "अर्को पृष्ठको लागि ENTER मा थिच्नुहोस् वा क्लिक गर्नुहोस्"

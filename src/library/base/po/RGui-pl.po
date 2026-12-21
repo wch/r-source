@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-11-23 14:58+0100\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-18 21:18+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
@@ -430,7 +430,7 @@ msgstr "Zapisz skrypt"
 # src/library/grDevices/src/devWindows.c: 1593
 # G_("Return focus to Console")
 #: src/gnuwin32/editor.c:824 src/gnuwin32/pager.c:465
-#: src/library/grDevices/src/devWindows.c:1622
+#: src/library/grDevices/src/devWindows.c:1626
 msgid "Return focus to Console"
 msgstr "Ustaw fokus z powrotem na konsolę"
 
@@ -449,7 +449,7 @@ msgstr "Drukuj skrypt"
 # src/library/grDevices/src/devWindows.c: 1587
 # G_("Print")
 #: src/gnuwin32/editor.c:829 src/gnuwin32/pager.c:460 src/gnuwin32/rui.c:1192
-#: src/library/grDevices/src/devWindows.c:1616
+#: src/library/grDevices/src/devWindows.c:1620
 msgid "Print"
 msgstr "Drukuj"
 
@@ -471,7 +471,7 @@ msgstr "Drukuj"
 # stop("File", texF, "does not exist in", getwd())
 #: src/gnuwin32/editor.c:847 src/gnuwin32/pager.c:481 src/gnuwin32/rui.c:1210
 #: src/library/utils/src/windows/dataentry.c:1837
-#: src/library/grDevices/src/devWindows.c:1654
+#: src/library/grDevices/src/devWindows.c:1658
 msgid "File"
 msgstr "Plik"
 
@@ -516,8 +516,8 @@ msgstr "Zapisz jako..."
 # src/library/grDevices/src/devWindows.c: 1688
 # G_("Print...")
 #: src/gnuwin32/editor.c:857 src/gnuwin32/pager.c:484 src/gnuwin32/rui.c:1226
-#: src/library/grDevices/src/devWindows.c:1675
-#: src/library/grDevices/src/devWindows.c:1717
+#: src/library/grDevices/src/devWindows.c:1679
+#: src/library/grDevices/src/devWindows.c:1721
 msgid "Print..."
 msgstr "Drukuj..."
 
@@ -671,7 +671,7 @@ msgstr "Wklej polecenia do konsoli"
 # GN_("Stay on top")
 #: src/gnuwin32/pager.c:324 src/gnuwin32/rui.c:946
 #: src/library/utils/src/windows/dataentry.c:1750
-#: src/library/grDevices/src/devWindows.c:1714
+#: src/library/grDevices/src/devWindows.c:1718
 msgid "Stay on top"
 msgstr "Zawsze na wierzchu"
 
@@ -1233,13 +1233,13 @@ msgstr "nie można przydzielić pamięci dla menu"
 # G_("menu + item is limited to 1000 bytes")
 # src/gnuwin32/rui.c: 1527
 # G_("menu + item is limited to 1000 bytes")
-#: src/gnuwin32/rui.c:1476 src/gnuwin32/rui.c:1600
+#: src/gnuwin32/rui.c:1476 src/gnuwin32/rui.c:1601
 msgid "menu + item is limited to 1000 bytes"
 msgstr "menu + pozycja są łącznie ograniczone do 1000 bajtów"
 
 # src/gnuwin32/rui.c: 1371
 # G_("base menu does not exist")
-#: src/gnuwin32/rui.c:1484 src/gnuwin32/rui.c:1567
+#: src/gnuwin32/rui.c:1484 src/gnuwin32/rui.c:1568
 msgid "menu does not exist"
 msgstr "menu nie istnieje"
 
@@ -1249,7 +1249,7 @@ msgstr "menu nie istnieje"
 # G_("failed to allocate char storage")
 # src/gnuwin32/rui.c: 1457
 # G_("failed to allocate char storage")
-#: src/gnuwin32/rui.c:1502 src/gnuwin32/rui.c:1525 src/gnuwin32/rui.c:1530
+#: src/gnuwin32/rui.c:1502 src/gnuwin32/rui.c:1526 src/gnuwin32/rui.c:1531
 msgid "failed to allocate char storage"
 msgstr "nie można przydzielić pamięci dla znaku"
 
@@ -1259,7 +1259,7 @@ msgstr "nie można przydzielić pamięci dla znaku"
 # G_("failed to allocate char storage")
 # src/gnuwin32/rui.c: 1457
 # G_("failed to allocate char storage")
-#: src/gnuwin32/rui.c:1538
+#: src/gnuwin32/rui.c:1539
 msgid "failed to allocate menuitem"
 msgstr "nie można przydzielić pamięci dla pozycji menu"
 
@@ -1267,13 +1267,13 @@ msgstr "nie można przydzielić pamięci dla pozycji menu"
 # G_("\"%s\" not found")
 # src/extra/graphapp/dialogs.c: 906
 # G_("\"%s\" not found")
-#: src/gnuwin32/rui.c:1590
+#: src/gnuwin32/rui.c:1591
 msgid "menu not found"
 msgstr "menu nie zostało znalezione"
 
 # src/gnuwin32/rui.c: 1371
 # G_("base menu does not exist")
-#: src/gnuwin32/rui.c:1608
+#: src/gnuwin32/rui.c:1609
 msgid "menu or item does not exist"
 msgstr "menu lub pozycja nie istnieje"
 
@@ -1646,76 +1646,76 @@ msgstr "Edytor danych"
 
 # src/library/grDevices/src/devWindows.c: 932
 # G_("Portable network graphics file")
-#: src/library/grDevices/src/devWindows.c:958
+#: src/library/grDevices/src/devWindows.c:962
 msgid "Portable network graphics file"
 msgstr "Plik PNG"
 
 # G_("Windows bitmap file")
-#: src/library/grDevices/src/devWindows.c:961
+#: src/library/grDevices/src/devWindows.c:965
 msgid "Windows bitmap file"
 msgstr "Plik bitmapy systemu Windows"
 
 # src/library/grDevices/src/devWindows.c: 938
 # G_("TIFF file")
-#: src/library/grDevices/src/devWindows.c:964
+#: src/library/grDevices/src/devWindows.c:968
 msgid "TIFF file"
 msgstr "Plik TIFF"
 
 # G_("Jpeg file")
-#: src/library/grDevices/src/devWindows.c:967
+#: src/library/grDevices/src/devWindows.c:971
 msgid "Jpeg file"
 msgstr "Plik Jpeg"
 
 # src/library/grDevices/src/devWindows.c: 963
 # G_("Postscript file")
-#: src/library/grDevices/src/devWindows.c:989
+#: src/library/grDevices/src/devWindows.c:993
 msgid "Postscript file"
 msgstr "Plik Postscript"
 
 # src/library/grDevices/src/devWindows.c: 975
 # G_("PDF file")
-#: src/library/grDevices/src/devWindows.c:1001
+#: src/library/grDevices/src/devWindows.c:1005
 msgid "PDF file"
 msgstr "Plik PDF"
 
 # G_("Enhanced metafiles")
-#: src/library/grDevices/src/devWindows.c:1013
+#: src/library/grDevices/src/devWindows.c:1017
 msgid "Enhanced metafiles"
 msgstr "Ulepszone metapliki"
 
 # G_("file path selected is too long: only 512 bytes are allowed")
-#: src/library/grDevices/src/devWindows.c:1016
-#: src/library/grDevices/src/devWindows.c:3572
+#: src/library/grDevices/src/devWindows.c:1020
+#: src/library/grDevices/src/devWindows.c:3576
 msgid "file path selected is too long: only 512 bytes are allowed"
 msgstr "wybrana ścieżka do pliku jest zbyt długa: dozwolone jest tylko 512 bajtów"
 
 # src/library/grDevices/src/devWindows.c: 1201
 # G_("No plot to replace!")
-#: src/library/grDevices/src/devWindows.c:1227
+#: src/library/grDevices/src/devWindows.c:1231
 msgid "No plot to replace!"
 msgstr "Brak wykresu do zastąpienia!"
 
 # src/library/grDevices/src/devWindows.c: 1249
 # G_("Variable name")
-#: src/library/grDevices/src/devWindows.c:1277
+#: src/library/grDevices/src/devWindows.c:1281
 msgid "Variable name"
 msgstr "Nazwa zmiennej"
 
 # src/library/grDevices/src/devWindows.c: 1256
 # G_("Variable doesn't exist or doesn't contain any plots!")
-#: src/library/grDevices/src/devWindows.c:1286
+#: src/library/grDevices/src/devWindows.c:1290
 msgid "Variable doesn't contain any plots!"
 msgstr "Zmienna nie zawiera żadnych wykresów!"
 
 # src/library/grDevices/src/devWindows.c: 1272
 # G_("Name of variable to save to")
-#: src/library/grDevices/src/devWindows.c:1301
+#: src/library/grDevices/src/devWindows.c:1305
 msgid "Name of variable to save to"
 msgstr "Nazwa zmiennej do której zapisać"
 
 # src/library/grDevices/src/devWindows.c: 1581
 # G_("Copy to the clipboard as a metafile")
-#: src/library/grDevices/src/devWindows.c:1610
+#: src/library/grDevices/src/devWindows.c:1614
 msgid "Copy to the clipboard as a metafile"
 msgstr "Kopiuj do schowka jako metaplik"
 
@@ -1723,8 +1723,8 @@ msgstr "Kopiuj do schowka jako metaplik"
 # G_("Stop locator")
 # src/library/grDevices/src/devWindows.c: 1610
 # G_("Stop locator")
-#: src/library/grDevices/src/devWindows.c:1628
-#: src/library/grDevices/src/devWindows.c:1639
+#: src/library/grDevices/src/devWindows.c:1632
+#: src/library/grDevices/src/devWindows.c:1643
 msgid "Stop locator"
 msgstr "Zatrzymaj lokalizator"
 
@@ -1732,32 +1732,32 @@ msgstr "Zatrzymaj lokalizator"
 # G_("Stop")
 # src/library/grDevices/src/devWindows.c: 1613
 # G_("Stop")
-#: src/library/grDevices/src/devWindows.c:1638
 #: src/library/grDevices/src/devWindows.c:1642
+#: src/library/grDevices/src/devWindows.c:1646
 msgid "Stop"
 msgstr "Stop"
 
 # src/library/grDevices/src/devWindows.c: 1615
 # G_("Continue")
-#: src/library/grDevices/src/devWindows.c:1644
+#: src/library/grDevices/src/devWindows.c:1648
 msgid "Continue"
 msgstr "Kontynuuj"
 
 # src/library/grDevices/src/devWindows.c: 1619
 # G_("Next")
-#: src/library/grDevices/src/devWindows.c:1648
+#: src/library/grDevices/src/devWindows.c:1652
 msgid "Next"
 msgstr "Następny"
 
 # src/library/grDevices/src/devWindows.c: 1620
 # G_("Next plot")
-#: src/library/grDevices/src/devWindows.c:1649
+#: src/library/grDevices/src/devWindows.c:1653
 msgid "Next plot"
 msgstr "Następny wykres"
 
 # src/library/grDevices/src/devWindows.c: 1626
 # G_("Save as")
-#: src/library/grDevices/src/devWindows.c:1655
+#: src/library/grDevices/src/devWindows.c:1659
 msgid "Save as"
 msgstr "Zapisz jako"
 
@@ -1767,152 +1767,152 @@ msgstr "Zapisz jako"
 # G_("%s quality...")
 # src/library/grDevices/src/devWindows.c: 1639
 # G_("%s quality...")
-#: src/library/grDevices/src/devWindows.c:1664
-#: src/library/grDevices/src/devWindows.c:1666
 #: src/library/grDevices/src/devWindows.c:1668
+#: src/library/grDevices/src/devWindows.c:1670
+#: src/library/grDevices/src/devWindows.c:1672
 #, c-format
 msgid "%s quality..."
 msgstr "%s jakości..."
 
 # src/library/grDevices/src/devWindows.c: 1641
 # G_("Copy to the clipboard")
-#: src/library/grDevices/src/devWindows.c:1670
+#: src/library/grDevices/src/devWindows.c:1674
 msgid "Copy to the clipboard"
 msgstr "Kopiuj do schowka"
 
 # src/library/grDevices/src/devWindows.c: 1642
 # G_("as a Bitmap\tCTRL+C")
-#: src/library/grDevices/src/devWindows.c:1671
+#: src/library/grDevices/src/devWindows.c:1675
 msgid "as a Bitmap\tCTRL+C"
 msgstr "jako Bitmapę\tCTRL+C"
 
 # src/library/grDevices/src/devWindows.c: 1643
 # G_("as a Metafile\tCTRL+W")
-#: src/library/grDevices/src/devWindows.c:1672
+#: src/library/grDevices/src/devWindows.c:1676
 msgid "as a Metafile\tCTRL+W"
 msgstr "jako Metaplik\tCTRL+W"
 
 # src/library/grDevices/src/devWindows.c: 1648
 # G_("close Device")
-#: src/library/grDevices/src/devWindows.c:1677
+#: src/library/grDevices/src/devWindows.c:1681
 msgid "close Device"
 msgstr "Zamknij okno"
 
 # src/library/grDevices/src/devWindows.c: 1649
 # G_("History")
-#: src/library/grDevices/src/devWindows.c:1678
+#: src/library/grDevices/src/devWindows.c:1682
 msgid "History"
 msgstr "Historia"
 
 # src/library/grDevices/src/devWindows.c: 1650
 # G_("Recording")
-#: src/library/grDevices/src/devWindows.c:1679
+#: src/library/grDevices/src/devWindows.c:1683
 msgid "Recording"
 msgstr "Nagrywanie"
 
 # G_("Add\tINS")
-#: src/library/grDevices/src/devWindows.c:1682
+#: src/library/grDevices/src/devWindows.c:1686
 msgid "Add\tINS"
 msgstr "Dodaj\tINS"
 
 # src/library/grDevices/src/devWindows.c: 1654
 # G_("Replace")
-#: src/library/grDevices/src/devWindows.c:1683
+#: src/library/grDevices/src/devWindows.c:1687
 msgid "Replace"
 msgstr "Zamień"
 
 # src/library/grDevices/src/devWindows.c: 1656
 # G_("Previous\tPgUp")
-#: src/library/grDevices/src/devWindows.c:1685
+#: src/library/grDevices/src/devWindows.c:1689
 msgid "Previous\tPgUp"
 msgstr "Poprzedni\tPgUp"
 
 # src/library/grDevices/src/devWindows.c: 1657
 # G_("Next\tPgDown")
-#: src/library/grDevices/src/devWindows.c:1686
+#: src/library/grDevices/src/devWindows.c:1690
 msgid "Next\tPgDown"
 msgstr "Następny\tPgDown"
 
 # src/library/grDevices/src/devWindows.c: 1659
 # G_("Save to variable...")
-#: src/library/grDevices/src/devWindows.c:1688
+#: src/library/grDevices/src/devWindows.c:1692
 msgid "Save to variable..."
 msgstr "Zapisz do zmiennej..."
 
 # src/library/grDevices/src/devWindows.c: 1660
 # G_("Get from variable...")
-#: src/library/grDevices/src/devWindows.c:1689
+#: src/library/grDevices/src/devWindows.c:1693
 msgid "Get from variable..."
 msgstr "Pobierz ze zmiennej..."
 
 # src/library/grDevices/src/devWindows.c: 1662
 # G_("Clear history")
-#: src/library/grDevices/src/devWindows.c:1691
+#: src/library/grDevices/src/devWindows.c:1695
 msgid "Clear history"
 msgstr "Wyczyść historię"
 
 # src/library/grDevices/src/devWindows.c: 1663
 # G_("Resize")
-#: src/library/grDevices/src/devWindows.c:1692
+#: src/library/grDevices/src/devWindows.c:1696
 msgid "Resize"
 msgstr "Zmień rozmiar"
 
 # src/library/grDevices/src/devWindows.c: 1664
 # G_("R mode")
-#: src/library/grDevices/src/devWindows.c:1693
+#: src/library/grDevices/src/devWindows.c:1697
 msgid "R mode"
 msgstr "Tryb R"
 
 # src/library/grDevices/src/devWindows.c: 1666
 # G_("Fit to window")
-#: src/library/grDevices/src/devWindows.c:1695
+#: src/library/grDevices/src/devWindows.c:1699
 msgid "Fit to window"
 msgstr "Dopasuj do okna"
 
 # G_("Fixed size")
-#: src/library/grDevices/src/devWindows.c:1697
+#: src/library/grDevices/src/devWindows.c:1701
 msgid "Fixed size"
 msgstr "Stały rozmiar"
 
 # src/library/grDevices/src/devWindows.c: 1675
 # G_("Copy as metafile")
-#: src/library/grDevices/src/devWindows.c:1704
+#: src/library/grDevices/src/devWindows.c:1708
 msgid "Copy as metafile"
 msgstr "Kopiuj jako metaplik"
 
 # src/library/grDevices/src/devWindows.c: 1677
 # G_("Copy as bitmap")
-#: src/library/grDevices/src/devWindows.c:1706
+#: src/library/grDevices/src/devWindows.c:1710
 msgid "Copy as bitmap"
 msgstr "Kopiuj jako bitmapę"
 
 # src/library/grDevices/src/devWindows.c: 1680
 # G_("Save as metafile...")
-#: src/library/grDevices/src/devWindows.c:1709
+#: src/library/grDevices/src/devWindows.c:1713
 msgid "Save as metafile..."
 msgstr "Zapisz jako metaplik..."
 
 # src/library/grDevices/src/devWindows.c: 1682
 # G_("Save as postscript...")
-#: src/library/grDevices/src/devWindows.c:1711
+#: src/library/grDevices/src/devWindows.c:1715
 msgid "Save as postscript..."
 msgstr "Zapisz jako postscript..."
 
 # src/library/grDevices/src/devWindows.c: 3135
 # G_("Locator is active")
-#: src/library/grDevices/src/devWindows.c:3232
+#: src/library/grDevices/src/devWindows.c:3236
 msgid "Locator is active"
 msgstr "Lokalizator jest aktywny"
 
 # src/library/grDevices/src/devWindows.c: 3758
 # G_("Waiting to confirm page change...")
-#: src/library/grDevices/src/devWindows.c:3899
+#: src/library/grDevices/src/devWindows.c:3903
 msgid "Waiting to confirm page change..."
 msgstr "Oczekiwanie na potwierdzenie zmiany strony..."
 
 # src/library/grDevices/src/devWindows.c: 3770
 # G_("Click or hit ENTER for next page")
-#: src/library/grDevices/src/devWindows.c:3911
+#: src/library/grDevices/src/devWindows.c:3915
 msgid "Click or hit ENTER for next page"
 msgstr "Kliknij lub naciśnij ENTER aby przejść do następnej strony"
 

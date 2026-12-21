@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-22 18:05+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: http://www.feferraz.net/br/P/Projeto_Traducao_R_Portugues\n"
@@ -329,6 +329,10 @@ msgstr "RNG_Init: tipo RNG não implementado %d"
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr "'. Random.seed' não é um vetor de inteiros, mas do tipo '%s', portanto ignorado"
 
+#, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr "'. Random.seed' tem comprimento errado"
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr "'. Random.seed[1]' não é um inteiro válido, portanto ignorado"
 
@@ -343,6 +347,10 @@ msgstr "'. Random.seed[1] = 5', mas nenhum gerador foi fornecido, então ignorad
 #, fuzzy, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr "'. Random.seed[1]' não é um tipo de RNG válido, então ignorado"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr "'. Random.seed[1] = 5', mas nenhum gerador foi fornecido, então ignorado"
 
 msgid "'.Random.seed' has wrong length"
 msgstr "'. Random.seed' tem comprimento errado"
@@ -416,6 +424,10 @@ msgid "Invalid symbol list."
 msgstr "Lista de símbolos inválida."
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr "O símbolo em %d não tem informações de registro."
 
@@ -457,6 +469,14 @@ msgstr "não foi possível alocar espaço para 'name'"
 
 msgid "could not allocate space for 'DllInfo'"
 msgstr "não foi possível alocar espaço para 'DllInfo'"
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
 
 msgid "path too long"
 msgstr "caminho muito longo"
@@ -956,10 +976,6 @@ msgid "argument not a list"
 msgstr "argumento não é uma lista"
 
 #, c-format
-msgid "class name too long in '%s'"
-msgstr "nome da classe muito longo em '%s'"
-
-#, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr "não é possível criar uma matriz a partir do tipo '%s'"
 
@@ -1160,12 +1176,24 @@ msgstr "string UTF-8 'new' inválida"
 msgid "invalid multibyte string 'new'"
 msgstr "string multibyte inválida 'new'"
 
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "muito poucos caracteres escritos"
+
 msgid "'old' is longer than 'new'"
 msgstr "'old' é maior que 'new'"
 
 #, c-format
 msgid "invalid input multibyte string %lld"
 msgstr "string de entrada multibyte %lld inválida"
+
+#, fuzzy
+msgid "translated string is not representable in the current locale"
+msgstr "Strings não representáveis na codificação nativa não serão traduzidas"
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "nomes de variáveis são limitados a %d bytes"
 
 msgid "strtrim() requires a character vector"
 msgstr "strtrim() requer um vetor de caracteres"
@@ -1548,6 +1576,10 @@ msgstr "alocação de conexão raw falhou"
 msgid "'%s' is not a %s"
 msgstr "'%s' não é um %s"
 
+#, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "conexão interna não é um %s"
+
 #, c-format
 msgid "internal connection is not a %s"
 msgstr "conexão interna não é um %s"
@@ -1881,6 +1913,10 @@ msgstr "problema ao definir fuso horário"
 msgid "cannot set timezones on this system"
 msgstr "não é possível especificar fuso horários nesse sistema"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr "um objeto \"POSIXlt\" válido é uma lista de pelo menos 9 elementos"
 
@@ -2101,6 +2137,14 @@ msgstr "pares de lista são passadas como SEXP desde o R 2.15.0"
 #, c-format
 msgid "skipped \"../\" path component(s) in '%s'"
 msgstr ""
+
+#, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "não foi possível criar o diretório '%s', motivo '%s'"
 
 #, c-format
 msgid " not overwriting file '%s"
@@ -2324,6 +2368,9 @@ msgstr "Preenchimento (Fill) ignorado (o dispositivo está anexando o caminho)"
 
 msgid "FillStroke ignored (device is appending path)"
 msgstr "FillStroke ignorado (o dispositivo está anexando o caminho)"
+
+msgid "NULL glyphFont PSname"
+msgstr ""
 
 #, fuzzy
 msgid "Index out of bounds"
@@ -3168,11 +3215,19 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "expressão regular inválida '%s'"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
 "\tfor element %d"
 msgstr ""
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "alocação de conexão de arquivo falhou"
 
 #, c-format
 msgid ""
@@ -3188,6 +3243,10 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "expressão regular inválida '%s'"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "alocação de conexão raw falhou"
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
@@ -3195,6 +3254,10 @@ msgid ""
 msgstr ""
 "erro de compilação de padrão PCRE JIT\n"
 "\t'%s'"
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "Falha na alocação fifo do nome"
 
 #, c-format
 msgid ""
@@ -3223,6 +3286,10 @@ msgstr "string 'split' %lld é UTF-8 inválido"
 #, fuzzy, c-format
 msgid "input string %lld is invalid"
 msgstr "string de entrada %lld é inválida em UTF-8"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 #, fuzzy
 msgid "regular expression is invalid"
@@ -3596,6 +3663,10 @@ msgstr "tentativa de usar um nome de variável com comprimento zero"
 msgid "variable names are limited to %d bytes"
 msgstr "nomes de variáveis são limitados a %d bytes"
 
+#, c-format
+msgid "class name too long in '%s'"
+msgstr "nome da classe muito longo em '%s'"
+
 msgid "invalid .Internal() argument"
 msgstr "argumento .Internal() inválido"
 
@@ -3722,12 +3793,12 @@ msgstr "objeto \"%s\", retornado como função genérica, não parece ser tal"
 msgid "invalid primitive operation given for dispatch"
 msgstr "operação primitiva inválida para despacho"
 
-msgid "dispatch error"
-msgstr "erro de despacho"
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr "função primitiva \"%s\" foi especificada para métodos mas nenhuma função genérica foi fornecida"
+
+msgid "dispatch error"
+msgstr "erro de despacho"
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr "macro MAKE_CLASS em C foi chamada com um ponteiro NULL para string"
@@ -3865,6 +3936,10 @@ msgstr "valor inválido para '%s'"
 #, fuzzy
 msgid "'decimal.mark' must be a string of one character"
 msgstr "'dec' deve ser um único caractere"
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
 
 msgid "Impossible mode ( x )"
 msgstr "Modo impossível ( x )"
@@ -4306,115 +4381,12 @@ msgstr "comparação inválida com valores complexos"
 msgid "'a' and 'b' must have the same type"
 msgstr "'data' deve ser de tipo vetor"
 
-msgid "read error"
-msgstr "erro de leitura"
-
-msgid "a I read error occurred"
-msgstr "um erro de leitura I ocorreu"
-
-msgid "a R read error occurred"
-msgstr "um erro de leitura R ocorreu"
-
-msgid "a C read error occurred"
-msgstr "um erro de leitura C ocorreu"
-
-msgid "a S read error occurred"
-msgstr "um erro de leitura S ocorreu"
-
-msgid "a read error occurred"
-msgstr "um erro de leitura ocorreu"
-
-msgid "unresolved node during restore"
-msgstr "nó não resolvido durante restauração"
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "erro de compatibilidade de restauração - sem compatibilidade com versão %d"
-
-msgid "bad SEXP type in data file"
-msgstr "tipo SEXP defeituoso no arquivo de dados"
-
-msgid "mismatch on types"
-msgstr "incompatibilidade de tipos"
-
-#, fuzzy, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "não foi possível encontrar a função \"%s\""
-
-msgid "cannot save file position while restoring data"
-msgstr "não é possível salvar a posição do arquivo enquanto restaurando dados"
-
-msgid "cannot restore file position while restoring data"
-msgstr "não é possível restaurar a posição do arquivo enquanto restaurando dados"
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr "espaço de nomes não é preservado em áreas de trabalho versão 1"
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "não é possível salvar nomes de espaço em áreas de trabalho versão 1"
-
-#, fuzzy
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "não é possível salvar ambiente com vínculos bloqueados/ativos em áreas de trabalho versão 1"
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "não é possível salvar referências fracas em áreas de trabalho versão 1"
-
-msgid "NewWriteVec called with non-vector type"
-msgstr "NewWriteVec chamado com um tipo não vetorial"
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "não é possível salvar objetos do tipo códigos de byte em áreas de trabalho versão 1"
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "NewWriteItem: tipo desconhecido %i"
-
-msgid "NewReadVec called with non-vector type"
-msgstr "NewReadVec chamado com um tipo não vetorial"
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "não é possível ler objetos do tipo códigos de byte a partir de áreas de trabalho versão 1"
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem: tipo desconhecido %i"
-
-msgid "out of memory reading ascii string"
-msgstr "memória insuficiente na leitura de string ascii"
-
-msgid "a binary read error occurred"
-msgstr "um erro de leitura binário ocorreu"
-
-msgid "out of memory reading binary string"
-msgstr "memória insuficiente na leitura de string binária"
-
-msgid "a binary string read error occurred"
-msgstr "um erro de leitura de string binária ocorreu"
-
-msgid "an xdr integer data write error occurred"
-msgstr "um erro de escrita de inteiro xdr ocorreu"
-
-msgid "an xdr integer data read error occurred"
-msgstr "um erro de leitura de inteiro xdr ocorreu"
-
-msgid "an xdr string data write error occurred"
-msgstr "um erro de escrita de string xdr ocorreu"
-
-msgid "an xdr real data write error occurred"
-msgstr "um erro de escrita de real xdr ocorreu"
-
-msgid "an xdr real data read error occurred"
-msgstr "um erro de leitura de inteiro xdr ocorreu"
-
-msgid "an xdr complex data write error occurred"
-msgstr "um erro de escrita de complexos xdr ocorreu"
-
-msgid "an xdr complex data read error occurred"
-msgstr "um erro de leitura de complexos xdr ocorreu"
-
 msgid "write failed"
 msgstr "falha de escrita"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "arquivo de restauração pode estar vazio -- nenhum dado carregado"
 
 msgid "restore file may be empty -- no data loaded"
 msgstr "arquivo de restauração pode estar vazio -- nenhum dado carregado"
@@ -4437,8 +4409,9 @@ msgstr "'file' deve ser uma string não vazia"
 msgid "'ascii' must be logical"
 msgstr "'ascii' deve ser um valor lógico"
 
-msgid "first argument must be a character vector"
-msgstr "primeiro argumento deve ser um vetor de caracteres"
+#, c-format
+msgid "version %d not supported"
+msgstr "versão %d não suportada"
 
 msgid "not a valid named list"
 msgstr "não é uma lista com nomes válida"
@@ -4450,18 +4423,12 @@ msgstr "'%s' parece um objeto S4 pre-2.4.0 S4: por favor recrie-o"
 msgid "loaded data is not in pair list form"
 msgstr "dados carregados não estão em forma de lista pareada"
 
-msgid "first argument must be a file name"
-msgstr "primeiro argumento deve ser um nome de arquivo"
-
-msgid "XDR write failed"
-msgstr "escrita XDR falhou"
-
-msgid "XDR read failed"
-msgstr "leitura XDR falhou"
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "não é possível salvar os dados -- não foi possível abrir '%s': %s"
+
+msgid "first argument must be a character vector"
+msgstr "primeiro argumento deve ser um vetor de caracteres"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4631,6 +4598,9 @@ msgstr "'by' contém NAs"
 msgid "unknown or inappropriate output format"
 msgstr "formato de saída inapropriado ou desconhecido"
 
+msgid "read error"
+msgstr "erro de leitura"
+
 msgid "must specify ascii, binary, or xdr format"
 msgstr "formato deve ser do tipo ascii, binário ou xdr"
 
@@ -4659,10 +4629,6 @@ msgstr "espaços de nomes podem não estar disponíveis quando carregando"
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "WriteItem: tipo %i desconhecido"
-
-#, c-format
-msgid "version %d not supported"
-msgstr "versão %d não suportada"
 
 msgid "reference index out of range"
 msgstr "índice de referência fora de limites"
@@ -4704,6 +4670,22 @@ msgstr ""
 "comprimento do vetor serializado negativo:\n"
 "talvez vetor longo da versão de 64 bits do R?"
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "argumento lista inválido"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "argumento 'mode' inválido"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "valor inválido para '%s'"
+
+#, fuzzy, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "não foi possível encontrar a função \"%s\""
+
 msgid "this version of R cannot read class references"
 msgstr "essa versão do R não pode ler referências de classes"
 
@@ -4717,6 +4699,10 @@ msgstr "ReadItem: tipo desconhecido %i, talvez escrito por uma versão mais rece
 #, fuzzy
 msgid "invalid length of encoding name"
 msgstr "tipo ou compriento inválido para nome de slot"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "cadeia de caracteres com nul incluso: '%s'"
 
 #, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -4750,7 +4736,7 @@ msgid "bad version value"
 msgstr "valor de versão inválido"
 
 #, fuzzy
-msgid "binary-mode connection required for ascii=false"
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "operações binárias requerem dois argumentos"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -5076,8 +5062,20 @@ msgstr ""
 msgid "(subscript) logical subscript too long"
 msgstr "(subscript) subscrito lógico muito longo"
 
+#, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "comprimento do objeto maior não é múltiplo do comprimento do objeto menor"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "número de itens a substituir não é um múltiplo do comprimento do substituto"
+
 msgid "only 0's may be mixed with negative subscripts"
 msgstr "somente 0's podem ser usados junto com subscritos negativos"
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "subscrito muito grande para R de 32 bits"
 
 msgid "subscript too large for 32-bit R"
 msgstr "subscrito muito grande para R de 32 bits"
@@ -5917,6 +5915,10 @@ msgstr "elemento (%d,%d) é zero, e portanto a inversa não pode ser calculada"
 msgid "argument 'logarithm' must be logical"
 msgstr "argumento 'logarithm' deve ser lógico"
 
+#, fuzzy, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr "besselJ(x, nu): nu=%g é muito grande para o algoritmo bessel_j()"
+
 msgid "bessel_i allocation error"
 msgstr "erro de alocação em bessel_i"
 
@@ -5928,8 +5930,8 @@ msgstr "bessel_i(%g): ncalc (=%ld) != nb (=%ld); alpha=%g. Argumento fora de lim
 msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_i(%g,nu=%g): precisão perdida no resultado\n"
 
-#, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#, fuzzy, c-format
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
 msgstr "besselJ(x, nu): nu=%g é muito grande para o algoritmo bessel_j()"
 
 msgid "bessel_j allocation error"
@@ -5943,9 +5945,9 @@ msgstr "bessel_j(%g): ncalc (=%ld) != nb (=%ld); alpha=%g. Argumento fora de lim
 msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_j(%g,nu=%g): precisão perdida no resultado\n"
 
-#, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
-msgstr ""
+#, fuzzy, c-format
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
+msgstr "besselJ(x, nu): nu=%g é muito grande para o algoritmo bessel_j()"
 
 msgid "bessel_k allocation error"
 msgstr "erro de alocação em bessel_k"
@@ -5958,8 +5960,8 @@ msgstr "bessel_k(%g): ncalc (=%ld) != nb (=%ld); alpha=%g. Argumento fora de lim
 msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_k(%g,nu=%g): precisão perdida no resultado\n"
 
-#, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+#, fuzzy, c-format
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr "besselY(x, nu): nu=%g é muito grande para o algoritmo bessel_y()"
 
 msgid "bessel_y allocation error"
@@ -5972,6 +5974,10 @@ msgstr "bessel_y(%g): ncalc (=%ld) != nb (=%ld); alpha=%g. Argumento fora de lim
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g): precisão perdida no resultado\n"
+
+#, fuzzy, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr "besselY(x, nu): nu=%g é muito grande para o algoritmo bessel_y()"
 
 #, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -6152,6 +6158,115 @@ msgstr "criação de arquivo temporário para '-e' falhou"
 
 msgid "WARNING: Only editing the first in the list of files"
 msgstr "ATENÇÃO: Somente editando o primeiro arquivo da lista"
+
+#~ msgid "a I read error occurred"
+#~ msgstr "um erro de leitura I ocorreu"
+
+#~ msgid "a R read error occurred"
+#~ msgstr "um erro de leitura R ocorreu"
+
+#~ msgid "a C read error occurred"
+#~ msgstr "um erro de leitura C ocorreu"
+
+#~ msgid "a S read error occurred"
+#~ msgstr "um erro de leitura S ocorreu"
+
+#~ msgid "a read error occurred"
+#~ msgstr "um erro de leitura ocorreu"
+
+#~ msgid "unresolved node during restore"
+#~ msgstr "nó não resolvido durante restauração"
+
+#, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "erro de compatibilidade de restauração - sem compatibilidade com versão %d"
+
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "tipo SEXP defeituoso no arquivo de dados"
+
+#~ msgid "mismatch on types"
+#~ msgstr "incompatibilidade de tipos"
+
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "não é possível salvar a posição do arquivo enquanto restaurando dados"
+
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "não é possível restaurar a posição do arquivo enquanto restaurando dados"
+
+#~ msgid "base namespace is not preserved in version 1 workspaces"
+#~ msgstr "espaço de nomes não é preservado em áreas de trabalho versão 1"
+
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "não é possível salvar nomes de espaço em áreas de trabalho versão 1"
+
+#, fuzzy
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "não é possível salvar ambiente com vínculos bloqueados/ativos em áreas de trabalho versão 1"
+
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "não é possível salvar referências fracas em áreas de trabalho versão 1"
+
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "NewWriteVec chamado com um tipo não vetorial"
+
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "não é possível salvar objetos do tipo códigos de byte em áreas de trabalho versão 1"
+
+#, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "NewWriteItem: tipo desconhecido %i"
+
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "NewReadVec chamado com um tipo não vetorial"
+
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "não é possível ler objetos do tipo códigos de byte a partir de áreas de trabalho versão 1"
+
+#, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem: tipo desconhecido %i"
+
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "memória insuficiente na leitura de string ascii"
+
+#~ msgid "a binary read error occurred"
+#~ msgstr "um erro de leitura binário ocorreu"
+
+#~ msgid "out of memory reading binary string"
+#~ msgstr "memória insuficiente na leitura de string binária"
+
+#~ msgid "a binary string read error occurred"
+#~ msgstr "um erro de leitura de string binária ocorreu"
+
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "um erro de escrita de inteiro xdr ocorreu"
+
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "um erro de leitura de inteiro xdr ocorreu"
+
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "um erro de escrita de string xdr ocorreu"
+
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "um erro de escrita de real xdr ocorreu"
+
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "um erro de leitura de inteiro xdr ocorreu"
+
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "um erro de escrita de complexos xdr ocorreu"
+
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "um erro de leitura de complexos xdr ocorreu"
+
+#~ msgid "first argument must be a file name"
+#~ msgstr "primeiro argumento deve ser um nome de arquivo"
+
+#~ msgid "XDR write failed"
+#~ msgstr "escrita XDR falhou"
+
+#~ msgid "XDR read failed"
+#~ msgstr "leitura XDR falhou"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "vetor de dimensões de comprimento 0 é inválido"

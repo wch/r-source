@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-07-08 08:22-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -205,6 +205,12 @@ msgstr ""
 "  (pastp =%g, ipn_0:=ipoin[itp=%d]=%d, stp[ipn_0]=%g).\n"
 "Padidinkite darbo sritį arba apsvarstykite galimybę naudoti 'simulate.p.value=TRUE'"
 
+#, c-format
+msgid ""
+"Fexact(): matrix is too large, %lld > INT_MAX\n"
+"Rather set 'simulate.p.value=TRUE'\n"
+msgstr ""
+
 msgid "non-numeric argument"
 msgstr "neskaitinis argumentas"
 
@@ -330,6 +336,14 @@ msgstr "kintamojo ilgiai skiriasi (rasta '%s')"
 msgid "invalid result from na.action"
 msgstr "neteisingas rezultatas iš na.action"
 
+#, fuzzy, c-format
+msgid "variable %d has fewer elements than rows"
+msgstr "kintamasis %d neturi lygių"
+
+#, c-format
+msgid "variable %d has codes outside the rows of its contrast matrix"
+msgstr ""
+
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "neleistinas argumentas '%s'"
@@ -417,6 +431,10 @@ msgstr "'.' formulėje ir nėra argumento 'data'"
 msgid "n must be at least two"
 msgstr "n turi būti ne mažiau kaip du"
 
+#, c-format
+msgid "\"monoH.FC\" version invalid (%d) -- should never happen!"
+msgstr ""
+
 msgid "Argument m must be numeric"
 msgstr "Argumentas m turi būti skaitinis"
 
@@ -435,6 +453,10 @@ msgstr "'m' turi būti sąrašas"
 #, c-format
 msgid "'%s' absent"
 msgstr "'%s' nėra"
+
+#, fuzzy, c-format
+msgid "'%s' evaluated to length %d, not %d"
+msgstr "gradientas, esantis optim, vertinamas pagal ilgį %d, ne %d"
 
 msgid "singular gradient"
 msgstr "singuliarus gradientas"

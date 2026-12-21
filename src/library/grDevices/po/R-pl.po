@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
 "Language-Team: Łukasz Daniel <lukasz.daniel@gmail.com>\n"
@@ -215,6 +215,9 @@ msgstr "Plik czcionek dłuższy niż 500 zostanie przycięty"
 
 msgid "Font family longer than 200 will be truncated"
 msgstr "Rodzina czcionek dłuższa niż 200 zostanie przycięta"
+
+msgid "NULL PSname; using NA"
+msgstr ""
 
 msgid "PostScript font name longer than 200 will be truncated"
 msgstr "Nazwa czcionki PostScript dłuższa niż 200 zostanie przycięta"
@@ -467,14 +470,9 @@ msgstr "wartość 'res' musi być określona chyba, że 'units = \"px\"'"
 msgid "'filename' must be a non-empty character string"
 msgstr "argument 'file' musi być niepustym ciągiem znaków"
 
-msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
-msgstr "typ = \"quartz\" jest niedostępny. próbowanie \"Xlib\""
-
-msgid "type = \"cairo\" is unavailable. trying \"Xlib\""
+#, fuzzy
+msgid "%s is unavailable; trying %s"
 msgstr "typ = \"cairo\" jest niedostępny. próbowanie \"Xlib\""
-
-msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
-msgstr "typ = \"cairo-png\" jest niedostępny. próbowanie \"Xlib\""
 
 msgid "compression is not supported for type = \"quartz\""
 msgstr "kompresja nie jest obsługiwana dla typu = \"quartz\""
@@ -562,6 +560,12 @@ msgid_plural "%d %s values <= 0 omitted from logarithmic plot"
 msgstr[0] "%d wartość %s <= 0 pominięto na wykresie logarytmicznym"
 msgstr[1] "%d wartości %s <= 0 pominięto na wykresie logarytmicznym"
 msgstr[2] "%d wartości %s <= 0 pominięto na wykresie logarytmicznym"
+
+#~ msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
+#~ msgstr "typ = \"quartz\" jest niedostępny. próbowanie \"Xlib\""
+
+#~ msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
+#~ msgstr "typ = \"cairo-png\" jest niedostępny. próbowanie \"Xlib\""
 
 #~ msgid "%d y value <= 0 omitted from logarithmic plot"
 #~ msgid_plural "%d y values <= 0 omitted from logarithmic plot"

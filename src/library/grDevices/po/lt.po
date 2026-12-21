@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grDevices 4.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2020-12-09 13:16+0200\n"
 "Last-Translator: r.zakauskas@gmail.com;gabriele.dauksaite@gmail.com\n"
 "Language-Team: Lithuanian\n"
@@ -654,11 +654,15 @@ msgstr "neteisingas 'width' arba 'height'"
 msgid "argument must have positive length"
 msgstr "argumento ilgis turi būti teigiamas"
 
-msgid "invalid argument"
-msgstr "neteisingas argumentas"
-
 msgid "NA argument is invalid"
 msgstr "NA argumentas neleistinas"
+
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "neteisingas '%s' argumentas"
+
+msgid "invalid argument"
+msgstr "neteisingas argumentas"
 
 msgid "Killing locked device"
 msgstr ""
@@ -682,10 +686,6 @@ msgstr "QuartzBitmap_Output - nepavyko atverti failo '%s'"
 
 msgid "not a supported scheme, no image data written"
 msgstr "schema nepalaikoma, nėra įrašytų vaizdo duomenų"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "neteisingas '%s' argumentas"
 
 msgid "unimplemented cairo-based device"
 msgstr ""

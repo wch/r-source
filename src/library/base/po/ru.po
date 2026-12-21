@@ -3,16 +3,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 2.11.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
-"PO-Revision-Date: 2026-04-14 15:39+0000\n"
-"Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
+"PO-Revision-Date: 2026-11-18 13:20+0000\n"
+"Last-Translator: Ivan Krylov <ikrylov@disroot.org>\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.7\n"
 "First-Translator: Dmitri I GOULIAEV <dmitri.gouliaev@telkel.net\n"
 
 msgid "non-finite value supplied by 'optim'"
@@ -47,13 +47,13 @@ msgstr "'trace', 'REPORT' должен быть >= 0 (method = \"SANN\")"
 msgid "R_pretty(): infinite range; *ndiv=%d, should have ndiv >= 2"
 msgstr "R_pretty(): бесконечный размах; *ndiv=%d, должно быть ndiv >= 2"
 
-#, fuzzy, c-format
+#, c-format
 msgid "R_pretty(): very small range 'cell'=%.3g, increased to %g"
-msgstr "R_pretty(): очень маленький размах: 'cell'=%g, исправлено на %g"
+msgstr "R_pretty(): очень маленький размах: 'cell'=%.3g, исправлено на %g"
 
-#, fuzzy, c-format
+#, c-format
 msgid "R_pretty(): very large range 'cell'=%.3g, decreased to %g"
-msgstr "R_pretty(): очень большой размах: 'cell'=%g, исправлено на %g"
+msgstr "R_pretty(): очень большой размах: 'cell'=%.3g, исправлено на %g"
 
 #, c-format
 msgid "DLL attempted to change FPU control word from %x to %x"
@@ -327,20 +327,27 @@ msgstr "RNG_Init: нереализованный вид RNG %d"
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr "'.Random.seed' не является целочисленным вектором, он типа '%s', и поэтому пропущен"
 
+#, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr "'.Random.seed' имеет неправильную длину"
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr "'.Random.seed[1]' не является правильным целым числом, и поэтому пропущен"
 
-#, fuzzy
 msgid "'.Random.seed[1]' is not a valid Normal | Sample | Binom type, so ignored"
-msgstr "'.Random.seed[1]' неправильного Normal типа, и поэтому пропущен"
+msgstr "'.Random.seed[1]' неправильного типа Normal | Sample | Binom и поэтому пропущен"
 
-#, fuzzy, c-format
+#, c-format
 msgid "'.Random.seed[1] %% 100 = 5' but no user-supplied generator, so ignored"
-msgstr "'.Random.seed[1] = 5', но нет пользовательского генератора, и поэтому пропущен"
+msgstr "'.Random.seed[1] %% 100 = 5', но не задан пользовательский генератор, пропускаю"
 
 #, fuzzy, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr "'.Random.seed[1]' не является правильным видом RNG, и поэтому пропущен"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr "'.Random.seed[1] %% 100 = 5', но не задан пользовательский генератор, пропускаю"
 
 msgid "'.Random.seed' has wrong length"
 msgstr "'.Random.seed' имеет неправильную длину"
@@ -414,6 +421,10 @@ msgid "Invalid symbol list."
 msgstr "Неправильный список символов."
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr "Для символа номер %d отсутствует регистрационная информация."
 
@@ -455,6 +466,14 @@ msgstr "не могу выделить место под 'name'"
 
 msgid "could not allocate space for 'DllInfo'"
 msgstr "не могу выделить место под 'DllInfo'"
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
 
 msgid "path too long"
 msgstr "слишком длинный путь"
@@ -956,10 +975,6 @@ msgid "argument not a list"
 msgstr "аргумент не является списком"
 
 #, c-format
-msgid "class name too long in '%s'"
-msgstr "слишком длинное имя класса в '%s'"
-
-#, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr "не могу создать матрицу из типа '%s'"
 
@@ -1161,12 +1176,24 @@ msgstr "неправильная UTF-8 строка 'new'"
 msgid "invalid multibyte string 'new'"
 msgstr "неправильный многобайтная строка 'new'"
 
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "записано слишком мало символов"
+
 msgid "'old' is longer than 'new'"
 msgstr "'old' длиннее чем 'new'"
 
 #, c-format
 msgid "invalid input multibyte string %lld"
 msgstr "неправильная входная многобайтная строка %lld"
+
+#, fuzzy
+msgid "translated string is not representable in the current locale"
+msgstr "строки, непредставимые в нативной кодировке, не могут быть перекодированы"
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "имена переменных ограничены %d байтами"
 
 msgid "strtrim() requires a character vector"
 msgstr "strtrim() требует текстового вектора"
@@ -1549,6 +1576,10 @@ msgstr "размещение простого соединения не удал
 msgid "'%s' is not a %s"
 msgstr "'%s' не %s"
 
+#, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "внутреннее соединение не %s"
+
 #, c-format
 msgid "internal connection is not a %s"
 msgstr "внутреннее соединение не %s"
@@ -1882,6 +1913,10 @@ msgstr "проблема установки часового пояса"
 msgid "cannot set timezones on this system"
 msgstr "не могу установить часовые пояса для этой системы"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr "объект класса \"POSIXlt\" должен быть списком из как минимум 9 элементов"
 
@@ -2102,6 +2137,14 @@ msgstr "начиная с R 2.15.0, LISP-списки передают как SE
 #, c-format
 msgid "skipped \"../\" path component(s) in '%s'"
 msgstr ""
+
+#, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "не могу создать директорию '%s' по причине '%s'"
 
 #, c-format
 msgid " not overwriting file '%s"
@@ -2325,6 +2368,9 @@ msgstr "Игнорирую 'Fill' (устройство дописывает к�
 
 msgid "FillStroke ignored (device is appending path)"
 msgstr "Игнорирую 'FillStroke' (устройство дописывает контур)"
+
+msgid "NULL glyphFont PSname"
+msgstr ""
 
 #, fuzzy
 msgid "Index out of bounds"
@@ -3162,6 +3208,10 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "неправильное регулярное выражение, причина '%s'"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
@@ -3170,6 +3220,10 @@ msgstr ""
 "ошибка PCRE\n"
 "\t'%s'\n"
 "\tв элементе %d"
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "выделение файлового соединения не удалось"
 
 #, c-format
 msgid ""
@@ -3185,6 +3239,10 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "неправильное регулярное выражение '%s'"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "размещение простого соединения не удалось"
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
@@ -3192,6 +3250,10 @@ msgid ""
 msgstr ""
 "Ошибка компиляции PCRE JIT\n"
 "\t'%s'"
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "размещение имени fifo не удалось"
 
 #, c-format
 msgid ""
@@ -3220,6 +3282,10 @@ msgstr "строка 'split' %lld -- это неправильный UTF-8"
 #, c-format
 msgid "input string %lld is invalid"
 msgstr "входная строка %lld -- это неправильный UTF-8"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 msgid "regular expression is invalid"
 msgstr "ошибка кодировки регулярного выражения"
@@ -3584,6 +3650,10 @@ msgstr "попытка использовать имя переменной ну
 msgid "variable names are limited to %d bytes"
 msgstr "имена переменных ограничены %d байтами"
 
+#, c-format
+msgid "class name too long in '%s'"
+msgstr "слишком длинное имя класса в '%s'"
+
 msgid "invalid .Internal() argument"
 msgstr "неправильный .Internal() аргумент"
 
@@ -3703,12 +3773,12 @@ msgstr "объект, возвращенный как общая функция 
 msgid "invalid primitive operation given for dispatch"
 msgstr "для доставки использована неправильная первичная операция"
 
-msgid "dispatch error"
-msgstr "ошибка отправки"
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr "для методов установлена первичная функция \"%s\", но не предложено общей функции"
+
+msgid "dispatch error"
+msgstr "ошибка отправки"
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr "макрос MAKE_CLASS уровня C вызван со строковым указателем NULL"
@@ -3840,6 +3910,10 @@ msgstr "неправильное значение %d для аргумента '
 
 msgid "'decimal.mark' must be a string of one character"
 msgstr "'decimal.mark' должен быть строкой или одним символом"
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
 
 msgid "Impossible mode ( x )"
 msgstr "Невозможный режим ( x )"
@@ -4252,114 +4326,12 @@ msgstr "неправильное сравнение с комплексными 
 msgid "'a' and 'b' must have the same type"
 msgstr "'a' и 'b' должны быть одного типа"
 
-msgid "read error"
-msgstr "ошибка чтения"
-
-msgid "a I read error occurred"
-msgstr "произошла ошибка чтения 'I'"
-
-msgid "a R read error occurred"
-msgstr "произошла ошибка чтения 'R'"
-
-msgid "a C read error occurred"
-msgstr "произошла ошибка чтения 'C'"
-
-msgid "a S read error occurred"
-msgstr "произошла ошибка чтения 'S'"
-
-msgid "a read error occurred"
-msgstr "произошла ошибка чтения"
-
-msgid "unresolved node during restore"
-msgstr "неразрешенный узел во время восстановления"
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "ошибка восстановления -- нет совместимости для версии %d"
-
-msgid "bad SEXP type in data file"
-msgstr "неправильный SEXP-тип в файле данных"
-
-msgid "mismatch on types"
-msgstr "несоответствие типов"
-
-#, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "не могу найти имя внутренней функции \"%s\""
-
-msgid "cannot save file position while restoring data"
-msgstr "не могу сохранить позицию файла при восстановлении данных"
-
-msgid "cannot restore file position while restoring data"
-msgstr "не могу восстановить позицию файла при восстановлении данных"
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr "базовое пространство имен не сохранено в рабочих пространствах версии 1"
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "не могу сохранить пространство имен в рабочих пространствах версии 1"
-
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "не могу сохранить окружение с блокированными/активными связями в рабочих пространствах версии 1"
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "не могу сохранять слабые ссылки в рабочих пространствах версии 1"
-
-msgid "NewWriteVec called with non-vector type"
-msgstr "'NewWriteVec' вызван с не-векторным типом"
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "не могу сохранять побайтные объекты в рабочих пространствах версии 1"
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "'NewWriteItem': неизвестный тип %i"
-
-msgid "NewReadVec called with non-vector type"
-msgstr "'NewReadVec' вызван с не-векторным типом"
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "не могу читать побайтные объекты из рабочих пространств версии 1"
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem: неизвестный тип %i"
-
-msgid "out of memory reading ascii string"
-msgstr "не хватает памяти при чтении ascii-строки"
-
-msgid "a binary read error occurred"
-msgstr "произошла ошибка чтения бинарных данных"
-
-msgid "out of memory reading binary string"
-msgstr "не хватает памяти при чтении бинарной строки"
-
-msgid "a binary string read error occurred"
-msgstr "произошла ошибка чтения бинарной строки"
-
-msgid "an xdr integer data write error occurred"
-msgstr "произошла ошибка записи целочисленных xdr-данных"
-
-msgid "an xdr integer data read error occurred"
-msgstr "произошла ошибка чтения целочисленных xdr-данных"
-
-msgid "an xdr string data write error occurred"
-msgstr "произошла ошибка чтения xdr-строки"
-
-msgid "an xdr real data write error occurred"
-msgstr "произошла ошибка записи действительных xdr-данных"
-
-msgid "an xdr real data read error occurred"
-msgstr "произошла ошибка чтения действительных xdr-данных"
-
-msgid "an xdr complex data write error occurred"
-msgstr "произошла ошибка записи комплексных xdr-данных"
-
-msgid "an xdr complex data read error occurred"
-msgstr "произошла ошибка чтения комплексных xdr-данных"
-
 msgid "write failed"
 msgstr "запись не удалась"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "восстановленный файл, возможно, пуст -- данные не загружены"
 
 msgid "restore file may be empty -- no data loaded"
 msgstr "восстановленный файл, возможно, пуст -- данные не загружены"
@@ -4382,8 +4354,9 @@ msgstr "'file' должен быть непустой строкой"
 msgid "'ascii' must be logical"
 msgstr "'ascii' должно быть логическим"
 
-msgid "first argument must be a character vector"
-msgstr "первый аргумент должен быть текстовым вектором"
+#, c-format
+msgid "version %d not supported"
+msgstr "версия %d не поддерживается"
 
 msgid "not a valid named list"
 msgstr "неправильный именованный список"
@@ -4395,18 +4368,12 @@ msgstr "'%s', похоже, является до-2.4.0 S4-объект: пер�
 msgid "loaded data is not in pair list form"
 msgstr "загруженные данные не в виде парного списка"
 
-msgid "first argument must be a file name"
-msgstr "первый аргумент должен быть именем файла"
-
-msgid "XDR write failed"
-msgstr "запись 'XDR' не удалась"
-
-msgid "XDR read failed"
-msgstr "чтение 'XDR' не удалось"
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "не могу сохранить данные -- нельзя открыть %s: %s"
+
+msgid "first argument must be a character vector"
+msgstr "первый аргумент должен быть текстовым вектором"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4570,6 +4537,9 @@ msgstr "'by' содержит NAs"
 msgid "unknown or inappropriate output format"
 msgstr "неизвестный или неподходящий формат вывода"
 
+msgid "read error"
+msgstr "ошибка чтения"
+
 msgid "must specify ascii, binary, or xdr format"
 msgstr "нужно задать формат 'ascii', бинарный или 'xdr'"
 
@@ -4598,10 +4568,6 @@ msgstr "пространства имен могут быть недоступн
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "'WriteItem': неизвестный тип %i"
-
-#, c-format
-msgid "version %d not supported"
-msgstr "версия %d не поддерживается"
 
 msgid "reference index out of range"
 msgstr "ссылка вне промежутка"
@@ -4640,6 +4606,22 @@ msgstr ""
 "отрицательная длина сохранённого вектора:\n"
 "может быть, это длинный вектор из 64-битной версии R?"
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "неправильный список аргументов"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "неправильный аргумент 'mode'"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "неправильное значение '%s'"
+
+#, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "не могу найти имя внутренней функции \"%s\""
+
 msgid "this version of R cannot read class references"
 msgstr "эта версия R не может читать ссылки на классы"
 
@@ -4652,6 +4634,10 @@ msgstr "ReadItem: неизвестный тип %i, возможно запис�
 
 msgid "invalid length of encoding name"
 msgstr "неправильная длина для названия кодировки"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "внутреннее nul в строке: '%s'"
 
 #, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -4685,7 +4671,7 @@ msgid "bad version value"
 msgstr "неправильное значение версии"
 
 #, fuzzy
-msgid "binary-mode connection required for ascii=false"
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "для ascii=FALSE требуется двоичное соединение"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -5006,8 +4992,20 @@ msgstr "матрица строк с %d столбцами в качестве �
 msgid "(subscript) logical subscript too long"
 msgstr "(subscript) логический индекс слишком велик"
 
+#, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "длина большего объекта не является произведением длины меньшего объекта"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "число единиц для замены не является произведением длины замены"
+
 msgid "only 0's may be mixed with negative subscripts"
 msgstr "только нули могут смешиваться с отрицательными индексами"
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "слишком большой для 32-битного R список индексов"
 
 msgid "subscript too large for 32-bit R"
 msgstr "слишком большой для 32-битного R список индексов"
@@ -5817,6 +5815,10 @@ msgstr "элемент (%d, %d) нулевой, поэтому обратный 
 msgid "argument 'logarithm' must be logical"
 msgstr "аргумент 'logarithm' должен быть логическим"
 
+#, fuzzy, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr "besselJ(x, nu): nu=%g слишком велик для алгоритма bessel_j()"
+
 msgid "bessel_i allocation error"
 msgstr "ошибка выделения памяти в 'bessel_i'"
 
@@ -5828,8 +5830,8 @@ msgstr "bessel_i(%g): ncalc (=%d) != nb (=%d); alpha=%g. Аргумент за �
 msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_i(%g,nu=%g): потеряна точность результата\n"
 
-#, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#, fuzzy, c-format
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
 msgstr "besselJ(x, nu): nu=%g слишком велик для алгоритма bessel_j()"
 
 msgid "bessel_j allocation error"
@@ -5844,7 +5846,7 @@ msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_j(%g,nu=%g): потеряна точность результата\n"
 
 #, fuzzy, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr "besselJ(x, nu): nu=%g слишком велик для алгоритма bessel_j()"
 
 msgid "bessel_k allocation error"
@@ -5858,8 +5860,8 @@ msgstr "bessel_k(%g): ncalc (=%d) != nb (=%d); alpha=%g. Аргумент за �
 msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_k(%g,nu=%g): потеряна точность результата\n"
 
-#, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+#, fuzzy, c-format
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr "besselY(x, nu): nu=%g слишком велик для алгоритма bessel_y()"
 
 msgid "bessel_y allocation error"
@@ -5872,6 +5874,10 @@ msgstr "bessel_y(%g): ncalc (=%d) != nb (=%d); alpha=%g. Аргумент за �
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g): потеряна точность результата\n"
+
+#, fuzzy, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr "besselY(x, nu): nu=%g слишком велик для алгоритма bessel_y()"
 
 #, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -6053,6 +6059,118 @@ msgstr "создать временный файл для '-e' не удалос
 
 msgid "WARNING: Only editing the first in the list of files"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: Редактирую только первый файл из списка"
+
+#~ msgid "a I read error occurred"
+#~ msgstr "произошла ошибка чтения 'I'"
+
+#~ msgid "a R read error occurred"
+#~ msgstr "произошла ошибка чтения 'R'"
+
+#~ msgid "a C read error occurred"
+#~ msgstr "произошла ошибка чтения 'C'"
+
+#~ msgid "a S read error occurred"
+#~ msgstr "произошла ошибка чтения 'S'"
+
+#~ msgid "a read error occurred"
+#~ msgstr "произошла ошибка чтения"
+
+#~ msgid "unresolved node during restore"
+#~ msgstr "неразрешенный узел во время восстановления"
+
+#, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "ошибка восстановления -- нет совместимости для версии %d"
+
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "неправильный SEXP-тип в файле данных"
+
+#~ msgid "mismatch on types"
+#~ msgstr "несоответствие типов"
+
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "не могу сохранить позицию файла при восстановлении данных"
+
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "не могу восстановить позицию файла при восстановлении данных"
+
+#~ msgid "base namespace is not preserved in version 1 workspaces"
+#~ msgstr "базовое пространство имен не сохранено в рабочих пространствах версии 1"
+
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "не могу сохранить пространство имен в рабочих пространствах версии 1"
+
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "не могу сохранить окружение с блокированными/активными связями в рабочих пространствах версии 1"
+
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "не могу сохранять слабые ссылки в рабочих пространствах версии 1"
+
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "'NewWriteVec' вызван с не-векторным типом"
+
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "не могу сохранять побайтные объекты в рабочих пространствах версии 1"
+
+#, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "'NewWriteItem': неизвестный тип %i"
+
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "'NewReadVec' вызван с не-векторным типом"
+
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "не могу читать побайтные объекты из рабочих пространств версии 1"
+
+#, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem: неизвестный тип %i"
+
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "не хватает памяти при чтении ascii-строки"
+
+#~ msgid "a binary read error occurred"
+#~ msgstr "произошла ошибка чтения бинарных данных"
+
+#~ msgid "out of memory reading binary string"
+#~ msgstr "не хватает памяти при чтении бинарной строки"
+
+#~ msgid "a binary string read error occurred"
+#~ msgstr "произошла ошибка чтения бинарной строки"
+
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "произошла ошибка записи целочисленных xdr-данных"
+
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "произошла ошибка чтения целочисленных xdr-данных"
+
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "произошла ошибка чтения xdr-строки"
+
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "произошла ошибка записи действительных xdr-данных"
+
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "произошла ошибка чтения действительных xdr-данных"
+
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "произошла ошибка записи комплексных xdr-данных"
+
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "произошла ошибка чтения комплексных xdr-данных"
+
+#~ msgid "first argument must be a file name"
+#~ msgstr "первый аргумент должен быть именем файла"
+
+#~ msgid "XDR write failed"
+#~ msgstr "запись 'XDR' не удалась"
+
+#~ msgid "XDR read failed"
+#~ msgstr "чтение 'XDR' не удалось"
+
+#, c-format
+#~ msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#~ msgstr "besselJ(x, nu): nu=%g слишком велик для алгоритма bessel_j()"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "вектор размерности нулевой длины недопустим"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:54\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2024-03-20 03:05+0000\n"
 "Last-Translator: Joan Maspons <joanmaspons@gmail.com>\n"
 "Language-Team: none\n"
@@ -266,6 +266,9 @@ msgstr ""
 #, fuzzy
 msgid "Font family longer than 200 will be truncated"
 msgstr "Es truncarà la família del tipus de lletra més llarga de 200"
+
+msgid "NULL PSname; using NA"
+msgstr ""
 
 #, fuzzy
 msgid "PostScript font name longer than 200 will be truncated"
@@ -596,16 +599,8 @@ msgid "'filename' must be a non-empty character string"
 msgstr "«filename» ha de ser una cadena de caràcters no buida"
 
 #, fuzzy
-msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
-msgstr "type = \"quartz\" no està disponible. s'està provant «Xlib»"
-
-#, fuzzy
-msgid "type = \"cairo\" is unavailable. trying \"Xlib\""
+msgid "%s is unavailable; trying %s"
 msgstr "type = \"cairo\" no està disponible. s'està provant «Xlib»"
-
-#, fuzzy
-msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
-msgstr "type = \"cairo-png\" no està disponible. s'està provant «Xlib»"
 
 msgid "compression is not supported for type = \"quartz\""
 msgstr ""
@@ -713,3 +708,11 @@ msgid "%d %s value <= 0 omitted from logarithmic plot"
 msgid_plural "%d %s values <= 0 omitted from logarithmic plot"
 msgstr[0] "%d %s valor == 0 omès del gràfic logarítmic"
 msgstr[1] "%d %s valors == 0 omesos en el gràfic logarítmic"
+
+#, fuzzy
+#~ msgid "type = \"quartz\" is unavailable. trying \"Xlib\""
+#~ msgstr "type = \"quartz\" no està disponible. s'està provant «Xlib»"
+
+#, fuzzy
+#~ msgid "type = \"cairo-png\" is unavailable. trying \"Xlib\""
+#~ msgstr "type = \"cairo-png\" no està disponible. s'està provant «Xlib»"

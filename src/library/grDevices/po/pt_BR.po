@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 2.13.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
-"PO-Revision-Date: 2023-10-19 19:25+0000\n"
-"Last-Translator: Renata Hirota <re.hirota@gmail.com>\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
+"PO-Revision-Date: 2026-09-25 19:33+0000\n"
+"Last-Translator: Guilherme Henrique de Paula <depaula.translate@gmail.com>\n"
 "Language-Team: http://www.feferraz.net/br/P/Projeto_Traducao_R_Portugues\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.16.4\n"
+"X-Generator: Weblate 2026.7\n"
 
 #, c-format
 msgid "'%s' must be numeric of length %d"
@@ -143,9 +143,9 @@ msgstr "O caractere Unicode %lc (U+%04X) não pode ser convertido"
 msgid "font metrics unknown for character 0x%02x in encoding %s"
 msgstr "métrica da fonte desconhecida para caractere 0x%02x na codificação %s"
 
-#, fuzzy, c-format
+#, c-format
 msgid "invalid character (%04X) sent to 'PostScriptCIDMetricInfo' in a single-byte locale"
-msgstr "caractere inválido (%04x) enviado para 'PostScriptCIDMetricInfo' em um locale de um único byte"
+msgstr "caractere inválido (%04X) enviado para 'PostScriptCIDMetricInfo' em um locale de um único byte"
 
 msgid "invalid character sent to 'PostScriptCIDMetricInfo' in a single-byte locale"
 msgstr "caractere inválido enviado para 'PostScriptCIDMetricInfo' em um locale de um único byte"
@@ -272,23 +272,25 @@ msgstr "não é possível abrir o pipe 'postscript' para '%s'"
 msgid "cannot open file '%s'"
 msgstr "não foi possível abrir o arquivo '%s'"
 
-#, c-format
+#, fuzzy, c-format
 msgid ""
 "error from postscript() in running:\n"
 "    %s"
 msgstr ""
+"erro de postscript() ao executar:\n"
+"\t%s"
 
 #, c-format
 msgid "CID family '%s' not included in postscript() device"
-msgstr ""
+msgstr "Família CID '%s' não está inclusa no dispositivo CID"
 
 #, c-format
 msgid "family '%s' not included in postscript() device"
-msgstr ""
+msgstr "família '%s' não incluída no dispositivo postscript()"
 
 #, c-format
 msgid "unknown encoding '%s' in 'mbcsToSbcs'"
-msgstr ""
+msgstr "codificação desconhecida '%s' em 'mbcsToSbcs'"
 
 #, c-format
 msgid "conversion failure on '%s' in 'mbcsToSbcs': for <%02x>"
@@ -300,7 +302,7 @@ msgstr ""
 
 #, c-format
 msgid "failed open converter to encoding '%s'"
-msgstr ""
+msgstr "erro ao abrir conversor para codificar '%s'"
 
 #, c-format
 msgid "failed in text conversion to encoding '%s'"
@@ -318,7 +320,7 @@ msgid "failed to increase 'maxDefns'"
 msgstr "falha ao alocar lista de fonte"
 
 msgid "Drawing not appended to path (contains text)"
-msgstr ""
+msgstr "Desenho não adicionado ao caminho (contém texto)"
 
 msgid "Compositing operator has no corresponding blend mode; defaulting to Normal"
 msgstr ""
@@ -339,7 +341,7 @@ msgid "Glyph ID larger than 0xFFFF; output will be incorrect"
 msgstr ""
 
 msgid "invalid 'alpha' value in PDF"
-msgstr ""
+msgstr "valor 'alpha' inválido em PDF"
 
 #, fuzzy
 msgid "failed to increase 'maxRaster'"
@@ -364,7 +366,7 @@ msgid "increasing the PDF version to 1.2"
 msgstr ""
 
 msgid "failed to load default encoding"
-msgstr ""
+msgstr "falha ao carregar codificação padrão"
 
 #, fuzzy
 msgid "failed to initialise default PDF font"
@@ -387,10 +389,10 @@ msgstr "falha ao alocar lista de fonte"
 
 #, c-format
 msgid "invalid paper type '%s' (pdf)"
-msgstr ""
+msgstr "tipo de papel inválido '%s'"
 
 msgid "invalid foreground/background color (pdf)"
-msgstr ""
+msgstr "cor de primeiro plano/plano de fundo inválida (pdf)"
 
 msgid "increasing the PDF version to 1.4"
 msgstr ""
@@ -409,12 +411,12 @@ msgstr "falha ao alocar informação de codificação"
 msgid "increasing the PDF version to 1.3"
 msgstr ""
 
-#, fuzzy, c-format
+#, c-format
 msgid "cannot open 'pdf' pipe to '%s' (reason: %s)"
-msgstr "não é possível abrir o pipe 'postscript' para '%s'"
+msgstr "não é possível abrir o pipe 'pdf' para '%s' (motivo: %s)"
 
 msgid "file = \"|cmd\" implies 'onefile = TRUE'"
-msgstr ""
+msgstr "file = \"|cmd\" implica 'onefile = TRUE'"
 
 #, c-format
 msgid ""
@@ -431,7 +433,7 @@ msgid "failed to find or load PDF font"
 msgstr "falha ao alocar informação de fonte CID"
 
 msgid "Text not added to path containing other drawing"
-msgstr ""
+msgstr "Texto não adicionado ao caminho que contém outro desenho"
 
 #, fuzzy
 msgid "failed to find or load PDF CID font"
@@ -443,15 +445,15 @@ msgstr "argumento '%s' inválido"
 
 #, c-format
 msgid "invalid 'family' parameter in %s"
-msgstr ""
+msgstr "parâmetro 'family' inválido em %s"
 
 #, c-format
 msgid "invalid 'fonts' parameter in %s"
-msgstr ""
+msgstr "parâmetro 'fonts' inválido em %s"
 
 #, c-format
 msgid "invalid value of '%s'"
-msgstr ""
+msgstr "valor inválido de '%s'"
 
 #, c-format
 msgid "unable to start %s() device"
@@ -474,7 +476,7 @@ msgid "Failed to create gradient"
 msgstr "falha ao alocar lista de fonte"
 
 msgid "Unsupported gradient fill extend type; using 'pad'"
-msgstr ""
+msgstr "Tipo de extensão de preenchimento com gradiente não suportado; usando 'pad'"
 
 #, fuzzy
 msgid "Failed to create pattern"
@@ -497,11 +499,10 @@ msgid "Quartz masks exhausted (failed to increase maxMasks)"
 msgstr ""
 
 msgid "Quartz masks exhausted"
-msgstr ""
+msgstr "Máscaras Quartz esgotadas"
 
-#, fuzzy
 msgid "Failed to create Quartz mask"
-msgstr "falha ao alocar lista de fonte"
+msgstr "Falha ao criar máscara Quartz"
 
 msgid "Quartz groups exhausted (failed to increase maxGroups)"
 msgstr ""
@@ -516,18 +517,18 @@ msgid "Add compositing operator not supported; falling back to over"
 msgstr ""
 
 msgid "Groups exhausted"
-msgstr ""
+msgstr "Grupos esgotados"
 
 #, c-format
 msgid "font \"%s\" could not be found for family \"%s\""
-msgstr ""
+msgstr "fonte \"%s\" não pôde ser encontrada para família \"%s\""
 
 msgid "font family name is too long"
-msgstr ""
+msgstr "nome da família de fontes é longo demais"
 
 #, c-format
 msgid "no font could be found for family \"%s\""
-msgstr ""
+msgstr "nenhuma fonte pôde ser encontrada para família \"%s\""
 
 msgid "Attempt to reuse non-existent clipping path"
 msgstr ""
@@ -547,10 +548,10 @@ msgid "Failed to load font"
 msgstr "falha ao alocar lista de fonte"
 
 msgid "invalid 'file' argument"
-msgstr ""
+msgstr "argumento 'file' inválido"
 
 msgid "invalid quartz() device size"
-msgstr ""
+msgstr "tamanho de dispositivo quartz() inválido"
 
 #, fuzzy
 msgid "unable to create device description"
@@ -563,20 +564,20 @@ msgid "Quartz device is not available on this platform"
 msgstr ""
 
 msgid "Not enough memory to copy graphics window"
-msgstr ""
+msgstr "Não há memória suficiente para copiar janela de gráficos"
 
 msgid "No device available to copy graphics window"
-msgstr ""
+msgstr "Não há dispositivo disponível para copiar janela de gráficos"
 
 #, c-format
 msgid "'%%' is not allowed in file name"
-msgstr ""
+msgstr "'%%' não é permitido no nome do arquivo"
 
 msgid "invalid font specification"
-msgstr ""
+msgstr "especificação de fonte inválida"
 
 msgid "font family not found in Windows font database"
-msgstr ""
+msgstr "família de fontes não encontrada em base de dados de fontes do Windows"
 
 msgid "plot history seems corrupted"
 msgstr ""
@@ -611,7 +612,7 @@ msgstr ""
 
 #, c-format
 msgid "unable to open metafile '%s' for writing"
-msgstr ""
+msgstr "não foi possível abrir metarquivo '%s' para escrever"
 
 #, fuzzy
 msgid "unable to open clipboard to write metafile"
@@ -624,14 +625,14 @@ msgid "Insufficient memory for resize. Disabling alpha blending"
 msgstr ""
 
 msgid "a clipboard metafile can store only one figure."
-msgstr ""
+msgstr "um metarquivo da área de transferência pode armazenar somente uma única figura."
 
 #, fuzzy, c-format
 msgid "metafile '%s' could not be created"
 msgstr "arquivo afm '%s' não pode ser aberto"
 
 msgid "R Graphics"
-msgstr ""
+msgstr "Gráficos R"
 
 #, fuzzy
 msgid "attempt to use the locator after dev.hold()"
@@ -644,19 +645,19 @@ msgid "option 'windowsTimeouts' should be integer"
 msgstr ""
 
 msgid "invalid device number in 'savePlot'"
-msgstr ""
+msgstr "número de dispositivo inválido em 'savePlot'"
 
 msgid "invalid device in 'savePlot'"
-msgstr ""
+msgstr "dispositivo inválido em 'savePlot'"
 
 msgid "invalid filename argument in 'savePlot'"
-msgstr ""
+msgstr "argumento de nome de arquivo inválido em 'savePlot'"
 
 msgid "invalid type argument in 'savePlot'"
-msgstr ""
+msgstr "argumento de tipo inválido em 'savePlot'"
 
 msgid "unknown type in savePlot"
-msgstr ""
+msgstr "tipo desconhecido em savePlot"
 
 msgid "processing of the plot ran out of memory"
 msgstr ""
@@ -670,11 +671,15 @@ msgstr ""
 msgid "argument must have positive length"
 msgstr ""
 
-msgid "invalid argument"
-msgstr "argumento inválido"
-
 msgid "NA argument is invalid"
 msgstr "o argumento NA é inválido"
+
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "argumento '%s' inválido"
+
+msgid "invalid argument"
+msgstr "argumento inválido"
 
 msgid "Killing locked device"
 msgstr ""
@@ -689,7 +694,7 @@ msgid "Mask ignored (device is appending path)"
 msgstr ""
 
 msgid "QuartzBitmap_Output - filename is empty!"
-msgstr ""
+msgstr "QuartzBitmap_Output - nome de arquivo está vazio!"
 
 #, c-format
 msgid "QuartzBitmap_Output - unable to open file '%s'"
@@ -697,10 +702,6 @@ msgstr ""
 
 msgid "not a supported scheme, no image data written"
 msgstr ""
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "argumento '%s' inválido"
 
 msgid "unimplemented cairo-based device"
 msgstr ""
@@ -714,10 +715,10 @@ msgid "unable to start device '%s'"
 msgstr "não é possível iniciar dispositivo %s()"
 
 msgid "Cairo patterns exhausted (failed to increase maxPatterns)"
-msgstr ""
+msgstr "padrões Cairo esgotados (falha ao aumentar maxPatterns)"
 
 msgid "Cairo patterns exhausted"
-msgstr ""
+msgstr "padrões Cairo esgotados"
 
 msgid "Cairo clipping paths exhausted (failed to increase maxClipPaths)"
 msgstr ""
@@ -729,7 +730,7 @@ msgid "Cairo masks exhausted (failed to increase maxMasks)"
 msgstr ""
 
 msgid "Cairo masks exhausted"
-msgstr ""
+msgstr "Máscaras Cairo esgotadas"
 
 msgid "Ignored luminance mask (not supported on this device)"
 msgstr ""
@@ -738,10 +739,10 @@ msgid "Cairo groups exhausted (failed to increase maxGroups)"
 msgstr ""
 
 msgid "Cairo groups exhausted"
-msgstr ""
+msgstr "grupos Cairo esgotados"
 
 msgid "Font variations too long"
-msgstr ""
+msgstr "Variações de fonte muito longas"
 
 #, fuzzy
 msgid "Failed to apply font variations"

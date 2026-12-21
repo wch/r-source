@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tools 4.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-12-21 07:31\n"
 "PO-Revision-Date: 2021-11-08 10:33+0100\n"
 "Last-Translator: r.zakauskas@gmail.com;gabriele.dauksaite@gmail.com\n"
 "Language-Team: Lithuanian\n"
@@ -342,12 +342,6 @@ msgstr "Ne failo pakete įtvirtinta nuoroda(-os) dokumentacijos objekte '%s':"
 msgid "See section 'Cross-references' in the 'Writing R Extensions' manual."
 msgstr "Žr. žinyno 'Writing R Extensions' skyrių 'Cross-references'."
 
-msgid "Call sequence:"
-msgstr "Kreipinio seka:"
-
-msgid "..."
-msgstr "..."
-
 msgid "No dataset created in 'envir'"
 msgstr "Nėra duomenų rinkinio, sukurto 'envir'"
 
@@ -392,84 +386,6 @@ msgstr "neįmanoma parašyti kodo failų"
 
 msgid "package 'methods' is used but not declared"
 msgstr "paketas 'methods' yra naudojamas, bet nedeklaruojamas"
-
-msgid "'::' or ':::' imports not declared from:"
-msgstr "'::' arba ':::' importas nėra aprašytas:"
-
-msgid "'::' or ':::' import not declared from: %s"
-msgstr "'::' arba ':::' importas nėra aprašytas: %s"
-
-msgid "'library' or 'require' calls not declared from:"
-msgstr "'library' arba 'require' kreipiniai nėra aprašyti iš:"
-
-msgid "'library' or 'require' call not declared from: %s"
-msgstr "'library' arba 'require' kreipinys nėra aprašytas iš: %s"
-
-msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
-msgstr "'loadNamespace' arba 'requireNamespace' kreipiniai nėra aprašyti iš:"
-
-msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
-msgstr "'loadNamespace' arba 'requireNamespace' kreipiniai nėra aprašyti iš: %s"
-
-msgid "'library' or 'require' calls to packages already attached by Depends:"
-msgstr "'library' arba 'require' kreipinius į paketus prijungė Depends:"
-
-msgid "'library' or 'require' call to %s which was already attached by Depends."
-msgstr "'library' arba 'require' kreipinys į %s, kurį jau prijungė Depends."
-
-msgid "'library' or 'require' calls in package code:"
-msgstr "'library' arba 'require' kreipiniai paketo kode:"
-
-msgid "'library' or 'require' call to %s in package code."
-msgstr "'library' arba 'require' kreipinys į %s paketo kode."
-
-msgid "Namespaces in Imports field not imported from:"
-msgstr "Vardų erdvė, esanti Imports lauke, nėra importuota iš:"
-
-msgid "Namespace in Imports field not imported from: %s"
-msgstr "Vardų erdvė, esanti Imports lauke, nėra importuota iš: %s"
-
-msgid "Packages in Depends field not imported from:"
-msgstr "Paketai lauke Depends, nėra importuoti iš:"
-
-msgid "Package in Depends field not imported from: %s"
-msgstr "Paketas lauke Depends, nėra importuotas iš: %s"
-
-msgid "Missing or unexported objects:"
-msgstr "Trūkstamas arba neperkeltas objektas:"
-
-msgid "Missing or unexported object: %s"
-msgstr "Trūkstamas arba neperkeltas objektas: %s"
-
-msgid "':::' calls which should be '::':"
-msgstr "':::' kreipinys turėtų būti '::':"
-
-msgid "':::' call which should be '::': %s"
-msgstr "':::' kreipinys turėtų būti '::': %s"
-
-msgid "Missing objects imported by ':::' calls:"
-msgstr "Trūkstami objektai, kurie buvo importuoti ':::' iškvietimo:"
-
-msgid "Missing object imported by a ':::' call: %s"
-msgstr "Trūkstamas objektas, kurį importavo ':::' iškvietimas: %s"
-
-msgid "Unexported objects imported by ':::' calls:"
-msgstr "Neeksportuoti objektai, importuoti iškvietimais ':::':"
-
-msgid "Unexported object imported by a ':::' call: %s"
-msgstr "Neeksportuotas objektas, importuotas iškvietimu ':::': %s"
-
-msgid "Unavailable namespaces imported from by ':::' calls:"
-msgstr "Nepasiekiamos vardų sritys, importuotos iš iškvietimų ':::':"
-
-msgid "Unavailable namespace imported from by a ':::' call: %s"
-msgstr "Neprieinama vardų sritis, importuota iš ':::' iškvietimu: %s"
-
-msgid "'data(package=)' calls not declared from:"
-msgstr "'data(package=)' kreipinys nėra aprašytas iš:"
-
-msgid "'data(package=)' call not declared from: %s"
-msgstr "'data(package=)' kreipinys nėra aprašytas iš: %s"
 
 msgid "Package has no 'Version' field"
 msgstr "Pakete nėra lauko 'Version'"
@@ -797,18 +713,6 @@ msgstr "Pakeitimams reikia nurodyti 'style'"
 msgid "The default JSS style may not be modified."
 msgstr "Numatytasis JSS stilius negali būti modifikuotas."
 
-msgid "inst/doc"
-msgstr "inst/doc"
-
-msgid ","
-msgstr ","
-
-msgid "ignored as vignettes have been rebuilt."
-msgstr "ignoruojama, nes atkuriamos vinjetės."
-
-msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
-msgstr "Paleidžia R CMD versiją su --no-build-vignettes siekiant išvengti atstatymo."
-
 msgid "invalid value for '--compact-vignettes', assuming %s"
 msgstr "neteisinga '--compact-vignettes' reikšmė, darant prielaidą %s"
 
@@ -875,12 +779,6 @@ msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org
 msgstr ""
 
 msgid "<p>To view output in the browser, the <a href='https://CRAN.R-project.org/package=knitr'>knitr</a> package must be installed and the environment variable <code>_R_HELP_ENABLE_ENHANCED_HTML_</code> must be set to TRUE.</p>"
-msgstr ""
-
-msgid "HTTPD-REQUEST %s%s"
-msgstr ""
-
-msgid "="
 msgstr ""
 
 msgid "No files in this directory"
@@ -1022,6 +920,9 @@ msgstr "ĮSPĖJIMAS: nepavyko perkelti paketo į galutinę vietą, vietoj to kop
 
 msgid "cannot create unique directory for build"
 msgstr "negalima sukurti unikalaus katalogo dariniui"
+
+msgid "cannot create PKG_BUILD_DIR"
+msgstr ""
 
 msgid "cannot create temporary directory"
 msgstr "negali sukurti laikino katalogo"
@@ -1428,6 +1329,9 @@ msgstr "yra tuščia eilutė"
 msgid "cannot source package code:"
 msgstr "negalima gauti paketo kodo:"
 
+msgid "Call sequence:"
+msgstr "Kreipinio seka:"
+
 msgid ""
 "error in inferior call:\n"
 "  %s"
@@ -1441,6 +1345,13 @@ msgstr ""
 
 msgid "'text' must be a character vector"
 msgstr "text' turi būti simbolių vektorius"
+
+msgid "'file' and 'x' are mutually exclusive"
+msgstr ""
+
+#, fuzzy
+msgid "'x' must be a raw vector or a (scalar) character string"
+msgstr "'x' turi būti vieno simbolio eilutė"
 
 msgid "parsing '%s'"
 msgstr "analizuojama '%s'"
@@ -1602,12 +1513,6 @@ msgstr[0] "nepavyko perkoduoti %s eilutės %s"
 msgstr[1] "nepavyko perkoduoti %s eilučių %s"
 msgstr[2] "nepavyko perkoduoti %s eilučių %s"
 
-msgid "%s file\n"
-msgid_plural "%s files\n"
-msgstr[0] "%s failas\n"
-msgstr[1] "%s failai\n"
-msgstr[2] "%s failų\n"
-
 msgid "Required field missing or empty:"
 msgid_plural "Required fields missing or empty:"
 msgstr[0] "Privalomo lauko nėra arba jis tuščias:"
@@ -1637,6 +1542,105 @@ msgid_plural "Corresponding BibTeX entries:"
 msgstr[0] "Atitinkamas BibTeX įrašas:"
 msgstr[1] "Atitinkami BibTeX įrašai:"
 msgstr[2] "Atitinkamų BibTeX įrašų:"
+
+#~ msgid "..."
+#~ msgstr "..."
+
+#~ msgid "'::' or ':::' imports not declared from:"
+#~ msgstr "'::' arba ':::' importas nėra aprašytas:"
+
+#~ msgid "'::' or ':::' import not declared from: %s"
+#~ msgstr "'::' arba ':::' importas nėra aprašytas: %s"
+
+#~ msgid "'library' or 'require' calls not declared from:"
+#~ msgstr "'library' arba 'require' kreipiniai nėra aprašyti iš:"
+
+#~ msgid "'library' or 'require' call not declared from: %s"
+#~ msgstr "'library' arba 'require' kreipinys nėra aprašytas iš: %s"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' calls not declared from:"
+#~ msgstr "'loadNamespace' arba 'requireNamespace' kreipiniai nėra aprašyti iš:"
+
+#~ msgid "'loadNamespace' or 'requireNamespace' call not declared from: %s"
+#~ msgstr "'loadNamespace' arba 'requireNamespace' kreipiniai nėra aprašyti iš: %s"
+
+#~ msgid "'library' or 'require' calls to packages already attached by Depends:"
+#~ msgstr "'library' arba 'require' kreipinius į paketus prijungė Depends:"
+
+#~ msgid "'library' or 'require' call to %s which was already attached by Depends."
+#~ msgstr "'library' arba 'require' kreipinys į %s, kurį jau prijungė Depends."
+
+#~ msgid "'library' or 'require' calls in package code:"
+#~ msgstr "'library' arba 'require' kreipiniai paketo kode:"
+
+#~ msgid "'library' or 'require' call to %s in package code."
+#~ msgstr "'library' arba 'require' kreipinys į %s paketo kode."
+
+#~ msgid "Namespaces in Imports field not imported from:"
+#~ msgstr "Vardų erdvė, esanti Imports lauke, nėra importuota iš:"
+
+#~ msgid "Namespace in Imports field not imported from: %s"
+#~ msgstr "Vardų erdvė, esanti Imports lauke, nėra importuota iš: %s"
+
+#~ msgid "Packages in Depends field not imported from:"
+#~ msgstr "Paketai lauke Depends, nėra importuoti iš:"
+
+#~ msgid "Package in Depends field not imported from: %s"
+#~ msgstr "Paketas lauke Depends, nėra importuotas iš: %s"
+
+#~ msgid "Missing or unexported objects:"
+#~ msgstr "Trūkstamas arba neperkeltas objektas:"
+
+#~ msgid "Missing or unexported object: %s"
+#~ msgstr "Trūkstamas arba neperkeltas objektas: %s"
+
+#~ msgid "':::' calls which should be '::':"
+#~ msgstr "':::' kreipinys turėtų būti '::':"
+
+#~ msgid "':::' call which should be '::': %s"
+#~ msgstr "':::' kreipinys turėtų būti '::': %s"
+
+#~ msgid "Missing objects imported by ':::' calls:"
+#~ msgstr "Trūkstami objektai, kurie buvo importuoti ':::' iškvietimo:"
+
+#~ msgid "Missing object imported by a ':::' call: %s"
+#~ msgstr "Trūkstamas objektas, kurį importavo ':::' iškvietimas: %s"
+
+#~ msgid "Unexported objects imported by ':::' calls:"
+#~ msgstr "Neeksportuoti objektai, importuoti iškvietimais ':::':"
+
+#~ msgid "Unexported object imported by a ':::' call: %s"
+#~ msgstr "Neeksportuotas objektas, importuotas iškvietimu ':::': %s"
+
+#~ msgid "Unavailable namespaces imported from by ':::' calls:"
+#~ msgstr "Nepasiekiamos vardų sritys, importuotos iš iškvietimų ':::':"
+
+#~ msgid "Unavailable namespace imported from by a ':::' call: %s"
+#~ msgstr "Neprieinama vardų sritis, importuota iš ':::' iškvietimu: %s"
+
+#~ msgid "'data(package=)' calls not declared from:"
+#~ msgstr "'data(package=)' kreipinys nėra aprašytas iš:"
+
+#~ msgid "'data(package=)' call not declared from: %s"
+#~ msgstr "'data(package=)' kreipinys nėra aprašytas iš: %s"
+
+#~ msgid "inst/doc"
+#~ msgstr "inst/doc"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "ignored as vignettes have been rebuilt."
+#~ msgstr "ignoruojama, nes atkuriamos vinjetės."
+
+#~ msgid "Run R CMD build with --no-build-vignettes to prevent rebuilding."
+#~ msgstr "Paleidžia R CMD versiją su --no-build-vignettes siekiant išvengti atstatymo."
+
+#~ msgid "%s file\n"
+#~ msgid_plural "%s files\n"
+#~ msgstr[0] "%s failas\n"
+#~ msgstr[1] "%s failai\n"
+#~ msgstr[2] "%s failų\n"
 
 #~ msgid "Unknown encoding with non-ASCII data: converting to ASCII"
 #~ msgstr "Nežinomas kodavimas su ne ASCII duomenimis: konvertavimas į ASCII"

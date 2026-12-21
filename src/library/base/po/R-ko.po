@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-03 23:24\n"
+"POT-Creation-Date: 2026-12-21 07:30\n"
 "PO-Revision-Date: 2018-04-09 12:05-0600\n"
 "Last-Translator: Chel Hee Lee <gnustats@gmail.com>\n"
 "Language-Team: \n"
@@ -934,6 +934,9 @@ msgstr "입력파일의 내용이 비어있습니다."
 msgid "input has been corrupted, with LF replaced by CR"
 msgstr ""
 
+msgid "bad restore file magic number (file may be corrupted) -- no data loaded"
+msgstr ""
+
 msgid "bad 'file' argument"
 msgstr "잘못된 'file'인자입니다"
 
@@ -1257,6 +1260,13 @@ msgstr ""
 msgid "undefined exports: %s"
 msgstr ""
 
+#, fuzzy
+msgid "invalid native routine specification %s in useDynLib(\"%s\"): %s"
+msgstr "유효하지 않은 버전지정 %s입니다"
+
+msgid "invalid argument type(s) %s, allowed are %s"
+msgstr ""
+
 msgid "unable to re-encode some lines in NAMESPACE file"
 msgstr ""
 
@@ -1268,6 +1278,12 @@ msgstr ""
 
 msgid "duplicate symbol names %s in useDynLib(\"%s\")"
 msgstr "useDynLib(\"%2$s\")내에 중복된 심볼명 %1$s들이 있습니다"
+
+msgid "native routine specifications cannot be combined with .registration = TRUE in useDynLib(\"%s\")"
+msgstr ""
+
+msgid "native routine(s) %s specified more than once in useDynLib(\"%s\")"
+msgstr ""
 
 msgid "bad 'S3method' directive: %s"
 msgstr ""

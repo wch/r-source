@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-4-3-BRANCH\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-07-08 08:22-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2023-01-19 18:31+0100\n"
 "Last-Translator: Daniele Medri <dmedri@gmail.com>\n"
 "Language-Team: Italian https://github.com/dmedri/R-italian-lang\n"
@@ -212,6 +212,14 @@ msgstr ""
 "  (pastp=%g, ipn_0:=ipoin[itp=%d]=%d, stp[ipn_0]=%g).\n"
 "Si incrementi l'area di lavoro o si consideri l'utilizzo di 'simulate.p.value=TRUE'"
 
+#, fuzzy, c-format
+msgid ""
+"Fexact(): matrix is too large, %lld > INT_MAX\n"
+"Rather set 'simulate.p.value=TRUE'\n"
+msgstr ""
+"FEXACT[f3xact()] errore: chiave hash %.0g > INT_MAX, kyy=%d, it[i (= nco = %d)]= %d.\n"
+"Piuttosto si usi 'simulate.p.value=TRUE'\n"
+
 msgid "non-numeric argument"
 msgstr "argomento non numerico"
 
@@ -337,6 +345,14 @@ msgstr "le lunghezze variabili differiscono (trovato per '%s')"
 msgid "invalid result from na.action"
 msgstr "risultato non valido da na.action"
 
+#, fuzzy, c-format
+msgid "variable %d has fewer elements than rows"
+msgstr "la variabile %d non ha livelli"
+
+#, c-format
+msgid "variable %d has codes outside the rows of its contrast matrix"
+msgstr ""
+
 #, c-format
 msgid "invalid '%s' argument"
 msgstr "argomento '%s' non valido"
@@ -424,6 +440,10 @@ msgstr "nella formula c'è il '.' ma nessun argomento 'data'"
 msgid "n must be at least two"
 msgstr "n dev'essere almeno due"
 
+#, c-format
+msgid "\"monoH.FC\" version invalid (%d) -- should never happen!"
+msgstr ""
+
 msgid "Argument m must be numeric"
 msgstr "L'argomento m dev'essere numerico"
 
@@ -442,6 +462,10 @@ msgstr "'m' dev'essere una lista"
 #, c-format
 msgid "'%s' absent"
 msgstr "'%s' assente"
+
+#, fuzzy, c-format
+msgid "'%s' evaluated to length %d, not %d"
+msgstr "il gradiente in optim restituisce valori di lunghezza %d e non %d"
 
 msgid "singular gradient"
 msgstr "gradiente singolare"

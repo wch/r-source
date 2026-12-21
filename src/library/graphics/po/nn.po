@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nn\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-04-25 10:48-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2011-02-18 09:09+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
@@ -265,6 +265,10 @@ msgstr "kan ikkje blanda koordinatar av lengd null og lengd ulik null"
 msgid "Empty raster"
 msgstr ""
 
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "ugyldig «%s»-argument"
+
 msgid "invalid arrow head length"
 msgstr "ugyldig lengd på pilhovud"
 
@@ -282,10 +286,6 @@ msgstr "ugyldig a=, b=-val"
 
 msgid "'a' and 'b' must be finite"
 msgstr "«a» og «b» må vera endelege"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "ugyldig «%s»-argument"
 
 #, fuzzy, c-format
 msgid "invalid number of points in %s"

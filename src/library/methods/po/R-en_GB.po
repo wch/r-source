@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2025-03-31 11:51\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2024-01-29 03:05+0000\n"
 "Last-Translator: Heather Turner <ht@heatherturner.net>\n"
 "Language-Team: none\n"
@@ -98,22 +98,21 @@ msgstr "if the 'def' argument is supplied, it must be a function that calls stan
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "must supply a function skeleton for %s, explicitly or via an existing function"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "Creating a new generic function for %s in %s"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "Creating a generic function for %s from package %s in %s"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "class %s has a locked definition in package %s"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "class %s has a locked definition in package %s"
 
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
 msgstr "fdef appears to be a generic function, but with generic name %s instead of %s"
@@ -135,12 +134,6 @@ msgstr "Copying the generic function %s to environment %s, because the previous 
 
 msgid "no existing definition for function %s"
 msgstr "no existing definition for function %s"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "Creating a generic function from function %s in %s"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "Creating a generic function for %s from package %s in %s"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "the method for function %s and signature %s is sealed and cannot be re-defined"
@@ -772,6 +765,9 @@ msgstr "no non-generic function %s found"
 msgid "%s is not one of the element names"
 msgstr "%s is not one of the element names"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "no method or default for coercing %s to %s"
 
@@ -1174,7 +1170,8 @@ msgstr "package %s is not attached and no namespace found for it"
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "cannot find an environment corresponding to package name '%s\""
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1314,6 +1311,23 @@ msgid "no definition of class %s in the specified position, %s, definition on : 
 msgid_plural "no definition of class %s in the specified position, %s, definitions on : %s"
 msgstr[0] "no definition of class %s in the specified position, %s, definition on : %s"
 msgstr[1] "no definition of class %s in the specified position, %s, definitions on : %s"
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "Creating a generic function from function %s in %s"
 
 #~ msgid "Function must be an S4 generic"
 #~ msgstr "Function must be an S4 generic"

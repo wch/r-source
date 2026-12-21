@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: base 4.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-22 18:05+0000\n"
 "Last-Translator: Michael Chirico <michaelchirico4@gmail.com>\n"
 "Language-Team: Lithuanian\n"
@@ -333,6 +333,10 @@ msgstr "RNG_Init: nerealizuota RNG rūšis %d"
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr "'.Random.seed' nėra sveikųjų skaičių vektorius, bet '%s' tipo, todėl ignoruojamas"
 
+#, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr "neteisingas '.Random.seed' ilgis"
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr "'.Random.seed[1]' netinkamas sveikasis skaičius, todėl ignoruojamas"
 
@@ -347,6 +351,10 @@ msgstr "'.Random.seed[1] = 5', bet ne vartotojo teikiamas generatorius, todėl i
 #, fuzzy, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr "'.Random.seed[1]' yra netinkama RNG rūšis, todėl ignoruojama"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr "'.Random.seed[1] = 5', bet ne vartotojo teikiamas generatorius, todėl ignoruojamas"
 
 msgid "'.Random.seed' has wrong length"
 msgstr "neteisingas '.Random.seed' ilgis"
@@ -422,6 +430,10 @@ msgid "Invalid symbol list."
 msgstr "neteisingas simbolis"
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr ""
 
@@ -465,6 +477,14 @@ msgstr "nepavyko paskirti vietos 'name'"
 #, fuzzy
 msgid "could not allocate space for 'DllInfo'"
 msgstr "nepavyko paskirti vietos 'name'"
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
 
 msgid "path too long"
 msgstr "per ilgas kelias"
@@ -967,10 +987,6 @@ msgid "argument not a list"
 msgstr "argumentas nėra sąrašas"
 
 #, c-format
-msgid "class name too long in '%s'"
-msgstr "klasės vardas per ilgas '%s'"
-
-#, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr "nepavyko sukurti '%s' tipo matricos"
 
@@ -1172,12 +1188,24 @@ msgstr "neteisinga UTF-8 eilutė 'new'"
 msgid "invalid multibyte string 'new'"
 msgstr "neteisinga daugiabaitė eilutė 'new'"
 
+#, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "parašėte per mažai ženklų"
+
 msgid "'old' is longer than 'new'"
 msgstr "'old' yra ilgesnis nei 'new'"
 
 #, fuzzy, c-format
 msgid "invalid input multibyte string %lld"
 msgstr "neteisinga įvesties daugiabaitė eilutė %lld"
+
+#, fuzzy
+msgid "translated string is not representable in the current locale"
+msgstr "eilutės, kurių negalima pateikti vietiniame kodavime, nebus verčiamos"
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "kintamųjų vardai yra ribojami iki %d baitų"
 
 msgid "strtrim() requires a character vector"
 msgstr "strtrim() argumentas turi būti tekstinis vektorius"
@@ -1560,6 +1588,10 @@ msgstr "nepavyko paskirstyti baitų sekos ryšio"
 msgid "'%s' is not a %s"
 msgstr "'%s' nėra %s"
 
+#, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "vidinis ryšys nėra %s"
+
 #, c-format
 msgid "internal connection is not a %s"
 msgstr "vidinis ryšys nėra %s"
@@ -1894,6 +1926,10 @@ msgstr "laiko juostos nustatymų problema"
 msgid "cannot set timezones on this system"
 msgstr "negalima nustatyti laiko zonos šioje sistemoje"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr ""
 
@@ -2116,6 +2152,14 @@ msgid "skipped \"../\" path component(s) in '%s'"
 msgstr ""
 
 #, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "nepavyko sukurti dir '%s', priežastis '%s'"
+
+#, c-format
 msgid " not overwriting file '%s"
 msgstr " neperrašo failo '%s'"
 
@@ -2336,6 +2380,9 @@ msgid "Fill ignored (device is appending path)"
 msgstr ""
 
 msgid "FillStroke ignored (device is appending path)"
+msgstr ""
+
+msgid "NULL glyphFont PSname"
 msgstr ""
 
 #, fuzzy
@@ -3181,6 +3228,10 @@ msgid "invalid regular expression, reason '%s'"
 msgstr "neteisingas reguliarusis reiškinys, priežastis '%s'"
 
 #, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
+#, c-format
 msgid ""
 "PCRE error\n"
 "\t'%s'\n"
@@ -3189,6 +3240,10 @@ msgstr ""
 "PCRE klaida\n"
 "\t'%s'\n"
 "\telementui %d"
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "nepavyko paskirstyti failo ryšio"
 
 #, c-format
 msgid ""
@@ -3204,6 +3259,10 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "neteisingas reguliarusis reiškinys '%s'"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "nepavyko paskirstyti baitų sekos ryšio"
+
 #, c-format
 msgid ""
 "PCRE JIT compilation error\n"
@@ -3211,6 +3270,10 @@ msgid ""
 msgstr ""
 "PCRE JIT kompiliavimo klaida\n"
 "\t'%s'"
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "nepavyko išdėstyti FIFO vardo"
 
 #, c-format
 msgid ""
@@ -3239,6 +3302,10 @@ msgstr "neteisinga 'split' eilutės %lld UTF-8 koduotė"
 #, fuzzy, c-format
 msgid "input string %lld is invalid"
 msgstr "įvesties eilutė %lld yra neteisinga UTF-8 kodavime"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 #, fuzzy
 msgid "regular expression is invalid"
@@ -3612,6 +3679,10 @@ msgstr "bandymas naudoti nulinio ilgio kintamųjų vardus"
 msgid "variable names are limited to %d bytes"
 msgstr "kintamųjų vardai yra ribojami iki %d baitų"
 
+#, c-format
+msgid "class name too long in '%s'"
+msgstr "klasės vardas per ilgas '%s'"
+
 msgid "invalid .Internal() argument"
 msgstr "neteisingas .Internal() argumentas"
 
@@ -3732,12 +3803,12 @@ msgstr "objektas pateiktas kaip dauginė funkcija \"%s\" nerodomas vienas"
 msgid "invalid primitive operation given for dispatch"
 msgstr "išsiuntimui pateikta neteisinga elementarioji operacija"
 
-msgid "dispatch error"
-msgstr "siuntimo klaida"
-
 #, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr "pirmykštė funkcija \"%s\" buvo nustatyta metodams, bet netaikoma dauginei funkcijai"
+
+msgid "dispatch error"
+msgstr "siuntimo klaida"
 
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
 msgstr "C lygio MAKE_CLASS makrokomanda iškviesta su NULL eilutės rodykle"
@@ -3869,6 +3940,10 @@ msgstr "neteisinga '%s' reikšmė"
 
 msgid "'decimal.mark' must be a string of one character"
 msgstr "'decimal.mark' turi būti vieno simbolio eilutė"
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
 
 msgid "Impossible mode ( x )"
 msgstr "Neįmanomas tipas ( x )"
@@ -4289,114 +4364,12 @@ msgstr "netinkamas lyginimas su kompleksinėmis reikšmėmis"
 msgid "'a' and 'b' must have the same type"
 msgstr "'a' ir 'b' turi būti to paties tipo"
 
-msgid "read error"
-msgstr "skaitymo klaida"
-
-msgid "a I read error occurred"
-msgstr "įvyko I skaitymo klaida"
-
-msgid "a R read error occurred"
-msgstr "įvyko R skaitymo klaida"
-
-msgid "a C read error occurred"
-msgstr "įvyko C skaitymo klaida"
-
-msgid "a S read error occurred"
-msgstr "įvyko S skaitymo klaida"
-
-msgid "a read error occurred"
-msgstr "įvyko skaitymo klaida"
-
-msgid "unresolved node during restore"
-msgstr "neišspręstas mazgas atkūrimo metu"
-
-#, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "suderinamumo atkūrimo klaida - nėra versijos %d suderinamumo"
-
-msgid "bad SEXP type in data file"
-msgstr "blogas SEXP tipas duomenų faile"
-
-msgid "mismatch on types"
-msgstr "neatitiktis tipuose"
-
-#, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "nežinomas vidinės funkcijos vardas \"%s\""
-
-msgid "cannot save file position while restoring data"
-msgstr "negalima išsaugoti failo vietos, kol duomenys yra atkuriami"
-
-msgid "cannot restore file position while restoring data"
-msgstr "negalima atkurti failo vietos, kol duomenys yra atkuriami"
-
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr "pagrindinė vardų erdvė nėra išsaugota 1 versijos darbo srityse"
-
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "nepavyko išsaugoti vardų erdvės 1 versijos darbo srityse"
-
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "nepavyko išsaugoti aplinkos su užblokuotais/aktyviais susiejimais 1 versijos darbo srityse"
-
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "negalima išsaugoti silpnų rodyklių 1 versijos darbo srityse"
-
-msgid "NewWriteVec called with non-vector type"
-msgstr "NewWriteVec iškviesta su ne vektoriniu tipu"
-
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "nepavyko išsaugoti baitinio kodo objektų 1 versijos darbo srityse"
-
-#, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "NewWriteItem: nežinomas tipas %i"
-
-msgid "NewReadVec called with non-vector type"
-msgstr "NewReadVec iškviesta su ne vektoriniu tipu"
-
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "negalima nuskaityti baitinio kodo objektų iš 1 versijos darbo sričių"
-
-#, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem: nežinomas tipas %i"
-
-msgid "out of memory reading ascii string"
-msgstr "trūksta atminties skaitant ASCII eilutę"
-
-msgid "a binary read error occurred"
-msgstr "įvyko dvejetainio kodo skaitymo klaida"
-
-msgid "out of memory reading binary string"
-msgstr "trūksta atminties skaitant dvejetainę eilutę"
-
-msgid "a binary string read error occurred"
-msgstr "įvyko dvejetainės eilutės skaitymo klaida"
-
-msgid "an xdr integer data write error occurred"
-msgstr "įvyko xdr sveikųjų duomenų rašymo klaida"
-
-msgid "an xdr integer data read error occurred"
-msgstr "įvyko xdr sveikųjų duomenų skaitymo klaida"
-
-msgid "an xdr string data write error occurred"
-msgstr "įvyko xdr eilutės duomenų rašymo klaida"
-
-msgid "an xdr real data write error occurred"
-msgstr "įvyko xdr realiųjų duomenų rašymo klaida"
-
-msgid "an xdr real data read error occurred"
-msgstr "įvyko xdr realiųjų duomenų skaitymo klaida"
-
-msgid "an xdr complex data write error occurred"
-msgstr "įvyko xdr kompleksinių duomenų rašymo klaida"
-
-msgid "an xdr complex data read error occurred"
-msgstr "įvyko xdr kompleksinių duomenų skaitymo klaida"
-
 msgid "write failed"
 msgstr "įrašyti nepavyko"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "atkurtas failas gali būti tuščias -- duomenų nėra"
 
 msgid "restore file may be empty -- no data loaded"
 msgstr "atkurtas failas gali būti tuščias -- duomenų nėra"
@@ -4419,8 +4392,9 @@ msgstr "'file' turi būti netuščia eilutė"
 msgid "'ascii' must be logical"
 msgstr "'ascii' turi būti loginis"
 
-msgid "first argument must be a character vector"
-msgstr "pirmasis argumentas turi būti tekstinis vektorius"
+#, c-format
+msgid "version %d not supported"
+msgstr "versijos %d nėra"
 
 msgid "not a valid named list"
 msgstr "netinkamas vardinis sąrašas"
@@ -4432,18 +4406,12 @@ msgstr "'%s' panašus į ankstesnį 2.4.0 S4 objektą: atkurkite jį"
 msgid "loaded data is not in pair list form"
 msgstr "įkelti duomenys nėra porų sąrašo forma"
 
-msgid "first argument must be a file name"
-msgstr "pirmas argumentas turi būti failo vardas"
-
-msgid "XDR write failed"
-msgstr "XDR rašymas nepavyko"
-
-msgid "XDR read failed"
-msgstr "XDR skaitymas nepavyko"
-
 #, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "nepavyko išsaugoti duomenų -- negalima atverti '%s': %s"
+
+msgid "first argument must be a character vector"
+msgstr "pirmasis argumentas turi būti tekstinis vektorius"
 
 #, c-format
 msgid "cannot save to connections in version %d format"
@@ -4608,6 +4576,9 @@ msgstr "'by' turi NA"
 msgid "unknown or inappropriate output format"
 msgstr "nežinomas arba netinkamas išvesties formatas"
 
+msgid "read error"
+msgstr "skaitymo klaida"
+
 msgid "must specify ascii, binary, or xdr format"
 msgstr "nurodykite ASCII, dvejetainį ar xdr formatą"
 
@@ -4636,10 +4607,6 @@ msgstr "vardų erdvė negalima įkeliant"
 #, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "WriteItem: nežinomas tipas %i"
-
-#, c-format
-msgid "version %d not supported"
-msgstr "versijos %d nėra"
 
 msgid "reference index out of range"
 msgstr "indeksas, kurio reikšmė nepatenka į rėžius"
@@ -4678,6 +4645,22 @@ msgstr ""
 "neigiamas išdėstytas eilės tvarka vektoriaus ilgis:\n"
 "tikriausiai 64 bitų R versijos ilgųjų sveikųjų skaičių vektorius?"
 
+#, fuzzy
+msgid "invalid attribute list"
+msgstr "neteisingas argumentų sąrašas"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "neteisingas 'mode' argumentas"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "neteisinga '%s' reikšmė"
+
+#, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "nežinomas vidinės funkcijos vardas \"%s\""
+
 msgid "this version of R cannot read class references"
 msgstr "ši R versija negali skaityti klasės nuorodų"
 
@@ -4690,6 +4673,10 @@ msgstr "ReadItem: %i nežinomas tipas, galbūt įrašytas vėlesnėje R versijoj
 
 msgid "invalid length of encoding name"
 msgstr "neleistinas kodavimo pavadinimo ilgis"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "įterptas nul eilutėje: '%s'"
 
 #, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -4723,7 +4710,7 @@ msgid "bad version value"
 msgstr "bloga versijos reikšmė"
 
 #, fuzzy
-msgid "binary-mode connection required for ascii=false"
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "dvejetainės veiksenos šaltinis turi būti ASCII=FALSE"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -5042,8 +5029,20 @@ msgstr ""
 msgid "(subscript) logical subscript too long"
 msgstr "(indeksas) per ilgas loginis indeksas"
 
+#, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "ilgesnio objekto ilgis nėra trumpesnio objekto ilgio kartotinis"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "keičiamų elementų skaičius nėra daugybinis ilgio pakeitimas"
+
 msgid "only 0's may be mixed with negative subscripts"
 msgstr "tik 0 gali būti sumaišytas su neigiamais indeksais"
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "32-bitų R indeksas per didelis"
 
 msgid "subscript too large for 32-bit R"
 msgstr "32-bitų R indeksas per didelis"
@@ -5858,6 +5857,10 @@ msgstr "elementas (%d, %d) yra nulinis, todėl negalima apskaičiuoti inversijos
 msgid "argument 'logarithm' must be logical"
 msgstr "argumentas 'logarithm' turi būti loginis"
 
+#, fuzzy, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr "besselJ(x, nu): nu=%g per didelis bessel_j() algoritmui"
+
 msgid "bessel_i allocation error"
 msgstr "bessel_i išdėstymo klaida"
 
@@ -5869,8 +5872,8 @@ msgstr "bessel_i(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. nepatenka į inter
 msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_i(%g,nu=%g): tikslumas prarastas rezultate\n"
 
-#, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#, fuzzy, c-format
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
 msgstr "besselJ(x, nu): nu=%g per didelis bessel_j() algoritmui"
 
 msgid "bessel_j allocation error"
@@ -5885,7 +5888,7 @@ msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_j(%g,nu=%g): tikslumas prarastas rezultate\n"
 
 #, fuzzy, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr "besselJ(x, nu): nu=%g per didelis bessel_j() algoritmui"
 
 msgid "bessel_k allocation error"
@@ -5899,8 +5902,8 @@ msgstr "bessel_k(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. nepatenka į inter
 msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_k(%g,nu=%g): tikslumas prarastas rezultate\n"
 
-#, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+#, fuzzy, c-format
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr "besselY(x, nu): nu=%g per didelis bessel_y() algoritmui"
 
 msgid "bessel_y allocation error"
@@ -5913,6 +5916,10 @@ msgstr "bessel_y(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. nepatenka į inter
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g): tikslumas prarastas rezultate\n"
+
+#, fuzzy, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr "besselY(x, nu): nu=%g per didelis bessel_y() algoritmui"
 
 #, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -6093,6 +6100,118 @@ msgstr "nepavyko sukurti '-e' laikinojo failo"
 
 msgid "WARNING: Only editing the first in the list of files"
 msgstr "DĖMESIO!: galima redaguoti tik pirmąjį failų sąraše"
+
+#~ msgid "a I read error occurred"
+#~ msgstr "įvyko I skaitymo klaida"
+
+#~ msgid "a R read error occurred"
+#~ msgstr "įvyko R skaitymo klaida"
+
+#~ msgid "a C read error occurred"
+#~ msgstr "įvyko C skaitymo klaida"
+
+#~ msgid "a S read error occurred"
+#~ msgstr "įvyko S skaitymo klaida"
+
+#~ msgid "a read error occurred"
+#~ msgstr "įvyko skaitymo klaida"
+
+#~ msgid "unresolved node during restore"
+#~ msgstr "neišspręstas mazgas atkūrimo metu"
+
+#, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "suderinamumo atkūrimo klaida - nėra versijos %d suderinamumo"
+
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "blogas SEXP tipas duomenų faile"
+
+#~ msgid "mismatch on types"
+#~ msgstr "neatitiktis tipuose"
+
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "negalima išsaugoti failo vietos, kol duomenys yra atkuriami"
+
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "negalima atkurti failo vietos, kol duomenys yra atkuriami"
+
+#~ msgid "base namespace is not preserved in version 1 workspaces"
+#~ msgstr "pagrindinė vardų erdvė nėra išsaugota 1 versijos darbo srityse"
+
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "nepavyko išsaugoti vardų erdvės 1 versijos darbo srityse"
+
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "nepavyko išsaugoti aplinkos su užblokuotais/aktyviais susiejimais 1 versijos darbo srityse"
+
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "negalima išsaugoti silpnų rodyklių 1 versijos darbo srityse"
+
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "NewWriteVec iškviesta su ne vektoriniu tipu"
+
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "nepavyko išsaugoti baitinio kodo objektų 1 versijos darbo srityse"
+
+#, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "NewWriteItem: nežinomas tipas %i"
+
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "NewReadVec iškviesta su ne vektoriniu tipu"
+
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "negalima nuskaityti baitinio kodo objektų iš 1 versijos darbo sričių"
+
+#, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem: nežinomas tipas %i"
+
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "trūksta atminties skaitant ASCII eilutę"
+
+#~ msgid "a binary read error occurred"
+#~ msgstr "įvyko dvejetainio kodo skaitymo klaida"
+
+#~ msgid "out of memory reading binary string"
+#~ msgstr "trūksta atminties skaitant dvejetainę eilutę"
+
+#~ msgid "a binary string read error occurred"
+#~ msgstr "įvyko dvejetainės eilutės skaitymo klaida"
+
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "įvyko xdr sveikųjų duomenų rašymo klaida"
+
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "įvyko xdr sveikųjų duomenų skaitymo klaida"
+
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "įvyko xdr eilutės duomenų rašymo klaida"
+
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "įvyko xdr realiųjų duomenų rašymo klaida"
+
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "įvyko xdr realiųjų duomenų skaitymo klaida"
+
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "įvyko xdr kompleksinių duomenų rašymo klaida"
+
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "įvyko xdr kompleksinių duomenų skaitymo klaida"
+
+#~ msgid "first argument must be a file name"
+#~ msgstr "pirmas argumentas turi būti failo vardas"
+
+#~ msgid "XDR write failed"
+#~ msgstr "XDR rašymas nepavyko"
+
+#~ msgid "XDR read failed"
+#~ msgstr "XDR skaitymas nepavyko"
+
+#, c-format
+#~ msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#~ msgstr "besselJ(x, nu): nu=%g per didelis bessel_j() algoritmui"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "netinkama nulinio ilgio vektoriaus dimensija"

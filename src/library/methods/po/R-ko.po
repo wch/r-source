@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R-3.5.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-05-25 12:54\n"
+"POT-Creation-Date: 2026-11-27 20:20\n"
 "PO-Revision-Date: 2018-04-09 12:09-0600\n"
 "Last-Translator: Chel Hee Lee <gnustats@gmail.com>\n"
 "Language-Team: \n"
@@ -101,22 +101,21 @@ msgstr "만약 'def' 인자가 주어진다면, 반드시 standardGeneric(\"%s\"
 msgid "must supply a function skeleton for %s, explicitly or via an existing function"
 msgstr "%s에 대한 함수의 뼈대를 명확하게 혹은 존재하는 함수를 통하여 제공해야 합니다"
 
-msgid ""
-"Creating a generic function for %s from %s in %s\n"
-"    (from the saved implicit definition)"
-msgstr ""
-"%3$s에 있는 %2$s로부터 %1$s을 위한 제네릭 함수를 생성합니다\n"
-"    (저장되어 있는 절대적 정의로부터)"
-
-msgid "Creating a new generic function for %s in %s"
+#, fuzzy
+msgid "creating formal generic function '%s' in global environment"
 msgstr "%2$s내에서 %1$s를 위한 새로운 제네릭 함수를 생성합니다"
 
-msgid ""
-"no generic version of %s on package %s is allowed;\n"
-"   a new generic will be assigned for %s"
-msgstr ""
-"패키지 %2$s에 있는 %1$s의 제네릭 버전은 사용할 수 없습니다;\n"
-"   %3$s에 대한 새로운 제네릭이 부여될 것입니다"
+#, fuzzy
+msgid "creating formal generic function '%s' in package '%s'"
+msgstr "%3$s내에 있는 패키지 %2$s로부터 %1$s를 위한 제네릭 함수를 생성합니다"
+
+#, fuzzy
+msgid "using implicit definition in package '%s'"
+msgstr "클래스 %1$s는 패키지 %2$s내에 잠겨있는 정의를 가지고 있습니다"
+
+#, fuzzy
+msgid "ignoring implicit definition in package '%s'"
+msgstr "클래스 %1$s는 패키지 %2$s내에 잠겨있는 정의를 가지고 있습니다"
 
 #, fuzzy
 msgid "fdef appears to be a generic function, but with generic name %s instead of %s"
@@ -139,12 +138,6 @@ msgstr "제네릭 함수 %s를 환경 %s에 복사합니다, 그 이유는 잠�
 
 msgid "no existing definition for function %s"
 msgstr "함수 %s에 대하여 존재하는 정의가 없습니다"
-
-msgid "Creating a generic function from function %s in %s"
-msgstr "%2$s내에 있는 함수 %1$s로부터 제네릭 함수를 생성합니다"
-
-msgid "Creating a generic function for %s from package %s in %s"
-msgstr "%3$s내에 있는 패키지 %2$s로부터 %1$s를 위한 제네릭 함수를 생성합니다"
 
 msgid "the method for function %s and signature %s is sealed and cannot be re-defined"
 msgstr "함수 %s와 서명 %s를 위한 메소드는 확정되어 있고 재정의 될 수 없습니다"
@@ -780,6 +773,9 @@ msgstr ""
 msgid "%s is not one of the element names"
 msgstr "%s는 구성요소들의 이름들 중 하나가 아닙니다"
 
+msgid "is(%s, \"%s\") is TRUE but '%s' implies otherwise"
+msgstr ""
+
 msgid "no method or default for coercing %s to %s"
 msgstr "%1$s을 %2$s로 강제변환하는 메소드 또는 디폴트가 없습니다"
 
@@ -1171,7 +1167,8 @@ msgstr "패키지 %s가 부착되지 않아 이것에 대한 네임스페이스�
 msgid "invalid 'source' argument: expected file names or a connection but got an object of class %s"
 msgstr "잘못된 'source' 인자입니다: 파일명 또는 커넥션이 와야하는데 클래스 %s의 객체를 가집니다"
 
-msgid "cannot find an environment corresponding to package name '%s\""
+#, fuzzy
+msgid "cannot find an environment corresponding to package name \"%s\""
 msgstr "패키지명 '%s\"에 상응하는 환경을 찾을 수 없습니다"
 
 msgid "supplied package, %s, differs from package inferred from source, %s"
@@ -1290,6 +1287,23 @@ msgstr[0] ""
 msgid "no definition of class %s in the specified position, %s, definition on : %s"
 msgid_plural "no definition of class %s in the specified position, %s, definitions on : %s"
 msgstr[0] ""
+
+#~ msgid ""
+#~ "Creating a generic function for %s from %s in %s\n"
+#~ "    (from the saved implicit definition)"
+#~ msgstr ""
+#~ "%3$s에 있는 %2$s로부터 %1$s을 위한 제네릭 함수를 생성합니다\n"
+#~ "    (저장되어 있는 절대적 정의로부터)"
+
+#~ msgid ""
+#~ "no generic version of %s on package %s is allowed;\n"
+#~ "   a new generic will be assigned for %s"
+#~ msgstr ""
+#~ "패키지 %2$s에 있는 %1$s의 제네릭 버전은 사용할 수 없습니다;\n"
+#~ "   %3$s에 대한 새로운 제네릭이 부여될 것입니다"
+
+#~ msgid "Creating a generic function from function %s in %s"
+#~ msgstr "%2$s내에 있는 함수 %1$s로부터 제네릭 함수를 생성합니다"
 
 #~ msgid "invalid method sublist"
 #~ msgstr "메소드 부분리스트가 잘못되었습니다"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.7.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-04-25 10:48-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -178,298 +178,298 @@ msgstr ""
 msgid "too many cells in layout, limit %d"
 msgstr ""
 
-#: plot.c:60
+#: plot.c:58
 msgid "invalid color specification"
 msgstr ""
 
-#: plot.c:126
+#: plot.c:124
 msgid "only NA allowed in logical plotting symbol"
 msgstr ""
 
-#: plot.c:128
+#: plot.c:126
 msgid "invalid plotting symbol"
 msgstr ""
 
-#: plot.c:217
+#: plot.c:215
 msgid "invalid font specification"
 msgstr ""
 
-#: plot.c:276 plot.c:290 plot.c:474 plot.c:479 plot.c:2195 plot.c:2202
-#: plot.c:3225 plot.c:3227 plot.c:3229 plot.c:3388 plot3d.c:1163 plot3d.c:1167
+#: plot.c:274 plot.c:288 plot.c:472 plot.c:477 plot.c:2197 plot.c:2204
+#: plot.c:3227 plot.c:3229 plot.c:3231 plot.c:3390 plot3d.c:1163 plot3d.c:1167
 #: plot3d.c:1169 plot3d.c:1906
 #, c-format
 msgid "invalid '%s' value"
 msgstr ""
 
-#: plot.c:293
+#: plot.c:291
 #, c-format
 msgid "invalid 'vfont' value [typeface %d]"
 msgstr ""
 
-#: plot.c:317
+#: plot.c:315
 #, c-format
 msgid "invalid 'vfont' value [typeface = %d, fontindex = %d]"
 msgstr ""
 
-#: plot.c:391
+#: plot.c:389
 msgid "invalid graphics parameter"
 msgstr ""
 
-#: plot.c:470
+#: plot.c:468
 msgid "at least 3 arguments required"
 msgstr ""
 
-#: plot.c:484
+#: plot.c:482
 msgid "\"log=\" specification must be character"
 msgstr ""
 
-#: plot.c:497
+#: plot.c:495
 #, c-format
 msgid "invalid \"log=%s\" specification"
 msgstr ""
 
-#: plot.c:513
+#: plot.c:511
 msgid "NAs not allowed in 'xlim'"
 msgstr ""
 
-#: plot.c:519
+#: plot.c:517
 msgid "need finite 'xlim' values"
 msgstr ""
 
-#: plot.c:525
+#: plot.c:523
 msgid "NAs not allowed in 'ylim'"
 msgstr ""
 
-#: plot.c:531
+#: plot.c:529
 msgid "need finite 'ylim' values"
 msgstr ""
 
-#: plot.c:537
+#: plot.c:535
 msgid "Logarithmic axis must have positive limits"
 msgstr ""
 
-#: plot.c:691
+#: plot.c:689
 msgid "invalid type for axis labels"
 msgstr ""
 
-#: plot.c:779 plot.c:1390 plot.c:1704 plot.c:1769 plot.c:1844 plot.c:1910
-#: plot.c:1984 plot.c:2079 plot.c:2155 plot.c:2433 plot.c:2607 plot.c:2823
-#: plot.c:3370 plot.c:3505 plot.c:3581 plot.c:3747 plot.c:4027 plot3d.c:1875
+#: plot.c:777 plot.c:1388 plot.c:1702 plot.c:1767 plot.c:1842 plot.c:1908
+#: plot.c:1986 plot.c:2081 plot.c:2157 plot.c:2435 plot.c:2609 plot.c:2825
+#: plot.c:3372 plot.c:3507 plot.c:3583 plot.c:3749 plot.c:4029 plot3d.c:1875
 msgid "too few arguments"
 msgstr ""
 
-#: plot.c:790
+#: plot.c:788
 #, c-format
 msgid "invalid axis number %d"
 msgstr ""
 
-#: plot.c:877
+#: plot.c:875
 msgid "'hadj' must be of length one"
 msgstr ""
 
-#: plot.c:884 plot.c:2167 plot.c:2444 plot.c:2450 plot.c:2457 plot.c:2465
-#: plot.c:2472 plot.c:2479 plot.c:2486 plot.c:2493 plot.c:2501 plot.c:2508
-#: plot.c:3232
+#: plot.c:882 plot.c:2169 plot.c:2446 plot.c:2452 plot.c:2459 plot.c:2467
+#: plot.c:2474 plot.c:2481 plot.c:2488 plot.c:2495 plot.c:2503 plot.c:2510
+#: plot.c:3234
 #, c-format
 msgid "zero-length '%s' specified"
 msgstr ""
 
-#: plot.c:889
+#: plot.c:887
 msgid "'gap.axis' must be of length one"
 msgstr ""
 
-#: plot.c:919
+#: plot.c:917
 msgid "'gap.axis' must be NA or a finite number"
 msgstr ""
 
-#: plot.c:977
+#: plot.c:975
 msgid "'labels' is supplied and not 'at'"
 msgstr ""
 
-#: plot.c:981
+#: plot.c:979
 #, c-format
 msgid "'at' and 'labels' lengths differ, %d != %d"
 msgstr ""
 
-#: plot.c:1001
+#: plot.c:999
 msgid "no locations are finite"
 msgstr ""
 
-#: plot.c:1406
+#: plot.c:1404
 msgid "invalid plotting structure"
 msgstr ""
 
-#: plot.c:1408
+#: plot.c:1406
 #, c-format
 msgid "'x' and 'y' lengths differ in %s()"
 msgstr ""
 
-#: plot.c:1616
+#: plot.c:1614
 #, c-format
 msgid "invalid plot type '%c'"
 msgstr ""
 
-#: plot.c:1659
+#: plot.c:1657
 msgid "invalid first argument"
 msgstr ""
 
-#: plot.c:1666
+#: plot.c:1664
 msgid "invalid second argument"
 msgstr ""
 
-#: plot.c:1674
+#: plot.c:1672
 msgid "invalid third argument"
 msgstr ""
 
-#: plot.c:1682
+#: plot.c:1680
 msgid "invalid fourth argument"
 msgstr ""
 
-#: plot.c:1690
+#: plot.c:1688
 msgid "cannot mix zero-length and non-zero-length coordinates"
 msgstr ""
 
-#: plot.c:1915
+#: plot.c:1913
 msgid "Empty raster"
 msgstr ""
 
-#: plot.c:1997
-msgid "invalid arrow head length"
-msgstr ""
-
-#: plot.c:2002
-msgid "invalid arrow head angle"
-msgstr ""
-
-#: plot.c:2007
-msgid "invalid arrow head specification"
-msgstr ""
-
-#: plot.c:2241
-msgid "no coordinates were supplied"
-msgstr ""
-
-#: plot.c:2864
-msgid "invalid a=, b= specification"
-msgstr ""
-
-#: plot.c:2873
-msgid "'a' and 'b' must be finite"
-msgstr ""
-
-#: plot.c:3009 plot.c:4147 plot.c:4151 plot.c:4154 plot.c:4174 plot.c:4178
-#: plot.c:4181 plot3d.c:1085 plot3d.c:1089 plot3d.c:1094 plot3d.c:1098
-#: plot3d.c:1102 plot3d.c:1106 stem.c:164 stem.c:165 stem.c:167 stem.c:168
-#: stem.c:215 stem.c:216
+#: plot.c:1938 plot.c:1940 plot.c:3011 plot.c:4149 plot.c:4153 plot.c:4156
+#: plot.c:4176 plot.c:4180 plot.c:4183 plot3d.c:1085 plot3d.c:1089
+#: plot3d.c:1094 plot3d.c:1098 plot3d.c:1102 plot3d.c:1106 stem.c:164
+#: stem.c:165 stem.c:167 stem.c:168 stem.c:215 stem.c:216
 #, c-format
 msgid "invalid '%s' argument"
 msgstr ""
 
-#: plot.c:3081 plot.c:3221
+#: plot.c:1999
+msgid "invalid arrow head length"
+msgstr ""
+
+#: plot.c:2004
+msgid "invalid arrow head angle"
+msgstr ""
+
+#: plot.c:2009
+msgid "invalid arrow head specification"
+msgstr ""
+
+#: plot.c:2243
+msgid "no coordinates were supplied"
+msgstr ""
+
+#: plot.c:2866
+msgid "invalid a=, b= specification"
+msgstr ""
+
+#: plot.c:2875
+msgid "'a' and 'b' must be finite"
+msgstr ""
+
+#: plot.c:3083 plot.c:3223
 #, c-format
 msgid "invalid number of points in %s"
 msgstr ""
 
-#: plot.c:3086
+#: plot.c:3088
 msgid "invalid plot type"
 msgstr ""
 
-#: plot.c:3223
+#: plot.c:3225
 msgid "incorrect argument type"
 msgstr ""
 
-#: plot.c:3235
+#: plot.c:3237
 msgid "different argument lengths"
 msgstr ""
 
-#: plot.c:3237
+#: plot.c:3239
 msgid "more 'labels' than points"
 msgstr ""
 
-#: plot.c:3289
+#: plot.c:3291
 #, c-format
 msgid "warning: no point within %.2f inches\n"
 msgstr ""
 
-#: plot.c:3295
+#: plot.c:3297
 msgid "warning: nearest point already identified\n"
 msgstr ""
 
-#: plot.c:3381
+#: plot.c:3383
 msgid "invalid units"
 msgstr ""
 
-#: plot.c:3565 plot.c:3672
+#: plot.c:3567 plot.c:3674
 msgid "invalid dendrogram input"
 msgstr ""
 
-#: plot.c:3729
+#: plot.c:3731
 msgid "invalid symbol parameter vector"
 msgstr ""
 
-#: plot.c:3752
+#: plot.c:3754
 msgid "invalid symbol coordinates"
 msgstr ""
 
-#: plot.c:3760
+#: plot.c:3762
 msgid "x/y/parameter length mismatch"
 msgstr ""
 
-#: plot.c:3779
+#: plot.c:3781
 msgid "invalid circles data"
 msgstr ""
 
-#: plot.c:3781 plot.c:3802 plot.c:3827 plot.c:3857
+#: plot.c:3783 plot.c:3804 plot.c:3829 plot.c:3859
 msgid "invalid symbol parameter"
 msgstr ""
 
-#: plot.c:3800
+#: plot.c:3802
 msgid "invalid squares data"
 msgstr ""
 
-#: plot.c:3825
+#: plot.c:3827
 msgid "invalid rectangles data (need 2 columns)"
 msgstr ""
 
-#: plot.c:3855
+#: plot.c:3857
 msgid "invalid stars data"
 msgstr ""
 
-#: plot.c:3897
+#: plot.c:3899
 msgid "invalid thermometers data (need 3 or 4 columns)"
 msgstr ""
 
-#: plot.c:3900
+#: plot.c:3902
 #, c-format
 msgid "invalid 'thermometers[, %s]'"
 msgstr ""
 
-#: plot.c:3903
+#: plot.c:3905
 #, c-format
 msgid "'thermometers[, %s]' not in [0,1] -- may look funny"
 msgstr ""
 
-#: plot.c:3906
+#: plot.c:3908
 msgid "invalid 'thermometers[, 1:2]'"
 msgstr ""
 
-#: plot.c:3945
+#: plot.c:3947
 msgid "invalid 'boxplots' data (need 5 columns)"
 msgstr ""
 
-#: plot.c:3954
+#: plot.c:3956
 msgid "'boxplots[, 5]' outside [0,1] -- may look funny"
 msgstr ""
 
-#: plot.c:3956
+#: plot.c:3958
 msgid "invalid 'boxplots[, 1:4]'"
 msgstr ""
 
-#: plot.c:4002
+#: plot.c:4004
 msgid "invalid symbol type"
 msgstr ""
 
-#: plot.c:4040 plot.c:4042 plot.c:4047 plot.c:4049
+#: plot.c:4042 plot.c:4044 plot.c:4049 plot.c:4051
 #, c-format
 msgid "incorrect length for '%s' argument"
 msgstr ""

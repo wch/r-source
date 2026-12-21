@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2024-03-25 15:00+0300\n"
 "Last-Translator: Ivan Krylov <ikrylov@disroot.org>\n"
 "Language-Team: Russian\n"
@@ -252,6 +252,9 @@ msgstr "'FUN' должен быть функцией или NULL"
 
 msgid "cannot handle S4 methods yet"
 msgstr "пока не могу работать с методами S4"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 msgid "'package' must be a character vector or NULL"
 msgstr "'package' должен быть текстовой строкой или NULL"
@@ -767,11 +770,9 @@ msgstr "не могу установить хранилища неинтерак
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr "неправильная options(\"pkgType\"); должна быть текстовой строкой"
 
-msgid "No matching repositories found for"
+#, fuzzy
+msgid "no matching repositories found for %s"
 msgstr "Не нашлось соответствующих репозиториев для"
-
-msgid ","
-msgstr ","
 
 msgid "--- Please select repositories for use in this session ---"
 msgstr "--- Пожалуйста, выберите хранилища для использования в этой сессии ---"
@@ -1111,18 +1112,6 @@ msgstr "'compressed' должен быть логическим или текс�
 msgid "No %s command found"
 msgstr "Команда '%s' не найдена"
 
-msgid "gzip"
-msgstr "gzip"
-
-msgid "bzip2"
-msgstr "bzip2"
-
-msgid "xz"
-msgstr "xz"
-
-msgid "zstd"
-msgstr ""
-
 msgid "failed to create directory %s"
 msgstr "не могу создать каталог %s"
 
@@ -1143,6 +1132,12 @@ msgid "path contains '..'"
 msgstr "путь содержит '..'"
 
 msgid "cannot extract through symlink"
+msgstr ""
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
 msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
@@ -1519,6 +1514,18 @@ msgid_plural "invalid roman numerals: %s"
 msgstr[0] "неправильное римское число: %s"
 msgstr[1] "неправильные римские числа: %s"
 msgstr[2] "неправильные римские числа: %s"
+
+#~ msgid ","
+#~ msgstr ","
+
+#~ msgid "gzip"
+#~ msgstr "gzip"
+
+#~ msgid "bzip2"
+#~ msgstr "bzip2"
+
+#~ msgid "xz"
+#~ msgstr "xz"
 
 #~ msgid "'tar' returned non-zero exit code %d"
 #~ msgstr "'tar' вернул ненулевой код выхода %d"

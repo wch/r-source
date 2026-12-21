@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.4.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:50-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2024-03-20 03:05+0000\n"
 "Last-Translator: Lluís <lluis.revilla+weblate@gmail.com>\n"
 "Language-Team: none\n"
@@ -325,6 +325,10 @@ msgstr "RNG_Init: tipus RNG %d no implementat"
 msgid "'.Random.seed' is not an integer vector but of type '%s', so ignored"
 msgstr "«.Random.seed» no és un vector enter, sinó del tipus «%s», per tant, s'ignora"
 
+#, fuzzy
+msgid "'.Random.seed' has length 0, so ignored"
+msgstr "«.Random.seed» té una longitud incorrecta"
+
 msgid "'.Random.seed[1]' is not a valid integer, so ignored"
 msgstr "«.Random.seed[1]» no és un enter vàlid, per tant, s'ignora"
 
@@ -339,6 +343,10 @@ msgstr "«.Random.seed[1] = 5» però no hi ha cap generador subministrat per l'
 #, fuzzy, c-format
 msgid "'.Random.seed[1] %% 100' is not a valid RNG kind so ignored"
 msgstr "«.Random.seed[1]» no és un tipus de RNG vàlid i s'ignora"
+
+#, fuzzy
+msgid "'.Random.seed[1]' specifies a user-supplied normal generator but none is loaded, so ignored"
+msgstr "«.Random.seed[1] = 5» però no hi ha cap generador subministrat per l'usuari, per tant, s'ignora"
 
 msgid "'.Random.seed' has wrong length"
 msgstr "«.Random.seed» té una longitud incorrecta"
@@ -412,6 +420,10 @@ msgid "Invalid symbol list."
 msgstr "Llista de símbols no vàlida."
 
 #, c-format
+msgid "routines in shared object '%s' are already registered by its C code, cannot also register them from NAMESPACE"
+msgstr ""
+
+#, c-format
 msgid "Symbol at %d does not have registration information."
 msgstr "El símbol a %d no té informació de registre."
 
@@ -453,6 +465,14 @@ msgstr "no s'ha pogut assignar espai per a «name»"
 
 msgid "could not allocate space for 'DllInfo'"
 msgstr "no s'ha pogut assignar espai per a «DllInfo»"
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification of '%s'"
+msgstr ""
+
+#, c-format
+msgid "routines registered from NAMESPACE for shared object '%s' differ from the current specification"
+msgstr ""
 
 msgid "path too long"
 msgstr "camí massa llarg"
@@ -959,10 +979,6 @@ msgid "argument not a list"
 msgstr "l'argument no és una llista"
 
 #, fuzzy, c-format
-msgid "class name too long in '%s'"
-msgstr "el nom de la classe és massa llarg a «%s»"
-
-#, fuzzy, c-format
 msgid "cannot create a matrix from type '%s'"
 msgstr "no es pot crear una matriu a partir del tipus «%s»"
 
@@ -1197,12 +1213,24 @@ msgid "invalid multibyte string 'new'"
 msgstr "cadena multibyte no vàlida «new»"
 
 #, fuzzy
+msgid "'old' expands to too many characters"
+msgstr "va escriure massa pocs caràcters"
+
+#, fuzzy
 msgid "'old' is longer than 'new'"
 msgstr "'vell' és més llarg que 'nou'"
 
 #, fuzzy, c-format
 msgid "invalid input multibyte string %lld"
 msgstr "cadena multibyte d'entrada no vàlida %lld"
+
+#, fuzzy
+msgid "translated string is not representable in the current locale"
+msgstr "no es traduiran les cadenes no representables en la codificació nativa"
+
+#, fuzzy
+msgid "R character strings are limited to 2^31-1 bytes"
+msgstr "els noms de les variables estan limitats a %d bytes"
 
 #, fuzzy
 msgid "strtrim() requires a character vector"
@@ -1656,6 +1684,10 @@ msgid "'%s' is not a %s"
 msgstr "«%s» no és un %s"
 
 #, fuzzy, c-format
+msgid "internal gzcon connection is not a %s"
+msgstr "la connexió interna no és un %s"
+
+#, fuzzy, c-format
 msgid "internal connection is not a %s"
 msgstr "la connexió interna no és un %s"
 
@@ -2077,6 +2109,10 @@ msgstr "problema amb establir la zona horària"
 msgid "cannot set timezones on this system"
 msgstr "no es poden establir zones horàries en aquest sistema"
 
+#, c-format
+msgid "`mon = 12 (tmp=%d, yday=%d) ==> invalid, e.g. when %%j >= 366 in a non-leap year"
+msgstr ""
+
 #, fuzzy
 msgid "a valid \"POSIXlt\" object is a list of at least 9 elements"
 msgstr "un objecte «POSIXlt» vàlid és una llista d'almenys 9 elements"
@@ -2334,6 +2370,14 @@ msgstr "les llistes de parelles es passen com a SEXP des de R 2.15.0"
 #, c-format
 msgid "skipped \"../\" path component(s) in '%s'"
 msgstr ""
+
+#, c-format
+msgid "cannot extract '%s' through a symbolic link"
+msgstr ""
+
+#, fuzzy, c-format
+msgid "cannot create directory '%s': %s"
+msgstr "no es pot crear el directori «%s», raó «%s»"
 
 #, fuzzy, c-format
 msgid " not overwriting file '%s"
@@ -2605,6 +2649,9 @@ msgstr "Omple ignorat (el dispositiu està adjuntant camí)"
 #, fuzzy
 msgid "FillStroke ignored (device is appending path)"
 msgstr "S'ha ignorat el traç d'emplenament (el dispositiu està adjuntant el camí)"
+
+msgid "NULL glyphFont PSname"
+msgstr ""
 
 #, fuzzy
 msgid "Index out of bounds"
@@ -3562,6 +3609,10 @@ msgstr "l'expressió regular «%s» no és vàlida, raó «%s»"
 msgid "invalid regular expression, reason '%s'"
 msgstr "expressió regular no vàlida, raó «%s»"
 
+#, c-format
+msgid "out of memory in PCRE matching for element %d"
+msgstr ""
+
 #, fuzzy, c-format
 msgid ""
 "PCRE error\n"
@@ -3571,6 +3622,10 @@ msgstr ""
 "Error de PCRE\n"
 "\t«%s»\n"
 "\tper a l'element %d"
+
+#, fuzzy
+msgid "allocation of PCRE compile context failed"
+msgstr "ha fallat l'assignació de la connexió al fitxer"
 
 #, fuzzy, c-format
 msgid ""
@@ -3586,6 +3641,10 @@ msgstr ""
 msgid "invalid regular expression '%s'"
 msgstr "l'expressió regular «%s» no és vàlida"
 
+#, fuzzy
+msgid "allocation of PCRE match context failed"
+msgstr "ha fallat l'assignació de la connexió RAW"
+
 #, fuzzy, c-format
 msgid ""
 "PCRE JIT compilation error\n"
@@ -3593,6 +3652,10 @@ msgid ""
 msgstr ""
 "Error de compilació de PCRE JIT\n"
 "\t«%s»"
+
+#, fuzzy
+msgid "allocation of PCRE match data failed"
+msgstr "ha fallat l'assignació del nom fifo"
 
 #, fuzzy, c-format
 msgid ""
@@ -3621,6 +3684,10 @@ msgstr "la cadena «split» %lld no és vàlida"
 #, fuzzy, c-format
 msgid "input string %lld is invalid"
 msgstr "la cadena d'entrada %lld no és vàlida"
+
+#, c-format
+msgid "out of memory in regexp matching for element %d"
+msgstr ""
 
 #, fuzzy
 msgid "regular expression is invalid"
@@ -4043,6 +4110,10 @@ msgstr "s'ha intentat utilitzar el nom de la variable de longitud zero"
 msgid "variable names are limited to %d bytes"
 msgstr "els noms de les variables estan limitats a %d bytes"
 
+#, fuzzy, c-format
+msgid "class name too long in '%s'"
+msgstr "el nom de la classe és massa llarg a «%s»"
+
 #, fuzzy
 msgid "invalid .Internal() argument"
 msgstr ". no és vàlid.Argument Internal()"
@@ -4191,13 +4262,13 @@ msgstr "l'objecte retornat com a funció genèrica «%s» no sembla ser un"
 msgid "invalid primitive operation given for dispatch"
 msgstr "operació primitiva no vàlida donada per a l'enviament"
 
-#, fuzzy
-msgid "dispatch error"
-msgstr "error d'enviament"
-
 #, fuzzy, c-format
 msgid "primitive function \"%s\" has been set for methods but no generic function supplied"
 msgstr "s'ha establert la funció primitiva «%s» per als mètodes però no s'ha proporcionat cap funció genèrica"
+
+#, fuzzy
+msgid "dispatch error"
+msgstr "error d'enviament"
 
 #, fuzzy
 msgid "C level MAKE_CLASS macro called with NULL string pointer"
@@ -4346,6 +4417,10 @@ msgstr "valor no vàlid %d per a l'argument «%s»"
 #, fuzzy
 msgid "'decimal.mark' must be a string of one character"
 msgstr "«decimal.mark» ha de ser una cadena d'un caràcter"
+
+#, c-format
+msgid "final maximal string length = %.0f is too large"
+msgstr ""
 
 #, fuzzy
 msgid "Impossible mode ( x )"
@@ -4829,144 +4904,12 @@ msgid "'a' and 'b' must have the same type"
 msgstr "«a» i «b» han de tenir el mateix tipus"
 
 #, fuzzy
-msgid "read error"
-msgstr "error de lectura"
-
-#, fuzzy
-msgid "a I read error occurred"
-msgstr "s'ha produït un error de lectura"
-
-#, fuzzy
-msgid "a R read error occurred"
-msgstr "s'ha produït un error de lectura de l'R"
-
-#, fuzzy
-msgid "a C read error occurred"
-msgstr "s'ha produït un error de lectura de C"
-
-#, fuzzy
-msgid "a S read error occurred"
-msgstr "s'ha produït un error de lectura S"
-
-#, fuzzy
-msgid "a read error occurred"
-msgstr "s'ha produït un error de lectura"
-
-#, fuzzy
-msgid "unresolved node during restore"
-msgstr "node no resolt durant la restauració"
-
-#, fuzzy, c-format
-msgid "restore compatibility error - no version %d compatibility"
-msgstr "s'ha produït un error de compatibilitat - no hi ha compatibilitat amb la versió %d"
-
-#, fuzzy
-msgid "bad SEXP type in data file"
-msgstr "tipus SEXP incorrecte al fitxer de dades"
-
-#, fuzzy
-msgid "mismatch on types"
-msgstr "no coincideix en els tipus"
-
-#, fuzzy, c-format
-msgid "unrecognized internal function name \"%s\""
-msgstr "no s'ha reconegut el nom de la funció interna «%s»"
-
-#, fuzzy
-msgid "cannot save file position while restoring data"
-msgstr "no es pot desar la posició del fitxer mentre es restauren les dades"
-
-#, fuzzy
-msgid "cannot restore file position while restoring data"
-msgstr "no es pot restaurar la posició del fitxer mentre es restauren les dades"
-
-#, fuzzy
-msgid "base namespace is not preserved in version 1 workspaces"
-msgstr "l'espai de noms base no es conserva als espais de treball de la versió 1"
-
-#, fuzzy
-msgid "cannot save namespace in version 1 workspaces"
-msgstr "no es pot desar l'espai de noms als espais de treball de la versió 1"
-
-#, fuzzy
-msgid "cannot save environment with locked/active bindings in version 1 workspaces"
-msgstr "no es pot desar l'entorn amb vinculacions bloquejades/actives als espais de treball de la versió 1"
-
-#, fuzzy
-msgid "cannot save weak references in version 1 workspaces"
-msgstr "no es poden desar les referències febles als espais de treball de la versió 1"
-
-#, fuzzy
-msgid "NewWriteVec called with non-vector type"
-msgstr "S'ha cridat NewWriteVec amb un tipus no vectorial"
-
-#, fuzzy
-msgid "cannot save byte code objects in version 1 workspaces"
-msgstr "no s'han pogut desar els objectes de codi de bytes als espais de treball de la versió 1"
-
-#, fuzzy, c-format
-msgid "NewWriteItem: unknown type %i"
-msgstr "NewWriteItem: tipus desconegut %i"
-
-#, fuzzy
-msgid "NewReadVec called with non-vector type"
-msgstr "S'ha cridat NewReadVec amb un tipus no vectorial"
-
-#, fuzzy
-msgid "cannot read byte code objects from version 1 workspaces"
-msgstr "no s'han pogut llegir els objectes de codi de bytes dels espais de treball de la versió 1"
-
-#, fuzzy, c-format
-msgid "NewReadItem: unknown type %i"
-msgstr "NewReadItem: tipus desconegut %i"
-
-#, fuzzy
-msgid "out of memory reading ascii string"
-msgstr "s'ha esgotat la memòria en llegir la cadena ascii"
-
-#, fuzzy
-msgid "a binary read error occurred"
-msgstr "s'ha produït un error de lectura binari"
-
-#, fuzzy
-msgid "out of memory reading binary string"
-msgstr "s'ha excedit la lectura de la memòria de la cadena binària"
-
-#, fuzzy
-msgid "a binary string read error occurred"
-msgstr "s'ha produït un error de lectura d'una cadena binària"
-
-#, fuzzy
-msgid "an xdr integer data write error occurred"
-msgstr "s'ha produït un error d'escriptura d'un enter de dades xdr"
-
-#, fuzzy
-msgid "an xdr integer data read error occurred"
-msgstr "s'ha produït un error de lectura d'un enter xdr"
-
-#, fuzzy
-msgid "an xdr string data write error occurred"
-msgstr "s'ha produït un error d'escriptura de les dades de la cadena xdr"
-
-#, fuzzy
-msgid "an xdr real data write error occurred"
-msgstr "s'ha produït un error d'escriptura de dades reals de xdr"
-
-#, fuzzy
-msgid "an xdr real data read error occurred"
-msgstr "s'ha produït un error de lectura de dades reals de xdr"
-
-#, fuzzy
-msgid "an xdr complex data write error occurred"
-msgstr "s'ha produït un error d'escriptura de dades complex xdr"
-
-#, fuzzy
-msgid "an xdr complex data read error occurred"
-msgstr "s'ha produït un error de lectura de dades complexes xdr"
-
-#, fuzzy
 msgid "write failed"
 msgstr "ha fallat l'escriptura"
+
+#, fuzzy
+msgid "restore file uses a format from before R 1.4.0, which is defunct -- no data loaded"
+msgstr "la restauració del fitxer pot estar buida -- no s'han carregat dades"
 
 #, fuzzy
 msgid "restore file may be empty -- no data loaded"
@@ -4996,9 +4939,9 @@ msgstr "«file» ha de ser una cadena no buida"
 msgid "'ascii' must be logical"
 msgstr "«ascii» ha de ser lògic"
 
-#, fuzzy
-msgid "first argument must be a character vector"
-msgstr "el primer argument ha de ser un vector de caràcters"
+#, fuzzy, c-format
+msgid "version %d not supported"
+msgstr "versió %d no suportada"
 
 #, fuzzy
 msgid "not a valid named list"
@@ -5012,21 +4955,13 @@ msgstr "«%s» sembla un objecte S4 anterior a-2.4.0: si us plau, torneu-lo a cr
 msgid "loaded data is not in pair list form"
 msgstr "les dades carregades no són al formulari de la llista de parelles"
 
-#, fuzzy
-msgid "first argument must be a file name"
-msgstr "el primer argument ha de ser un nom de fitxer"
-
-#, fuzzy
-msgid "XDR write failed"
-msgstr "Ha fallat l'escriptura de l'XDR"
-
-#, fuzzy
-msgid "XDR read failed"
-msgstr "Ha fallat la lectura de l'XDR"
-
 #, fuzzy, c-format
 msgid "cannot save data -- unable to open '%s': %s"
 msgstr "no s'han pogut desar les dades -- no s'ha pogut obrir «%s»: %s"
+
+#, fuzzy
+msgid "first argument must be a character vector"
+msgstr "el primer argument ha de ser un vector de caràcters"
 
 #, fuzzy, c-format
 msgid "cannot save to connections in version %d format"
@@ -5222,6 +5157,10 @@ msgid "unknown or inappropriate output format"
 msgstr "format de sortida desconegut o inadequat"
 
 #, fuzzy
+msgid "read error"
+msgstr "error de lectura"
+
+#, fuzzy
 msgid "must specify ascii, binary, or xdr format"
 msgstr "ha d'especificar el format ascii, binari o xdr"
 
@@ -5256,10 +5195,6 @@ msgstr "És possible que els espais de noms no estiguin disponibles en carregar"
 #, fuzzy, c-format
 msgid "WriteItem: unknown type %i"
 msgstr "Element d'escriptura: tipus desconegut %i"
-
-#, fuzzy, c-format
-msgid "version %d not supported"
-msgstr "versió %d no suportada"
 
 #, fuzzy
 msgid "reference index out of range"
@@ -5306,6 +5241,22 @@ msgstr ""
 "Potser un vector llarg de la versió de 64 bits de l'R?"
 
 #, fuzzy
+msgid "invalid attribute list"
+msgstr "llista d'arguments no vàlida"
+
+#, fuzzy
+msgid "invalid 'dim' attribute"
+msgstr "argument «mode» no vàlid"
+
+#, fuzzy
+msgid "invalid call or '...' list"
+msgstr "valor no vàlid per a «%s»"
+
+#, fuzzy, c-format
+msgid "unrecognized internal function name \"%s\""
+msgstr "no s'ha reconegut el nom de la funció interna «%s»"
+
+#, fuzzy
 msgid "this version of R cannot read class references"
 msgstr "aquesta versió de l'R no pot llegir les referències de classe"
 
@@ -5320,6 +5271,10 @@ msgstr "ReadItem: tipus desconegut %i, potser escrit per una versió posterior d
 #, fuzzy
 msgid "invalid length of encoding name"
 msgstr "la longitud del nom de codificació no és vàlida"
+
+#, fuzzy
+msgid "embedded nul in encoding name"
+msgstr "nul incrustat a la cadena: «%s»"
 
 #, fuzzy, c-format
 msgid "cannot read unreleased workspace version %d written by experimental R %d.%d.%d"
@@ -5358,7 +5313,7 @@ msgid "bad version value"
 msgstr "valor de versió incorrecte"
 
 #, fuzzy
-msgid "binary-mode connection required for ascii=false"
+msgid "binary-mode connection required for ascii=FALSE"
 msgstr "es requereix una connexió en mode binari per a ascii forFALSE"
 
 msgid "cannot return a promise (PROMSXP) object"
@@ -5733,8 +5688,20 @@ msgid "(subscript) logical subscript too long"
 msgstr "(subíndex) subíndex lògic massa llarg"
 
 #, fuzzy
+msgid "object length is not a multiple of subscript length"
+msgstr "la longitud d'objecte més llarg no és múltiple de la longitud de l'objecte més curt"
+
+#, fuzzy, c-format
+msgid "length of dimension %d is not a multiple of logical subscript length"
+msgstr "el nombre d'elements llegits no és múltiple del nombre de columnes"
+
+#, fuzzy
 msgid "only 0's may be mixed with negative subscripts"
 msgstr "només els 0's poden barrejar-se amb subíndexs negatius"
+
+#, fuzzy
+msgid "subscript too large"
+msgstr "el subíndex és massa gran per a l'R de 32 bits"
 
 #, fuzzy
 msgid "subscript too large for 32-bit R"
@@ -6682,6 +6649,10 @@ msgstr "l'element (%d, %d) és zero, de manera que no es pot calcular l'invers"
 msgid "argument 'logarithm' must be logical"
 msgstr "l'argument «logarithm» ha de ser lògic"
 
+#, fuzzy, c-format
+msgid "besselI(x, nu): nu=%g > max_alpha_i (= %g): too large for bessel_i() algorithm"
+msgstr "besselJ(x, nu): nu=%g massa gran per a l'algorisme bessel_j()"
+
 #, fuzzy
 msgid "bessel_i allocation error"
 msgstr "error d'assignació de besseli"
@@ -6694,8 +6665,8 @@ msgstr "bessel_i(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. fora del rang?\n"
 msgid "bessel_i(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_i(%g,nu=%g): precisió perduda en el resultat\n"
 
-#, c-format
-msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#, fuzzy, c-format
+msgid "besselJ(x, nu): nu=%g > max_alpha_j (= %g): too large for bessel_j() algorithm"
 msgstr "besselJ(x, nu): nu=%g massa gran per a l'algorisme bessel_j()"
 
 #, fuzzy
@@ -6711,7 +6682,7 @@ msgid "bessel_j(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_j(%g,nu=%g): precisió perduda en el resultat\n"
 
 #, fuzzy, c-format
-msgid "besselJ(x, nu): nu=%g > 1e7; too large for bessel_j() algorithm"
+msgid "besselK(x, nu): |nu|=%g > max_alpha_k (= %g): too large for bessel_k() algorithm"
 msgstr "besselJ(x, nu): nu=%g massa gran per a l'algorisme bessel_j()"
 
 #, fuzzy
@@ -6726,8 +6697,8 @@ msgstr "bessel_k(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. fora del rang?\n"
 msgid "bessel_k(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_k(%g,nu=%g): precisió perduda en el resultat\n"
 
-#, c-format
-msgid "besselY(x, nu): nu=%g too large for bessel_y() algorithm"
+#, fuzzy, c-format
+msgid "besselY(x, nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
 msgstr "besselY(x, nu): nu=%g massa gran per a l'algorisme bessel_y()"
 
 #, fuzzy
@@ -6741,6 +6712,10 @@ msgstr "bessel_y(%g): ncalc (=%d) != nb (=%d); alpha=%g. Arg. fora del rang?\n"
 #, c-format
 msgid "bessel_y(%g,nu=%g): precision lost in result\n"
 msgstr "bessel_y(%g,nu=%g): precisió perduda en el resultat\n"
+
+#, fuzzy, c-format
+msgid "besselY(x, -nu): nu=%g > %g =: max_alpha_y, too large for bessel_y() algorithm"
+msgstr "besselY(x, nu): nu=%g massa gran per a l'algorisme bessel_y()"
 
 #, fuzzy, c-format
 msgid "'k' (%.2f) must be integer, rounded to %.0f"
@@ -6945,6 +6920,150 @@ msgstr "ha fallat la creació d'un fitxer temporal per a «-e»"
 #, fuzzy
 msgid "WARNING: Only editing the first in the list of files"
 msgstr "AVÍS: només s'està editant el primer a la llista de fitxers"
+
+#, fuzzy
+#~ msgid "a I read error occurred"
+#~ msgstr "s'ha produït un error de lectura"
+
+#, fuzzy
+#~ msgid "a R read error occurred"
+#~ msgstr "s'ha produït un error de lectura de l'R"
+
+#, fuzzy
+#~ msgid "a C read error occurred"
+#~ msgstr "s'ha produït un error de lectura de C"
+
+#, fuzzy
+#~ msgid "a S read error occurred"
+#~ msgstr "s'ha produït un error de lectura S"
+
+#, fuzzy
+#~ msgid "a read error occurred"
+#~ msgstr "s'ha produït un error de lectura"
+
+#, fuzzy
+#~ msgid "unresolved node during restore"
+#~ msgstr "node no resolt durant la restauració"
+
+#, fuzzy, c-format
+#~ msgid "restore compatibility error - no version %d compatibility"
+#~ msgstr "s'ha produït un error de compatibilitat - no hi ha compatibilitat amb la versió %d"
+
+#, fuzzy
+#~ msgid "bad SEXP type in data file"
+#~ msgstr "tipus SEXP incorrecte al fitxer de dades"
+
+#, fuzzy
+#~ msgid "mismatch on types"
+#~ msgstr "no coincideix en els tipus"
+
+#, fuzzy
+#~ msgid "cannot save file position while restoring data"
+#~ msgstr "no es pot desar la posició del fitxer mentre es restauren les dades"
+
+#, fuzzy
+#~ msgid "cannot restore file position while restoring data"
+#~ msgstr "no es pot restaurar la posició del fitxer mentre es restauren les dades"
+
+#, fuzzy
+#~ msgid "base namespace is not preserved in version 1 workspaces"
+#~ msgstr "l'espai de noms base no es conserva als espais de treball de la versió 1"
+
+#, fuzzy
+#~ msgid "cannot save namespace in version 1 workspaces"
+#~ msgstr "no es pot desar l'espai de noms als espais de treball de la versió 1"
+
+#, fuzzy
+#~ msgid "cannot save environment with locked/active bindings in version 1 workspaces"
+#~ msgstr "no es pot desar l'entorn amb vinculacions bloquejades/actives als espais de treball de la versió 1"
+
+#, fuzzy
+#~ msgid "cannot save weak references in version 1 workspaces"
+#~ msgstr "no es poden desar les referències febles als espais de treball de la versió 1"
+
+#, fuzzy
+#~ msgid "NewWriteVec called with non-vector type"
+#~ msgstr "S'ha cridat NewWriteVec amb un tipus no vectorial"
+
+#, fuzzy
+#~ msgid "cannot save byte code objects in version 1 workspaces"
+#~ msgstr "no s'han pogut desar els objectes de codi de bytes als espais de treball de la versió 1"
+
+#, fuzzy, c-format
+#~ msgid "NewWriteItem: unknown type %i"
+#~ msgstr "NewWriteItem: tipus desconegut %i"
+
+#, fuzzy
+#~ msgid "NewReadVec called with non-vector type"
+#~ msgstr "S'ha cridat NewReadVec amb un tipus no vectorial"
+
+#, fuzzy
+#~ msgid "cannot read byte code objects from version 1 workspaces"
+#~ msgstr "no s'han pogut llegir els objectes de codi de bytes dels espais de treball de la versió 1"
+
+#, fuzzy, c-format
+#~ msgid "NewReadItem: unknown type %i"
+#~ msgstr "NewReadItem: tipus desconegut %i"
+
+#, fuzzy
+#~ msgid "out of memory reading ascii string"
+#~ msgstr "s'ha esgotat la memòria en llegir la cadena ascii"
+
+#, fuzzy
+#~ msgid "a binary read error occurred"
+#~ msgstr "s'ha produït un error de lectura binari"
+
+#, fuzzy
+#~ msgid "out of memory reading binary string"
+#~ msgstr "s'ha excedit la lectura de la memòria de la cadena binària"
+
+#, fuzzy
+#~ msgid "a binary string read error occurred"
+#~ msgstr "s'ha produït un error de lectura d'una cadena binària"
+
+#, fuzzy
+#~ msgid "an xdr integer data write error occurred"
+#~ msgstr "s'ha produït un error d'escriptura d'un enter de dades xdr"
+
+#, fuzzy
+#~ msgid "an xdr integer data read error occurred"
+#~ msgstr "s'ha produït un error de lectura d'un enter xdr"
+
+#, fuzzy
+#~ msgid "an xdr string data write error occurred"
+#~ msgstr "s'ha produït un error d'escriptura de les dades de la cadena xdr"
+
+#, fuzzy
+#~ msgid "an xdr real data write error occurred"
+#~ msgstr "s'ha produït un error d'escriptura de dades reals de xdr"
+
+#, fuzzy
+#~ msgid "an xdr real data read error occurred"
+#~ msgstr "s'ha produït un error de lectura de dades reals de xdr"
+
+#, fuzzy
+#~ msgid "an xdr complex data write error occurred"
+#~ msgstr "s'ha produït un error d'escriptura de dades complex xdr"
+
+#, fuzzy
+#~ msgid "an xdr complex data read error occurred"
+#~ msgstr "s'ha produït un error de lectura de dades complexes xdr"
+
+#, fuzzy
+#~ msgid "first argument must be a file name"
+#~ msgstr "el primer argument ha de ser un nom de fitxer"
+
+#, fuzzy
+#~ msgid "XDR write failed"
+#~ msgstr "Ha fallat l'escriptura de l'XDR"
+
+#, fuzzy
+#~ msgid "XDR read failed"
+#~ msgstr "Ha fallat la lectura de l'XDR"
+
+#, c-format
+#~ msgid "besselJ(x, nu): nu=%g too large for bessel_j() algorithm"
+#~ msgstr "besselJ(x, nu): nu=%g massa gran per a l'algorisme bessel_j()"
 
 #~ msgid "length-0 dimension vector is invalid"
 #~ msgstr "el vector de dimensió de longitud 0 no és vàlid"

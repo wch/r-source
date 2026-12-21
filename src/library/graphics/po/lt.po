@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: graphics 4.1.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-04-25 10:48-0700\n"
+"POT-Creation-Date: 2026-12-21 07:30-0800\n"
 "PO-Revision-Date: 2020-12-09 13:20+0200\n"
 "Last-Translator: r.zakauskas@gmail.com;gabriele.dauksaite@gmail.com\n"
 "Language-Team: Lithuanian\n"
@@ -256,6 +256,10 @@ msgstr "negalima maišyti nulinio ilgio ir ne nulinio ilgio koordinačių"
 msgid "Empty raster"
 msgstr "Tuščias rasteris"
 
+#, c-format
+msgid "invalid '%s' argument"
+msgstr "neteisingas argumentas '%s'"
+
 msgid "invalid arrow head length"
 msgstr "netinkamas rodyklės smaigalio ilgis"
 
@@ -273,10 +277,6 @@ msgstr "netinkama a=, b= specifikacija"
 
 msgid "'a' and 'b' must be finite"
 msgstr "‘a’ ir ‘b’ turi būti baigtiniai"
-
-#, c-format
-msgid "invalid '%s' argument"
-msgstr "neteisingas argumentas '%s'"
 
 #, c-format
 msgid "invalid number of points in %s"

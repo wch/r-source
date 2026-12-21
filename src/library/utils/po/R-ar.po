@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: R 4.2.0\n"
 "Report-Msgid-Bugs-To: bugs.r-project.org\n"
-"POT-Creation-Date: 2026-09-02 17:58\n"
+"POT-Creation-Date: 2026-11-27 20:39\n"
 "PO-Revision-Date: 2023-09-01 18:31+0000\n"
 "Last-Translator: Abdulrahman Alswaji <alswajiab@gmail.com>\n"
 "Language-Team: none\n"
@@ -237,6 +237,9 @@ msgstr "يجب أن يكون 'FUN' دالة أو NULL"
 
 msgid "cannot handle S4 methods yet"
 msgstr "لا يمكن التعامل مع طرق S4 حتى الآن"
+
+msgid "file '%s' has an inconsistent number of fields"
+msgstr ""
 
 msgid "'package' must be a character vector or NULL"
 msgstr "يجب أن يكون 'package' متجهًا نصيًا أو NULL"
@@ -748,11 +751,9 @@ msgstr "لا يمكن تعيين المستودعات بشكل غير تفاعل
 msgid "invalid options(\"pkgType\"); must be a character string"
 msgstr "قيمة options(\"pkgType\") غير صالحة؛ يجب أن تكون سلسلة نصية"
 
-msgid "No matching repositories found for"
+#, fuzzy
+msgid "no matching repositories found for %s"
 msgstr "لم يتم العثور على مستودعات مطابقة لـ"
-
-msgid ","
-msgstr "،"
 
 msgid "--- Please select repositories for use in this session ---"
 msgstr "--- يرجى اختيار المستودعات لاستخدامها في هذه الجلسة ---"
@@ -1091,18 +1092,6 @@ msgstr "يجب أن يكون 'compressed' منطقيًا أو نصيًا"
 msgid "No %s command found"
 msgstr "لم يتم العثور على أمر %s"
 
-msgid "gzip"
-msgstr "gzip"
-
-msgid "bzip2"
-msgstr "bzip2"
-
-msgid "xz"
-msgstr "xz"
-
-msgid "zstd"
-msgstr "zstd"
-
 msgid "failed to create directory %s"
 msgstr "فشل إنشاء الدليل %s"
 
@@ -1123,6 +1112,12 @@ msgstr "المسار يحتوي على '..'"
 
 msgid "cannot extract through symlink"
 msgstr "لا يمكن الاستخراج عبر رابط رمزي"
+
+msgid "link target outside extraction directory"
+msgstr ""
+
+msgid "link target is the extraction directory"
+msgstr ""
 
 msgid "'tarfile' must be a character string or a connection"
 msgstr "يجب أن يكون 'tarfile' سلسلة نصية أو اتصالًا"
@@ -1556,6 +1551,21 @@ msgstr[2] "رقمان رومانيان غير صالحين: %s"
 msgstr[3] "أرقام رومانية غير صالحة: %s"
 msgstr[4] "أرقام رومانية غير صالحة: %s"
 msgstr[5] "أرقام رومانية غير صالحة: %s"
+
+#~ msgid ","
+#~ msgstr "،"
+
+#~ msgid "gzip"
+#~ msgstr "gzip"
+
+#~ msgid "bzip2"
+#~ msgstr "bzip2"
+
+#~ msgid "xz"
+#~ msgstr "xz"
+
+#~ msgid "zstd"
+#~ msgstr "zstd"
 
 #~ msgid "'tar' returned non-zero exit code %d"
 #~ msgstr "أرجع 'tar' رمز خروج غير صفري %d"
