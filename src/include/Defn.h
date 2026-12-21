@@ -1936,11 +1936,9 @@ SEXP R_lsInternal(SEXP, Rboolean); // envir.c
 # define makeSubscript		Rf_makeSubscript
 # define markKnown		Rf_markKnown
 # define mat2indsub		Rf_mat2indsub
-# define matchArg		Rf_matchArg
 # define matchArgExact		Rf_matchArgExact
 # define matchArgs_NR		Rf_matchArgs_NR
 # define matchArgs_RC		Rf_matchArgs_RC
-# define matchPar		Rf_matchPar
 # define Mbrtowc		Rf_mbrtowc
 # define mbtoucs		Rf_mbtoucs
 # define mbcsToUcs2		Rf_mbcsToUcs2
@@ -2215,11 +2213,9 @@ void mainloop(void);
 SEXP makeSubscript(SEXP, SEXP, R_xlen_t *, SEXP);
 SEXP markKnown(const char *, SEXP);
 SEXP mat2indsub(SEXP, SEXP, SEXP, SEXP);
-SEXP matchArg(SEXP, SEXP*);
 SEXP matchArgExact(SEXP, SEXP*);
 SEXP matchArgs_NR(SEXP, SEXP, SEXP);
 SEXP matchArgs_RC(SEXP, SEXP, SEXP);
-SEXP matchPar(const char *, SEXP*);
 void memtrace_report(void *, void *);
 SEXP mkCharWUTF8(const wchar_t *);
 SEXP mkCLOSXP(SEXP, SEXP, SEXP);

@@ -512,11 +512,9 @@
  Rf_makeSubscript
  Rf_markKnown
  Rf_mat2indsub
- Rf_matchArg
  Rf_matchArgExact
  Rf_matchArgs_NR
  Rf_matchArgs_RC
- Rf_matchPar
  Rf_mbtoucs
  Rf_mkCLOSXP
  Rf_mkCharWUTF8
