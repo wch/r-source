@@ -4232,7 +4232,10 @@ int DispatchAnyOrEvalBind(SEXP call, SEXP op /* for now unused */,
 	                                         dotMethod,
 	                                         rho,
 	                                         R_BaseNamespace));
+#if 0
+	/* Awaiting revised CRAN packages 'quantities', 'units' */
 	SETCAR(call, methodSymbol);
+#endif
 	*ans = applyClosure(call, method, pargs, rho, suppliedvars, TRUE);
 	UNPROTECT(4);
     }
