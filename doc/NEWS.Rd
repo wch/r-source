@@ -818,7 +818,6 @@
       \code{length(vec)} and the location found exceed \eqn{2^{30}}{2^30},
       thanks to \I{Eric Brown}'s \PR{19424}.
       In addition, \code{checkNA = FALSE} now also has the desired effect.
-      ----------------------- FIXME ----------------
     }
   }
 }
