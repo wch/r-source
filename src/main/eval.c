@@ -4140,11 +4140,18 @@ int DispatchAnyOrEvalBind(SEXP call, SEXP op /* for now unused */,
 	       'deparse.level' appears in the first position.  We use
 	       the fact that 'deparse.level' is matched exactly. */
 	    SEXP deparseLevel = NULL;
+	    PROTECT_INDEX i;
+	    PROTECT_WITH_INDEX(R_NilValue, &i);
 	    for (SEXP t = pargs, tt = NULL; t != R_NilValue; t = CDR(t)) {
 		if (TAG(t) == deparseLevelSymbol) {
 		    deparseLevel = CAR(t);
-		    if (tt)
+		    if (tt) {
 			SETCDR(tt, CDR(t));
+			/* The referent of 'deparseLevel' is no longer a
+			   recursive referent of the protected pairlist,
+			   so it needs protection here. */
+			REPROTECT(deparseLevel, i);
+		    }
 		    else
 			pargs = CDR(t);
 		} else {
@@ -4161,7 +4168,7 @@ int DispatchAnyOrEvalBind(SEXP call, SEXP op /* for now unused */,
 	    }
 	    pargs = CONS(deparseLevel, pargs);
 	    SET_TAG(pargs, deparseLevelSymbol);
-	    UNPROTECT(1);
+	    UNPROTECT(2);
 	    *ans = pargs;
 	    return 0;
 	}
