@@ -651,6 +651,13 @@ add_dummies <- function(dir, Log)
            length(so_symbol_names_table)) # suitable OS
             check_sos()
 
+        if(do_install &&
+           length(Sys.glob(file.path(libdir, pkgname, "libs",
+                                     sprintf("*%s",
+                                             .Platform$dynlib.ext)))) &&
+           config_val_to_logical(Sys.getenv("_R_CHECK_NATIVE_ROUTINE_REGISTRATION_", "FALSE")))
+            check_dynlibs()
+           
         if (dir.exists("src") &&
             length(files <- dir("src", pattern = "[.](f|f90|f95)$"))) {
             checkingLog(Log, "usage of KIND in Fortran files")
@@ -4165,6 +4172,29 @@ add_dummies <- function(dir, Log)
                     else paste0(msg2, ".")
                     )
         } else resultLog(Log, "OK")
+    }
+
+    check_dynlibs <- function() {
+        checkingLog(Log, "native routine registration")
+        bad <- tryCatch(R(.check_native_routine_registration,
+                          list(package = pkgname, lib.loc = libdir)),
+                        error = identity)
+        if(length(bad) && !inherits(bad, "error")) {
+            noteLog(Log)
+            fmt <- function(u, v) {
+                if(length(u) == 2L)
+                    gettextf("Please ensure %s and %s in dynlib '%s'.",
+                             u[1L], u[2L], v)
+                else
+                    gettextf("Please ensure %s in dynlib '%s'.",
+                             u, v)
+            }
+            msg <- c(unlist(Map(fmt, bad, names(bad)),
+                            use.names = FALSE),
+                     "See section 'Registering native routines' in the 'Writing R Extensions' manual.")
+            printLog0(Log, paste(strwrap(msg), collapse = "\n"), "\n")
+        } else
+            resultLog(Log, "OK")
     }
 
     check_rust <- function()

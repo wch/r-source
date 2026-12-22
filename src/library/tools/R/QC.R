@@ -10702,6 +10702,21 @@ function(s)
     }
 }
 
+### ** .check_native_routine_registration
+
+.check_native_routine_registration <-
+function(package, lib.loc = NULL) {
+    info <- loadNamespace(package, lib.loc)
+    ## Avoid minimal overhead from using getNamespaceInfo() ...
+    Filter(length,
+           lapply(info[[".__NAMESPACE__."]][["DLLs"]],
+                  function(dll) {
+                      c(if(dll[["dynamicLookup"]])
+                            "useDynamicLookup = FALSE",
+                        if(!dll[["forceSymbols"]])
+                            "forceSymbols = TRUE")
+                  }))
+}    
 
 ### Local variables: ***
 ### mode: outline-minor ***
