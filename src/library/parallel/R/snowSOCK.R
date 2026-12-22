@@ -80,6 +80,20 @@ workerCommand <- function(machine, options, setup_strategy = "sequential")
     cmd
 }
 
+## A host name, or (as in snow) a list of options including the host name.
+## is.object() keeps the nodes of an existing cluster, which are lists with
+## a host, from being taken for host specifications.
+isPSOCKhost <- function(machine)
+    is.character(machine) ||
+        (is.list(machine) && !is.object(machine) && is.character(machine$host))
+
+## the 'names' of makePSOCKcluster(): a number of workers on localhost, host
+## names, or a plain list of hosts
+isPSOCKclusterSpec <- function(names)
+    is.numeric(names) || is.character(names) ||
+        (is.list(names) && !is.object(names) &&
+         all(vapply(names, isPSOCKhost, NA)))
+
 newPSOCKnode <- function(machine = "localhost", ...,
                          options = defaultClusterOptions, rank)
 {
@@ -152,6 +166,10 @@ recvOneData.SOCKcluster <- function(cl)
 
 makePSOCKcluster <- function(names, ...)
 {
+    ## Check every host before starting any worker.
+    if (!isPSOCKclusterSpec(names))
+        stop("'names' must be a character vector of host names or a positive integer")
+
     options <- addClusterOptions(defaultClusterOptions, list(...))
     manual <- getClusterOption("manual", options)
     homogeneous <- getClusterOption("homogeneous", options)

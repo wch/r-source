@@ -1,7 +1,7 @@
 
-R Under development (unstable) (2026-11-20 r90940) -- "Unsuffered Consequences"
+R Under development (unstable) (2026-12-22 r91139) -- "Unsuffered Consequences"
 Copyright (C) 2026 The R Foundation for Statistical Computing
-Platform: aarch64-apple-darwin25.6.0
+Platform: x86_64-pc-linux-gnu
 
 R is free software and comes with ABSOLUTELY NO WARRANTY.
 You are welcome to redistribute it under certain conditions.
@@ -95,28 +95,28 @@ $status
 [1] 0
 
 $stdout
- [1] ""                                                                                                   
- [2] "R Under development (unstable) (2026-11-20 r90940) -- \"Unsuffered Consequences\""                  
- [3] "Copyright (C) 2026 The R Foundation for Statistical Computing"                                      
- [4] "Platform: aarch64-apple-darwin25.6.0"                                                               
- [5] ""                                                                                                   
- [6] "R is free software and comes with ABSOLUTELY NO WARRANTY."                                          
- [7] "You are welcome to redistribute it under certain conditions."                                       
- [8] "Type 'license()' or 'licence()' for distribution details."                                          
- [9] ""                                                                                                   
-[10] "R is a collaborative project with many contributors."                                               
-[11] "Type 'contributors()' for more information and"                                                     
-[12] "'citation()' on how to cite R or R packages in publications."                                       
-[13] ""                                                                                                   
-[14] "Type 'demo()' for some demos, 'help()' for on-line help, or"                                        
-[15] "'help.start()' for an HTML browser interface to help."                                              
-[16] "Type 'q()' to quit R."                                                                              
-[17] ""                                                                                                   
-[18] "> x <- readRDS(\"/var/folders/n7/v9s56rmd5hn17d3f1qj13l7m0000gn/T//RtmpSFDVU5/runri10ecf395117a4\")"
-[19] "> options(repos = x$repos)"                                                                         
-[20] "> y <- tryCatch(list(do.call(x$fun, x$args, quote = TRUE)), error = identity)"                      
-[21] "> saveRDS(y, \"/var/folders/n7/v9s56rmd5hn17d3f1qj13l7m0000gn/T//RtmpSFDVU5/runro10ecf7ae72d61\")"  
-[22] "> "                                                                                                 
+ [1] ""                                                                                 
+ [2] "R Under development (unstable) (2026-12-22 r91139) -- \"Unsuffered Consequences\""
+ [3] "Copyright (C) 2026 The R Foundation for Statistical Computing"                    
+ [4] "Platform: x86_64-pc-linux-gnu"                                                    
+ [5] ""                                                                                 
+ [6] "R is free software and comes with ABSOLUTELY NO WARRANTY."                        
+ [7] "You are welcome to redistribute it under certain conditions."                     
+ [8] "Type 'license()' or 'licence()' for distribution details."                        
+ [9] ""                                                                                 
+[10] "R is a collaborative project with many contributors."                             
+[11] "Type 'contributors()' for more information and"                                   
+[12] "'citation()' on how to cite R or R packages in publications."                     
+[13] ""                                                                                 
+[14] "Type 'demo()' for some demos, 'help()' for on-line help, or"                      
+[15] "'help.start()' for an HTML browser interface to help."                            
+[16] "Type 'q()' to quit R."                                                            
+[17] ""                                                                                 
+[18] "> x <- readRDS(\"/tmp/RtmpAHQC1M/runri1cf2fd173136bf\")"                          
+[19] "> options(repos = x$repos)"                                                       
+[20] "> y <- tryCatch(list(do.call(x$fun, x$args, quote = TRUE)), error = identity)"    
+[21] "> saveRDS(y, \"/tmp/RtmpAHQC1M/runro1cf2fd613187ea\")"                            
+[22] "> "                                                                               
 
 $stderr
 character(0)
@@ -291,7 +291,7 @@ Error in assertWarning(ff()) :
 > bibstyle("unsorted", sortKeys = function(refs) seq_along(refs),
 +     fmtPrefix = function(paper) paste0("[", paper$.index, "]"),
 +        .init = TRUE)
-<environment: 0xabc198b68>
+<environment: 0x56151dcd1540>
 > print(refs, .bibstyle = "unsorted")
 [1] R Core Team (2013). _R: A Language and Environment for Statistical
 Computing_. R Foundation for Statistical Computing, Vienna, Austria.
@@ -1150,11 +1150,49 @@ character(0)
 > 
 > ### Name: package_dependencies
 > ### Title: Computations on the Dependency Hierarchy of Packages
-> ### Aliases: package_dependencies
+> ### Aliases: package_dependencies package_dependencies_db
 > ### Keywords: utilities
 > 
 > ### ** Examples
 > 
+> 
+> 
+> 
+> cleanEx()
+> nameEx("package_dependency_tools")
+> ### * package_dependency_tools
+> 
+> flush(stderr()); flush(stdout())
+> 
+> ### Name: package_dependency_tools
+> ### Title: Package Dependency Tools
+> ### Aliases: parse_package_dependency_specs
+> ###   expand_package_dependency_type_spec
+> 
+> ### ** Examples
+> 
+> parse_package_dependency_specs(c("foo, bar (>= 1.2.3)", "baz"))
+$foo
+$foo$name
+[1] "foo"
+
+
+$bar
+$bar$name
+[1] "bar"
+
+$bar$op
+[1] ">="
+
+$bar$version
+[1] ‘1.2.3’
+
+
+$baz
+$baz$name
+[1] "baz"
+
+
 > 
 > 
 > 
@@ -1365,13 +1403,13 @@ function (x, ...)
 > ## IGNORE_RDIFF_BEGIN
 > system_with_capture("ls", "fizzlipuzzli")
 $status
-[1] 1
+[1] 2
 
 $stdout
 character(0)
 
 $stderr
-[1] "ls: fizzlipuzzli: No such file or directory"
+[1] "ls: cannot access 'fizzlipuzzli': No such file or directory"
 
 > ## IGNORE_RDIFF_END
 > 
@@ -1618,11 +1656,11 @@ An illustration of lexical scoping.
 > ### ** Examples
 > ## IGNORE_RDIFF_BEGIN
 > R_user_dir("FOO", "cache")
-[1] "/Users/mikael/Library/Caches/org.R-project.R/R/FOO"
+[1] "/home/hornik/.cache/R/FOO"
 > 
 > ## Create one, platform agnostically, must work if <normal> :
 > (Rdb <- R_user_dir("base"))
-[1] "/Users/mikael/Library/Application Support/org.R-project.R/R/base"
+[1] "/home/hornik/.local/share/R/base"
 > if(newD <- !dir.exists(Rdb)) # should work user specifically:
 +     newD <- dir.create(Rdb, recursive=TRUE)
 > dir(Rdb) # typically empty
@@ -1774,7 +1812,7 @@ needs Deep Thought
 > cleanEx()
 > options(digits = 7L)
 > base::cat("Time elapsed: ", proc.time() - base::get("ptime", pos = 'CheckExEnv'),"\n")
-Time elapsed:  0.542 0.028 0.899 0.238 0.072 
+Time elapsed:  0.905 0.027 1.298 0.267 0.098 
 > grDevices::dev.off()
 null device 
           1 

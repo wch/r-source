@@ -4909,6 +4909,17 @@ untrace(rbind)
 ## in R < 4.7
 
 
+## makePSOCKcluster() took other objects, such as a cluster, for host names -- PR#19074
+node <- structure(list(con = NULL, host = "localhost", rank = 1L),
+                  class = "SOCKnode")
+for(spec in list(structure(list(node), class = c("SOCKcluster", "cluster")),
+                 list(node), list(list(host = "localhost"), node), NULL,
+                 data.frame(host = "localhost"), TRUE, raw(2)))
+    assertErrV(parallel::makePSOCKcluster(spec))
+rm(node, spec)
+## started a new cluster (of no nodes for NULL) in R <= 4.6.x
+
+
 ## `$` and `[[` on lists, now matching most names without translating them
 l <- list(alpha = 1, beta = 2, alphabet = 3, alpha = 4, 5, 6)
 names(l)[5:6] <- c(NA, "")
