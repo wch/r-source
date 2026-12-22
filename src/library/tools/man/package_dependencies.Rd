@@ -5,22 +5,26 @@
 
 \name{package_dependencies}
 \alias{package_dependencies}
+\alias{package_dependencies_db}
 \title{Computations on the Dependency Hierarchy of Packages}
 \description{
    Find (recursively) dependencies or reverse dependencies of packages.
 }
 \usage{
-package_dependencies(packages = NULL, db = NULL, which = "strong",
-	             recursive = FALSE, reverse = FALSE,
+package_dependencies(packages = NULL, db = package_dependencies_db(),
+                     which = "strong", recursive = FALSE, reverse = FALSE,
                      verbose = getOption("verbose"))
+package_dependencies_db(available = utils::available.packages())
 }
 \arguments{
   \item{packages}{a character vector of package names.}
   \item{db}{character matrix as from \code{\link{available.packages}()}
-    (with the default \code{NULL} the results of this call)
     or data frame variants thereof.  Alternatively, a package database
     like the one available from
     \url{https://cran.r-project.org/web/packages/packages.rds}.
+    The default combines the dependencies from
+    \code{\link{available.packages}()} with the base package
+    dependencies.
   }
   \item{which}{a character vector listing the types of
     dependencies, a subset of
@@ -39,14 +43,20 @@ package_dependencies(packages = NULL, db = NULL, which = "strong",
     dependencies are calculated, otherwise reverse dependencies.}
   \item{verbose}{logical indicating if output should monitor the package
     search cycles.}
+  \item{available}{as for \code{db}, or \code{NULL}.}
 }
 \value{
-  Named list with one element for each package in argument \code{packages},
-  each consists of a character vector naming the (recursive) (reverse) dependencies
-  of that package.
+  For \code{package_dependencies()}, a named list with one element for
+  each package in argument \code{packages}, each consists of a character
+  vector naming the (recursive) (reverse) dependencies of that package.
 
-  For given packages which are not found in the db, \code{NULL} entries are returned,
-  as opposed to \code{character(0)} entries which indicate no dependencies.
+  For given packages which are not found in the db, \code{NULL} entries
+  are returned, as opposed to \code{character(0)} entries which indicate
+  no dependencies.
+
+  For \code{package_dependencies_db()}, (currently) a matrix with the
+  dependencies of the given available (none if \code{available} is
+  \code{NULL}) and base packages.
 }
 \seealso{
   \code{\link{dependsOnPkgs}}.

@@ -383,13 +383,11 @@ function(ap)
 }
 
 package_dependencies <-
-function(packages = NULL, db = NULL, which = "strong",
-         recursive = FALSE, reverse = FALSE,
+function(packages = NULL, db = package_dependencies_db(),
+         which = "strong", recursive = FALSE, reverse = FALSE,
          verbose = getOption("verbose"))
 {
     upackages <- unique(packages)
-
-    if(is.null(db)) db <- utils::available.packages()
 
     fields <- which <- .expand_dependency_type_spec(which)
     if(is.character(recursive)) {
@@ -558,3 +556,31 @@ function(x)
 .extract_dependency_package_names <-
 function(x)
     .Call(C_package_dependencies_scan, x)
+
+package_dependencies_db_fields <-
+    c("Package", "Version",
+      ## There should really be a variable for these (could then also
+      ## use that in .expand_dependency_type_spec()):
+      "Depends", "Imports", "LinkingTo", "Suggests", "Enhances")
+
+package_dependencies_db_base <-
+function()    
+{
+    pfiles <- file.path(.Library, standard_package_names()$base,
+                        "Meta", "package.rds")
+    pfiles <- pfiles[file.exists(pfiles)]
+    y <- do.call(rbind,
+                 lapply(pfiles,
+                        function(f)
+                            readRDS(f)$DESCRIPTION[package_dependencies_db_fields]))
+    rownames(y) <- y[, 1L]
+    y
+}
+
+package_dependencies_db <-
+function(available = utils::available.packages())    
+    rbind(if(length(available))
+              as.matrix(available[, package_dependencies_db_fields]),
+          package_dependencies_db_base())
+
+
