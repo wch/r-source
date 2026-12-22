@@ -857,6 +857,7 @@ SEXP do_normalizepath(SEXP call, SEXP op, SEXP args, SEXP rho)
 	    }
 	}
 	SET_STRING_ELT(ans, i, result);
+	vmaxset(vmax);
     }
     vmaxset(vmax);
     UNPROTECT(1);
@@ -875,6 +876,7 @@ SEXP in_shortpath(SEXP paths)
 
     PROTECT(ans = allocVector(STRSXP, n));
     for (i = 0; i < n; i++) {
+	vmaxset(vmax); // at the top, as the body has 'continue's
 	el = STRING_ELT(paths, i);
 	if(getCharCE(el) == CE_UTF8) {
 	    wchar_t *wfn = filenameToWchar(el, FALSE);

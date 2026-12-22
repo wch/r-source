@@ -296,12 +296,16 @@ SEXP writeClipboard(SEXP text, SEXP sformat)
 	if(raw) len = n;
 	else if (format == CF_UNICODETEXT) {
 	    len = 2; /* terminator */
-	    for(i = 0; i < n; i++)
+	    for(i = 0; i < n; i++) {
 		len += 2 * (wcslen(wtransChar(STRING_ELT(text, i))) + 2);
+		vmaxset(vmax);
+	    }
 	} else if (format == CF_TEXT || format == CF_OEMTEXT || format == CF_DIF) {
 	    len = 1; /* terminator */
-	    for(i = 0; i < n; i++)
+	    for(i = 0; i < n; i++) {
 		len += strlen(translateChar(STRING_ELT(text, i))) + 2;
+		vmaxset(vmax);
+	    }
 	} else
 	    error("'raw = FALSE' and format is a not a known text format");
 
@@ -316,6 +320,7 @@ SEXP writeClipboard(SEXP text, SEXP sformat)
 		    wp = wtransChar(STRING_ELT(text, i));
 		    while(*wp) *ws++ = *wp++;
 		    *ws++ = L'\r'; *ws++ = L'\n';
+		    vmaxset(vmax);
 		}
 		*ws = L'\0';
 	    } else {
@@ -323,6 +328,7 @@ SEXP writeClipboard(SEXP text, SEXP sformat)
 		    p = translateChar(STRING_ELT(text, i));
 		    while(*p) *s++ = *p++;
 		    *s++ = '\r'; *s++ = '\n';
+		    vmaxset(vmax);
 		}
 		*s = '\0';
 	    }

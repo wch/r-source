@@ -202,7 +202,7 @@ attribute_hidden SEXP do_paste(SEXP call, SEXP op, SEXP args, SEXP env)
 	}
 	if (use_Bytes) use_UTF8 = false;
 	R_xlen_t pwidth = 0;
-	const void *vmax = vmaxget();
+	const void *vmax0 = vmaxget(), *vmax = vmax0;
 	for (R_xlen_t j = 0; j < nx; j++) {
 	    R_xlen_t k = XLENGTH(VECTOR_ELT(x, j));
 	    if (k > 0) {
@@ -251,7 +251,7 @@ attribute_hidden SEXP do_paste(SEXP call, SEXP op, SEXP args, SEXP env)
 		    buf += sepw;
 		}
 	    }
-	    vmax = vmaxget();
+	    vmaxset(vmax);
 	}
 	int ienc = 0;
 	if(use_UTF8) ienc = CE_UTF8;
@@ -261,6 +261,7 @@ attribute_hidden SEXP do_paste(SEXP call, SEXP op, SEXP args, SEXP env)
 	    if(known_to_be_utf8) ienc = CE_UTF8;
 	}
 	SET_STRING_ELT(ans, i, mkCharCE(cbuf, ienc));
+	vmaxset(vmax0);
     }
 
     /* Now collapse, if required. */
@@ -388,6 +389,7 @@ attribute_hidden SEXP do_filepath(SEXP call, SEXP op, SEXP args, SEXP env)
     }
     SEXP ans = PROTECT(allocVector(STRSXP, maxlen));
 
+    const void *vmax = vmaxget();
     for (int i = 0; i < maxlen; i++) {
 	bool use_UTF8;
 	if (utf8locale)
@@ -409,6 +411,7 @@ attribute_hidden SEXP do_filepath(SEXP call, SEXP op, SEXP args, SEXP env)
 		pwidth += (int) strlen(trCharUTF8(cs));
 	    else
 		pwidth += (int) strlen(translateCharFP(cs));
+	    vmaxset(vmax);
 	}
 	pwidth += (nx - 1) * sepw;
 	char *buf = R_AllocStringBuffer(pwidth, &cbuff);
@@ -423,6 +426,7 @@ attribute_hidden SEXP do_filepath(SEXP call, SEXP op, SEXP args, SEXP env)
 	    else
 		s = translateCharFP(cs);
 	    buf = R_stpcpy(buf, s);
+	    vmaxset(vmax);
 	    if (j != nx - 1 && sepw != 0) {
 		strcpy(buf, csep);
 		buf += sepw;
@@ -590,6 +594,7 @@ attribute_hidden SEXP do_format(SEXP call, SEXP op, SEXP args, SEXP env)
 	    /* This is clumsy, but it saves rewriting and re-testing
 	       this complex code */
 	    SEXP xx = PROTECT(duplicate(x));
+	    const void *vmax = vmaxget();
 	    for (i = 0; i < n; i++) {
 		SEXP x_i = STRING_ELT(xx, i);
 		const char *s;
@@ -609,6 +614,7 @@ attribute_hidden SEXP do_format(SEXP call, SEXP op, SEXP args, SEXP env)
 		    s = pp;
 		} else s = translateChar(x_i);
 		if(s != CHAR(x_i)) SET_STRING_ELT(xx, i, mkChar(s));
+		vmaxset(vmax);
 	    }
 
 	    w = wd;

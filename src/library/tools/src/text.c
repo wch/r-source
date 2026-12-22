@@ -77,6 +77,7 @@ delim_match(SEXP x, SEXP delims)
     PROTECT(ans = allocVector(INTSXP, n));
     PROTECT(matchlen = allocVector(INTSXP, n));
 
+    const void *vmax = vmaxget();
     for(i = 0; i < n; i++) {
 	memset(&mb_st, 0, sizeof(mbstate_t));
 	start = end = -1;
@@ -135,6 +136,7 @@ delim_match(SEXP x, SEXP delims)
 	else {
 	    INTEGER(ans)[i] = INTEGER(matchlen)[i] = -1;
 	}
+	vmaxset(vmax);
     }
     setAttrib(ans, install("match.length"), matchlen);
     UNPROTECT(2);

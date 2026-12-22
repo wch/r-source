@@ -183,6 +183,7 @@ attribute_hidden SEXP do_sprintf(SEXP call, SEXP op, SEXP args, SEXP env)
     outputString = R_AllocStringBuffer(0, &outbuff);
 
     /* We do the format analysis a row at a time */
+    const void *vmax = vmaxget();
     for(ns = 0; ns < maxlen; ns++) {
 	outputString[0] = '\0';
 	use_UTF8 = getCharCE(STRING_ELT(format, ns % nfmt)) == CE_UTF8;
@@ -518,6 +519,7 @@ attribute_hidden SEXP do_sprintf(SEXP call, SEXP op, SEXP args, SEXP env)
 	}
 	SET_STRING_ELT(ans, ns, mkCharCE(outputString,
 					 use_UTF8 ? CE_UTF8 : CE_NATIVE));
+	vmaxset(vmax);
     } /* end for(ns ...) */
 
     nunused = 0;

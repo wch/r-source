@@ -157,6 +157,7 @@ OneIndex(SEXP x, SEXP s, R_xlen_t nx, int partial, SEXP *newname,
 		    indx = i;
 		    break;
 		}
+		vmaxset(vmax);
 	    }
 	    // Try for partial match -- not ever used in current R (partial is 0)
 	    if (partial && indx < 0) {
@@ -170,6 +171,7 @@ OneIndex(SEXP x, SEXP s, R_xlen_t nx, int partial, SEXP *newname,
 			else
 			    indx = -2;
 		    }
+		    vmaxset(vmax);
 		}
 	    }
 	    UNPROTECT(1); /* names */
@@ -184,12 +186,14 @@ OneIndex(SEXP x, SEXP s, R_xlen_t nx, int partial, SEXP *newname,
 	names = getAttrib(x, R_NamesSymbol);
 	if (names != R_NilValue) {
 	    PROTECT(names);
-	    for (i = 0; i < nx; i++)
+	    for (i = 0; i < nx; i++) {
 		if (streql(translateChar(STRING_ELT(names, i)),
 			   CHAR(PRINTNAME(s)))) {
 		    indx = i;
 		    break;
 		}
+		vmaxset(vmax);
+	    }
 	    UNPROTECT(1); /* names */
 	}
 	if (indx == -1)
@@ -233,7 +237,7 @@ get1index(SEXP s, SEXP names, R_xlen_t len, int pok, int pos, SEXP call)
 	 if pok is -1, warn if partial matching occurs, but allow.
 */
     const char *ss, *cur_name;
-    const void *vmax;
+    const void *vmax, *vmax1;
 
     int warn_pok = (pok == -1);
     if (warn_pok)
@@ -293,6 +297,7 @@ get1index(SEXP s, SEXP names, R_xlen_t len, int pok, int pos, SEXP call)
 	/* Try for exact match */
 	vmax = vmaxget();
 	ss = translateChar(key);
+	vmax1 = vmaxget();
 	R_xlen_t nnames = xlength(names);
 	for (R_xlen_t i = 0; i < nnames; i++) {
 	    SEXP name = STRING_ELT(names, i);
@@ -300,6 +305,7 @@ get1index(SEXP s, SEXP names, R_xlen_t len, int pok, int pos, SEXP call)
 		indx = i;
 		break;
 	    }
+	    vmaxset(vmax1);
 	}
 	/* Try for partial match */
 	if (pok && indx < 0) {
@@ -329,6 +335,7 @@ get1index(SEXP s, SEXP names, R_xlen_t len, int pok, int pos, SEXP call)
 			    break;
 			}
 		    }
+		    vmaxset(vmax1);
 		}
 	    }
 	}
@@ -340,7 +347,7 @@ get1index(SEXP s, SEXP names, R_xlen_t len, int pok, int pos, SEXP call)
 	    ECALL_MissingSubs(call);
 	}
 	vmax = vmaxget();
-	for (R_xlen_t i = 0; i < xlength(names); i++)
+	for (R_xlen_t i = 0; i < xlength(names); i++) {
 	    if (STRING_ELT(names, i) != NA_STRING &&
 		streql(translateChar(STRING_ELT(names, i)),
 		       CHAR(PRINTNAME(s)))) {
@@ -348,6 +355,8 @@ get1index(SEXP s, SEXP names, R_xlen_t len, int pok, int pos, SEXP call)
 		vmaxset(vmax);
 		break;
 	    }
+	    vmaxset(vmax);
+	}
 	break;
     default:
 	ECALL3(call, _("invalid subscript type '%s'"), R_typeToChar(s));

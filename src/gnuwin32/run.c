@@ -1139,6 +1139,7 @@ SEXP do_syswhich(SEXP call, SEXP op, SEXP args, SEXP env)
 	    SET_STRING_ELT(ans, i, mkChar(that ? that : ""));
 	    free(that);
 	}
+	vmaxset(vmax);
     }
     setAttrib(ans, R_NamesSymbol, nm);
     vmaxset(vmax);

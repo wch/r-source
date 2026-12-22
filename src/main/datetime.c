@@ -1306,9 +1306,11 @@ attribute_hidden SEXP do_formatPOSIXlt(SEXP call, SEXP op, SEXP args, SEXP env)
 	/* If the format includes %Z or %z
 	   we need to try to set TZ accordingly */
 	bool needTZ = false;
+	const void *vmax = vmaxget();
 	for(R_xlen_t i = 0; i < m; i++) {
 	    const char *p = translateChar(STRING_ELT(sformat, i));
 	    if (strstr(p, "%Z") || strstr(p, "%z")) {needTZ = true; break;}
+	    vmaxset(vmax);
 	}
 	/* strftime (per POSIX) calls settz(), so we need to set TZ, but
 	   we would not have to call settz() directly (except for the
@@ -1344,6 +1346,7 @@ attribute_hidden SEXP do_formatPOSIXlt(SEXP call, SEXP op, SEXP args, SEXP env)
 #endif
     // in case it is needed
     int ns0 = -1;
+    const void *vmax = vmaxget();
     for(R_xlen_t i = 0; i < N; i++) {
 	// This codes assumes a fixed order of components.
 	double secs = REAL(VECTOR_ELT(x, 0))[i%nlen[0]], fsecs = floor(secs);
@@ -1485,6 +1488,7 @@ attribute_hidden SEXP do_formatPOSIXlt(SEXP call, SEXP op, SEXP args, SEXP env)
 	    }
 	    SET_STRING_ELT(ans, i, mkChar(buff));
 	}
+	vmaxset(vmax);
     }
 
 
@@ -1537,6 +1541,7 @@ attribute_hidden SEXP do_strptime(SEXP call, SEXP op, SEXP args, SEXP env)
 	SET_STRING_ELT(ansnames, i, mkChar(ltnames[i]));
 
 
+    const void *vmax = vmaxget();
     for(R_xlen_t i = 0; i < N; i++) {
 	stm tm, tm2, *ptm = &tm;
 	double psecs = 0.0;
@@ -1623,6 +1628,7 @@ attribute_hidden SEXP do_strptime(SEXP call, SEXP op, SEXP args, SEXP env)
 	    INTEGER(VECTOR_ELT(ans, 10))[i] = NA_INTEGER;
 #endif
 	}
+	vmaxset(vmax);
     } /* for(i ..) */
 
     END_MAKElt;

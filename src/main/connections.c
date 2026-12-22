@@ -3535,13 +3535,15 @@ static void text_init(Rconnection con, SEXP text, int type)
     Rtextconn this = con->private;
     const void *vmax = vmaxget();
 
-    for(R_xlen_t i = 0; i < nlines; i++)
+    for(R_xlen_t i = 0; i < nlines; i++) {
 	dnc +=
 	    /*     type =  1 |    2    |    3    <==>
 	     * encoding = "" | "bytes" | "UTF-8" */
 	    (double) strlen(type == 1 ? translateChar(STRING_ELT(text, i))
 			    : ((type == 3) ?translateCharUTF8(STRING_ELT(text, i))
 			       : CHAR(STRING_ELT(text, i))) ) + 1;
+	vmaxset(vmax);
+    }
     if (dnc >= (double) SIZE_MAX)
 	error(_("too many characters for text connection"));
     else nchars = (size_t) dnc;
@@ -3557,11 +3559,11 @@ static void text_init(Rconnection con, SEXP text, int type)
 	       : CHAR(STRING_ELT(text, i)));
 	while(*s) *t++ = *s++;
 	*t++ = '\n';
+	vmaxset(vmax);
     }
     *t = '\0';
     this->nchars = nchars;
     this->cur = this->save = 0;
-    vmaxset(vmax);
 }
 
 static Rboolean text_open(Rconnection con)
@@ -4621,6 +4623,7 @@ attribute_hidden SEXP do_writelines(SEXP call, SEXP op, SEXP args, SEXP env)
 	ssep = CHAR(STRING_ELT(sep, 0));
     else
 	ssep = translateChar0(STRING_ELT(sep, 0));
+    const void *vmax = vmaxget();
 
     /* New for 2.7.0: split the output if sink was split.
        It would be slightly simpler just to call Rvprintf if the
@@ -4630,18 +4633,22 @@ attribute_hidden SEXP do_writelines(SEXP call, SEXP op, SEXP args, SEXP env)
 	Rconnection con0;
 	do {
 	    con0 = getConnection(con_num);
-	    for(R_xlen_t i = 0; i < XLENGTH(text); i++)
+	    for(R_xlen_t i = 0; i < XLENGTH(text); i++) {
 		Rconn_printf(con0, "%s%s",
 			     useBytes ? CHAR(STRING_ELT(text, i)) :
 			     translateChar0(STRING_ELT(text, i)), ssep);
+		vmaxset(vmax);
+	    }
 	    con0->fflush(con0);
 	    con_num = getActiveSink(j++);
 	} while (con_num > 0);
     } else {
-	for(R_xlen_t i = 0; i < XLENGTH(text); i++)
+	for(R_xlen_t i = 0; i < XLENGTH(text); i++) {
 	    Rconn_printf(con, "%s%s",
 			 useBytes ? CHAR(STRING_ELT(text, i)) :
 			 translateChar0(STRING_ELT(text, i)), ssep);
+	    vmaxset(vmax);
+	}
     }
 
     if(!wasopen) {
@@ -5041,6 +5048,7 @@ attribute_hidden SEXP do_writebin(SEXP call, SEXP op, SEXP args, SEXP env)
     SEXP ans = R_NilValue;
     if(TYPEOF(object) == STRSXP) {
 	const char *s;
+	const void *vmax = vmaxget();
 	if(isRaw) {
 	    Rbyte *bytes;
 	    size_t np, outlen = 0;
@@ -5048,8 +5056,10 @@ attribute_hidden SEXP do_writebin(SEXP call, SEXP op, SEXP args, SEXP env)
 		for(i = 0; i < len; i++)
 		    outlen += strlen(CHAR(STRING_ELT(object, i))) + 1;
 	    else
-		for(i = 0; i < len; i++)
+		for(i = 0; i < len; i++) {
 		    outlen += strlen(translateChar0(STRING_ELT(object, i))) + 1;
+		    vmaxset(vmax);
+		}
 	    PROTECT(ans = allocVector(RAWSXP, outlen));
 	    bytes = RAW(ans);
 	    /* translateChar0() is the same as CHAR for IS_BYTES strings */
@@ -5060,6 +5070,7 @@ attribute_hidden SEXP do_writebin(SEXP call, SEXP op, SEXP args, SEXP env)
 		    s = translateChar0(STRING_ELT(object, i));
 		memcpy(bytes+np, s, strlen(s) + 1);
 		np +=  strlen(s) + 1;
+		vmaxset(vmax);
 	    }
 	} else {
 	    /* translateChar0() is the same as CHAR for IS_BYTES strings */
@@ -5069,6 +5080,7 @@ attribute_hidden SEXP do_writebin(SEXP call, SEXP op, SEXP args, SEXP env)
 		else
 		    s = translateChar0(STRING_ELT(object, i));
 		size_t nwrite = con->write(s, sizeof(char), strlen(s) + 1, con);
+		vmaxset(vmax);
 		if(!nwrite) {
 		    warning(_("problem writing to connection"));
 		    break;
@@ -5458,6 +5470,7 @@ attribute_hidden SEXP do_writechar(SEXP call, SEXP op, SEXP args, SEXP env)
        *characters*, but zero-padding extends the *byte* count, so sizing
        from max(strlen, nchars) is too small in an MBCS locale. */
     size_t *nbytes = (size_t *) R_alloc(n, sizeof(size_t));
+    const void *vmax = vmaxget();
     for(i = 0; i < n; i++) {
 	SEXP sii = STRING_ELT(object, i);
 	int tt = INTEGER(nchars)[i];
@@ -5488,6 +5501,7 @@ attribute_hidden SEXP do_writechar(SEXP call, SEXP op, SEXP args, SEXP env)
 	    }
 	    nbytes[i] = nb;
 	}
+	vmaxset(vmax);
     }
 
     len = 0;
@@ -5526,6 +5540,7 @@ attribute_hidden SEXP do_writechar(SEXP call, SEXP op, SEXP args, SEXP env)
 	warning(_("text connection used with %s(), results may be incorrect"),
 	          "writeChar");
 
+    vmax = vmaxget();
     for(i = 0; i < n; i++) {
 	len = INTEGER(nchars)[i];
 	si = STRING_ELT(object, i);
@@ -5591,6 +5606,7 @@ attribute_hidden SEXP do_writechar(SEXP call, SEXP op, SEXP args, SEXP env)
 	    } else
 		buf += lenb;
 	}
+	vmaxset(vmax);
     }
     if(!wasopen) {
         endcontext(&cntxt);
@@ -5666,6 +5682,7 @@ attribute_hidden SEXP do_pushback(SEXP call, SEXP op, SEXP args, SEXP env)
 	if(!q) error(_("could not allocate space for pushback"));
 	con->PushBack = q;
 	q += nexists;
+	const void *vmax = vmaxget();
 	for(i = 0; i < n; i++) {
 	    p = type == 1 ? translateChar(STRING_ELT(stext, n - i - 1))
 			  : ((type == 3) ? translateCharUTF8(STRING_ELT(stext, n - i - 1))
@@ -5675,6 +5692,7 @@ attribute_hidden SEXP do_pushback(SEXP call, SEXP op, SEXP args, SEXP env)
 	    strcpy(*q, p);
 	    if(newLine) strcat(*q, "\n");
 	    q++;
+	    vmaxset(vmax);
 	}
 	con->posPushBack = 0;
 	con->nPushBack += n;

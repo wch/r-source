@@ -71,6 +71,7 @@ static SEXP cross_colon(SEXP call, SEXP s, SEXP t)
 	for (i = 0; i < nls; i++) {
 	    const char *vi = translateChar(STRING_ELT(ls, i));
 	    size_t vs = strlen(vi);
+	    const void *vmax1 = vmaxget();
 	    for (j = 0; j < nlt; j++) {
 		const char *vj = translateChar(STRING_ELT(lt, j));
 		size_t vt = strlen(vj), len = vs + vt + 2;
@@ -78,7 +79,9 @@ static SEXP cross_colon(SEXP call, SEXP s, SEXP t)
 		snprintf(cbuf, len, "%s:%s", vi, vj);
 		SET_STRING_ELT(la, k, mkChar(cbuf));
 		k++;
+		vmaxset(vmax1);
 	    }
+	    vmaxset(vmax);
 	}
 	setAttrib(a, R_LevelsSymbol, la);
 	UNPROTECT(1);

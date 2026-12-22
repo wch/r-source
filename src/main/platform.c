@@ -512,6 +512,7 @@ attribute_hidden SEXP do_filecreate(SEXP call, SEXP op, SEXP args, SEXP rho)
     if (show == NA_LOGICAL) show = 0;
     n = LENGTH(fn);
     PROTECT(ans = allocVector(LGLSXP, n));
+    const void *vmax = vmaxget();
     for (i = 0; i < n; i++) {
 	LOGICAL(ans)[i] = 0;
 	if (STRING_ELT(fn, i) == NA_STRING) continue;
@@ -523,6 +524,7 @@ attribute_hidden SEXP do_filecreate(SEXP call, SEXP op, SEXP args, SEXP rho)
 	    warning(_("cannot create file '%s', reason '%s'"),
 		    translateChar(STRING_ELT(fn, i)), strerror(errno));
 	}
+	vmaxset(vmax);
     }
     UNPROTECT(1);
     return ans;
@@ -538,6 +540,7 @@ attribute_hidden SEXP do_fileremove(SEXP call, SEXP op, SEXP args, SEXP rho)
 	error(_("invalid first filename"));
     n = LENGTH(f);
     PROTECT(ans = allocVector(LGLSXP, n));
+    const void *vmax = vmaxget();
     for (i = 0; i < n; i++) {
 	if (STRING_ELT(f, i) != NA_STRING) {
 	    LOGICAL(ans)[i] =
@@ -550,6 +553,7 @@ attribute_hidden SEXP do_fileremove(SEXP call, SEXP op, SEXP args, SEXP rho)
 		warning(_("cannot remove file '%s', reason '%s'"),
 			translateChar(STRING_ELT(f, i)), strerror(errno));
 	} else LOGICAL(ans)[i] = FALSE;
+	vmaxset(vmax);
     }
     UNPROTECT(1);
     return ans;
@@ -588,7 +592,9 @@ attribute_hidden SEXP do_filesymlink(SEXP call, SEXP op, SEXP args, SEXP rho)
 
 #ifdef HAVE_SYMLINK
     PROTECT(ans = allocVector(LGLSXP, n));
+    const void *vmax = vmaxget();
     for (i = 0; i < n; i++) {
+	vmaxset(vmax); // at the top, as the body has 'continue's
 	if (STRING_ELT(f1, i%n1) == NA_STRING ||
 	    STRING_ELT(f2, i%n2) == NA_STRING)
 	    LOGICAL(ans)[i] = 0;
@@ -665,7 +671,9 @@ attribute_hidden SEXP do_filelink(SEXP call, SEXP op, SEXP args, SEXP rho)
     n = (n1 > n2) ? n1 : n2;
 #ifdef HAVE_LINK
     PROTECT(ans = allocVector(LGLSXP, n));
+    const void *vmax = vmaxget();
     for (i = 0; i < n; i++) {
+	vmaxset(vmax); // at the top, as the body has 'continue's
 	if (STRING_ELT(f1, i%n1) == NA_STRING ||
 	    STRING_ELT(f2, i%n2) == NA_STRING)
 	    LOGICAL(ans)[i] = 0;
@@ -743,6 +751,7 @@ attribute_hidden SEXP do_filerename(SEXP call, SEXP op, SEXP args, SEXP rho)
    if (n2 != n1)
        error(_("'%s' and '%s' are of different lengths"), "from", "to");
     PROTECT(ans = allocVector(LGLSXP, n1));
+    const void *vmax = vmaxget();
     for (i = 0; i < n1; i++) {
 	if (STRING_ELT(f1, i) == NA_STRING ||
 	    STRING_ELT(f2, i) == NA_STRING) {
@@ -778,6 +787,7 @@ attribute_hidden SEXP do_filerename(SEXP call, SEXP op, SEXP args, SEXP rho)
 	}
 	LOGICAL(ans)[i] = (res == 0);
 #endif
+	vmaxset(vmax);
     }
     UNPROTECT(1);
     return ans;
@@ -1091,6 +1101,9 @@ attribute_hidden SEXP do_fileinfo(SEXP call, SEXP op, SEXP args, SEXP rho)
 #endif
 	    }
 	}
+#ifndef Win32
+	vmaxset(vmax); // on Windows, ubuf and dbuf must survive
+#endif
     }
     setAttrib(ans, R_NamesSymbol, ansnames);
     PROTECT(xxclass = mkString("octmode"));
@@ -1116,6 +1129,7 @@ attribute_hidden SEXP do_direxists(SEXP call, SEXP op, SEXP args, SEXP rho)
 	error(_("invalid filename argument"));
     int n = LENGTH(fn);
     PROTECT(ans = allocVector(LGLSXP, n));
+    const void *vmax = vmaxget();
     for (int i = 0; i < n; i++) {
 #ifdef Win32
 	wchar_t *wfn = filenameToWchar(STRING_ELT(fn, i), TRUE);
@@ -1141,6 +1155,7 @@ attribute_hidden SEXP do_direxists(SEXP call, SEXP op, SEXP args, SEXP rho)
 	    LOGICAL(ans)[i] = (sb.st_mode & S_IFDIR) > 0;
 	} else LOGICAL(ans)[i] = 0;
 #endif
+	vmaxset(vmax);
     }
     // copy names?
     UNPROTECT(1);
@@ -1760,6 +1775,7 @@ attribute_hidden SEXP do_fileexists(SEXP call, SEXP op, SEXP args, SEXP rho)
 	error(_("invalid '%s' argument"), "file");
     nfile = LENGTH(file);
     ans = PROTECT(allocVector(LGLSXP, nfile));
+    const void *vmax = vmaxget();
     for (i = 0; i < nfile; i++) {
 	if (!(--ic)) {
 	    R_CheckUserInterrupt();
@@ -1789,6 +1805,7 @@ attribute_hidden SEXP do_fileexists(SEXP call, SEXP op, SEXP args, SEXP rho)
 		LOGICAL(ans)[i] = R_FileExists(p);
 #endif
 	} else LOGICAL(ans)[i] = FALSE;
+	vmaxset(vmax);
     }
     UNPROTECT(1); /* ans */
     return ans;
@@ -1838,7 +1855,8 @@ attribute_hidden SEXP do_fileaccess(SEXP call, SEXP op, SEXP args, SEXP rho)
     if (mode & 2) modemask |= W_OK;
     if (mode & 4) modemask |= R_OK;
     PROTECT(ans = allocVector(INTSXP, n));
-    for (i = 0; i < n; i++)
+    const void *vmax = vmaxget();
+    for (i = 0; i < n; i++) {
 	if (STRING_ELT(fn, i) != NA_STRING) {
 #ifdef Win32
 	    INTEGER(ans)[i] =
@@ -1848,6 +1866,8 @@ attribute_hidden SEXP do_fileaccess(SEXP call, SEXP op, SEXP args, SEXP rho)
 	    INTEGER(ans)[i] = p ? access(R_ExpandFileName(p), modemask): -1;
 #endif
 	} else INTEGER(ans)[i] = -1; /* treat NA as non-existent file */
+	vmaxset(vmax);
+    }
     UNPROTECT(1);
     return ans;
 }
@@ -2156,6 +2176,7 @@ attribute_hidden SEXP do_unlink(SEXP call, SEXP op, SEXP args, SEXP env)
 	if (expand)
 	    useglob = true;
 #endif
+	const void *vmax = vmaxget();
 	for (i = 0; i < nfiles; i++) {
 	    if (STRING_ELT(fn, i) != NA_STRING) {
 		names = translateChar(STRING_ELT(fn, i));
@@ -2182,6 +2203,7 @@ attribute_hidden SEXP do_unlink(SEXP call, SEXP op, SEXP args, SEXP env)
 		} else
 		    failures += R_unlink(names, recursive, force);
 	    } else failures++;
+	    vmaxset(vmax);
 	}
     }
     return ScalarInteger(failures ? 1 : 0);
@@ -2420,6 +2442,7 @@ attribute_hidden SEXP do_pathexpand(SEXP call, SEXP op, SEXP args, SEXP rho)
 	error(_("invalid '%s' argument"), "path");
     n = LENGTH(fn);
     PROTECT(ans = allocVector(STRSXP, n));
+    const void *vmax = vmaxget();
     for (i = 0; i < n; i++) {
 	SEXP tmp = STRING_ELT(fn, i);
 	if (tmp != NA_STRING) {
@@ -2443,6 +2466,7 @@ attribute_hidden SEXP do_pathexpand(SEXP call, SEXP op, SEXP args, SEXP rho)
 	    }
 	}
 	SET_STRING_ELT(ans, i, tmp);
+	vmaxset(vmax);
     }
     UNPROTECT(1);
     return ans;
@@ -2995,6 +3019,7 @@ attribute_hidden SEXP do_filecopy(SEXP call, SEXP op, SEXP args, SEXP rho)
 	if (*(dir + (wcslen(dir) - 1)) !=  L'\\')
 	    wcscat(dir, L"\\");
 	int nfail;
+	const void *vmax = vmaxget();
 	for (int i = 0; i < nfiles; i++) {
 	    if (STRING_ELT(fn, i) != NA_STRING) {
 	    	p = filenameToWchar(STRING_ELT(fn, i), TRUE);
@@ -3028,6 +3053,7 @@ attribute_hidden SEXP do_filecopy(SEXP call, SEXP op, SEXP args, SEXP rho)
 		} else nfail = 1;
 	    } else nfail = 1;
 	    LOGICAL(ans)[i] = (nfail == 0);
+	    vmaxset(vmax);
 	}
     }
     UNPROTECT(1);
@@ -3257,6 +3283,7 @@ attribute_hidden SEXP do_filecopy(SEXP call, SEXP op, SEXP args, SEXP rho)
 	if (*(dir + (strlen(dir) - 1)) !=  '/')
 	    strcat(dir, "/");
 	int nfail;
+	const void *vmax = vmaxget();
 	for (int i = 0; i < nfiles; i++) {
 	    if (STRING_ELT(fn, i) != NA_STRING) {
 		char from[R_PATH_MAX];
@@ -3285,6 +3312,7 @@ attribute_hidden SEXP do_filecopy(SEXP call, SEXP op, SEXP args, SEXP rho)
 		} else nfail = 1;
 	    } else nfail = 1;
 	    LOGICAL(ans)[i] = (nfail == 0);
+	    vmaxset(vmax);
 	}
     }
     UNPROTECT(1);
@@ -3349,6 +3377,7 @@ attribute_hidden SEXP do_syschmod(SEXP call, SEXP op, SEXP args, SEXP env)
     um = umask(0); umask(um);
 #endif
     PROTECT(ans = allocVector(LGLSXP, n));
+    const void *vmax = vmaxget();
     for (i = 0; i < n; i++) {
 	mode_t mode = (mode_t) modes[i % m];
 	if (mode == NA_INTEGER) mode = 0777;
@@ -3370,6 +3399,7 @@ attribute_hidden SEXP do_syschmod(SEXP call, SEXP op, SEXP args, SEXP env)
 #endif
 	} else res = 1;
 	LOGICAL(ans)[i] = (res == 0);
+	vmaxset(vmax);
     }
     UNPROTECT(2);
     return ans;
@@ -3429,6 +3459,7 @@ attribute_hidden SEXP do_readlink(SEXP call, SEXP op, SEXP args, SEXP env)
     SEXP ans = PROTECT(allocVector(STRSXP, n));
 #ifdef HAVE_READLINK
     char buf[R_PATH_MAX+1];
+    const void *vmax = vmaxget();
     for (int i = 0; i < n; i++) {
 	const char *p = translateCharFP2(STRING_ELT(paths, i));
 	if (p) {
@@ -3441,6 +3472,7 @@ attribute_hidden SEXP do_readlink(SEXP call, SEXP op, SEXP args, SEXP env)
 	    else if (errno == EINVAL) SET_STRING_ELT(ans, i, mkChar(""));
 	    else SET_STRING_ELT(ans, i,  NA_STRING);
 	} else SET_STRING_ELT(ans, i,  NA_STRING);
+	vmaxset(vmax);
     }
 #endif
     UNPROTECT(1);

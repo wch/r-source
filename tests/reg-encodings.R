@@ -472,3 +472,57 @@ stopifnot(exprs = {
     identical(sr, strrep("😀", nchar(su)))
 })
 
+
+
+## vectorized string and file functions kept each element's translation -- PR#19419
+if(gc()["Vcells", "gc trigger"] * 8 <= 2^28) # too slow with a large R_VSIZE
+local({
+    ## one latin1 character makes the whole string need translating
+    s  <- iconv(paste0(c("a", "b"), "\u00e4", strrep("z", 1000L)), "UTF-8", "latin1")
+    sp <- iconv(paste0(c("a", "b"), "\u00e4", strrep("z", 200L)), "UTF-8", "latin1")
+    invisible(gc())
+    ## translate more than the heap may grow to before a gc
+    n <- ceiling((gc()["Vcells", "gc trigger"] * 8 + 16 * 2^20) / 1000)
+    x  <- rep_len(s, n)
+    xp <- rep_len(sp, 5L * n)
+    ## TRUE if 'expr' runs in a heap its garbage alone cannot fill
+    fits <- function(expr) {
+        invisible(gc())
+        old <- mem.maxVSize()
+        on.exit(mem.maxVSize(old))
+        mem.maxVSize(min(old, gc()["Vcells", "gc trigger"] * 8 / 2^20 + 8))
+        tryCatch({ force(expr); TRUE }, error = function(e) {
+            if(!grepl("vector memory limit", conditionMessage(e))) stop(e)
+            FALSE
+        })
+    }
+    stopifnot(exprs = {
+        fits(enc2utf8(x))
+        fits(paste0(x, "\u00e4"))
+        fits(stopifnot(endsWith(x, c(s[1L], "z")))) # s[1L] translated once
+        fits(x < "b")
+        fits(writeLines(x, nullfile()))
+        fits(sprintf("%s", x))
+        fits(basename(xp))
+    })
+})
+## all ran out of memory in R <= 4.6.2
+
+
+## startsWith() & endsWith() recycling either argument -- PR#19419
+local({
+    x <- c("abc", NA, "\u00e4bc", iconv("\u00e4b", "UTF-8", "latin1"), "", "bc")
+    p <- c("a", "bc", NA, "\u00e4", "", iconv("\u00e4", "UTF-8", "latin1"), "c")
+    ref <- function(x, p, ends) {
+        n <- max(length(x), length(p))
+        x <- rep_len(x, n); p <- rep_len(p, n)
+        st <- if(ends) nchar(x) - nchar(p) + 1L else 1L
+        nchar(x) >= nchar(p) & substring(x, st, st + nchar(p) - 1L) == p
+    }
+    for(i in seq_along(x)) for(j in seq_along(p)) {
+        xi <- x[seq_len(i)]; pj <- p[seq_len(j)]
+        stopifnot(identical(startsWith(xi, pj), ref(xi, pj, FALSE)),
+                  identical(endsWith  (xi, pj), ref(xi, pj, TRUE)))
+    }
+})
+## same results in R <= 4.6.2, which translated both arguments in full

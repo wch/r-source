@@ -633,6 +633,7 @@ attribute_hidden SEXP do_cat(SEXP call, SEXP op, SEXP args, SEXP rho)
     width = 0;
     ntot = 0;
     nlines = 0;
+    const void *vmax = vmaxget();
     for (iobj = 0; iobj < nobjs; iobj++) {
 	s = VECTOR_ELT(objs, iobj);
 	if (iobj != 0 && !isNull(s))
@@ -682,6 +683,7 @@ attribute_hidden SEXP do_cat(SEXP call, SEXP op, SEXP args, SEXP rho)
 	    }
 	    for (i = 0; i < n; i++, ntot++) {
 		Rprintf("%s", p);
+		vmaxset(vmax); // p is not used again
 		width += (w + sepw);
 		if (i < (n - 1)) {
 		    cat_printsep(sepr, ntot);

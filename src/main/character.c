@@ -519,6 +519,7 @@ do_startsWith(SEXP call, SEXP op, SEXP args, SEXP env)
 		need_translate = FALSE;
 	    cp y0 = need_translate ? translateCharUTF8(el) : CHAR(el);
 	    int ylen = (int) strlen(y0);
+	    const void *vmax = vmaxget();
 	    for (R_xlen_t i = 0; i < n1; i++) {
 		SEXP el = STRING_ELT(x, i);
 		if (el == NA_STRING) {
@@ -536,59 +537,61 @@ do_startsWith(SEXP call, SEXP op, SEXP args, SEXP env)
 			}
 		    }
 		}
+		vmaxset(vmax);
 	    }
 	}
     } else { // n2 > 1
-	// convert both inputs to UTF-8
-	cp *x0 = (cp *) R_alloc(n1, sizeof(char *));
-	cp *y0 = (cp *) R_alloc(n2, sizeof(char *));
-	// and record lengths, -1 for NA
-	int *x1 = (int *) R_alloc(n1, sizeof(int));
-	int *y1 = (int *) R_alloc(n2, sizeof(int));
-	for (R_xlen_t i = 0; i < n1; i++) {
-	    SEXP el = STRING_ELT(x, i);
-	    if (el == NA_STRING)
-		x1[i] = -1;
-	    else {
-		x0[i] = translateCharUTF8(el);
-		x1[i] = (int) strlen(x0[i]);
+	/* Translate a recycled argument, the shorter one, once and keep
+	   its translations; translate each element of the other just for
+	   its comparison, so that memory does not grow with its length. */
+	bool x_short = n1 < n2;
+	SEXP shrt = x_short ? x : Xfix, lng = x_short ? Xfix : x;
+	R_xlen_t ns = x_short ? n1 : n2;
+	cp *s0 = NULL; // stays NULL when the lengths are equal
+	size_t *slen = NULL;
+	if (ns < n) {
+	    s0 = (cp *) R_alloc(ns, sizeof(cp));
+	    slen = (size_t *) R_alloc(ns, sizeof(size_t));
+	    for (R_xlen_t j = 0; j < ns; j++) {
+		SEXP es = STRING_ELT(shrt, j);
+		s0[j] = (es == NA_STRING) ? NULL : translateCharUTF8(es);
+		slen[j] = s0[j] ? strlen(s0[j]) : 0;
 	    }
 	}
-	for (R_xlen_t i = 0; i < n2; i++) {
-	    SEXP el = STRING_ELT(Xfix, i);
-	    if (el == NA_STRING)
-		y1[i] = -1;
-	    else {
-		y0[i] = translateCharUTF8(el);
-		y1[i] = (int) strlen(y0[i]);
-	    }
-	}
-	R_xlen_t i, i1, i2;
-	if(PRIMVAL(op) == 0) { // 0 = startsWith, 1 = endsWith
-	    MOD_ITERATE2(n, n1, n2, i, i1, i2, {
-		    if (x1[i1] < 0 || y1[i2] < 0)
-			LOGICAL(ans)[i] = NA_LOGICAL;
-		    else if (x1[i1] < y1[i2])
+	const void *vmax = vmaxget();
+	R_xlen_t i, j;
+	MOD_ITERATE1(n, ns, i, j, {
+		// translate every non-NA element, as this may signal an error
+		cp s;
+		size_t sl;
+		if (s0) {
+		    s = s0[j];
+		    sl = slen[j];
+		} else {
+		    SEXP es = STRING_ELT(shrt, j);
+		    s = (es == NA_STRING) ? NULL : translateCharUTF8(es);
+		    sl = s ? strlen(s) : 0;
+		}
+		SEXP el = STRING_ELT(lng, i);
+		cp l = (el == NA_STRING) ? NULL : translateCharUTF8(el);
+		if (!s || !l)
+		    LOGICAL(ans)[i] = NA_LOGICAL;
+		else {
+		    size_t ll = strlen(l);
+		    cp x0 = x_short ? s : l;
+		    cp y0 = x_short ? l : s;
+		    size_t xlen = x_short ? sl : ll;
+		    size_t ylen = x_short ? ll : sl;
+		    if (xlen < ylen)
 			LOGICAL(ans)[i] = 0;
-		    else // memcmp should be faster than strncmp
+		    else if (PRIMVAL(op) == 0) // startsWith
+			LOGICAL(ans)[i] = memcmp(x0, y0, ylen) == 0;
+		    else // endsWith
 			LOGICAL(ans)[i] =
-			    memcmp(x0[i1], y0[i2], y1[i2]) == 0;
-		});
-	} else { // endsWith
-	    MOD_ITERATE2(n, n1, n2, i, i1, i2, {
-		    if (x1[i1] < 0 || y1[i2] < 0)
-			LOGICAL(ans)[i] = NA_LOGICAL;
-		    else {
-			int off = x1[i1] - y1[i2];
-			if (off < 0)
-			    LOGICAL(ans)[i] = 0;
-			else {
-			    LOGICAL(ans)[i] =
-				memcmp(x0[i1] + off, y0[i2], y1[i2]) == 0;
-			}
-		    }
-		});
-	}
+			    memcmp(x0 + (xlen - ylen), y0, ylen) == 0;
+		}
+		vmaxset(vmax);
+	    });
     }
     UNPROTECT(1);
     return ans;
@@ -721,8 +724,8 @@ do_substrgets(SEXP call, SEXP op, SEXP args, SEXP env)
 		substrset(buf, v_ss, ienc2, start, stop, i, i % v);
 		SET_STRING_ELT(s, i, mkCharCE(buf, ienc2));
 	    }
+	    vmaxset(vmax);
 	}
-	vmaxset(vmax);
 
 	R_FreeStringBufferL(&cbuff);
     }

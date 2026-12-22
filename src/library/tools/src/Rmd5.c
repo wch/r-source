@@ -56,6 +56,7 @@ SEXP Rmd5(SEXP files)
     /* otherwise list of files */
     if(!isString(files)) error(_("argument 'files' must be character"));
     PROTECT(ans = allocVector(STRSXP, nfiles));
+    const void *vmax = vmaxget();
     for(i = 0; i < nfiles; i++) {
 #ifdef _WIN32
 	wpath = filenameToWchar(STRING_ELT(files, i), FALSE);
@@ -82,6 +83,7 @@ SEXP Rmd5(SEXP files)
 	    }
 	    fclose(fp);
 	}
+	vmaxset(vmax);
     }
     UNPROTECT(1);
     return ans;

@@ -2591,6 +2591,7 @@ attribute_hidden SEXP do_mget(SEXP call, SEXP op, SEXP args, SEXP rho)
 
     PROTECT(ans = allocVector(VECSXP, nvals));
 
+    const void *vmax = vmaxget();
     for(int i = 0; i < nvals; i++) {
 	Rboolean wants_S4 = FALSE;
 	const char *modestr = CHAR(STRING_ELT(CADDR(args), i % nmode));
@@ -2599,6 +2600,7 @@ attribute_hidden SEXP do_mget(SEXP call, SEXP op, SEXP args, SEXP rho)
 	SEXP ans_i = gfind(translateChar(STRING_ELT(x, i % nvals)), env,
 			   gmode, wants_S4, nf, ginherits, rho);
 	SET_VECTOR_ELT(ans, i, lazy_duplicate(ans_i));
+	vmaxset(vmax);
     }
 
     setAttrib(ans, R_NamesSymbol, lazy_duplicate(x));

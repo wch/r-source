@@ -240,7 +240,6 @@ static bool smin(SEXP x, SEXP *value, bool narm)
 {
     SEXP s = NA_STRING; /* -Wall */
     bool updated = false;
-    const void *vmax = vmaxget(); // precautionary for Scollate
 
     for (R_xlen_t i = 0; i < XLENGTH(x); i++) {
 	if (STRING_ELT(x, i) != NA_STRING) {
@@ -257,7 +256,6 @@ static bool smin(SEXP x, SEXP *value, bool narm)
     }
     *value = s;
 
-    vmaxset(vmax);
     return updated;
 }
 
@@ -310,7 +308,6 @@ static bool smax(SEXP x, SEXP *value, bool narm)
 {
     SEXP s = NA_STRING; /* -Wall */
     bool updated = false;
-    const void *vmax = vmaxget(); // precautionary for Scollate
 
     for (R_xlen_t i = 0; i < XLENGTH(x); i++) {
 	if (STRING_ELT(x, i) != NA_STRING) {
@@ -327,7 +324,6 @@ static bool smax(SEXP x, SEXP *value, bool narm)
     }
     *value = s;
 
-    vmaxset(vmax);
     return updated;
 }
 

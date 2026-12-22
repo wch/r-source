@@ -883,6 +883,7 @@ attribute_hidden SEXP do_basename(SEXP call, SEXP op, SEXP args, SEXP rho)
     if (TYPEOF(s = CAR(args)) != STRSXP)
 	error(_("a character vector argument expected"));
     PROTECT(ans = allocVector(STRSXP, n = LENGTH(s)));
+    const void *vmax = vmaxget();
     for(i = 0; i < n; i++) {
 	if (STRING_ELT(s, i) == NA_STRING)
 	    SET_STRING_ELT(ans, i, NA_STRING);
@@ -896,6 +897,7 @@ attribute_hidden SEXP do_basename(SEXP call, SEXP op, SEXP args, SEXP rho)
             while(ff && (pp[ff-1] != '\\' && pp[ff-1] != '/')) ff--;
             SET_STRING_ELT(ans, i, mkCharLenCE(pp+ff, ll-ff, CE_UTF8));
 	}
+	vmaxset(vmax);
     }
     UNPROTECT(1);
     return(ans);
@@ -912,6 +914,7 @@ attribute_hidden SEXP do_basename(SEXP call, SEXP op, SEXP args, SEXP rho)
     if (TYPEOF(s = CAR(args)) != STRSXP)
 	error(_("a character vector argument expected"));
     PROTECT(ans = allocVector(STRSXP, n = LENGTH(s)));
+    const void *vmax = vmaxget();
     for(i = 0; i < n; i++) {
 	if (STRING_ELT(s, i) == NA_STRING)
 	    SET_STRING_ELT(ans, i, NA_STRING);
@@ -927,6 +930,7 @@ attribute_hidden SEXP do_basename(SEXP call, SEXP op, SEXP args, SEXP rho)
 	    while(ff && pp[ff-1] != fsp) ff--;
 	    SET_STRING_ELT(ans, i, mkCharLenCE(pp+ff, (int)(ll-ff), CE_NATIVE));
 	}
+	vmaxset(vmax);
     }
     UNPROTECT(1);
     return(ans);
@@ -959,7 +963,9 @@ attribute_hidden SEXP do_dirname(SEXP call, SEXP op, SEXP args, SEXP rho)
     if (TYPEOF(s = CAR(args)) != STRSXP)
 	error(_("a character vector argument expected"));
     PROTECT(ans = allocVector(STRSXP, n = LENGTH(s)));
+    const void *vmax = vmaxget();
     for(i = 0; i < n; i++) {
+	vmaxset(vmax); // at the top, as the body has 'continue's
 	if (STRING_ELT(s, i) == NA_STRING)
 	    SET_STRING_ELT(ans, i, NA_STRING);
 	else {
@@ -1020,7 +1026,9 @@ attribute_hidden SEXP do_dirname(SEXP call, SEXP op, SEXP args, SEXP rho)
     if (TYPEOF(s = CAR(args)) != STRSXP)
 	error(_("a character vector argument expected"));
     PROTECT(ans = allocVector(STRSXP, n = LENGTH(s)));
+    const void *vmax = vmaxget();
     for(i = 0; i < n; i++) {
+	vmaxset(vmax); // at the top, as the body has 'continue's
 	if (STRING_ELT(s, i) == NA_STRING)
 	    SET_STRING_ELT(ans, i, NA_STRING);
 	else {
@@ -1080,6 +1088,7 @@ attribute_hidden SEXP do_normalizepath(SEXP call, SEXP op, SEXP args, SEXP rho)
 /* Does any platform not have this? */
 #ifdef HAVE_REALPATH
     PROTECT(ans = allocVector(STRSXP, n));
+    const void *vmax = vmaxget();
     for (i = 0; i < n; i++) {
 	elp = STRING_ELT(paths, i);
 	if (elp == NA_STRING) {
@@ -1106,11 +1115,13 @@ attribute_hidden SEXP do_normalizepath(SEXP call, SEXP op, SEXP args, SEXP rho)
 	}
 	else if (mustWork == 1) error("fatal translation error");
 	else SET_STRING_ELT(ans, i, elp);
+	vmaxset(vmax);
     }
 #else
     bool OK;
     warning("this platform does not have realpath so the results may not be canonical");
     PROTECT(ans = allocVector(STRSXP, n));
+    const void *vmax = vmaxget();
     for (i = 0; i < n; i++) {
 	elp = STRING_ELT(paths, i);
 	if (elp == NA_STRING) {
@@ -1142,6 +1153,7 @@ attribute_hidden SEXP do_normalizepath(SEXP call, SEXP op, SEXP args, SEXP rho)
 	    else if (mustWork == NA_LOGICAL)
 		warning("path[%d]=\"%s\": %s", i+1, path, strerror(errno));
 	}
+	vmaxset(vmax);
     }
 #endif
     UNPROTECT(1);
@@ -2380,6 +2392,7 @@ attribute_hidden SEXP do_enc2(SEXP call, SEXP op, SEXP args, SEXP env)
     if (!isString(CAR(args)))
 	errorcall(call, "argument is not a character vector");
     ans = CAR(args);
+    const void *vmax = vmaxget();
     for (i = 0; i < XLENGTH(ans); i++) {
 	el = STRING_ELT(ans, i);
 	if (el == NA_STRING) continue;
@@ -2397,6 +2410,7 @@ attribute_hidden SEXP do_enc2(SEXP call, SEXP op, SEXP args, SEXP env)
 	    else
 		SET_STRING_ELT(ans, i, mkChar(translateChar(el)));
 	}
+	vmaxset(vmax);
     }
     if(duped) UNPROTECT(1);
     return ans;
@@ -2655,7 +2669,6 @@ attribute_hidden SEXP do_ICUget(SEXP call, SEXP op, SEXP args, SEXP rho)
     return mkString(ans);
 }
 
-/* Caller has to manage the R_alloc stack */
 /* NB: strings can have equal collation weight without being identical */
 attribute_hidden
 int Scollate(SEXP a, SEXP b)
@@ -2706,11 +2719,17 @@ int Scollate(SEXP a, SEXP b)
 	}
 	errno = errsv;
     }
+    const void *vmax = vmaxget();
+    int result;
+
     // translation may use escapes, but that is OK here
-    if (collator == NULL)
-	return collationLocaleSet == 2 ?
+    if (collator == NULL) {
+	result = collationLocaleSet == 2 ?
 	    strcmp(translateChar(a), translateChar(b)) :
 	    strcoll(translateChar(a), translateChar(b));
+	vmaxset(vmax);
+	return result;
+    }
 
     UCharIterator aIter, bIter;
     const char *as = translateCharUTF8(a), *bs = translateCharUTF8(b);
@@ -2718,7 +2737,8 @@ int Scollate(SEXP a, SEXP b)
     uiter_setUTF8(&aIter, as, len1);
     uiter_setUTF8(&bIter, bs, len2);
     UErrorCode status = U_ZERO_ERROR;
-    int result = ucol_strcollIter(collator, &aIter, &bIter, &status);
+    result = ucol_strcollIter(collator, &aIter, &bIter, &status);
+    vmaxset(vmax);
     if (U_FAILURE(status)) error("could not collate using ICU");
     return result;
 }
@@ -2752,17 +2772,25 @@ static int Rstrcoll(const char *s1, const char *s2)
 
 int Scollate(SEXP a, SEXP b)
 {
+    const void *vmax = vmaxget();
+    int result;
+
     if(getCharCE(a) == CE_UTF8 || getCharCE(b) == CE_UTF8)
-	return Rstrcoll(translateCharUTF8(a), translateCharUTF8(b));
+	result = Rstrcoll(translateCharUTF8(a), translateCharUTF8(b));
     else
-	return strcoll(translateChar(a), translateChar(b));
+	result = strcoll(translateChar(a), translateChar(b));
+    vmaxset(vmax);
+    return result;
 }
 
 # else
 attribute_hidden
 int Scollate(SEXP a, SEXP b)
 {
-    return strcoll(translateChar(a), translateChar(b));
+    const void *vmax = vmaxget();
+    int result = strcoll(translateChar(a), translateChar(b));
+    vmaxset(vmax);
+    return result;
 }
 
 # endif
