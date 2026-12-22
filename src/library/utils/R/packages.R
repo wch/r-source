@@ -252,6 +252,7 @@ function(contriburl = contrib.url(repos, type), method,
         res <- f(res)
     }
 
+    class(res) <- c("available_packages_db", class(res))
     res
 }
 
@@ -794,7 +795,10 @@ installed.packages <-
         }
     }
 
-    .fixupPkgMat(retval, fields, priority, subarch)
+    retval <- .fixupPkgMat(retval, fields, priority, subarch)
+    
+    class(retval) <- c("installed_packages_db", class(retval))
+    retval
 }
 
 .fixupPkgMat <- function(mat, fields, priority, subarch=NULL)
