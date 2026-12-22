@@ -471,6 +471,17 @@ static pid_t timeout_wait(int *wstatus)
 {
     pid_t wres;
 
+    /* Wait for the child to end without relying on SIGCHLD, which may be
+       delivered to another thread (PR#19426). Do not reap the child yet
+       (WNOWAIT), so that its pid cannot be re-used while signals are still
+       being handled. The sigsuspend() loop below is still needed on macOS,
+       where waitid() also returns when the child is only stopped; it cannot
+       miss SIGCHLD there, as sigprocmask() blocks it in all threads. */
+    int saveerrno = errno;
+    siginfo_t info;
+    while(waitid(P_PID, tost.child_pid, &info, WEXITED | WNOWAIT) == -1 &&
+	  errno == EINTR);
+
     /* make sure we do not accidentally send signals to a new process
        with re-used pid from the child */
     sigset_t ss;
@@ -478,7 +489,6 @@ static pid_t timeout_wait(int *wstatus)
     sigset_t unblocked_ss;
     sigprocmask(SIG_BLOCK, &ss, &unblocked_ss);
 
-    int saveerrno = errno;
     while((wres = waitpid(tost.child_pid, wstatus, WNOHANG)) == 0)
 	sigsuspend(&unblocked_ss);
 
