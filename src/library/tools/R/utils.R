@@ -2549,6 +2549,7 @@ function(dir, envir, meta = character())
 
 ### ** .split_dependencies
 
+parse_package_dependency_specs <-
 .split_dependencies <-
 function(x)
 {

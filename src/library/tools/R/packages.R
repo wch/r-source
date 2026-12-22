@@ -526,6 +526,7 @@ function(packages = NULL, db = package_dependencies_db(),
     depends
 }
 
+expand_package_dependency_type_spec <-
 .expand_dependency_type_spec <-
 function(x)
 {
