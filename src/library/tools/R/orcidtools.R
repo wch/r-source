@@ -1,7 +1,7 @@
 #  File src/library/tools/R/orcidtools.R
 #  Part of the R package, https://www.R-project.org
 #
-#  Copyright (C) 2024 The R Core Team
+#  Copyright (C) 2024-2026 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -70,23 +70,67 @@
            function(e) e$comment["ORCID"] %||% NA_character_,
            "")
 
+### ** .ORCID_iD_db_from_package_metadata
+
+.ORCID_iD_db_from_package_metadata <-
+function(meta)
+{
+    pfm <- .persons_from_metadata(meta = meta)
+    ids <- .ORCID_iD_from_person(pfm)
+    ids <- ids[!is.na(ids)]
+    data.frame(ID = c(character(), ids),
+               Parent = rep_len("DESCRIPTION", length(ids)))
+}
+
+### ** .ORCID_iD_db_from_package_citation
+
+.ORCID_iD_db_from_package_citation <-
+function(dir, meta, installed = FALSE)
+{
+    pfc <- .persons_from_citation(dir, installed = installed)
+    ids <- .ORCID_iD_from_person(pfc)
+    ids <- ids[!is.na(ids)]
+    data.frame(ID = c(character(), ids),
+               Parent = rep_len(if(installed)
+                                    "CITATION"
+                                else
+                                    file.path("inst", "CITATION"),
+                                length(ids)))
+}
+
 ### ** .ORCID_iD_db_from_package_sources
 
 .ORCID_iD_db_from_package_sources <-
 function(dir, add = FALSE)
 {
-    ids1 <- .ORCID_iD_from_person(.persons_from_metadata(dir))
-    ids1 <- ids1[!is.na(ids1)]
-    ids2 <- .ORCID_iD_from_person(.persons_from_citation(dir))
-    ids2 <- ids2[!is.na(ids2)]
-    db  <- data.frame(ID = c(character(), ids1, ids2),
-                      Parent = c(rep_len("DESCRIPTION",
-                                         length(ids1)),
-                                 rep_len("inst/CITATION",
-                                         length(ids2))))
+    meta <- .get_package_metadata(dir, FALSE)
+    db <- rbind(.ORCID_iD_db_from_package_metadata(meta),
+                .ORCID_iD_db_from_package_citation(dir, meta))
     if(add)
         db$Parent <- file.path(basename(dir), db$Parent)
     db
+}
+
+### ** .ORCID_iD_db_from_installed_packages
+
+.ORCID_iD_db_from_installed_packages <-
+function(packages, lib.loc = NULL, verbose = FALSE)
+{
+    if(!length(packages)) return()
+    one <- function(p) {
+        if(verbose)
+            message(sprintf("processing %s", p))
+        dir <- system.file(package = p, lib.loc = lib.loc)
+        if(dir == "") return()
+        meta <- .read_description(file.path(dir, "DESCRIPTION"))
+        db <- rbind(.ORCID_iD_db_from_package_metadata(meta),
+                    .ORCID_iD_db_from_package_citation(dir, meta, TRUE))
+        db$Parent <- file.path(p, db$Parent)
+        db
+    }
+    do.call(rbind,
+            c(lapply(packages, one),
+              list(make.row.names = FALSE)))
 }
 
 ### Local variables: ***

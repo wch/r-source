@@ -2310,7 +2310,9 @@ function(file, encoding = NA, keep.source = getOption("keep.source"))
 
 ### ** .persons_from_metadata
 
-.persons_from_metadata <- function(dir, meta = NULL) {
+.persons_from_metadata <-
+function(dir, meta = NULL)
+{
     if(is.null(meta))
         meta <- .get_package_metadata(dir)
     if(!is.na(aar <- meta["Authors@R"])) {
@@ -2324,8 +2326,11 @@ function(file, encoding = NA, keep.source = getOption("keep.source"))
 
 ### ** .persons_from_citation
 
-.persons_from_citation <- function(dir, installed = FALSE) {
-    meta <- .get_package_metadata(dir, installed = installed)
+.persons_from_citation <- 
+function(dir, meta = NULL, installed = FALSE)
+{
+    if(is.null(meta))
+        meta <- .get_package_metadata(dir, installed = installed)
     path <- if(installed)
                 "CITATION"
             else
