@@ -486,10 +486,10 @@ attribute_hidden SEXP do_saveToConn(SEXP call, SEXP op, SEXP args, SEXP env)
 	error(_("invalid '%s' argument"), "version");
     if (version < 2)
 	error(_("cannot save to connections in version %d format"), version);
-    source = CAR(nthcdr(args,4));
+    source = CAD4R(args);
     if (source != R_NilValue && TYPEOF(source) != ENVSXP)
 	error(_("invalid '%s' argument"), "environment");
-    ep = asLogical(CAR(nthcdr(args,5)));
+    ep = asLogical(CAD5R(args));
     if (ep == NA_LOGICAL)
 	error(_("invalid '%s' argument"), "eval.promises");
 
@@ -624,7 +624,7 @@ attribute_hidden SEXP do_loadFromConn2(SEXP call, SEXP op, SEXP args, SEXP env)
 	    res = RestoreToEnv(R_Unserialize(&in), aenv);
 	    R_InitReadItemDepth = old_InitReadItemDepth;
 	    R_ReadItemDepth = old_ReadItemDepth;
-	} else 
+	} else
 	    res = R_SerializeInfo(&in);
 	if(!wasopen) {
 	    /* PROTECT is paranoia: some close() method might allocate */
