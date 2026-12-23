@@ -1,7 +1,7 @@
 #  File src/library/tools/R/makeLazyLoad.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
-#  Copyright (C) 1995-2022 The R Core Team
+#  Copyright (C) 1995-2026 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -166,6 +166,11 @@ makeLazyLoadDB <- function(from, filebase, compress = TRUE, ascii = FALSE,
     if (is.na(ascii)) stop("'ascii' must be TRUE or FALSE", domain = NA)
     ascii <- as.integer(ascii)
 
+    ## Reproducible builds: override srcfilecopy timestamps with
+    ## SOURCE_DATE_EPOCH before serialization into the lazy-load databases of packages.
+    timestamp <- Sys.getenv("SOURCE_DATE_EPOCH")
+    timestamp <- if (nzchar(timestamp)) .POSIXct(as.numeric(timestamp), "UTC") # else NULL
+
     envlist <- function(e)
         .Internal(getVarsFromFrame(ls(e, all.names = TRUE), e, FALSE))
 
@@ -268,6 +273,10 @@ makeLazyLoadDB <- function(from, filebase, compress = TRUE, ascii = FALSE,
                     if (identical(e, nsinfo) && "path" %in% names(bindings))
                         bindings[["path"]] <- set.install.dir
                 }
+
+                if(!is.null(timestamp) && inherits(e, "srcfilecopy") &&
+                   "timestamp" %in% names(bindings))
+                    bindings[["timestamp"]] <- timestamp
 
                 if (inherits(e, "srcfile"))
                     key <- lazyenvhook(e, bindings, c("lines", "parseData"))

@@ -18,8 +18,8 @@
 
 Sys.time <- function() .POSIXct(.Internal(Sys.time()))
 
-## Reproducible builds: prefer SOURCE_DATE_EPOCH over the default
-## wall-clock time and over build-time file mtimes.  The timestamps
+## Reproducible builds: prefer SOURCE_DATE_EPOCH over the
+## wall-clock time.  The timestamps
 ## are serialized into the lazy-load databases of installed packages.
 t_or_Sys.time <- function(t = Sys.getenv("SOURCE_DATE_EPOCH"))
     if(nzchar(t)) .POSIXct(as.numeric(t), "UTC") else Sys.time()

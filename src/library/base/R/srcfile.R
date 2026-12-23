@@ -1,7 +1,7 @@
 #  File src/library/base/R/srcfile.R
 #  Part of R, https://www.R-project.org
 #
-#  Copyright (C) 1995-2026 The R Core Team
+#  Copyright (C) 1995-2017 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -36,7 +36,7 @@ srcfile <- function(filename, encoding = getOption("encoding"), Enc = "unknown")
     e$Enc <- Enc
 
     class(e) <- "srcfile"
-    return(e)
+    e
 }
 
 print.srcfile <- function(x, ...) {
@@ -105,15 +105,15 @@ close.srcfile <- function(con, ...) {
 
 # srcfilecopy saves a copy of lines from a file
 
-srcfilecopy <- function(filename, lines, timestamp = t_or_Sys.time(), isFile = FALSE) {
+srcfilecopy <- function(filename, lines, timestamp = Sys.time(), isFile = FALSE) {
     stopifnot(is.character(filename), length(filename) == 1L)
-
-    e <- new.env(parent=emptyenv())
 
     # Remove embedded newlines
     if (any(grepl("\n", lines, fixed = TRUE, useBytes = TRUE)))
 	lines <- unlist(strsplit(sub("$", "\n", as.character(lines)), "\n"))
 
+    e <- new.env(parent=emptyenv())
+    
     e$filename <- filename
     e$wd <- getwd()
     e$isFile <- isFile
@@ -159,7 +159,7 @@ srcfilealias <- function(filename, srcfile) {
     e$original <- srcfile
 
     class(e) <- c("srcfilealias", "srcfile")
-    return(e)
+    e
 }
 
 open.srcfilealias <- function(con, line, ...)
@@ -168,12 +168,12 @@ open.srcfilealias <- function(con, line, ...)
 close.srcfilealias <- function(con, ...)
     close(con$original, ...)
 
-.isOpen <- function(srcfile) {
-    conn <- srcfile$conn
-    return( !is.null(conn) && isOpen(conn) )
-}
+.isOpen <- function(srcfile)
+    !is.null(conn <- srcfile$conn) && isOpen(conn) 
+
 
 getSrcLines <- function(srcfile, first, last) {
+    ## NB  srcfile (implemented as environment) may be modified here
     if (first > last) return(character())
     if (inherits(srcfile, "srcfilealias"))
     	srcfile <- srcfile$original

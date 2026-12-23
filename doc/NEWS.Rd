@@ -187,7 +187,9 @@
       \item New \code{t_or_Sys.time(t)} utility with \code{t} defaulting
       to the \env{SOURCE_DATE_EPOCH} environment variable allows to provide
       \dQuote{reproducible builds} of \R, thanks to \I{Dirk Eddelbuettel}'s
-      \PR{19417} and 5 previous \acronym{PR}s.
+      \PR{19417} and 5 previous \acronym{PR}s.  Similarly, when creating
+      lazy-load databases, a valid \env{SOURCE_DATE_EPOCH} is used as
+      timestamp, thanks to \I{Suharto Anggono}.
 
       \item \code{license()} or \code{licence()} now \emph{return} the
       licence text.
@@ -822,6 +824,7 @@
       \code{length(vec)} and the location found exceed \eqn{2^{30}}{2^30},
       thanks to \I{Eric Brown}'s \PR{19424}.
       In addition, \code{checkNA = FALSE} now also has the desired effect.
+      ----------------------- FIXME ----------------
     }
   }
 }

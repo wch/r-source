@@ -35,7 +35,7 @@
 }
 \usage{
 srcfile(filename, encoding = getOption("encoding"), Enc = "unknown")
-srcfilecopy(filename, lines, timestamp = t_or_Sys.time(), isFile = FALSE)
+srcfilecopy(filename, lines, timestamp = Sys.time(), isFile = FALSE)
 srcfilealias(filename, srcfile)
 getSrcLines(srcfile, first, last)
 srcref(srcfile, lloc)
@@ -55,7 +55,7 @@ srcref(srcfile, lloc)
     \code{encoding} argument of \code{\link{parse}}.}
   \item{lines}{ A character vector of source lines.  Other \R objects
     will be coerced to character. }
-  \item{timestamp}{time(stamp) to use on a copy of the file; defaults to \code{\link{t_or_Sys.time}()}.}
+  \item{timestamp}{time(stamp) to use on a copy of the file.}
   \item{isFile}{logical indicating that this \code{srcfilecopy} is known to come from a file system file.}
   \item{srcfile}{ A \code{srcfile} object. }
   \item{first, last, line}{ Line numbers. }
