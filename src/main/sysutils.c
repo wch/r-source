@@ -1736,6 +1736,7 @@ static int translateToNative(const char *ans, R_StringBuffer *cbuff,
     char *outbuf;
     size_t inb, outb, res;
     bool failed = false;
+    int errsv = errno;
 
     if(ttype == NT_FROM_LATIN1) {
 	if(!latin1_obj) {
@@ -1827,6 +1828,7 @@ next_char:
 	goto next_char;
     }
     *outbuf = '\0';
+    errno = errsv;
     if (mustWork && failed) {
 	/* Release the buffer before signalling: options(warn = 2) turns
 	   the warning into an error, and the unwind would leak it. */
@@ -1965,6 +1967,7 @@ static int translateToUTF8(const char *ans, R_StringBuffer *cbuff,
     char *outbuf;
     size_t inb, outb, res;
     bool failed = false;
+    int errsv = errno;
 
     if (ttype == NT_FROM_LATIN1)
 #ifdef HAVE_ICONV_CP1252
@@ -2008,6 +2011,7 @@ next_char:
     }
     *outbuf = '\0';
     Riconv_close(obj);
+    errno = errsv;
     if (mustWork && failed) {
 	/* Escape the string for the message into a second buffer rather
 	   than R_alloc() it with reEnc(): an allocation error there would
@@ -2136,6 +2140,7 @@ static int translateToWchar(const char *ans, R_StringBuffer *cbuff,
     char *outbuf;
     size_t inb, outb, res;
     bool failed = false;
+    int errsv = errno;
 
     if(ttype == NT_FROM_LATIN1) {
 	if(!latin1_wobj) {
@@ -2198,6 +2203,7 @@ next_char:
     }
     *((wchar_t *) outbuf) = L'\0'; /* terminate wide string */
     if(ttype == NT_FROM_NATIVE) Riconv_close(obj);
+    errno = errsv;
     if (mustWork && failed) {
 	/* As in translateToUTF8(): no R_alloc() while the buffers are
 	   live, and release them before signalling. */
@@ -2260,9 +2266,13 @@ static int reEncodeIconv(const char *x, size_t length, R_StringBuffer *cbuff,
     char *outbuf;
     size_t inb, outb, res;
     bool fromWchar = !strcmp(fromcode, TO_WCHAR);
+    int errsv = errno;
 
     obj = Riconv_open(tocode, fromcode);
-    if(obj == (void *)(-1)) return 1;
+    if(obj == (void *)(-1)) {
+	errno = errsv;
+	return 1;
+    }
     R_AllocStringBuffer(0, cbuff);
 top_of_loop:
     inbuf = x;
@@ -2327,6 +2337,7 @@ next_char:
     }
     Riconv_close(obj);
     *outbuf = '\0';
+    errno = errsv;
     return 0;
 }
 
