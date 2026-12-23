@@ -574,7 +574,7 @@ function()
                  lapply(pfiles,
                         function(f)
                             readRDS(f)$DESCRIPTION[package_dependencies_db_fields]))
-    rownames(y) <- y[, 1L]
+    dimnames(y) <- list(y[, 1L], package_dependencies_db_fields)
     y
 }
 
