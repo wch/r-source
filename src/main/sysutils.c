@@ -1698,7 +1698,7 @@ static R_INLINE nttype_t needsTranslation(SEXP x)
 }
 
 static void *latin1_obj = NULL, *utf8_obj=NULL, *ucsmb_obj=NULL,
-    *ucsutf8_obj=NULL;
+    *ucsutf8_obj=NULL, *latin1_utf8_obj=NULL, *native_utf8_obj=NULL;
 
 /* Copy a translated string into a fixed-size message buffer, truncating
    long ones, so that the string buffer can be released before the
@@ -1975,13 +1975,16 @@ static int translateToUTF8(const char *ans, size_t inlen,
     if (ttype == NT_NONE)
 	error(_("internal error: no translation needed"));
 
-    void *obj;
+    void **cache = (ttype == NT_FROM_LATIN1) ?
+	&latin1_utf8_obj : &native_utf8_obj;
+    void *obj = *cache;
     const char *inbuf, *from = "";
     char *outbuf;
     size_t inb, outb, res;
     bool failed = false;
     int errsv = errno;
 
+    if (obj) goto have_obj;
     if (ttype == NT_FROM_LATIN1)
 #ifdef HAVE_ICONV_CP1252
 	from = "CP1252";
@@ -1998,6 +2001,8 @@ static int translateToUTF8(const char *ans, size_t inlen,
 	error(_("unsupported conversion from '%s' to '%s'"),
 	      from, "UTF-8");
 #endif
+    *cache = obj;
+have_obj:
     R_AllocStringBuffer(inlen, cbuff);
 top_of_loop:
     inbuf = ans; inb = inlen;
@@ -2026,7 +2031,6 @@ next_char:
 	goto next_char;
     }
     *outbuf = '\0';
-    Riconv_close(obj);
     errno = errsv;
     if (mustWork && failed) {
 	/* Escape the string for the message into a second buffer rather
@@ -2480,6 +2484,14 @@ invalidate_cached_recodings(void)
     if (ucsmb_obj) {
 	Riconv_close(ucsmb_obj);
 	ucsmb_obj = NULL;
+    }
+    if (latin1_utf8_obj) {
+	Riconv_close(latin1_utf8_obj);
+	latin1_utf8_obj = NULL;
+    }
+    if (native_utf8_obj) {
+	Riconv_close(native_utf8_obj);
+	native_utf8_obj = NULL;
     }
 #ifdef Win32
     if (latin1_wobj) {
