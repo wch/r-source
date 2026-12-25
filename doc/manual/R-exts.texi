@@ -5333,6 +5333,15 @@ suitable platforms@footnote{At least Linux and Windows, but not macOS.},
 which would completely avoid symbol conflicts.
 
 @item
+Package installation should not attempt to strip diaganostic information
+such as debug symbols---they are needed for interpretable
+@command{valgrind} and sanitizer check runs.  Further, the ways people
+attempt to do this are not portable.  @command{strip --strip-debug} is
+supported by GNU toolchains and FreeBSD but not by macOS.  Option
+@option{-S} is more widely supported but its interpretation differs
+between OSes.
+
+@item
 It is not portable to call compiled code in @R{} or other packages
 @emph{via} @code{.Internal}, @code{.C}, @code{.Fortran}, @code{.Call} or
 @code{.External}, since such interfaces are subject to change without
@@ -5660,7 +5669,8 @@ without notice.
 
 @item
 Do not test the exact format of @R{} messages (from @R{} itself or from
-other packages): They change, and they can be translated.
+other packages): They change, and they can be translated (and
+translations can be updated).
 
 Packages have even tested the exact format of system error messages,
 which are platform-dependent and perhaps locale-dependent.  For example,
