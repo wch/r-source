@@ -31,7 +31,7 @@
       contribution of over 4000 Arabic translations from \I{Abdulrahman Alswaji}.
 
       \item The R Translation Team has updated the French, German,
-      Spanish, Russian and Brazilian Portuguese translations from Weblate,
+      Spanish, Russian and Brazilian Portuguese translations from \I{Weblate},
       with the patch prepared by \I{Beatriz Milz}.
     }
   }
@@ -824,7 +824,6 @@
       \code{length(vec)} and the location found exceed \eqn{2^{30}}{2^30},
       thanks to \I{Eric Brown}'s \PR{19424}.
       In addition, \code{checkNA = FALSE} now also has the desired effect.
-      ----------------------- FIXME ----------------
     }
   }
 }
