@@ -657,7 +657,7 @@ add_dummies <- function(dir, Log)
                                              .Platform$dynlib.ext)))) &&
            config_val_to_logical(Sys.getenv("_R_CHECK_NATIVE_ROUTINE_REGISTRATION_", "FALSE")))
             check_dynlibs()
-           
+
         if (dir.exists("src") &&
             length(files <- dir("src", pattern = "[.](f|f90|f95)$"))) {
             checkingLog(Log, "usage of KIND in Fortran files")
@@ -4057,7 +4057,6 @@ add_dummies <- function(dir, Log)
                 ## -mmacosx- has been replaced by -mmacos-
                 if(grepl('darwin', R.version$platform))
                     machs <- machs[!startsWith(machs, "-mmacos")]  # macOS target flags
-                warns <- c(warns, diags, opts, machs)
                 if(any(startsWith(warns, "-Wno-")) || length(diags)) {
                     warningLog(Log)
                     msg <- c("Compilation used the following non-portable flag(s):",
@@ -4069,6 +4068,21 @@ add_dummies <- function(dir, Log)
                     msg <- c("Compilation used the following non-portable flag(s):",
                              .pretty_format(sort(warns)))
                     printLog0(Log, paste(c(msg,""), collapse = "\n"))
+                } else
+                    resultLog(Log, "OK")
+                checkingLog(Log, "stripping debug symbols from DSO")
+                warns <- c(warns, diags, opts, machs)
+                ## Look for stripping of DSOs
+                ## --strip-debug is from GNU strip, with -g and -d as aliases
+                ## -S is macOS and others (including GNU), but means
+                ##   --strip-all on FreeBSD
+                strip <- grep("(/usr/bin/strip|strip) (--strip-debug|-d|-g|-S|-x -S)",
+                              lines, useBytes = TRUE, value = TRUE)
+                if(length(strip)) {
+                    warningLog(Log)
+                    printLog(Log, c("Found\n  ", strip, "\n"))
+                    printLog0(Log, "Packages should not strip debug symbols.\n")
+
                 } else
                     resultLog(Log, "OK")
             }
