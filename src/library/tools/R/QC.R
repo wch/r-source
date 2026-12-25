@@ -10708,8 +10708,10 @@ function(s)
 function(package, lib.loc = NULL) {
     info <- loadNamespace(package, lib.loc)
     ## Avoid minimal overhead from using getNamespaceInfo() ...
+    dlls <- info[[".__NAMESPACE__."]][["DLLs"]]
+    names(dlls) <- basename(vapply(dlls, `[[`, "", "path"))
     Filter(length,
-           lapply(info[[".__NAMESPACE__."]][["DLLs"]],
+           lapply(dlls,
                   function(dll) {
                       c(if(dll[["dynamicLookup"]])
                             "useDynamicLookup = FALSE",

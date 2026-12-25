@@ -4183,10 +4183,10 @@ add_dummies <- function(dir, Log)
             noteLog(Log)
             fmt <- function(u, v) {
                 if(length(u) == 2L)
-                    gettextf("Please ensure %s and %s in dynlib '%s'.",
+                    gettextf("Please ensure %s and %s in '%s'.",
                              u[1L], u[2L], v)
                 else
-                    gettextf("Please ensure %s in dynlib '%s'.",
+                    gettextf("Please ensure %s in '%s'.",
                              u, v)
             }
             msg <- c(unlist(Map(fmt, bad, names(bad)),
