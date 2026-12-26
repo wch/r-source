@@ -3996,7 +3996,9 @@ are reported, except @option{-Wall}, @option{-Wextra} and
 warnings are highlighted.
 @xref{Writing portable packages, , , R-exts, Writing R Extensions}
 for the rationale of this check (and why even @option{-Werror} is
-unsafe).
+unsafe).  If this is set, @command{check} also looks for attmepts to
+remove debugging symbols from the compiled code (rationale also in the
+manual).
 
 Environment variable @env{_R_CHECK_COMPILATION_FLAGS_KNOWN_} can be set
 to a space-separated set of flags which come from the @R{} build used

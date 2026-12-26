@@ -264,6 +264,11 @@
       (already available since \R 4.6.0, but not enabled by default)
       controls the reporting of missing \samp{\value} sections, see
       \code{RShowDoc("R-ints#Tools")}.
+
+      \item \command{R CMD check -as-cran} now reports on attempts to
+      strip debugging symbols from the package's shared objects---these
+      are needed for sanitizer checks, and should be left to the package
+      installer (who can use \command{R CMD INSTALL --strip}).
     }
   }
 
