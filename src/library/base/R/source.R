@@ -1,7 +1,7 @@
 #  File src/library/base/R/source.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
-#  Copyright (C) 1995-2023 The R Core Team
+#  Copyright (C) 1995-2026 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -81,8 +81,8 @@ function(file, local = FALSE, echo = verbose, print.eval = echo,
                     lines <- readLines(file, warn = FALSE)
                     on.exit()
                     close(file)
-                    srcfile <- srcfilecopy(filename, lines, file.mtime(filename)[1],
-                                           isFile = TRUE)
+                    srcfile <- srcfilecopy(filename, lines,
+                                           .SDE.or.file.mtime(filename), isFile = TRUE)
                 } else {
                     from_file <- TRUE
                     srcfile <- filename
@@ -272,7 +272,7 @@ function(file, envir = baseenv(), chdir = FALSE,
     on.exit(options(oop))
     if (keep.source) {
     	lines <- readLines(file, warn = FALSE)
-    	srcfile <- srcfilecopy(file, lines, file.mtime(file), isFile = TRUE)
+    	srcfile <- srcfilecopy(file, lines, .SDE.or.file.mtime(file), isFile = TRUE)
     	exprs <- parse(text = lines, srcfile = srcfile, keep.source = TRUE)
     } else
     	exprs <- parse(n = -1, file = file, srcfile = NULL, keep.source = FALSE)

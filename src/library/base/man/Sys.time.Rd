@@ -52,6 +52,10 @@ t_or_Sys.time(t = Sys.getenv("SOURCE_DATE_EPOCH"))
   \code{\link{Sys.timezone}}.
 
   \code{\link{system.time}} for measuring elapsed/CPU time of expressions.
+
+  \code{\link{.SDE.or.file.mtime}()} is used analogously to \code{t_or_Sys.time()}
+  creating \code{"POSIXct"} date times \dQuote{overruled} by environment
+  variable \env{SOURCE_DATE_EPOCH} when that is set validly.
 }
 \examples{\dontdiff{
 Sys.time()

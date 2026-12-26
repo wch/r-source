@@ -1,5 +1,5 @@
 #   File src/library/utils/R/SweaveDrivers.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
 #  Copyright (C) 1995-2026 The R Core Team
 #
@@ -204,7 +204,7 @@ makeRweaveLatexCodeRunner <- function(evalFunc = RweaveEvalWithOpt)
             }
         } else chunkout <- object$output
 
-        srcfile <- srcfilecopy(object$filename, chunk, isFile = TRUE)
+        srcfile <- srcfilecopy(object$filename, chunk, t_or_Sys.time(), isFile = TRUE)
 
         ## Note that we edit the error message below, so change both
         ## if you change this line:

@@ -1,7 +1,7 @@
 #  File src/library/base/R/parse.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
-#  Copyright (C) 1995-2020 The R Core Team
+#  Copyright (C) 1995-2026 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -26,7 +26,7 @@ parse <- function(file = "", n = NULL, text = NULL, prompt = "?",
 	if (missing(srcfile)) {
 	    srcfile <- "<text>"
 	    if (keep.source)
-	       srcfile <- srcfilecopy(srcfile, text)
+                srcfile <- srcfilecopy(srcfile, text, t_or_Sys.time())
 	}
 	file <- stdin()
     } else {
@@ -46,7 +46,7 @@ parse <- function(file = "", n = NULL, text = NULL, prompt = "?",
             	    close(file)
             	    file <- stdin()
         	    srcfile <-
-                        srcfilecopy(filename, text, file.mtime(filename),
+                        srcfilecopy(filename, text, .SDE.or.file.mtime(filename),
                                     isFile = TRUE)
                 } else
 		    on.exit(close(file))

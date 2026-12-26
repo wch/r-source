@@ -1,14 +1,15 @@
 % File src/library/base/man/file.info.Rd
-% Part of the R package, https://www.R-project.org
-% Copyright 1995-2024 R Core Team
+% Part of R, https://www.R-project.org
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{file.info}
+\title{Extract File Information}
 \alias{file.info}
 \alias{file.mode}
 \alias{file.mtime}
 \alias{file.size}
-\title{Extract File Information}
+\alias{.SDE.or.file.mtime}
 \description{
   Utility function to extract information about files on the user's
   file systems.
@@ -19,10 +20,12 @@ file.info(\dots, extra_cols = TRUE)
 file.mode(\dots)
 file.mtime(\dots)
 file.size(\dots)
+
+.SDE.or.file.mtime(file)
 }
 \arguments{
-  \item{\dots}{character vectors containing file paths.  Tilde-expansion
-    is done: see \code{\link{path.expand}}.}
+  \item{\dots, file}{character vectors (of length one for \code{file})
+    containing file paths.  Tilde-expansion is done: see \code{\link{path.expand}}.}
   \item{extra_cols}{logical: return all cols rather than just the
     first six.}
 }
@@ -130,6 +133,11 @@ file.size(\dots)
   and \code{\link{DateTimeClasses}} for the date formats.
 
   \code{\link{Sys.chmod}} to change permissions.
+
+  \code{\link{t_or_Sys.time}()} is used analogously to \code{.SDE.or.file.mtime()}
+  creating \code{"POSIXct"} date times \dQuote{overruled} by environment
+  variable \env{SOURCE_DATE_EPOCH} when that is set.
+
 }
 \examples{
 ncol(finf <- file.info(dir()))  # at least six
@@ -141,7 +149,7 @@ finf <- file.info(dir(), extra_cols = FALSE)
 file.info("no-such-file-exists")
 
 \donttest{## E.g., for R-core, in a R-devel version:
-if(Sys.info()[["sysname"]] == "Linux") 
+if(Sys.info()[["sysname"]] == "Linux")
     sort(file.mtime(file.path(R.home("bin"),
                              c("",
                                file.path(c("", "exec"), "R")))

@@ -1,7 +1,7 @@
 #  File src/library/base/R/files.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
-#  Copyright (C) 1995-2025 The R Core Team
+#  Copyright (C) 1995-2026 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -189,6 +189,13 @@ file.info <- function(..., extra_cols = TRUE)
 file.mode  <- function(...) file.info(..., extra_cols = FALSE)$mode
 file.mtime <- function(...) file.info(..., extra_cols = FALSE)$mtime
 file.size  <- function(...) file.info(..., extra_cols = FALSE)$size
+
+## Internal auxiliary providing reproducible builds for R (and packages), new in R 4.7.0
+.SDE.or.file.mtime <- function(file) {
+    if(nzchar(SDE <- Sys.getenv("SOURCE_DATE_EPOCH")))
+        .POSIXct(as.numeric(SDE), "UTC")
+    else file.mtime(file)
+}
 
 
 file.access <- function(names, mode = 0)

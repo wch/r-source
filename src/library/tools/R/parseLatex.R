@@ -1,7 +1,7 @@
 #  File src/library/tools/R/parseLatex.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
-#  Copyright (C) 1995-2025 The R Core Team
+#  Copyright (C) 1995-2026 The R Core Team
 #  Copyright (C) 2025 Duncan Murdoch
 #
 #  This program is free software; you can redistribute it and/or modify
@@ -27,15 +27,13 @@ parseLatex <- function(text, filename = "text",
 		     	   "\\renewenvironment"))
 {
     ## the internal function must get some sort of srcfile
-    srcfile <- srcfilecopy(filename, text)
+    srcfile <- srcfilecopy(filename, text, t_or_Sys.time())
     text <- paste(text, collapse="\n")
-    
-    keywords <- c(as.character(verb), as.character(defcmd),
-    	      as.character(defenv))
-    # types:  1=verb, 2=defcmd, 3=defenv
-    keywordtype <- rep(1:3, c(length(verb), length(defcmd),
-    			  length(defenv)))
-    
+
+    keywords <- c(as.character(verb), as.character(defcmd), as.character(defenv))
+    ##     types:            1=verb,             2=defcmd,             3=defenv
+    keywordtype <- rep(1:3, c(length(verb), length(defcmd), length(defenv)))
+
     .External2(C_parseLatex, text, srcfile, verbose, as.character(verbatim), keywords, keywordtype)
 }
 
@@ -285,10 +283,10 @@ makeLatexTable <- function(utf8table)
 
     ## Also handle (some) LaTeX specials:
     table[["\\&"]] <- "&"
-    latexArgCount[["\\&"]] <<- 0    
+    latexArgCount[["\\&"]] <<- 0
     table[["\\~"]][[" "]] <- "~"
     table[["\\%"]] <- "%"
-    latexArgCount[["\\%"]] <<- 0    
-    
+    latexArgCount[["\\%"]] <<- 0
+
     table
 }
