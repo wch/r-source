@@ -4059,14 +4059,19 @@ else {
 
 If there are empty alternatives then code to signal an error for a
 numeric selector that chooses one of these is needed and is
-identified by the label [[missLabel]].
+identified by the label [[missLabel]].  The error is signaled by
+calling the [[switch]] primitive on the constant call
+[[switch(1, )]]; using [[e]] would evaluate the selector again.  A
+call to [[stop]] cannot be used, since a user-defined [[stop]] might
+return, and execution would then continue into the default case with
+an extra value on the stack.
 <<emit error code for empty alternative in numerical switch>>=
 ## emit code to signal an error if a numeric switch hist an
 ## empty alternative (fall through, as for character, might
 ## make more sense but that isn't the way switch() works)
 if (any(miss)) {
     cb$putlabel(missLabel)
-    cmp(quote(stop("empty alternative in numeric switch")), cb, cntxt)
+    cmpSpecial(quote(switch(1, )), cb, cntxt)
 }
 @ %def
 

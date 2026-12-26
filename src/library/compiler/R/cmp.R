@@ -2722,7 +2722,7 @@ setInlineHandler("switch", function(e, cb, cntxt) {
         ## make more sense but that isn't the way switch() works)
         if (any(miss)) {
             cb$putlabel(missLabel)
-            cmp(quote(stop("empty alternative in numeric switch")), cb, cntxt)
+            cmpSpecial(quote(switch(1, )), cb, cntxt)
         }
 
         ## emit code for the default case

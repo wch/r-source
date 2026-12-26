@@ -96,3 +96,21 @@ suppressWarnings(stopifnot(identical(withVisible(l(1)),
                                      withVisible(lc(1)))))
 suppressWarnings(stopifnot(identical(withVisible(l("A")),
                                      withVisible(lc("A")))))
+
+## The error for an empty alternative in a numeric switch does not depend
+## on the visible definition of stop().  This used to corrupt the stack and
+## could segfault -- PR#19425
+f <- function(x) {
+    stop <- function(...) NULL
+    for (i in x) switch(2, "a", , "c")
+    x[[1]] <- 0
+    x
+}
+stopifnot(identical(ev(quote(cmpfun(f)(list(1)))),
+                    "empty alternative in numeric switch"))
+g <- function(x) {
+    stop <- function(...) NULL
+    switch(x, a = , b = 1)
+}
+stopifnot(identical(ev(quote(cmpfun(g)(1))),
+                    "empty alternative in numeric switch"))
