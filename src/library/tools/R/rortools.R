@@ -118,12 +118,11 @@ function(dir, add = FALSE)
 ### ** .ROR_ID_db_from_installed_packages
 
 .ROR_ID_db_from_installed_packages <-
-function(packages, lib.loc = NULL, verbose = FALSE)
+function(packages, lib.loc = NULL,
+         verbose = interactive(), Ncpus = .Ncpus_default())
 {
     if(!length(packages)) return()
     one <- function(p) {
-        if(verbose)
-            message(sprintf("processing %s", p))
         dir <- system.file(package = p, lib.loc = lib.loc)
         if(dir == "") return()
         meta <- .read_description(file.path(dir, "DESCRIPTION"))
@@ -133,7 +132,8 @@ function(packages, lib.loc = NULL, verbose = FALSE)
         db
     }
     do.call(rbind,
-            c(lapply(packages, one),
+            c(.parLapply_on_strings(packages, one,
+                                    verbose = verbose, Ncpus = Ncpus),
               list(make.row.names = FALSE)))
 }
 
