@@ -720,11 +720,12 @@ predict.lm <-
         if(!is.null(cl <- attr(Terms, "dataClasses"))) .checkMFClasses(cl, m)
         X <- model.matrix(Terms, m, contrasts.arg = object$contrasts)
         if(type != "terms") {
-           offset <- model.offset(m)
-           if(!is.null(addO <- object$call$offset)) {
-               addO <- eval(addO, newdata, environment(tt))
-               offset <- if(length(offset)) offset + addO else addO
-           }
+            offset <- model.offset(m)
+            ## This is needed to support the 'offset' argument of glm().
+            if(!is.null(addO <- object$call$offset)) {
+                addO <- eval(addO, newdata, environment(tt))
+                offset <- if(length(offset)) offset + addO else addO
+            }
         }
         mmDone <- FALSE
     }
