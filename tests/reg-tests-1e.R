@@ -4978,6 +4978,27 @@ stopifnot(exprs = {
 ## same results as before, which took 2-4 times as long for the tenth name
 
 
+## getParseData() parent tracking when #line resets line number within a
+## multi-line expression (follow-up to PR#19137)
+local({
+    cases <- c(
+        'f(1 +\n#line 1 "foo.R"\n2)',
+        'f(1,\n#line 1 "foo.R"\n2)',
+        'f(\n#line 1 "foo.R"\n,)',
+        '{\n  1 +\n#line 1 "foo.R"\n2\n}',
+        'function(a,\n#line 1 "foo.R"\nb) 1',
+        'for (i in 1 +\n#line 1 "foo.R"\n2) i'
+    )
+    for (code in cases) {
+        pd_ld <- getParseData(parse(text = code, keep.source = TRUE))
+        pd_cm <- getParseData(parse(text = sub("#line", "# line", code, fixed = TRUE),
+                                    keep.source = TRUE))
+        stopifnot(identical(pd_ld$id, pd_cm$id),
+                  identical(pd_ld$parent, pd_cm$parent))
+    }
+})
+## subexpressions had parent == 0 in R <= 4.6.x when a #line directive caused
+## first_line == last_line with first_byte > last_byte
 
 
 ## keep at end

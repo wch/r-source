@@ -6425,7 +6425,7 @@ static void recordParents( int parent, yyltype * childs, int nchilds){
 	yyltype loc ;
 	for( ii=0; ii<nchilds; ii++){
 		loc = childs[ii] ;
-		if( loc.id == NA_INTEGER || (loc.first_line == loc.last_line && loc.first_byte > loc.last_byte) )
+		if( loc.id == NA_INTEGER || (loc.first_parsed == loc.last_parsed && loc.first_byte > loc.last_byte) )
 			continue ;
 		/*  This shouldn't happen... */
 		if (loc.id < 0 || loc.id > identifier) {
