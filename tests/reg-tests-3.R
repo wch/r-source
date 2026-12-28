@@ -281,6 +281,10 @@ if(hasME) withAutoprint({
     unloadNamespace(pkg)
 })
 
+source(exprs = as.expression(list(as.call(list(quote(`=`), quote(`foo bar`), 42)),
+                                  quote(`foo bar`),
+                                  structure(42, attr = "value"))),
+       echo = TRUE, deparseCtrl=c("quoteExpressions", "showAttributes"))
 
 
 cat('Time elapsed: ', proc.time(),'\n')
