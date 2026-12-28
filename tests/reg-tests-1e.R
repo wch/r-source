@@ -5073,6 +5073,12 @@ stopifnot(eq.parsed(pp, p.), is.null(tstmp), inherits(tstamp, "POSIXct"))
 ## both were FALSE in  R < 4.7.0
 
 
+## Sys.getenv(character(0)) -- PR#19437
+ch0 <- character(0)
+stopifnot(identical(Sys.getenv(ch0), ch0))
+## did return *all* env.vars in -- R <= 4.6.2
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

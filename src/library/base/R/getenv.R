@@ -1,7 +1,7 @@
 #  File src/library/base/R/getenv.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
-#  Copyright (C) 1995-2014 The R Core Team
+#  Copyright (C) 1995-2026 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -33,7 +33,9 @@ Sys.getenv <- function(x = NULL, unset = "", names = NA)
 		      v[sort.list(n)])
 	}
     } else {
-        v <- .Internal(Sys.getenv(as.character(x), as.character(unset)))
+        v <- if(length(x <- as.character(x)))
+                 .Internal(Sys.getenv(x, as.character(unset)))
+             else x
 	if (isTRUE(names) || (length(x) > 1L && !isFALSE(names)))
             structure(v, names = x)
         else v

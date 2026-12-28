@@ -836,6 +836,9 @@
       thanks to \I{Eric Brown}'s \PR{19424}.
       In addition, \code{checkNA = FALSE} now also \dQuote{works} thanks to
       the remark in the PR.
+
+      \item \code{Sys.getenv(character(0))} now returns 0-length vector, as
+      documented fixing \I{Henrik Bengtsson}'s \PR{19437}.
     }
   }
 }
