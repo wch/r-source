@@ -80,7 +80,7 @@ function(meta)
 {
     pfm <- .persons_from_metadata(meta = meta)
     ids <- .ROR_ID_from_person(pfm)
-    ids <- ids[!is.na(ids)]
+    ids <- .ROR_ID_canonicalize(ids[!is.na(ids)])
     data.frame(ID = c(character(), ids),
                Parent = rep_len("DESCRIPTION", length(ids)))
 }
@@ -92,7 +92,7 @@ function(dir, meta, installed = FALSE)
 {
     pfc <- .persons_from_citation(dir, installed = installed)
     ids <- .ROR_ID_from_person(pfc)
-    ids <- ids[!is.na(ids)]
+    ids <- .ROR_ID_canonicalize(ids[!is.na(ids)])
     data.frame(ID = c(character(), ids),
                Parent = rep_len(if(installed)
                                     "CITATION"

@@ -51,7 +51,7 @@ function(dir, meta, installed = FALSE)
         if(!inherits(cinfo, "error"))
             dois <- trimws(unique(unlist(cinfo$doi, use.names = FALSE)))
     }
-    doi_db(dois, rep.int(path, length(dois)))
+    doi_db(.canonicalize_doi(dois), rep.int(path, length(dois)))
 }
 
 ## \doi a user-defined macro (from system.Rd) which gets expanded by 
