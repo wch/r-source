@@ -204,13 +204,15 @@ function(file, local = FALSE, echo = verbose, print.eval = echo,
 	    if (is.null(srcref)) {
 	    	if (!tail) {
 		    # Deparse.  Must drop "expression(...)"
-		    dep <- substr(paste(deparse(ei, width.cutoff = width.cutoff,
-						control = deparseCtrl),
-					collapse = "\n"), 12L, 1e+06L)
+		    dep <- paste(deparse(ei[[1]], width.cutoff = width.cutoff,
+						backtick = TRUE,
+						control = setdiff(deparseCtrl,
+						                  c("quoteExpressions", "showAttributes", "delayPromises"))),
+					collapse = "\n")
 		    dep <- paste0(prompt.echo,
 				  gsub("\n", paste0("\n", continue.echo), dep, fixed=TRUE))
 		    ## We really do want chars here as \n\t may be embedded.
-		    nd <- nchar(dep, "c") - 1L
+		    nd <- nchar(dep, "c")
 		}
 	    }
 	    if (nd) {

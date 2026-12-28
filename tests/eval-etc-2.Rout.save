@@ -31,8 +31,8 @@ Type 'q()' to quit R.
 > id_epd <- function(expr, control = "all", ...) eval(pd0(expr, 
 +     control = control, ...))
 
-> dPut <- function(x, control = c("quoteExpression", 
-+     "showAttributes", "niceNames", "keepInteger")) dput(x, control = control)
+> dPut <- function(x, control = c("quoteExpression", "showAttributes", 
++     "niceNames", "keepInteger")) dput(x, control = control)
 
 > hasReal <- function(x) {
 +     if (is.double(x) || is.complex(x)) 
