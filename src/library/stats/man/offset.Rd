@@ -1,6 +1,6 @@
 % File src/library/stats/man/offset.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2014 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{offset}
@@ -23,6 +23,14 @@ offset(object)
 \details{
   There can be more than one offset in a model formula, but \code{-} is
   not supported for \code{offset} terms (and is equivalent to \code{+}).
+}
+\note{
+  \code{offset} was a relatively late addition to S, and was only
+  documented for \code{\link{glm}}.  \R's \code{glm} originally
+  supported offsets \emph{via} an \code{offset} argument.
+
+  So it should not be assumed that all model-fitting functions support
+  offset terms in a model formula.
 }
 
 \seealso{
