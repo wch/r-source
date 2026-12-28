@@ -164,8 +164,7 @@ function(file, fields = NULL, all = FALSE, keep.white = NULL)
             perl = TRUE)
     fold <- is.na(match(tags, keep.white))
     foldable <- rep.int(fold, lengths)
-    lines[foldable] <- sub("^[[:space:]]*", "", lines[foldable], perl = TRUE)
-    lines[foldable] <- sub("[[:space:]]*$", "", lines[foldable], perl = TRUE)
+    lines[foldable] <- trimws(lines[foldable], whitespace = "[[:space:]]")
 
     vals <- mapply(function(from, to) paste(lines[from:to],
                                             collapse = "\n"),

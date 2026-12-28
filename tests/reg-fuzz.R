@@ -803,6 +803,19 @@ local({
 ## list.files() never returned, and "(.)\\1" matched "ab", in R <= 4.6.2
 
 
+## trimws() and read.dcf(all = TRUE) of a long run of blanks inside a string
+local({
+    x <- paste0("a", strrep(" ", 30000L), "b")
+    print(system.time(r <- trimws(paste0(" ", x, "\n")))) # 4 s in R <= 4.6.2
+    tf <- tempfile("reg-fuzz-")
+    on.exit(unlink(tf))
+    writeLines(paste("A:", x, ""), tf)
+    print(system.time(d <- read.dcf(tf, all = TRUE)))
+    stopifnot(identical(r, x), identical(d$A, x))
+})
+## took time quadratic in the length of the run in R <= 4.6.2
+
+
 ## getParseData() of long strings on a line with tabs
 local({
     str <- paste0('"', strrep("a\tbb\t", 250), '"') # over the ~1000 bytes kept

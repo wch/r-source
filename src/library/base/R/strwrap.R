@@ -221,9 +221,10 @@ trimws <- function(x, which = c("both", "left", "right"),
 {
     which <- match.arg(which)
     mysub <- function(re, x) sub(re, "", x, perl = TRUE)
+    ## (*SKIP): do not try again inside a run that does not end the string
     switch(which,
            "left" = mysub(paste0("^", whitespace, "+"), x),
-           "right"= mysub(paste0(whitespace, "+$"), x),
-           "both" = mysub(paste0(whitespace, "+$"),
+           "right"= mysub(paste0(whitespace, "+(*SKIP)$"), x),
+           "both" = mysub(paste0(whitespace, "+(*SKIP)$"),
                           mysub(paste0("^", whitespace, "+"), x)))
 }
