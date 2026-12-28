@@ -43,14 +43,14 @@ deparseLatex <- function(x, dropBraces = FALSE, math = c("$", "$"))
 {
     stopifnot(length(math) == 2, is.character(math))
     specials <- c("\\", "#", "$", "%", "&", "~", "_", "^", "{", "}")
-    result <- character()
+    result <- list()
     lastTag <- "TEXT"
     expectArg <- FALSE
     for (i in seq_along(x)) {
         a <- x[[i]]
         tag <- attr(a, "latex_tag")
         if (is.null(tag)) tag <- "NULL"
-        result <- c(result,
+        result[[i]] <-
         switch(tag,
         VERB = ,
         MACRO = ,
@@ -71,7 +71,7 @@ deparseLatex <- function(x, dropBraces = FALSE, math = c("$", "$"))
         DISPLAYMATH = c("$$", Recall(a), "$$"),
         DEFINITION = Recall(a),
         NULL = stop("Internal error, no tag", domain = NA)
-        ))
+        )
         lastTag <- tag
         expectArg <-
             if (tag == "MACRO")
@@ -81,7 +81,7 @@ deparseLatex <- function(x, dropBraces = FALSE, math = c("$", "$"))
                     tag %in% c("BLOCK", "COMMENT") # \cmd{}{}, \cmd%
                     ## currently ignoring \cmd  {}, \cmd[]{}, \cmd*{}
     }
-    paste(result, collapse="")
+    paste(unlist(result), collapse="")
 }
 
 print.LaTeX <- function(x, ...)
@@ -102,6 +102,7 @@ latexToUtf8 <- function(x)
 {
     i <- 0L
     whitespace <- c(' ', '\t', '\n')
+    used <- logical(length(x))
     while (i < length(x)) {
     	i <- i + 1L
         a <- x[[i]]
@@ -177,11 +178,8 @@ latexToUtf8 <- function(x)
 			    x[[j]] <- nextobj
 			    j <- j-1L
 			}
-			while (j > i) {
-			    # Remove the used up args
-			    x[[j]] <- NULL
-			    j <- j-1L
-			}
+			used[i + seq_len(j - i)] <- TRUE
+			i <- j
 	            }
 		} else
 		    i <- j
@@ -189,6 +187,8 @@ latexToUtf8 <- function(x)
 	} else if (tag == "BLOCK")
 	    x[[i]] <- latexToUtf8(a)
     }
+    ## Remove the used up args in one go: one at a time is quadratic.
+    x[used] <- NULL
     x
 }
 

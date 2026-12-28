@@ -816,6 +816,23 @@ local({
 ## took time quadratic in the length of the run in R <= 4.6.2
 
 
+## deparseLatex() and latexToUtf8() of many items
+local({
+    x <- strrep("\\'{e} ", 10000L)
+    p <- tools::parseLatex(x)
+    print(system.time({ # 4 s in R <= 4.6.2
+        d <- tools::deparseLatex(p)
+        u <- tools::latexToUtf8(p)
+    }))
+    stopifnot(identical(d, x),
+              identical(tools::deparseLatex(u), strrep("\u00e9 ", 10000L)))
+    ## arguments used only in part, or of a macro that is not translated
+    u <- tools::latexToUtf8(tools::parseLatex("\\'ea \\c{c}{b} \\'\\i \\'{q}x \\foo{z}"))
+    stopifnot(identical(tools::deparseLatex(u), "\u00e9a \u00e7{b} \u00ed\\'{q}x \\foo{z}"))
+})
+## took time quadratic in the number of items in R <= 4.6.2
+
+
 ## getParseData() of long strings on a line with tabs
 local({
     str <- paste0('"', strrep("a\tbb\t", 250), '"') # over the ~1000 bytes kept
