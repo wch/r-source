@@ -5333,7 +5333,7 @@ suitable platforms@footnote{At least Linux and Windows, but not macOS.},
 which would completely avoid symbol conflicts.
 
 @item
-Package installation should not attempt to strip diaganostic information
+Package installation should not attempt to strip diagnostic information
 such as debug symbols---they are needed for interpretable
 @command{valgrind} and sanitizer check runs.  Further, the ways people
 attempt to do this are not portable.  @command{strip --strip-debug} is
