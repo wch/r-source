@@ -268,6 +268,7 @@ SEXP do_logsumexp(SEXP call, SEXP op, SEXP args, SEXP env)
     for (SEXP a = args; a != R_NilValue; a = CDR(a)) {
 	SEXP x = CAR(a), s = R_NilValue;
 	R_xlen_t nx = 0, ns = 0, jx, js;
+	bool anySignZero = false;
 	switch (TYPEOF(x)) {
 	case NILSXP:
 	    continue;
@@ -295,11 +296,13 @@ SEXP do_logsumexp(SEXP call, SEXP op, SEXP args, SEXP env)
 	    if (TYPEOF(s) != REALSXP) {
 		const int *ps = INTEGER_RO(s);
 		while (js < ns && ps[js] != NA_INTEGER)
-		    js++;
+		    if (ps[js++] == 0)
+			anySignZero = true;
 	    } else {
 		const double *ps = REAL_RO(s);
 		while (js < ns && !ISNAN(ps[js]))
-		    js++;
+		    if (ps[js++] == 0.0)
+			anySignZero = true;
 	    }
 	    if (js < ns)
 		errorcall(call, _("list argument has second component with NA/NaN"));
@@ -309,6 +312,7 @@ SEXP do_logsumexp(SEXP call, SEXP op, SEXP args, SEXP env)
 	              type2char((SEXPTYPE) TYPEOF(x)));
 	    break;
 	}
+#define TEST0(s, js) ((TYPEOF(s) == REALSXP) ? REAL_RO(s)[js] == 0.0 : INTEGER_RO(s)[js] == 0)
 	switch (TYPEOF(x)) {
 	case LGLSXP:
 	case INTSXP:
@@ -318,7 +322,7 @@ SEXP do_logsumexp(SEXP call, SEXP op, SEXP args, SEXP env)
 	    R_ITERATE(nx, jx, {
 		if (px[jx] != NA_INTEGER) {
 		    tx = (double) px[jx];
-		    if (mx < tx)
+		    if (mx < tx && !(anySignZero && TEST0(s, jx % ns)))
 			mx = tx;
 		}
 		else if (!narm) {
@@ -335,7 +339,7 @@ SEXP do_logsumexp(SEXP call, SEXP op, SEXP args, SEXP env)
 	    R_ITERATE(nx, jx, {
 		tx = px[jx];
 		if (!ISNAN(tx)) {
-		    if (mx < tx)
+		    if (mx < tx && !(anySignZero && TEST0(s, jx % ns) && tx != R_PosInf))
 			mx = tx;
 		}
 		else if (!narm) {
@@ -346,6 +350,7 @@ SEXP do_logsumexp(SEXP call, SEXP op, SEXP args, SEXP env)
 	    break;
 	}
 	}
+#undef TEST0
     }
     /* NA/NaN values are ignored from here, but care is still needed */
     /* for infinite offsets, as x-x=NaN if x=-Inf or x=Inf           */
