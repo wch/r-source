@@ -1,6 +1,6 @@
 % File src/library/utils/man/INSTALL.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2025 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{INSTALL}
@@ -21,7 +21,7 @@
     be quoted, using the conventions for the shell in use.}
   \item{options}{a space-separated list of options through which in
     particular the process for building the help files can be controlled.
-    Use \command{R CMD INSTALL --help} for the full current list of options.}
+    Use \command{R CMD INSTALL --help} for the current list of options.}
 }
 \details{
   This will stop at the first error, so if you want all the \code{pkgs}
@@ -189,6 +189,26 @@
 
   Staged installation requires either \option{--pkglock} or
   \option{--lock}, one of which is used by default.
+}
+
+\section{Stripping}{
+  Amongst the many options are
+\preformatted{
+      --strip           strip shared object(s)
+      --strip-lib       strip static/dynamic libraries under lib/
+}
+  To use these one needs to set one or more envionment variables to
+  specify the command used to do the stripping (usually found by
+  \command{libtool} when \R is configured) and recorded in
+  \file{etc/Makeconf}, for example \command{strip --strip-debug} (Linux,
+  FreeBSD, NetBSD) or \command{strip -S} (macOS).  Variable
+  \env{R_SHLIB_STRIP_LIB} is used for the dynamic libraries and shared
+  objects under \file{libs}; \env{R_STRIP_STATIC_LIB} is used for static
+  libraries under \file{lib/} (often \command{strip --strip-unneeded} or
+  \command{strip -x} (macOS)).
+
+  Environment variable \env{_R_SHLIB_STRIP_} provides an alternative to
+  \option{--strip}.
 }
 
 \seealso{

@@ -831,7 +831,6 @@
       \code{length(vec)} and the location found exceed \eqn{2^{30}}{2^30},
       thanks to \I{Eric Brown}'s \PR{19424}.
     }
-    }
   }
 }
 
