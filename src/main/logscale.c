@@ -282,11 +282,10 @@ SEXP do_logsumexp(SEXP call, SEXP op, SEXP args, SEXP env)
 	    R_xlen_t js = 0;
 	    if (TYPEOF(s) != REALSXP) {
 		const int *ps = INTEGER_RO(s);
-		while (js < ns && ps[js++] != NA_INTEGER) ;
+		while (js < ns && ps[js] != NA_INTEGER) js++;
 	    } else {
-		double ts;
 		const double *ps = REAL_RO(s);
-		while (js < ns && (ts = ps[js++], !ISNAN(ts))) ;
+		while (js < ns && !ISNAN(ps[js])) js++;
 	    }
 	    if (js < ns)
 		errorcall(call, _("list argument has second component with NA/NaN"));
