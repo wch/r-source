@@ -2927,7 +2927,8 @@ attribute_hidden SEXP do_findinterval(SEXP call, SEXP op, SEXP args, SEXP rho)
     R_xlen_t nx = XLENGTH(x);
     bool sr = asBool2(right, call),
 	si = asBool2(inside, call),
-	lO = asBool2(leftOp, call);
+	lO = asBool2(leftOp, call),
+	lckNA = asBool2(chkNA, call);
     /*   if (sr == NA_INTEGER)
 	error(_("invalid '%s' argument"), "rightmost.closed");
     if (si == NA_INTEGER)
@@ -2935,8 +2936,8 @@ attribute_hidden SEXP do_findinterval(SEXP call, SEXP op, SEXP args, SEXP rho)
     SEXP ans = allocVector(INTSXP, nx);
     double *rxt = REAL(xt), *rx = REAL(x);
     int ii = 1, mfl;
-    if (chkNA)
-      for(int i = 0; i < nx; i++) {
+    if (lckNA)
+      for(R_xlen_t i = 0; i < nx; i++) {
 	if (ISNAN(rx[i]))
 	    ii = NA_INTEGER;
 	else
@@ -2945,7 +2946,7 @@ attribute_hidden SEXP do_findinterval(SEXP call, SEXP op, SEXP args, SEXP rho)
 	INTEGER(ans)[i] = ii;
       }
     else { // do *not* check ISNAN(rx[i])
-	for(int i = 0; i < nx; i++) {
+	for(R_xlen_t i = 0; i < nx; i++) {
 	    FIND_INT;
 	    INTEGER(ans)[i] = ii;
 	}
