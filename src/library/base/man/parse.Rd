@@ -1,6 +1,6 @@
 % File src/library/base/man/parse.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2022 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{parse}
@@ -18,7 +18,8 @@
 }
 \usage{
 parse(file = "", n = NULL, text = NULL, prompt = "?",
-      keep.source = getOption("keep.source"), srcfile,
+      keep.source = getOption("keep.source"),
+      keep.time = is.null(text), srcfile,
       encoding = "unknown")
 
 str2lang(s)
@@ -39,6 +40,12 @@ str2expression(text)
     \code{NULL} means to use \R's prompt, \code{getOption("prompt")}.}
   \item{keep.source}{a logical value; if \code{TRUE}, keep
     source reference information.}
+  \item{keep.time}{a logical value, relevant only if \code{keep.source} is
+    true; while previously internally hard coded to \code{TRUE}, it will
+    now be false when \code{text} is used (instead of \code{file}), and in
+    that case use a \code{NULL} \code{timestamp} for the internal
+    \code{"srcfile"} attribute.  This enables strict reproducibility of
+    \code{parse(text = *)}.}
   \item{srcfile}{\code{NULL}, a character vector, or a
     \code{\link{srcfile}} object.  See the \sQuote{Details} section.}
   \item{encoding}{encoding to be assumed for input strings.  If the
@@ -48,7 +55,7 @@ str2expression(text)
     part of the connection \code{con} or \emph{via}
     \code{\link{options}(encoding=)}: see the example under
     \code{\link{file}}.
-    Arguments \code{encoding = "UTF-8"} and \code{encoding = "latin1"} 
+    Arguments \code{encoding = "UTF-8"} and \code{encoding = "latin1"}
     are ignored with a warning when running, respectively, in a
     non-UTF-8 \abbr{MBCS} locale or in an \abbr{MBCS} locale.}
   \item{s}{a \code{\link{character}} vector of length \code{1}, i.e., a

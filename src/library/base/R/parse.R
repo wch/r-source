@@ -18,6 +18,7 @@
 
 parse <- function(file = "", n = NULL, text = NULL, prompt = "?",
 		  keep.source = getOption("keep.source"),
+		  keep.time = is.null(text),
                   srcfile = NULL, encoding = "unknown")
 {
     keep.source <- isTRUE(keep.source)
@@ -26,7 +27,8 @@ parse <- function(file = "", n = NULL, text = NULL, prompt = "?",
 	if (missing(srcfile)) {
 	    srcfile <- "<text>"
 	    if (keep.source)
-                srcfile <- srcfilecopy(srcfile, text, t_or_Sys.time())
+		srcfile <- srcfilecopy(srcfile, text, if(keep.time) t_or_Sys.time())
+					# where srcfilecopy(.,., NULL) gives a NULL timestamp
 	}
 	file <- stdin()
     } else {

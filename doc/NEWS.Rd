@@ -738,6 +738,10 @@
       next method including the internal default method (\PR{18779}).
       Thanks to \I{Aidan Lakshman} for investigating during the 2026
       \I{R Project Sprint}.
+
+      \item \code{parse(text = "some(call)")} with default
+      \code{keep.source = TRUE} is now reproducible by no longer storing a
+      time stamp, fixing \PR{19434}.
     }
   }
 }

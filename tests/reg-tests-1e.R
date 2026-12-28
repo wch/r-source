@@ -5055,6 +5055,25 @@ local({
 ## first_line == last_line with first_byte > last_byte
 
 
+## parse(text = *, keep.source=TRUE)  should be reproducible -- PR#19434
+pp <- parse(text = "1", keep.source=TRUE)
+p. <- parse(text = "1", keep.source=TRUE)
+pT <- parse(text = "1", keep.source=TRUE, keep.time=TRUE)
+srcR1 <- \(p) attr(p, "srcref")[[1L]]
+rTS  <- \(sr) attr(sr, "srcfile")$timestamp
+(tstamp <- rTS(srcR1(pT)))
+  tstmp <- rTS(srcR1(pp)) # NULL, was, e.g., "2026-12-26 21:08:13 CET"
+eq.parsed <- function(x1, x2) {
+    asCh <- \(s) as.character.srcref(s, useSource = FALSE)
+    identical(asCh(r1 <- srcR1(x1)) |> print(),
+              asCh(r2 <- srcR1(x2))) &&
+    identical(rTS(r1), rTS(r2))
+}
+stopifnot(eq.parsed(pp, p.), is.null(tstmp), inherits(tstamp, "POSIXct"))
+## both were FALSE in  R < 4.7.0
+
+
+
 ## keep at end
 rbind(last =  proc.time() - .pt,
       total = proc.time())
