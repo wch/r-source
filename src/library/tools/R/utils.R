@@ -2744,9 +2744,12 @@ function(fun, args = list(), opts = "--no-save --no-restore",
     }
 
     ## escape issue if we use backslashes in paths, hence convert to "/"
-    tfi <- normalizePath(tempfile("runri"), winslash="/", mustWork=FALSE)
-    tfo <- normalizePath(tempfile("runro"), winslash="/", mustWork=FALSE)
-
+    tfi <- normalizePath(tempfile("runri"), winslash = "/",
+                         mustWork = FALSE)
+    tfo <- normalizePath(tempfile("runro"), winslash = "/",
+                         mustWork = FALSE)
+    on.exit(unlink(c(tfi, tfo)))
+    
     wrk <- c(sprintf("x <- readRDS(\"%s\")", tfi),
              "options(repos = x$repos)",
              ## need quote = TRUE in case some of args are not self-evaluating
