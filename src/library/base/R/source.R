@@ -203,12 +203,14 @@ function(file, local = FALSE, echo = verbose, print.eval = echo,
 	    }
 	    if (is.null(srcref)) {
 	    	if (!tail) {
-		    # Deparse.  Must drop "expression(...)"
-		    dep <- paste(deparse(ei[[1]], width.cutoff = width.cutoff,
-						backtick = TRUE,
-						control = setdiff(deparseCtrl,
-						                  c("quoteExpressions", "showAttributes", "delayPromises"))),
-					collapse = "\n")
+		    # Deparse.  As expression(...) does for its elements, drop
+		    # these options, also when implied by "all" or "exact":
+		    opts <- bitwAnd(.deparseOpts(deparseCtrl),
+				    bitwNot(.deparseOpts(c("quoteExpressions",
+							   "showAttributes",
+							   "delayPromises"))))
+		    dep <- .Internal(deparse(ei[[1L]], width.cutoff, TRUE, opts, -1L))
+		    dep <- paste(dep, collapse = "\n")
 		    dep <- paste0(prompt.echo,
 				  gsub("\n", paste0("\n", continue.echo), dep, fixed=TRUE))
 		    ## We really do want chars here as \n\t may be embedded.

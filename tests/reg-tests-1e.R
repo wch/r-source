@@ -5094,6 +5094,22 @@ close(socketConnection(port = 65535L, open = ""))
 
 
 
+## source(echo = TRUE, deparseCtrl = *) without srcrefs -- PR#19352
+local({
+    exprs <- as.expression(list(quote(x <- "a"), call("=", quote(`a b`), "b"),
+                                quote(`a b`), structure("c", foo = "bar")))
+    for(ctrl in list("showAttributes", "quoteExpressions", "quoteExpr", "all",
+                     "exact", c("all", "hexNumeric"), character())) {
+        out <- capture.output(source(exprs = exprs, local = TRUE, echo = TRUE,
+                                     print.eval = FALSE, spaced = FALSE,
+                                     prompt.echo = "> ", deparseCtrl = ctrl))
+        stopifnot(identical(out, c('> x <- "a"', '> `a b` = "b"',
+                                   '> `a b`', '> "c"')))
+    }
+})
+## "all" and "exact" echoed  quote(x <- "a")  etc in R-devel since r91172
+
+
 ## keep at end
 rbind(last =  proc.time() - .pt,
       total = proc.time())
