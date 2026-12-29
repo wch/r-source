@@ -197,10 +197,10 @@
       --strip           strip shared object(s)
       --strip-lib       strip static/dynamic libraries under lib/
 }
-  To use these one needs to set one or more envionment variables to
+  To use these one or more envionment variables need to be set to
   specify the command used to do the stripping (usually found by
   \command{libtool} when \R is configured) and recorded in
-  \file{etc/Makeconf}, for example \command{strip --strip-debug} (Linux,
+  \file{etc/Renviron}, for example \command{strip --strip-debug} (Linux,
   FreeBSD, NetBSD) or \command{strip -S} (macOS).  Variable
   \env{R_SHLIB_STRIP_LIB} is used for the dynamic libraries and shared
   objects under \file{libs}; \env{R_STRIP_STATIC_LIB} is used for static

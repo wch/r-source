@@ -655,6 +655,8 @@ if(FALSE) {
                 if((do_strip || config_val_to_logical(Sys.getenv("_R_SHLIB_STRIP_",
                                                                  "false"))) &&
                    nzchar(strip_cmd <- Sys.getenv("R_STRIP_SHARED_LIB"))) {
+                    starsmsg(stars, gettextf("stripping %s",
+                                             paste(sQuote(files))))
                     system(paste(c(strip_cmd,
                                    shQuote(file.path(dest, files))),
                                  collapse = " "))
