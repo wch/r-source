@@ -338,6 +338,8 @@ loadNamespace <- function (package, lib.loc = NULL,
                 .Internal(setUseDynamicSymbols(dll[["info"]], TRUE))
                 on.exit(.Internal(setUseDynamicSymbols(dll[["info"]],
                                                        nativeRoutines$useDynamicLookup)))
+                dll[["dynamicLookup"]] <-
+                    nativeRoutines$useDynamicLookup
             }
 
             ## must be done before any lookups so that the
@@ -402,12 +404,14 @@ loadNamespace <- function (package, lib.loc = NULL,
 
             ## (forceSymbols does not affect the lookups above since they
             ## use the DLL directly)
-            if(isTRUE(!is.na(nativeRoutines$forceSymbols)))
+            if(isTRUE(!is.na(nativeRoutines$forceSymbols))) {
                 .Internal(setForceSymbols(dll[["info"]],
                                           nativeRoutines$forceSymbols))
+                dll[["forceSymbols"]] <- nativeRoutines$forceSymbols
+            }
 
             names(symnames) <- varnames
-            symnames
+            list(dll = dll, routines = symnames)
         } ## end{assignNativeRoutines}
 
         ## find package, allowing a calling handler to retry if not found.
@@ -649,10 +653,13 @@ loadNamespace <- function (package, lib.loc = NULL,
         nativeRoutines <- list()
         for (i in seq_along(dynLibs)) {
             lib <- dynLibs[i]
-            dlls[[lib]]  <- library.dynam(lib, package, package.lib)
-            routines <- assignNativeRoutines(dlls[[lib]], lib, env,
-                                             nsInfo$nativeRoutines[[lib]])
-            nativeRoutines[[lib]] <- routines
+            dlls[[lib]] <- library.dynam(lib, package, package.lib)
+            res <- assignNativeRoutines(dlls[[lib]], lib, env,
+                                        nsInfo$nativeRoutines[[lib]])
+            if(length(res)) {
+                nativeRoutines[[lib]] <- res$routines
+                dlls[[lib]] <- res$dll
+            }
 
             ## If the DLL has a name as in useDynLib(alias = foo),
             ## then assign DLL reference to alias.  Check if
