@@ -4070,12 +4070,15 @@ add_dummies <- function(dir, Log)
                     printLog0(Log, paste(c(msg,""), collapse = "\n"))
                 } else
                     resultLog(Log, "OK")
-                checkingLog(Log, "stripping debug symbols from DSO")
+                ## Usually attempted for DSOs under lib/ but could be
+                ## for static/shared libraries under libs/
+                checkingLog(Log, "stripping of debug symbols")
                 warns <- c(warns, diags, opts, machs)
-                ## Look for stripping of DSOs
                 ## --strip-debug is from GNU strip, with -g and -d as aliases
                 ## -S is macOS and others (including GNU), but means
                 ##   --strip-all on FreeBSD
+                ## package r2sbml has strip behind @, so is run but not
+                ## echoed and cannot be seen in install.out
                 strip <- grep("(/usr/bin/strip|strip) (--strip-debug|-d|-g|-S|-x -S)",
                               lines, useBytes = TRUE, value = TRUE)
                 if(length(strip)) {
