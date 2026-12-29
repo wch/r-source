@@ -27,8 +27,9 @@ Sys.getenv(x = NULL, unset = "", names = NA)
   requires the OS to distinguish, and all known current \R platforms do.
 }
 \value{
-  A vector of the same length as \code{x}, with (if \code{names ==
-  TRUE}) the variable names as its \code{names} attribute.  Each element
+  If \code{x} is not \code{NULL},
+  a vector of the same length as \code{x}, with (if \code{names} is
+  true) the variable names as its \code{names} attribute.  Each element
   holds the value of the environment variable named by the corresponding
   component of \code{x} (or the value of \code{unset} if no environment
   variable with that name was found).
@@ -40,8 +41,8 @@ Sys.getenv(x = NULL, unset = "", names = NA)
   there names including \code{=} are truncated just before the first
   \code{=}.)
 
-  When \code{x} is missing and \code{names} is not false, the result is
-  of class \code{"Dlist"} in order to get a nice
+  When \code{x} is \code{NULL} and \code{names} is not false, the result
+  is of class \code{"Dlist"} in order to get a nice
   \code{\link{print}} method.
 }
 \seealso{
