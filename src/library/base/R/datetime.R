@@ -1401,13 +1401,15 @@ function(x, units = c("secs", "mins", "hours", "days", "months", "years"))
     x
 }
 
-as.data.frame.POSIXlt <- function(x, row.names = NULL, optional = FALSE, ...)
-{
-    value <- as.data.frame.vector(as.POSIXct(x), row.names, optional, ...)
-    if (!optional)
-        names(value) <- deparse1(substitute(x))
-    value
-}
+## as.data.frame.POSIXlt <- function(x, row.names = NULL, optional = FALSE, ...)
+## {
+##     value <- as.data.frame.vector(as.POSIXct(x), row.names, optional, ...)
+##     if (!optional)
+##         names(value) <- deparse1(substitute(x))
+##     value
+## }
+
+as.data.frame.POSIXlt <- as.data.frame.vector
 
 ## ---- additions in 1.8.0 -----
 
