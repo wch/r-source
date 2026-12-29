@@ -191,8 +191,10 @@ function(f = sys.function(-1), doStop = FALSE)
 
 print.DLLInfo <- function(x, ...)
 {
-    tmp <- as.data.frame.list(x[c("name", "path", "dynamicLookup")])
-    names(tmp) <- c("DLL name", "Filename", "Dynamic lookup")
+    tmp <- as.data.frame.list(x[c("name", "path", "dynamicLookup",
+                                  "forceSymbols")])
+    names(tmp) <-
+        c("DLL name", "Filename", "Dynamic lookup", "Force symbols")
     write.dcf(tmp, ...)
     invisible(x)
 }
@@ -200,9 +202,10 @@ print.DLLInfo <- function(x, ...)
 print.DLLInfoList <- function(x, ...)
 {
     if(length(x)) {
-        m <- data.frame(Filename = vapply(x, `[[`, "", "path"),
-                        "Dynamic Lookup" =
-                        vapply(x, `[[`, NA, "dynamicLookup"))
+        m <- data.frame(vapply(x, `[[`, "", "path"),
+                        vapply(x, `[[`, NA, "dynamicLookup"),
+                        vapply(x, `[[`, NA, "forceSymbols"))
+        names(m) <- c("Filename", "Dynamic lookup", "Force symbols")
         print(m, ...)
     }
     invisible(x)

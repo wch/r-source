@@ -1,6 +1,6 @@
 % File src/library/base/man/getNativeSymbolInfo.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2025 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{getNativeSymbolInfo}
@@ -81,7 +81,9 @@ getNativeSymbolInfo(name, PACKAGE, unlist = TRUE,
     \code{\link{.Call}}, \code{\link{.C}}, \code{\link{.Fortran}} and
     \code{\link{.External}}.
   }
-  \item{dll}{a list containing 3 elements:
+  \item{dll}{an object of class \code{"DLLInfo"} which has the following
+    entries:
+    %% FIXME: this should really say the same as ?getLoadedDLLs
     \describe{
       \item{name}{the short form of the library name which can be used
         as the value of the \code{PACKAGE} argument in
@@ -90,6 +92,12 @@ getNativeSymbolInfo(name, PACKAGE, unlist = TRUE,
       \item{dynamicLookup}{a logical value indicating whether dynamic
         resolution is used when looking for symbols in this library,
         or only registered routines can be located.}
+      \item{handle}{a reference to the C-level data structure that
+	provides access to the contents of the DLL.
+	This is an object of class \code{"DLLHandle"}.}
+      \item{forceSymbols}{a logical value indicating whether R only allows
+	symbols giving registered native routines in foreign function
+	calls.}
     }
   }
   If the routine was explicitly registered by the dynamically loaded

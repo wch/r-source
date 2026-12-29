@@ -1,6 +1,6 @@
 % File src/library/base/man/getLoadedDLLs.Rd
 % Part of the R package, https://www.R-project.org
-% Copyright 1995-2017 R Core Team
+% Copyright 1995-2026 R Core Team
 % Distributed under GPL 2 or later
 
 \name{getLoadedDLLs}
@@ -37,6 +37,9 @@ getLoadedDLLs()
   \item{handle}{a reference to the C-level data structure that
     provides access to the contents of the DLL.
     This is an object of class \code{"DLLHandle"}.}
+  \item{forceSymbols}{a logical value indicating whether R only allows
+    symbols giving registered native routines in foreign function
+    calls.}
 
   Note that the class \code{DLLInfo} has a method for
   \code{$} which can be used to resolve native symbols within that
@@ -44,10 +47,6 @@ getLoadedDLLs()
   above using \code{[[}, e.g.\sspace{}\code{x[["name"]]} or \code{x[["handle"]]}.
 }
 \author{Duncan Temple Lang \email{duncan@wald.ucdavis.edu}.}
-\note{
-  We are starting to use the \code{handle} elements in the DLL object to
-  resolve symbols more directly in \R.
-}
 \seealso{
   \code{\link{getDLLRegisteredRoutines}},
   \code{\link{getNativeSymbolInfo}}
