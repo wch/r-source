@@ -58,6 +58,22 @@
 static int c__1 = 1;
 static int c__11 = 11;
 
+/* Variables kept between the calls to setulb() for one problem.  They
+   belong to the caller as evaluating the function or gradient between
+   those calls may itself use L-BFGS-B. */
+typedef struct {
+    /* mainlb */
+    int prjctd, cnstnd, boxed, updatd;
+    int nintol, iback, nskip, head, col, itail, iter, iupdat,
+	nint, nfgv, info, ifun, iword, nfree, nact, ileave, nenter;
+    double theta, fold, tol, dnorm, epsmch, gd, stpmx, sbgnrm,
+	stp, gdold, dtd;
+    /* dcsrch */
+    int stage, brackt;
+    double ginit, gtest, gx, gy, finit, fx, fy, stx, sty,
+	stmin, stmax, width, width1;
+} lbfgsb_state;
+
 static void active(int, double *, double *, int *, double *, int *,
 		   int, int *, int *, int *);
 static void bmv(int, double *, double *, int *, double *, double *, int *);
@@ -74,7 +90,7 @@ static void cmprlb(int, int, double *,
 		   int *);
 static void dcsrch(double *, double *, double *,
 		   double, double, double,
-		   double, double, char *);
+		   double, double, char *, lbfgsb_state *);
 static void dcstep(double *, double *,
 		   double *, double *, double *, double *,
 		   double *, double *, double *, int *, double *,
@@ -96,14 +112,14 @@ static void lnsrlb(int, double *, double *,
 		   double *, double *, double *, double *,
 		   double *, double *, double *, int *, int *,
 		   int *, int *, int *, char *, int *, int *,
-		   char *);
+		   char *, lbfgsb_state *);
 static void mainlb(int, int, double *,
 		   double *, double *, int *, double *, double *,
 		   double, double *, double *, double *,
 		   double *, double *, double *, double *,
 		   double *, double *, double *, double *,
 		   double *, double *, int *, int *, int *, char *,
-		   int, char *, int *);
+		   int, char *, int *, lbfgsb_state *);
 static void matupd(int, int, double *, double *, double *,
 		   double *, double *, double *, int *, int *,
 		   int *, int *, double *, double *, double *,
@@ -132,7 +148,8 @@ static void prn3lb(int n, double *x, double *f, char *task, int iprint,
 static
 void setulb(int n, int m, double *x, double *l, double *u, int *nbd,
 	    double *f, double *g, double factr, double *pgtol,
-	    double *wa, int * iwa, char *task, int iprint, int *isave)
+	    double *wa, int * iwa, char *task, int iprint, int *isave,
+	    lbfgsb_state *S)
 {
 /*     ************
 
@@ -323,7 +340,7 @@ void setulb(int n, int m, double *x, double *l, double *u, int *nbd,
     char csave[60];
 
     /* Local variables */
-    static int lsnd, ld, lr, lt, lz, lwa, lwn, lss, lws, lwt, lsy, lwy;
+    int lsnd, ld, lr, lt, lz, lwa, lwn, lss, lws, lwt, lsy, lwy;
 
     /* make sure csave is initialized */
     csave[0] = '\0';
@@ -331,26 +348,24 @@ void setulb(int n, int m, double *x, double *l, double *u, int *nbd,
     /* Parameter adjustments */
     --wa;
 
-    if (strncmp(task, "START", 5) == 0) {
-	lws = 1;
-	lwy = lws + m * n;
-	lsy = lwy + m * n;
-	lss = lsy + m * m;
-	lwt = lss + m * m;
-	lwn = lwt + m * m;
-	lsnd = lwn + (m * m << 2);
-	lz = lsnd + (m * m << 2);
-	lr = lz + n;
-	ld = lr + n;
-	lt = ld + n;
-	lwa = lt + n;
-    }
+    lws = 1;
+    lwy = lws + m * n;
+    lsy = lwy + m * n;
+    lss = lsy + m * m;
+    lwt = lss + m * m;
+    lwn = lwt + m * m;
+    lsnd = lwn + (m * m << 2);
+    lz = lsnd + (m * m << 2);
+    lr = lz + n;
+    ld = lr + n;
+    lt = ld + n;
+    lwa = lt + n;
 
     mainlb(n, m, x, l, u, nbd, f, g, factr, pgtol,
 	   &wa[lws], &wa[lwy], &wa[lsy],&wa[lss], &wa[lwt],&wa[lwn],
 	   &wa[lsnd], &wa[lz], &wa[lr], &wa[ld], &wa[lt], &wa[lwa],
 	   iwa, &iwa[n], &iwa[n << 1], task, iprint,
-	   csave, isave);
+	   csave, isave, S);
     return;
 } /* setulb */
 /* ======================= The end of setulb ============================= */
@@ -362,7 +377,7 @@ static void mainlb(int n, int m, double *x,
 		   double *snd, double *z, double *r, double *d,
 		   double *t, double *wa, int *indx, int *iwhere,
 		   int *indx2, char *task, int iprint,
-		   char *csave, int *isave)
+		   char *csave, int *isave, lbfgsb_state *S)
 {
 /*     ************
        Subroutine mainlb
@@ -566,13 +581,18 @@ static void mainlb(int n, int m, double *x,
     --x;
     --wa;
     // formerly lsave
-    static int prjctd, cnstnd, boxed, updatd;
+    int prjctd = S->prjctd, cnstnd = S->cnstnd, boxed = S->boxed,
+	updatd = S->updatd;
     // in isave
-    static int nintol, iback, nskip, head, col, itail, iter, iupdat,
-	nint, nfgv, info, ifun, iword, nfree, nact, ileave, nenter;
+    int nintol = S->nintol, iback = S->iback, nskip = S->nskip,
+	head = S->head, col = S->col, itail = S->itail, iter = S->iter,
+	iupdat = S->iupdat, nint = S->nint, nfgv = S->nfgv, info = S->info,
+	ifun = S->ifun, iword = S->iword, nfree = S->nfree, nact = S->nact,
+	ileave = S->ileave, nenter = S->nenter;
     // formerly dsave
-    static double theta, fold, tol, dnorm, epsmch, gd, stpmx, sbgnrm,
-	stp, gdold, dtd;
+    double theta = S->theta, fold = S->fold, tol = S->tol, dnorm = S->dnorm,
+	epsmch = S->epsmch, gd = S->gd, stpmx = S->stpmx, sbgnrm = S->sbgnrm,
+	stp = S->stp, gdold = S->gdold, dtd = S->dtd;
 
     /* Function Body */
     if (strncmp(task, "START", 5) == 0) {
@@ -778,7 +798,7 @@ L666:
     lnsrlb(n, &l[1], &u[1], &nbd[1], &x[1], f, &fold, &gd, &gdold, &g[1], &
 	    d[1], &r[1], &t[1], &z[1], &stp, &dnorm, &dtd, &xstep, &
 	    stpmx, &iter, &ifun, &iback, &nfgv, &info, task, &boxed, &cnstnd,
-	    csave);
+	    csave, S);
     if (info != 0 || iback >= 20) {
 /*	    restore the previous iterate. */
 	F77_CALL(dcopy)(&n, &t[1], &c__1, &x[1], &c__1);
@@ -919,6 +939,16 @@ L1000:
 //    isave[18-1] = nact;
 //    isave[19-1] = ileave;
 //    isave[20-1] = nenter;
+    S->prjctd = prjctd; S->cnstnd = cnstnd; S->boxed = boxed;
+    S->updatd = updatd;
+    S->nintol = nintol; S->iback = iback; S->nskip = nskip; S->head = head;
+    S->col = col; S->itail = itail; S->iter = iter; S->iupdat = iupdat;
+    S->nint = nint; S->nfgv = nfgv; S->info = info; S->ifun = ifun;
+    S->iword = iword; S->nfree = nfree; S->nact = nact; S->ileave = ileave;
+    S->nenter = nenter;
+    S->theta = theta; S->fold = fold; S->tol = tol; S->dnorm = dnorm;
+    S->epsmch = epsmch; S->gd = gd; S->stpmx = stpmx; S->sbgnrm = sbgnrm;
+    S->stp = stp; S->gdold = gdold; S->dtd = dtd;
 
     prn3lb(n, x+1, f, task, iprint, info, iter, nfgv, nintol, nskip, nact,
 	   sbgnrm, nint, word, iback, stp, xstep, k);
@@ -2429,7 +2459,7 @@ static void lnsrlb(int n, double *l, double *u,
 		   double *dnorm, double *dtd, double *xstep,
 		   double *stpmx, int *iter, int *ifun, int *iback, int *nfgv,
 		   int *info, char *task, int *boxed, int *cnstnd,
-		   char *csave)
+		   char *csave, lbfgsb_state *S)
 {
 /*     **********
 
@@ -2538,7 +2568,7 @@ L556:
 	    return;
 	}
     }
-    dcsrch(f, gd, stp, ftol, gtol, xtol, stpmin, *stpmx, csave);
+    dcsrch(f, gd, stp, ftol, gtol, xtol, stpmin, *stpmx, csave, S);
     *xstep = *stp * *dnorm;
     if (strncmp(csave, "CONV", 4) != 0 && strncmp(csave, "WARN", 4) != 0) {
 	strcpy(task, "FG_LNSRCH");
@@ -2980,7 +3010,7 @@ static void subsm(int n, int m, int *nsub, int *ind,
 static void dcsrch(double *f, double *g, double *stp,
 		   /*Chgd: the next five are no longer pointers:*/
 		   double ftol, double gtol, double xtol,
-		   double stpmin, double stpmax, char *task)
+		   double stpmin, double stpmax, char *task, lbfgsb_state *S)
 {
 /*	**********
 
@@ -3113,9 +3143,11 @@ static void dcsrch(double *f, double *g, double *stp,
 */
 
     /* Local variables */
-    static int stage, brackt;
-    static double ginit, gtest, gx, gy, finit, fx, fy, stx, sty,
-	stmin, stmax, width, width1;
+    int stage = S->stage, brackt = S->brackt;
+    double ginit = S->ginit, gtest = S->gtest, gx = S->gx, gy = S->gy,
+	finit = S->finit, fx = S->fx, fy = S->fy, stx = S->stx, sty = S->sty,
+	stmin = S->stmin, stmax = S->stmax, width = S->width,
+	width1 = S->width1;
     double ftest, fm, gm, fxm, fym, gxm, gym;
 
     /* Function Body */
@@ -3155,7 +3187,7 @@ static void dcsrch(double *f, double *g, double *stp,
 	stmin = 0.;
 	stmax = *stp + *stp * 4.;
 	strcpy(task, "FG");
-	return;
+	goto L1000;
     }
 /*      If psi(stp) <= 0 and f'(stp) >= 0 for some step, then the */
 /*      algorithm enters the second stage. */
@@ -3176,7 +3208,7 @@ static void dcsrch(double *f, double *g, double *stp,
 	strcpy(task, "CONVERGENCE");
 /*	Test for termination. */
     if (strncmp(task, "WARN", 4) == 0 || strncmp(task, "CONV", 4) == 0)
-	return;
+	goto L1000;
 
 /*     A modified function is used to predict the step during the */
 /*     first stage if a lower function value has been obtained but */
@@ -3230,6 +3262,13 @@ static void dcsrch(double *f, double *g, double *stp,
     }
 /*     Obtain another function and derivative. */
     strcpy(task, "FG");
+L1000:
+/*     Save local variables. */
+    S->stage = stage; S->brackt = brackt;
+    S->ginit = ginit; S->gtest = gtest; S->gx = gx; S->gy = gy;
+    S->finit = finit; S->fx = fx; S->fy = fy; S->stx = stx; S->sty = sty;
+    S->stmin = stmin; S->stmax = stmax; S->width = width;
+    S->width1 = width1;
     return;
 } /* dcsrch */
 /* ====================== The end of dcsrch ============================== */

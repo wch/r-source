@@ -862,6 +862,23 @@ local({
 ## in R <= 4.6.2
 
 
+## optim(method = "L-BFGS-B") used recursively, in 'fn' or 'gr' -- PR#19333
+local({
+    fr <- function(x) 100 * (x[2] - x[1]^2)^2 + (1 - x[1])^2
+    grr <- function(x) c(-400 * x[1] * (x[2] - x[1]^2) - 2 * (1 - x[1]),
+                         200 * (x[2] - x[1]^2))
+    opt <- function(fn, gr)
+        optim(c(-1.2, 1), fn, gr, method = "L-BFGS-B", lower = -1.5)
+    inner <- function(n) optim(rep(1, n), function(x) sum((x - 2)^2),
+                               method = "L-BFGS-B", upper = 3)
+    r <- opt(fr, grr)
+    for(n in c(1L, 50L))
+        stopifnot(identical(r, opt(function(x) { inner(n); fr(x) }, grr)),
+                  identical(r, opt(fr, function(x) { inner(n); grr(x) })))
+})
+## stopped at the start values (n = 1) or segfaulted (n = 50) in R <= 4.6.2
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

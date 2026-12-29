@@ -648,6 +648,7 @@ void lbfgsb(int n, int m, double *x, double *l, double *u, int *nbd,
     char task[60];
     double f, *g,  *wa;
     int tr = -1, iter = 0, *iwa, isave[21];
+    lbfgsb_state S = { 0 };
     isave[12] = 0; // -Wall
 
     if(n == 0) { /* not handled in setulb */
@@ -677,7 +678,7 @@ void lbfgsb(int n, int m, double *x, double *l, double *u, int *nbd,
     strcpy(task, "START");
     while(1) {
 	setulb(n, m, x, l, u, nbd, &f, g, factr, &pgtol, wa, iwa, task,
-	       tr, isave);
+	       tr, isave, &S);
 /*	Rprintf("in lbfgsb - %s\n", task);*/
 	if (strncmp(task, "FG", 2) == 0) {
 	    f = fminfn(n, x, ex);
