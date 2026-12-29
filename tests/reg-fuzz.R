@@ -844,6 +844,24 @@ local({
 ## R-devel since r90660
 
 
+## ARMAacf() with lag.max < 1, or less than the MA order -- PR#19305, PR#19400
+local({
+    lisE <- list(tryCid(ARMAacf(ar = 0.5, lag.max = 0, pacf = TRUE)),
+                 tryCid(ARMAacf(ma = 6, lag.max = 0.5, pacf = TRUE)))
+    stopifnot(vapply(lisE, inherits, NA, what = "error"),
+              identical(vapply(lisE, conditionMessage, ""),
+                        rep(gettext("'lag.max' must be at least 1",
+                                    domain = "R-stats"), 2)),
+              all.equal(ARMAacf(ar = 0.5, lag.max = 2, pacf = TRUE), c(0.5, 0)))
+    ma <- c(0.5, 0.3, 0.2)
+    stopifnot(identical(ARMAacf(c(0.6, 0.3, -0.2), lag.max = 0), c("0" = 1)),
+              identical(ARMAacf(ma = ma, lag.max = 0), c("0" = 1)),
+              identical(ARMAacf(ma = ma, lag.max = 1), ARMAacf(ma = ma)[1:2]))
+})
+## segfaulted for pacf = TRUE, and returned extra values named NA otherwise,
+## in R <= 4.6.2
+
+
 
 ## keep at end
 rbind(last =  proc.time() - .pt,

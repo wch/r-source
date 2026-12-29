@@ -23,6 +23,7 @@ ARMAacf <- function(ar = numeric(), ma = numeric(), lag.max = r,
     q <- length(ma)
     if(!p && !q) stop("empty model supplied")
     r <- max(p, q + 1)
+    if(pacf && lag.max < 1) stop("'lag.max' must be at least 1")
     if(p > 0) {
         if(r > 1) {
             if(r > p) { ## pad with zeros so p >= q+1
@@ -51,11 +52,12 @@ ARMAacf <- function(ar = numeric(), ma = numeric(), lag.max = r,
             xx <- rep(0, lag.max - p)
             Acf <- c(Acf, filter(xx, ar, "recursive", init = rev(Acf)))
         }
-        Acf <- c(1, Acf[1L:lag.max])
+        Acf <- c(1, Acf)[1L + 0:lag.max]
     } else if(q > 0) {
         x <- c(1, ma)
         Acf <- filter(c(x, rep(0, q)), rev(x), sides=1)[-(1L:q)]
-        if(lag.max > q) Acf <- c(Acf, rep(0, lag.max - q))
+        Acf <- if(lag.max > q) c(Acf, rep(0, lag.max - q))
+               else Acf[1L + 0:lag.max]
         Acf <- Acf/Acf[1L]
     }
     names(Acf) <- 0:lag.max
