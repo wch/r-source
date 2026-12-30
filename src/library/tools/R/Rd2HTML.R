@@ -824,6 +824,15 @@ Rd2HTML <-
         }
     }
 
+    writeDS <- function(block, tag) {
+        if (length(block) > 1L)
+            of1("\nend.rcode-->\n\n<!--begin.rcode echo=FALSE\n")
+        writeContent(block, tag)
+        if (length(block) > 1L) {
+            of1("\nend.rcode-->\n\n<!--begin.rcode\n")
+        }
+    }
+
     writeBlock <- function(block, tag, blocktag) {
     	if (concordance)
     	    conc$saveSrcref(block)
@@ -987,7 +996,7 @@ Rd2HTML <-
                    of1('>')
                },
                "\\dontshow" =,
-               "\\testonly" = {}, # do nothing
+               "\\testonly" = if (Rhtml) writeDS(block, tag),
                "\\method" =,
                "\\S3method" =,
                "\\S4method" = {
