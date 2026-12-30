@@ -199,8 +199,8 @@
 }
   To use these one or more envionment variables need to be set to
   specify the command used to do the stripping (usually found by
-  \command{libtool} when \R is configured) and recorded in
-  \file{etc/Renviron}, for example \command{strip --strip-debug} (Linux,
+  \command{libtool} when \R is configured and recorded in
+  \file{etc/Renviron}), for example \command{strip --strip-debug} (Linux,
   FreeBSD, NetBSD) or \command{strip -S} (macOS).  Variable
   \env{R_SHLIB_STRIP_LIB} is used for the dynamic libraries and shared
   objects under \file{libs}; \env{R_STRIP_STATIC_LIB} is used for static
@@ -209,6 +209,17 @@
 
   Environment variable \env{_R_SHLIB_STRIP_} provides an alternative to
   \option{--strip}.
+
+  These options only strip debug information: most of the other symbols
+  that \command{strip} can remove are needed to a shared object or
+  library.  Debug symbols make life much easier when using debuggers to
+  track down crashes and sanitizers/\command{valgrind} to find
+  memory-access errors.
+
+  If debug symbols are not going to be needed removing them can reduce
+  considerably the file space taken by an installed package.  Except on
+  macOS, where they are only recorded in the installed package if the
+  \option{--dsym} option is used.
 }
 
 \seealso{
