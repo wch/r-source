@@ -1062,8 +1062,9 @@ Intel:   c++17 gnu++17 c++20 gnu++20 (from 2021.1)
 @uref{https://clang.llvm.org/cxx_status.html} and follow @code{g++}:
 @code{-std=c++20} is supported from Clang 10, @code{-std=c++2b} from
 Clang 13 and @code{-std=c++23} and @code{-std=c++2c} from Clang 17 and
-currently @code{-std=c++26} (but not in that table). 
-Apple Clang supports @code{-std=c++23} and @code{-std=c++26} from 16.0.0.
+currently @code{-std=c++26} (but currently referred to as @code{c++2c}
+in that table).  Apple Clang supports @code{-std=c++23} and
+@code{-std=c++26} from 16.0.0.
 
 `Standards' for @command{g++} starting with @samp{gnu} enable `GNU
 extensions': what those are is hard to track down.
@@ -1566,12 +1567,12 @@ Remember that @LaTeX{} needs to be on the path.
 
 [The rest of this paragraph is only relevant after release.]
 @c
-The front page of a @acronym{CRAN} site has a link `Download R for (Mac)
-OS X' which takes you to a new page. Two files are offered for download,
-@file{R-@value{VERSIONno}-arm64.pkg} (for macOS 14 or later, @I{Sonoma},
-@I{Sequoia}, @I{Tahoe}, @dots{}) and
-@file{R-@value{VERSIONno}-x86_64.pkg} (for macOS 11--26, @I{Big
-Sur}, @I{Monterey}, @I{Ventura}, @I{Sonoma}, @I{Sequoia}, @I{Tahoe}).
+The front page of a @acronym{CRAN} site has a link `Download R for
+macOS' which takes you to a new page. Two files are offered for
+download, @file{R-@value{VERSIONno}-arm64.pkg} (for macOS 14 or later,
+@I{Sonoma}, @I{Sequoia}, @I{Tahoe}, @dots{}) and
+@file{R-@value{VERSIONno}-x86_64.pkg} (for macOS 11--27, @I{Big Sur},
+@I{Monterey}, @I{Ventura}, @I{Sonoma}, @I{Sequoia}, @I{Tahoe}).
 
 The first is for `Apple Silicon' (@emph{aka} `M1', `M2', @dots{}) Macs, the
 second for older Macs with an @cputype{x86_64} (Intel) CPU.
@@ -2439,7 +2440,7 @@ For Unix-alikes except macOS the primary mechanism is the @code{ld.so}
 cache controlled by @command{ldconfig}: external dynamic libraries
 recorded in that cache will be found.  Standard library locations will
 be covered by the cache, and well-designed software will add its
-locations (as for example @pkg{openmpi} does on Fedora).  The secondary
+locations.  The secondary
 mechanism is to consult the environment variable @env{LD_LIBRARY_PATH}.
 The @R{} script controls that variable, and sets it to the concatenation
 of @env{R_LD_LIBRARY_PATH}, @env{R_JAVA_LD_LIBRARY_PATH} and the
@@ -2560,10 +2561,11 @@ of package distributions:
 @item 
 @code{"source"}: located at @file{src/contrib} and containing
 @file{.tar.gz} files.  Other forms of compression can be used, e.g.@:
-@file{.tar.bz2} or @file{.tar.xz} files.  Complete repositories contain
-the sources corresponding to any binary packages, and in any case it is
-wise to have a @file{src/contrib} area with a possibly empty
-@file{PACKAGES} file.
+@file{.tar.bz2} or @file{.tar.xz} files.@footnote{@R{} 4.6.0 and later
+allow @file{.tar.zstd} files.}  Complete repositories contain the
+sources corresponding to any binary packages, and in any case it is wise
+to have a @file{src/contrib} area with a possibly empty @file{PACKAGES}
+file.
 
 @item 
 @code{"binary"}: binary packages are located under
@@ -3159,7 +3161,8 @@ Unicode wide-character formats @code{"UCS-[24][BL]E"} --- this is true
 by default for @code{glibc}@footnote{However, it is possible to break
 the default behaviour of @code{glibc} by re-specifying the @code{gconv}
 modules to be loaded.} but not of most commercial Unixes.  However, you
-can make use of @acronym{GNU} @code{libiconv} (as used on macOS: see
+can make use of @acronym{GNU} @code{libiconv} (as formerly used on macOS
+which now has its own re-implementation: see
 @uref{https://www.gnu.org/software/libiconv/}).
 
 The OS needs to have enough support@footnote{specifically, the C99
@@ -3186,7 +3189,7 @@ Installations of @code{zlib} (version 1.2.5 or later), @code{libbz2}
 possible names in Linux distributions include
 @code{xz-devel}/@code{xz-libs} and @code{liblzma-dev}.} version 5.0.3 or
 later are required.  Some software distributions@footnote{for example,
-Fedora 40} replace @code{zlib} by
+Fedora 44} replace @code{zlib} by
 @code{zlib-ng}@footnote{@uref{https://github.com/zlib-ng/zlib-ng}} which
 has an optional compatibility interface.
 
@@ -3657,8 +3660,8 @@ algebra libraries without explaining their downsides.
 
 @R{} is moving away from bundling the reference (@I{Netlib})
 implementations of LAPACK and BLAS (which is nowadays distributed as
-part of LAPACK): it has been announced that version 3.12.1 included in
-@R{}@tie{}4.5.0 is expected to be the last update.
+part of LAPACK): it has been announced that version 3.12.1 included as
+from @R{}@tie{}4.5.0 is expected to be the last update.
 
 
 @node BLAS
@@ -3947,7 +3950,7 @@ but @code{configure} includes tests which may discover some errors such as a
 failure to set the correct @abbr{OpenMP} and @I{MKL} interface layer.
 
 Note that the Debian/Ubuntu distribution can be quite old (for example
-@code{2020.4} in late 2026 when @code{2026.2} was current): this can be
+@code{2020.4} in late 2026 when @code{2026.3} was current): this can be
 important for the LAPACK version included (and for other changes).
 
 @noindent
@@ -4807,7 +4810,9 @@ libraries.@footnote{For example, @code{glibc}: other C libraries such as
 routinely tested.}
 
 This section is about the GCC compilers:
-@command{gcc}/@command{gfortran}/@command{g++}.
+@command{gcc}/@command{gfortran}/@command{g++}
+and the @code{glibc} runtime.  Alpine Linux (which uses @code{musl} as
+its runtime) is also tested regularly.
 
 Recall that some package management systems (such as @acronym{RPM} and
 deb) make a distinction between the user version of a package and the
@@ -5778,7 +5783,7 @@ installed this may prompt you to install it from Oracle@footnote{Oracle
 Java has a restrictive licence, unlike distributions based on @I{OpenJDK}.}
 (but see the next paragraph).  We recommend you install a version with
 long-term support, e.g.@: 21 or 25@footnote{Java 8 @emph{aka} 1.8.0 is still
-@I{LTS} but some packages require 11 or later.}  but not 18--20, 22--24, 26
+@I{LTS} but some packages require 11 or later.}  but not 18--20, 22--24, 26--28
 with a 6-month lifetime. 
 
 The currently simplest way to install Java is from
