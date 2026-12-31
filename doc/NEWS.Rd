@@ -6,6 +6,7 @@
 \encoding{UTF-8}
 
 \section{\Rlogo Changes in R 4.6.2 patched}{
+\section{\Rlogo Changes in R 4.6.2 patched}{
   \subsection{New Features}{
     \itemize{
       \item \code{capabilities()} now reports if \code{zstd} compression
@@ -38,7 +39,7 @@
   \subsection{Bug Fixes}{
     \itemize{
       \item \code{unzip(., unzip = "internal")} no longer leaks the zip
-      handle on error, thanks to \I{Kevin Ushey}, see \PR{19233}
+      handle on error, thanks to \I{Kevin Ushey}, see \PR{19233}.
 
       \item The internal method of \code{untar()} now checks the whole path
       of every member, so that a final component of \code{".."} or \code{"~"}
@@ -69,11 +70,15 @@
       include \code{\%00} are rejected.
 
       \item \command{R CMD Rd2pdf} (thus PDF manuals) did not show
-      hyphens in \samp{\\doi} link text. (\PR{19377}, by Marco Maier)
+      hyphens in \samp{\\doi} link text. (\PR{19377}, by \I{Marco Maier})
 
       \item \code{[dpq]wilcox(*, m, n)} no longer re-use hashed values when
       (vector) \code{m} or \code{n} is decreasing, fixing \PR{19375}
       reported with patch by \I{Tasuku Kobayashi}.
+
+      \item \code{`[[<-`} (or \code{el(x) <- v}) without a subscript on a
+      call, formula or pairlist now signals an error, fixing \PR{19396} by
+      \I{Adam Berkeš}.
     }
   }
 }
@@ -392,7 +397,7 @@
       be auto-generated from \I{bibentries} in bibliographic databases
       in R or BibTeX formats.
       See
-      \code{\link{RShowDoc}("R-exts#Bibliographic-citations-and-references")}
+      \code{RShowDoc("R-exts#Bibliographic-citations-and-references")}
       for more information.
 
       \item Arguments to \code{loadNamespace()} which will be ignored
