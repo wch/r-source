@@ -294,3 +294,28 @@ stopifnot(exprs = {
               unname(coef(m)), tol = 1e-4)
 })
 ## rank was 5, and coef(m) had 3 NA's in R <= 4.2.x
+
+
+## PR#19402 - 2026-12-05 --
+## ======== predict() on a periodic interpolation spline (class "pbSpline") with deriv = -1
+library(splines)
+x <- c(1, 3,  5,  7, 10, 11, 14)
+y <- c(12, 4, -3, 8, 15, -10, 2)
+##
+tools::assertError(verbose = TRUE,
+                   predict(interpSpline(x, y, bSpline = TRUE), 1, deriv = -1) )
+pSp <- periodicSpline(x, y, period = 5 * pi)
+plot(pSp, col=2, ylim = c(-25, 35), main = "PeriodicSpline() and 3 derivatives")
+Pnts <- function(x, y=NULL, ...) points(x, y, pch = 21, col = "skyblue", bg = "thistle")
+Pnts(x,y)
+k1 <- with(pSp, knots[order])
+kn <- k1 + pSp$period
+rx <- extendrange(r = c(k1, kn), f = 1/8)
+xx <- seq(rx[1], rx[2], length = 257)
+lines(predict(pSp, xx), col = adjustcolor(2, 1/2), lwd = 3)
+Pnts(predict(pSp, kn)); abline(h=0, lty=3, col="gray70")
+lines(predict(pSp, xx, deriv = 1), col = adjustcolor("forestgreen", 2/3))
+lines(predict(pSp, xx, deriv = 2), col = adjustcolor("steelblue", 2/3))
+lines(predict(pSp, xx, deriv = 3), col = adjustcolor("tan4", 2/3), xpd=NA)
+tools::assertError(predict(pSp, 1, deriv = -1), verbose = TRUE)
+## caught segfault in R <= 4.6.2 [address 0x....., cause 'memory not mapped']

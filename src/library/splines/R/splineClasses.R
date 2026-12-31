@@ -1,6 +1,6 @@
 #  File src/library/splines/R/splineClasses.R
 #  Part of the R package, https://www.R-project.org
-#  Copyright (C) 2000-2018 The R Core Team
+#  Copyright (C) 2000-2026 The R Core Team
 #  Copyright (C) 1998 Douglas M. Bates and William N. Venables.
 #
 #  This program is free software; you can redistribute it and/or modify
@@ -430,7 +430,7 @@ predict.nbSpline <- function(object, x, nseg = 50, deriv = 0, ...)
     coeff[,2] <- asVector(predict(object, bKn, deriv = 1))
     deriv <- as.integer(deriv)## deriv < ord already tested in NextMethod()
     while(deriv) {
-	ord <- ord - 1
+	ord <- ord - 1L
 	## could be simplified when coeff has <= 2 non-zero cols:
 	coeff <- t(t(coeff[, -1]) * (1L:ord))# 1L:ord = the 'k' in k* x^{k-1}
 	deriv <- deriv - 1
@@ -449,16 +449,19 @@ predict.pbSpline <- function(object, x, nseg = 50, deriv = 0, ...)
 {
     knots <- splineKnots(object)
     ord <- splineOrder(object)
+    if(deriv < 0 || deriv >= ord)
+	stop(gettextf("'deriv' must be between 0 and %d", ord - 1L),
+	     domain = NA)
     period <- object$period
     ncoeff <- length(coef(object))
     if(missing(x))
 	x <- seq.int(knots[ord], knots[ord] + period, length.out = nseg + 1)
     ## Because of C_spline_value's FIXME, we move the outside-knots x[] values:
     x.original <- x
-    if(any(ind <- x < knots[ord]))
-	x[ind] <- x[ind] + period * (1 + (knots[ord] - x[ind]) %/% period)
-    if(any(ind <- x > knots[ncoeff + 1]))
-	x[ind] <- x[ind] - period * (1 + (x[ind] - knots[ncoeff +1]) %/% period)
+    if(any(ind <- x < (k1 <- knots[ord])))
+	x[ind] <- x[ind] + period * (1 + (k1 - x[ind]) %/% period)
+    if(any(ind <- x > (kn1 <- knots[ncoeff + 1L])))
+	x[ind] <- x[ind] - period * (1 + (x[ind] - kn1) %/% period)
     xyVector(x = x.original,
 	     y = .Call(C_spline_value, knots, coef(object), ord, x, deriv))
 }
@@ -481,7 +484,7 @@ predict.npolySpline <- function(object, x, nseg = 50, deriv = 0, ...)
 	ord <- ord - 1
 	## could be simplified when coeff has <= 2 non-zero cols:
 	coeff <- t(t(coeff[, -1]) * (1L:ord))# 1L:ord = the 'k' in k* x^{k-1}
-	deriv <- deriv - 1
+	deriv <- deriv - 1L
     }
     nc <- ncol(coeff)
     if(any(which <- (x < knots[1L]) & is.na(y)))
