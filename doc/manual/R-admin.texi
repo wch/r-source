@@ -934,15 +934,12 @@ updates) but replaces it with a dependence on the @R{} version.)
 
 By default, @command{configure} adds a flag (usually @option{-g}) to the
 compilation flags for C, Fortran and C++ sources.  This will slow down
-compilation and increase object sizes of both @R{} and packages, so it
-may be a good idea to change those flags (set @samp{CFLAGS} etc in
-@file{config.site} before configuring, or edit files @file{Makeconf}
-and @file{etc/Makeconf} between running @command{configure} and
-@command{make}).
+compilation and increase object sizes of both @R{} and packages.
 
-Having debugging symbols available is useful both when running @R{} under a
-debugger (e.g., @command{R -d gdb}) and when using sanitizers and
-@command{valgrind}, all things intended for experts.
+Having debugging symbols available is highly desirable when running @R{}
+under a debugger (e.g., @command{R -d gdb}), examining post-mortem dumps
+and when using sanitizers or @command{valgrind}, all things intended
+for experts.
 
 Debugging symbols (and some others) can be `stripped' on installation by
 using
@@ -952,9 +949,21 @@ make install-strip
 @noindent
 How well this is supported depends on the platform: it works best on
 those using GNU @code{binutils}.  On @cputype{x86_64} Linux a typical
-reduction in overall size was from 92MB to 66MB.   On macOS debugging
-symbols are not by default included in @file{.dylib} and @file{.so}
-files, so there is negligible difference.
+reduction in overall size in the @R{} installation was from 109MB to
+84MB (with further reductions in added packages using compiled code).
+On macOS debugging symbols are no longer included in @file{.dylib} and
+@file{.so} files, so there would be negligible difference.
+
+If you know you are never going to need debugging symbols (or are
+prepared to build @R{} again if you ever do), you can avoid generating them
+omitting @option{-g}, using something like
+@example
+CFLAGS=-O2
+FFLAGS=-O2
+CXXFLAGS=-O2
+@end example
+@noindent
+in file @file{config.site}.
 
 @node OpenMP Support
 @subsection @abbr{OpenMP} Support
