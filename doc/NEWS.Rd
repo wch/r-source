@@ -6,7 +6,6 @@
 \encoding{UTF-8}
 
 \section{\Rlogo Changes in R 4.6.2 patched}{
-\section{\Rlogo Changes in R 4.6.2 patched}{
   \subsection{New Features}{
     \itemize{
       \item \code{capabilities()} now reports if \code{zstd} compression
