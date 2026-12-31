@@ -353,8 +353,6 @@ scientific(const double *x, int *neg, int *kpower, int *nsig, bool *roundingwide
 	else
             r_prec /= powl(10.0, (long double) kp);
 #else
-        else if (kp <= R_dec_min_exponent)
-            r_prec = (r_prec * 1e+303)/Rexp10((double)(kp+303));
         else
             r_prec /= Rexp10((double) kp);
 #endif
