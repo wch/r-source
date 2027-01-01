@@ -1,7 +1,7 @@
 #  File src/library/base/R/version.R
-#  Part of the R package, https://www.R-project.org
+#  Part of R, https://www.R-project.org
 #
-#  Copyright (C) 1995-2025 The R Core Team
+#  Copyright (C) 1995-2027 The R Core Team
 #
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
@@ -70,7 +70,7 @@ function(x, strict = TRUE, regexp, classes = NULL)
 
 numeric_version <-
 function(x, strict = TRUE) {
-    ## Be nice.        
+    ## Be nice.
     if(is.numeric_version(x))
         return(x)
     .make_numeric_version(x, strict,
@@ -314,7 +314,7 @@ function(..., na.rm)
 
 as.character.numeric_version <-
 function(x, ...)
-    as.character(format(x))
+    format.numeric_version(x, use.names = FALSE, ...)
 
 as.data.frame.numeric_version <- as.data.frame.vector
 
@@ -356,11 +356,11 @@ function(x, incomparables = FALSE, ...)
 }
 
 format.numeric_version <-
-function(x, ...)
+function(x, use.names = TRUE, ...)
 {
     x <- unclass(x)
     y <- rep.int(NA_character_, length(x))
-    names(y) <- names(x)
+    if(use.names) names(y) <- names(x)
     ind <- lengths(x) > 0L
     y[ind] <- unlist(lapply(x[ind], paste, collapse = "."))
     y
@@ -387,7 +387,7 @@ function(x, recursive = FALSE)
 print.numeric_version <-
 function(x, quote = FALSE, ...)
 {
-    y <- as.character(x)
+    y <- format.numeric_version(x) # keeping names
     if(!length(y))
         writeLines(gettext("<0 elements>"))
     else

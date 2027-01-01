@@ -5093,7 +5093,6 @@ close(socketConnection(port = 65535L, open = ""))
 ## description past the end of the buffer for ports above 999999, in R <= 4.6.2
 
 
-
 ## source(echo = TRUE, deparseCtrl = *) without srcrefs -- PR#19352
 local({
     exprs <- as.expression(list(quote(x <- "a"), call("=", quote(`a b`), "b"),
@@ -5108,6 +5107,15 @@ local({
     }
 })
 ## "all" and "exact" echoed  quote(x <- "a")  etc in R-devel since r91172
+
+
+## Named version vectors  print() correctly now
+vers <- c(R = getRversion(), nlme = packageVersion("nlme"), MASS = packageVersion("MASS"))
+vers # prints the names now
+out <- capture.output(print(vers))
+stopifnot(identical(names(vers),  scan(text = out[1], what="")))
+## showed no names in R <= 4.6.z
+
 
 
 ## keep at end

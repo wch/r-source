@@ -742,6 +742,8 @@
       \item \code{parse(text = "some(call)")} with default
       \code{keep.source = TRUE} is now reproducible by no longer storing a
       time stamp, fixing \PR{19434}.
+
+      \item Named (package or \R) version vectors are printed with names now.
     }
   }
 }
@@ -809,12 +811,12 @@
       converts \code{\\} to the \code{/} path separator.  Paths that
       include \code{\%00} are rejected.
 
+      \item \command{R CMD Rd2pdf} (thus PDF manuals) did not show
+      hyphens in \samp{\\doi} link text. (\PR{19377}, by \I{Marco Maier})
+
       \item \code{[dpq]wilcox(*, m, n)} no longer re-use hashed values when
       (vector) \code{m} or \code{n} is decreasing, fixing \PR{19375}
       reported with patch by \I{Tasuku Kobayashi}.
-
-      \item \command{R CMD Rd2pdf} (thus PDF manuals) did not show
-      hyphens in \samp{\\doi} link text. (\PR{19377}, by \I{Marco Maier})
 
       \item \code{`[[<-`} (or \code{el(x) <- v}) without a subscript on a
       call, formula or pairlist now signals an error, fixing \PR{19396} by
